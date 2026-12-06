@@ -1,0 +1,81 @@
+[
+  {
+    "id": "rbqu27",
+    "type": "notion",
+    "recto": "Que devient un mot illisible lors de la transcription ?",
+    "verso": "Le marqueur `[illisible]`.",
+    "section": "les-passages-mal-lus"
+  },
+  {
+    "id": "y4wrj4",
+    "type": "notion",
+    "recto": "Comment note-t-on un passage qui a deux lectures possibles ?",
+    "verso": "`[incertain : lecture 1 / lecture 2]`",
+    "section": "les-passages-mal-lus"
+  },
+  {
+    "id": "kqqqcr",
+    "type": "notion",
+    "recto": "Qu’affiche un toucher sur un passage surligné en jaune ?",
+    "verso": "« Passage mal lu à la transcription » et un lien vers la photo.",
+    "section": "les-passages-mal-lus"
+  },
+  {
+    "id": "hwfhmt",
+    "type": "formule",
+    "recto": "Temps estimé d’une révision de $n$ cartes",
+    "verso": "$t = 10 \\times n$ secondes",
+    "section": "les-formules-et-les-tableaux"
+  },
+  {
+    "id": "15x2zn",
+    "type": "date",
+    "recto": "Au bout de combien de temps revient une carte de la boîte 3 ?",
+    "verso": "7 jours.",
+    "section": "les-formules-et-les-tableaux",
+    "tags": ["boites"]
+  },
+  {
+    "id": "w08b1i",
+    "type": "date",
+    "recto": "Au bout de combien de temps revient une carte de la boîte 5 ?",
+    "verso": "30 jours.",
+    "section": "les-formules-et-les-tableaux",
+    "tags": ["boites"]
+  },
+  {
+    "id": "61cce7",
+    "type": "definition",
+    "recto": "Effet de la réponse « Su »",
+    "verso": "La carte monte d’une boîte, jusqu’à la boîte 5.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "wcyf9c",
+    "type": "definition",
+    "recto": "Effet de la réponse « Difficile »",
+    "verso": "La carte reste dans sa boîte et revient le lendemain.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "67isi5",
+    "type": "definition",
+    "recto": "Effet de la réponse « Raté »",
+    "verso": "La carte retourne dans la boîte 1.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "n48kve",
+    "type": "definition",
+    "recto": "Carte maîtrisée",
+    "verso": "Carte rangée dans la boîte 4 ou 5.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "o2hu8a",
+    "type": "autre",
+    "recto": "À quelle heure commence la journée de révision ?",
+    "verso": "À 4 h du matin.",
+    "section": "les-flashcards"
+  }
+]

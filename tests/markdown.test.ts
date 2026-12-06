@@ -1,0 +1,170 @@
+import { describe, expect, it } from 'vitest';
+import { lireSchemas, rendreCours, rendreEnLigne, rendreFiche, texteBrut } from '../scripts/contenu/markdown';
+
+const COURS = `<!-- photos : p01.jpg, p02.jpg -->
+
+<!-- photo : p01.jpg -->
+
+## I. La Révolution de 1789
+
+### A. Les causes
+
+Une crise [illisible] et financière.
+
+<!-- photo : p02.jpg -->
+
+### B. Les étapes
+
+La date est [incertain : 1789 / 1786].
+
+:::a-retenir
+Texte encadré.
+:::
+
+:::definition[Monarchie absolue]
+Le roi détient tous les pouvoirs.
+:::
+
+## II. Conclusion
+
+## III. Conclusion
+
+\`\`\`mermaid
+flowchart LR
+  A --> B
+\`\`\`
+`;
+
+describe('rendreCours', () => {
+  const r = rendreCours(COURS);
+
+  it('donne des ancres stables aux titres ## et ###', () => {
+    expect(r.sommaire.map((e) => e.ancre)).toEqual([
+      'la-revolution-de-1789',
+      'les-causes',
+      'les-etapes',
+      'conclusion',
+      'conclusion-2',
+    ]);
+    expect(r.html).toContain('<h2 id="la-revolution-de-1789">I. La Révolution de 1789</h2>');
+    expect(r.html).toContain('<h3 id="les-causes">A. Les causes</h3>');
+  });
+
+  it('surligne les marqueurs et les relie à leur partie et à leur photo', () => {
+    expect(r.marqueurs).toHaveLength(2);
+    expect(r.marqueurs[0]).toMatchObject({ marqueur: '[illisible]', ancre: 'les-causes', photo: 'p01.jpg' });
+    expect(r.marqueurs[1]).toMatchObject({ marqueur: '[incertain : 1789 / 1786]', ancre: 'les-etapes', photo: 'p02.jpg' });
+    expect(r.html).toMatch(/<mark class="a-verifier" data-marqueur="1"[^>]*data-photo="p01.jpg"[^>]*>\[illisible\]<\/mark>/);
+  });
+
+  it('lit la liste des photos et les repères', () => {
+    expect(r.photosListe).toEqual(['p01.jpg', 'p02.jpg']);
+    expect(r.photosReperes).toEqual(['p01.jpg', 'p02.jpg']);
+    expect(r.html).not.toContain('<!--');
+  });
+
+  it('transforme les encadrés', () => {
+    expect(r.html).toContain('<aside class="encadre encadre-a-retenir"><p class="encadre-titre">À retenir</p>');
+    expect(r.html).toContain('<p class="encadre-titre">Monarchie absolue</p>');
+  });
+
+  it('repère les schémas Mermaid', () => {
+    expect(r.schemasMermaid).toHaveLength(1);
+    expect(r.messages.filter((m) => m.niveau === 'erreur')).toEqual([]);
+  });
+
+  it('refuse le bloc hors cours dans cours.md', () => {
+    const m = rendreCours(':::hors-cours\nComplément.\n:::\n').messages;
+    expect(m.some((x) => x.niveau === 'erreur' && x.message.includes('hors-cours'))).toBe(true);
+  });
+
+  it('signale un bloc inconnu et une formule illisible', () => {
+    const m = rendreCours(':::bidule\nTexte.\n:::\n\n$\\frac{1}{$\n').messages;
+    expect(m.some((x) => x.message.includes(':::bidule'))).toBe(true);
+    expect(m.some((x) => x.message.startsWith('formule LaTeX illisible'))).toBe(true);
+  });
+
+  it('ne fait pas disparaître le texte qui ressemble à une directive', () => {
+    expect(rendreCours('Voir Ex:Paris et 10:30.').html).toContain('Voir Ex:Paris et 10:30.');
+  });
+});
+
+describe('rendreFiche', () => {
+  const FICHE = `Intro courte.
+
+## Les notions
+
+**Souveraineté nationale** : le pouvoir appartient à la nation.
+
+**Tiers état :** ceux qui ne sont ni nobles ni clercs.
+
+**Seul en gras**
+
+## Les dates
+
+- 1789 : prise de la Bastille
+
+:::hors-cours
+Un complément.
+:::
+`;
+  const r = rendreFiche(FICHE);
+
+  it('découpe la fiche par partie', () => {
+    expect(r.intro).toContain('Intro courte.');
+    expect(r.parties.map((p) => p.ancre)).toEqual(['les-notions', 'les-dates']);
+  });
+
+  it('marque les définitions à cacher', () => {
+    expect(r.definitions).toBe(2);
+    expect(r.parties[0].html).toContain(
+      '<strong>Souveraineté nationale</strong> : <span class="definition">le pouvoir appartient à la nation.</span>',
+    );
+    expect(r.parties[0].html).toContain('<strong>Tiers état :</strong> <span class="definition">ceux qui');
+    expect(r.parties[0].html).toContain('<p><strong>Seul en gras</strong></p>');
+  });
+
+  it('met le bloc hors cours à part, bien étiqueté', () => {
+    expect(r.horsCours).toContain('<aside class="hors-cours"');
+    expect(r.horsCours).toContain('Hors cours, à vérifier');
+    expect(r.parties[1].html).not.toContain('complément');
+  });
+
+  it('prévient si le bloc hors cours n’est pas à la fin', () => {
+    const m = rendreFiche(':::hors-cours\nA.\n:::\n\n## Partie\n\nB.\n').messages;
+    expect(m.some((x) => x.message.includes('à la fin'))).toBe(true);
+  });
+});
+
+describe('lireSchemas', () => {
+  it('lit titre, code et légende', () => {
+    const { schemas, messages } = lireSchemas('## Étapes\n\n```mermaid\ntimeline\n  1789 : Bastille\n```\n\nLégende courte.\n');
+    expect(messages).toEqual([]);
+    expect(schemas).toEqual([
+      { titre: 'Étapes', ancre: 'etapes', code: 'timeline\n  1789 : Bastille', legende: 'Légende courte.', ligne: 1 },
+    ]);
+  });
+
+  it('signale un schéma sans bloc Mermaid', () => {
+    const { messages } = lireSchemas('## Vide\n\nRien.\n');
+    expect(messages[0].niveau).toBe('erreur');
+  });
+});
+
+describe('rendreEnLigne', () => {
+  it('rend un paragraphe sans balise <p> et sans espaces ajoutés', () => {
+    const r = rendreEnLigne('L’eau H$_2$O, **gras**');
+    expect(r.html.startsWith('L’eau H<span class="katex">')).toBe(true);
+    expect(r.html).toMatch(/<\/span>O, <strong>gras<\/strong>$/);
+    expect(r.formules).toBe(true);
+    expect(r.texte).toBe('L’eau H_2O, gras');
+  });
+
+  it('garde les paragraphes s’il y en a plusieurs', () => {
+    expect(rendreEnLigne('Un\n\nDeux').html).toBe('<p>Un</p>\n<p>Deux</p>');
+  });
+
+  it('donne le texte brut', () => {
+    expect(texteBrut('**Gras** et *italique*\n\n- liste')).toBe('Gras et italique liste');
+  });
+});

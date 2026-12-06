@@ -1,0 +1,62 @@
+# Décisions prises en cours de route
+
+Ce fichier garde les choix qui complètent `docs/cahier-des-charges.md`, avec leur raison. Les numéros de section renvoient au cahier des charges.
+
+## Stack (section 3)
+
+- Celle du cahier des charges, aux versions courantes de décembre 2026 : Vite 8, React 19, React Router 8, TypeScript 7, Zod 4, MiniSearch 7, Mermaid 12, KaTeX 0.19, Vitest 5, Playwright 1.63, icônes lucide-react.
+- CSS à variables plutôt que Tailwind : peu d’écrans, un thème à deux modes et des couleurs de matière calculées ; des variables suffisent, sans étape de build de plus.
+- Node 22.22 au minimum (exigé par React Router 8).
+
+## Contenu compilé au build
+
+- Le Markdown est converti en HTML au build (remark, rehype, KaTeX). L’appli ne télécharge ni remark ni KaTeX, seulement la feuille de style KaTeX quand un chapitre a des formules.
+- Un module par chapitre (`virtual:contenu/chapitre/<clé>`), chargé à l’ouverture du chapitre. L’index (`virtual:contenu`) ne contient que ce qu’il faut pour l’accueil, la page matière et le calcul des cartes à revoir.
+- Les icônes des matières sont importées une par une : seules celles de `matieres.json` sont dans l’appli.
+
+## Ancres et identifiants (section 5)
+
+- L’ancre d’un titre ignore la numérotation (« II. A. », « 1.2 », « Partie 1 : ») : renuméroter un cours ne casse pas les liens. Une année en tête (« 1789 : … ») n’est pas prise pour une numérotation. Les doublons reçoivent « -2 », « -3 ».
+- Les identifiants de cartes et de questions forment un seul ensemble, unique dans tout le dépôt, et sont produits par `npm run id` (au moins une lettre, jamais à la main).
+
+## Photos dans cours.md (sections 5 et 10)
+
+- La liste des photos en tête de `cours.md` s’écrit `<!-- photos : p01.jpg, p02.jpg -->`, invisible à l’affichage.
+- Un repère `<!-- photo : p02.jpg -->` avant le texte de chaque page permet de relier chaque passage `[illisible]` à la bonne photo.
+- `meta.json` (`sources`) et la liste en tête doivent concorder : le vérificateur le contrôle.
+
+## Vérificateur (section 12)
+
+Erreurs (le build s’arrête) : JSON invalide, fichier `meta.json` ou `cours.md` manquant, identifiant en double, `section` qui n’est pas une ancre de `cours.md`, schéma Mermaid illisible, formule LaTeX illisible, photo introuvable ou au format HEIC, icône Lucide inconnue, nom de dossier invalide, matière inconnue, bloc `:::hors-cours` ailleurs que dans la fiche.
+
+Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa ligne), nombres hors des repères de la section 7 (10 à 40 cartes, 5 à 15 questions, 3 schémas au plus, 15 éléments par schéma), réponse de carte de plus de 120 caractères (deux lignes de téléphone environ), recto en double, bonne réponse toujours à la même place, photos non déclarées.
+
+## Répétition espacée (section 11)
+
+- Jour de révision : date locale de l’instant moins 4 heures.
+- Première révision d’une carte nouvelle : elle entre dans la boîte 1 et revient le lendemain, quelle que soit la réponse.
+- Carte à revoir : « Su » la monte d’une boîte (5 au plus) et la fait revenir après l’intervalle de sa nouvelle boîte (1, 3, 7, 14 ou 30 jours) ; « Difficile » la laisse dans sa boîte et la fait revenir le lendemain ; « Raté » la renvoie en boîte 1, pour le lendemain.
+- Carte revue en avance (révision libre) : « Raté » la renvoie en boîte 1 pour le lendemain, « Difficile » la fait revenir le lendemain, « Su » ne change rien (sinon on monterait les boîtes sans attendre).
+- « Revoir les ratées maintenant » ne change pas les boîtes une seconde fois.
+- Série de jours : un jour compte si au moins une carte ou une question de quiz a été faite.
+- « À retravailler » : chapitres dont la moyenne des quiz est sous 60 %, ou dont au moins 30 % des cartes déjà vues ont « Raté » comme dernière réponse ; les trois à cinq plus faibles.
+
+## Stockage dans le navigateur
+
+- Un seul objet versionné dans localStorage (clé `revisions.progression`), avec une fonction de migration. L’appli demande aussi un stockage persistant (`navigator.storage.persist()`).
+- Sur iPhone, Safari peut effacer les données d’un site qu’on n’a pas ouvert depuis sept jours ; une appli ajoutée à l’écran d’accueil n’est pas concernée de la même façon (source : blog WebKit, « Full Third-Party Cookie Blocking and More », mars 2020). D’où le conseil d’installer l’appli et d’exporter sa progression de temps en temps.
+
+## Programme officiel
+
+Il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` avec sa référence, jamais à remplir un cours. Les sites education.gouv.fr et eduscol.education.fr refusent les requêtes automatiques depuis l’environnement de travail : l’utilisateur fournit les PDF, rangés dans `programmes/`.
+
+## Chapitre de démonstration (section 15)
+
+Faute de photos dans `inbox/`, une matière « Démonstration » contient un chapitre qui décrit l’appli elle-même, avec deux photos factices marquées comme telles. Il ne contient que des affirmations vraies sur l’appli. À supprimer quand l’utilisateur le demande.
+
+## En attente de l’utilisateur
+
+- La liste des matières de première et de terminale (nom, couleur et icône seront proposés).
+- Les dates à afficher en compte à rebours.
+- L’accord pour créer et pousser sur la branche principale (déploiement Cloudflare).
+- Les PDF des programmes officiels, et les premières photos de cours.

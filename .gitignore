@@ -1,0 +1,18 @@
+# Dépendances et builds
+node_modules/
+dist/
+*.tsbuildinfo
+
+# Captures d'écran de contrôle (npm run captures)
+captures/
+
+# Photos et PDF à traiter : vidés par /ajouter-cours, jamais versionnés
+inbox/*
+!inbox/.gitkeep
+
+# Divers
+.DS_Store
+Thumbs.db
+*.log
+.env
+.env.*

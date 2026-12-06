@@ -1,0 +1,42 @@
+[
+  {
+    "id": "uyd8rd",
+    "question": "Dans quelle boîte retourne une carte ratée ?",
+    "choix": ["Boîte 1", "Boîte 2", "Elle reste dans sa boîte", "Boîte 5"],
+    "bonneReponse": 0,
+    "explication": "« Raté » renvoie la carte dans la boîte 1, quelle que soit sa boîte.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "873r0d",
+    "question": "Au bout de combien de jours revient une carte de la boîte 4 ?",
+    "choix": ["7 jours", "14 jours", "30 jours", "3 jours"],
+    "bonneReponse": 1,
+    "explication": "D’après le tableau du cours, une carte de la boîte 4 revient au bout de 14 jours.",
+    "section": "les-formules-et-les-tableaux"
+  },
+  {
+    "id": "txe3ho",
+    "question": "Quand une carte est-elle maîtrisée ?",
+    "choix": ["Dès la boîte 2", "Dès la boîte 3", "Dans la boîte 4 ou 5", "Seulement dans la boîte 5"],
+    "bonneReponse": 2,
+    "explication": "Une carte est maîtrisée quand elle est dans la boîte 4 ou 5.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "iatjze",
+    "question": "À quelle heure commence une nouvelle journée de révision ?",
+    "choix": ["Minuit", "2 h du matin", "6 h du matin", "4 h du matin"],
+    "bonneReponse": 3,
+    "explication": "La journée commence à 4 h du matin : une révision faite tard le soir compte pour le jour même.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "6pgw36",
+    "question": "Comment note-t-on un passage qui a deux lectures possibles ?",
+    "choix": ["`[illisible]`", "`[incertain : lecture 1 / lecture 2]`", "`(en marge : …)`", "On ne le recopie pas"],
+    "bonneReponse": 1,
+    "explication": "Quand deux lectures sont possibles, les deux sont notées dans un marqueur `[incertain : …]`.",
+    "section": "les-passages-mal-lus"
+  }
+]

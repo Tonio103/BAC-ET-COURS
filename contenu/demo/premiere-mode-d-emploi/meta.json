@@ -1,0 +1,12 @@
+{
+  "matiere": "demo",
+  "niveau": "premiere",
+  "titre": "Mode d’emploi de l’appli (démonstration)",
+  "ordre": 1,
+  "dateCours": "2026-12-06",
+  "sources": [
+    "sources/demo/premiere-mode-d-emploi/p01.jpg",
+    "sources/demo/premiere-mode-d-emploi/p02.jpg"
+  ],
+  "derniereMiseAJour": "2026-12-06"
+}

@@ -1,0 +1,88 @@
+# Révisions : conventions du dépôt
+
+Appli web statique de révision (PWA) construite à partir des cours d’un élève de première, puis de terminale.
+Le détail de ce qui est attendu est dans `docs/cahier-des-charges.md` : le relire en cas de doute.
+Les choix faits en cours de route sont dans `docs/decisions.md`.
+
+## Règles absolues
+
+- Un cours incomplet vaut mieux qu’un cours faux. Ne jamais inventer : aucune date, aucun chiffre, aucune définition, aucun exemple absent du cours.
+- Transcription fidèle, dans l’ordre des pages, sans reformuler ni corriger (cahier des charges, section 6).
+- Fiches, flashcards, schémas et quiz viennent uniquement du cours (section 7). Un complément, ou une erreur probable du cours, va dans le bloc `:::hors-cours` à la fin de la fiche, jamais ailleurs.
+- On écrit dans la langue du cours (un cours d’anglais reste en anglais).
+- Programme officiel (`programmes/<matiere>.md`, quand l’utilisateur l’a fourni) : il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` en citant la référence. Jamais à combler un trou de transcription ni à créer des cartes ou des questions.
+- Pas de serveur, de compte, de pub, de traqueur ni de service payant. Interface en français, sans emoji, icônes Lucide.
+- Ne jamais pousser sur la branche principale sans l’accord explicite de l’utilisateur.
+
+## Arborescence
+
+```
+inbox/                          photos et PDF à traiter (ignoré par git, sauf .gitkeep)
+contenu/matieres.json           matières : id, nom, couleur, icône, ordre
+contenu/dates.json              facultatif : dates du compte à rebours [{ "nom", "date" }]
+contenu/<matiere>/<niveau>-<chapitre>/
+  meta.json  cours.md  fiche.md  schemas.md  flashcards.json  quiz.json
+sources/<matiere>/<niveau>-<chapitre>/p01.jpg …   photos d’origine compressées
+programmes/<matiere>.md         programme officiel, fourni par l’utilisateur
+app/                            l’appli (Vite, React, TypeScript)
+scripts/                        vérificateur, lecture du contenu, outils
+tests/                          tests Vitest
+docs/                           cahier des charges et décisions
+```
+
+Noms de dossiers : minuscules, sans accents, avec des tirets ; niveau = `premiere` ou `terminale`.
+Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
+
+## Formats
+
+- `matieres.json` : `icone` est un nom Lucide en minuscules avec tirets (voir lucide.dev/icons). Pour une nouvelle matière, proposer nom, couleur et icône à l’utilisateur et attendre son accord.
+- `meta.json` : `matiere`, `niveau`, `titre`, `ordre`, `dateCours`, `sources` (chemins depuis la racine : `sources/<matiere>/<dossier>/p01.jpg`), `derniereMiseAJour`. Dates au format AAAA-MM-JJ.
+- `cours.md` :
+  - première ligne : la liste des photos, `<!-- photos : p01.jpg, p02.jpg -->` ;
+  - avant le texte de chaque page : `<!-- photo : p02.jpg -->` (relie les passages mal lus à leur photo) ;
+  - parties en `##`, sous-parties en `###`, jamais de `#` ; on garde la numérotation du cours (I, A, 1…) ;
+  - l’ancre d’un titre est calculée : titre sans numérotation, sans accents, minuscules et tirets (« II. Les causes » → `les-causes`), « -2 » en cas de doublon. Changer un titre change son ancre : mettre à jour les `section` des cartes et du quiz ;
+  - marqueurs : `[illisible]`, `[incertain : lecture 1 / lecture 2]`, `(en marge : …)` ;
+  - encadrés : `:::a-retenir`, `:::definition[Terme]`, `:::exemple`, `:::methode`, `:::remarque`, `:::encadre[Titre]`, fermés par `:::` ;
+  - formules `$…$` et `$$…$$`, tableaux Markdown ;
+  - schéma dessiné : bloc ` ```mermaid ` suivi de « Schéma redessiné d’après la photo », sinon une description en une ou deux phrases.
+- `fiche.md` : une partie par `##` ; `**Terme** : définition` pour ce qui se cache en mode révision ; `:::hors-cours … :::` à la fin, et seulement là. Un ou deux écrans de téléphone.
+- `schemas.md` : `## Titre`, un bloc ` ```mermaid `, une légende facultative. Un à trois schémas, 15 éléments au plus, étiquettes courtes. Types : `mindmap`, `timeline`, `flowchart` (un cycle s’écrit en `flowchart` qui boucle : `cycle` n’existe pas dans Mermaid).
+- `flashcards.json` : `id`, `type` (definition, date, formule, notion, personnage, oeuvre, vocabulaire, autre), `recto`, `verso`, `section` (ancre de `cours.md`), `tags` facultatifs. 10 à 40 cartes, réponse en deux lignes au plus, pas de doublon ni de réponse devinable.
+- `quiz.json` : `id`, `question`, `choix` (4), `bonneReponse` (indice à partir de 0, place variée), `explication` (une ou deux phrases, tirée du cours), `section`. 5 à 15 questions.
+- Identifiants : toujours avec `npm run id -- <nombre>`, jamais à la main ; uniques dans tout le dépôt ; jamais modifiés une fois créés (la progression y est attachée).
+
+## Photos
+
+`/ajouter-cours` (`.claude/skills/ajouter-cours/SKILL.md`) traite `inbox/` : regroupement par chapitre, transcription, génération, compression (1600 px de large au plus, JPEG qualité 80 environ, HEIC converti en JPEG), rangement dans `sources/`, vérification, commit. Un PDF qui contient du texte : extraire le texte au lieu de le lire comme une image.
+
+## Commandes
+
+- `npm run dev` : appli en local.
+- `npm run verifier` : contrôle tout `contenu/` ; code de sortie 1 s’il y a une erreur. Les avertissements (dont les passages à vérifier) ne bloquent pas.
+- `npm test` : tests Vitest. `npm run typecheck` : TypeScript.
+- `npm run build` : vérificateur puis build dans `dist/` (s’arrête si le contenu a une erreur).
+- `npm run captures` : captures Playwright à 375 et 1280 px, clair et sombre, dans `captures/` (ignoré par git). Les regarder après chaque grosse étape.
+- `npm run id -- 12` : douze identifiants neufs.
+
+Avant chaque commit : `npm run typecheck`, `npm test` et `npm run verifier` sans erreur.
+
+## Code
+
+- `app/src/partage/` : code commun au build et à l’appli (types, texte, couleurs). `FONDS` dans `couleurs.ts` doit rester synchronisé avec les variables CSS.
+- `scripts/contenu/` : lecture et contrôle du contenu (Zod, remark, rehype, KaTeX, Mermaid via jsdom) et plugin Vite. L’appli importe `virtual:contenu` (index), `virtual:contenu/chapitre/<clé>` (détail chargé à la demande) et `virtual:contenu/icones`.
+- Le Markdown est converti en HTML au build : l’appli ne charge ni remark ni KaTeX (seulement la feuille de style KaTeX si un chapitre a des formules). Mermaid se charge seulement sur les écrans qui en ont besoin.
+- Progression : un seul objet versionné dans localStorage (`revisions.progression`), avec migration ; chaque accès est dans un try/catch.
+- CSS à variables, sans bibliothèque de composants. Mobile d’abord (375 px), mise en page ordinateur à partir de 1024 px, zones tactiles d’au moins 44 px, contrastes AA.
+
+## Chapitre de démonstration
+
+`contenu/demo/`, `sources/demo/` et l’entrée `demo` de `matieres.json` forment un chapitre de démonstration qui décrit l’appli elle-même (photos factices). À supprimer quand l’utilisateur le demande.
+
+## Commits
+
+En français. Pour un cours : « Cours : histoire-géo, La Révolution française (nouveau) » ou « (mis à jour) ».
+
+## Déploiement
+
+Cloudflare, build automatique à chaque push sur la branche principale : détails à venir (étape 10 du cahier des charges).

@@ -1,0 +1,25 @@
+import { readFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { defineConfig } from 'vite';
+import react from '@vitejs/plugin-react';
+import { pluginContenu } from './scripts/contenu/plugin-vite';
+
+const racine = path.dirname(fileURLToPath(import.meta.url));
+const { version } = JSON.parse(readFileSync(path.join(racine, 'package.json'), 'utf8')) as { version: string };
+
+export default defineConfig({
+  root: path.join(racine, 'app'),
+  publicDir: path.join(racine, 'app/public'),
+  plugins: [react(), pluginContenu({ racine })],
+  define: {
+    __VERSION__: JSON.stringify(version),
+  },
+  build: {
+    outDir: path.join(racine, 'dist'),
+    emptyOutDir: true,
+  },
+  server: {
+    fs: { allow: [racine] },
+  },
+});
