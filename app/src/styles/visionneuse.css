@@ -1,0 +1,74 @@
+/* Visionneuse plein écran des photos d'origine : toujours sur fond noir. */
+.visionneuse {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: #000000;
+  color: #FFFFFF;
+}
+.visionneuse[open] {
+  display: flex;
+  flex-direction: column;
+}
+.visionneuse::backdrop {
+  background: #000000;
+}
+.visionneuse-barre {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: calc(var(--haut-securise) + 4px) 8px 4px;
+}
+.visionneuse-legende {
+  flex: 1;
+  color: #E6E6E6;
+  font-size: 0.9rem;
+  text-align: center;
+}
+.bouton-sur-sombre {
+  color: #FFFFFF;
+}
+.bouton-sur-sombre:hover {
+  background: rgb(255 255 255 / 14%);
+}
+.visionneuse :focus-visible {
+  outline-color: #FFFFFF;
+}
+.visionneuse-scene {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+.visionneuse-scene img {
+  max-width: 100%;
+  max-height: 100%;
+  object-fit: contain;
+  user-select: none;
+  -webkit-user-drag: none;
+}
+.visionneuse-navigation {
+  display: flex;
+  justify-content: space-between;
+  padding: 4px 8px calc(var(--bas-securise) + 8px);
+}
+.visionneuse-pdf {
+  display: grid;
+  justify-items: center;
+  gap: 12px;
+  padding: 24px;
+  text-align: center;
+}
+.visionneuse-erreur {
+  max-width: 28rem;
+  padding: 24px;
+  color: #E6E6E6;
+  text-align: center;
+}

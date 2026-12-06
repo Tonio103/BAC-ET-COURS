@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="description" content="Révisions : mes cours, fiches, flashcards, schémas et quiz." />
+    <meta name="theme-color" content="#F7F7F5" media="(prefers-color-scheme: light)" />
+    <meta name="theme-color" content="#18181B" media="(prefers-color-scheme: dark)" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="icon" href="/icone.svg" type="image/svg+xml" />
+    <title>Révisions</title>
+    <script>
+      // Thème et taille du texte appliqués avant le premier affichage (pas de flash blanc en mode sombre).
+      (function () {
+        var theme = 'systeme';
+        var taille = 'moyen';
+        try {
+          var p = JSON.parse(localStorage.getItem('revisions.progression') || 'null');
+          if (p && p.reglages) {
+            theme = p.reglages.theme || theme;
+            taille = p.reglages.taille || taille;
+          }
+        } catch (e) {}
+        var sombre =
+          theme === 'sombre' ||
+          (theme === 'systeme' && window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches);
+        document.documentElement.dataset.theme = sombre ? 'sombre' : 'clair';
+        document.documentElement.dataset.taille = taille;
+      })();
+    </script>
+  </head>
+  <body>
+    <div id="racine"></div>
+    <noscript>Révisions a besoin de JavaScript pour fonctionner.</noscript>
+    <script type="module" src="/src/main.tsx"></script>
+  </body>
+</html>

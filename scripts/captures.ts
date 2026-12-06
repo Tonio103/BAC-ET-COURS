@@ -1,0 +1,135 @@
+// npm run captures : captures de chaque écran principal à 375 px et 1280 px, en clair et en sombre,
+// dans captures/ (ignoré par git). Contrôle aussi l'accessibilité de chaque écran avec axe-core.
+// Construit l'appli si dist/ n'existe pas, puis la sert avec « vite preview ».
+//
+// Options : --sans-build (utilise dist/ tel quel), --ecran=<nom> (un seul écran).
+import { execSync } from 'node:child_process';
+import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium, type Page } from 'playwright';
+import { AxeBuilder } from '@axe-core/playwright';
+import { preview } from 'vite';
+
+const racine = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const dossier = path.join(racine, 'captures');
+const options = new Set(process.argv.slice(2));
+const ecranDemande = [...options].find((o) => o.startsWith('--ecran='))?.slice('--ecran='.length);
+
+interface Ecran {
+  nom: string;
+  url: string;
+  /** Action avant la capture (ouvrir un panneau, faire défiler…). */
+  preparer?: (page: Page) => Promise<void>;
+  /** Capture de toute la hauteur de la page. */
+  pleinePage?: boolean;
+}
+
+const CHAPITRE = '/m/demo/premiere-mode-d-emploi';
+const ECRANS: Ecran[] = [
+  { nom: 'accueil', url: '/', pleinePage: true },
+  { nom: 'matiere', url: '/m/demo', pleinePage: true },
+  { nom: 'chapitre-fiche', url: `${CHAPITRE}/fiche`, pleinePage: true },
+  {
+    nom: 'chapitre-fiche-cachee',
+    url: `${CHAPITRE}/fiche`,
+    preparer: async (page) => {
+      await page.getByRole('switch', { name: 'Cacher les définitions' }).check();
+    },
+  },
+  { nom: 'chapitre-cours', url: `${CHAPITRE}/cours`, pleinePage: true },
+  {
+    nom: 'chapitre-cours-passage',
+    url: `${CHAPITRE}/cours`,
+    preparer: async (page) => {
+      await page.locator('mark.a-verifier').first().click();
+      await page.getByRole('dialog').waitFor();
+    },
+  },
+  {
+    nom: 'chapitre-menu',
+    url: `${CHAPITRE}/cours`,
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Plus d’actions' }).click();
+    },
+  },
+  { nom: 'chapitre-photo', url: `${CHAPITRE}/cours?photo=0` },
+  { nom: 'chapitre-cartes', url: `${CHAPITRE}/cartes`, pleinePage: true },
+  { nom: 'chapitre-quiz', url: `${CHAPITRE}/quiz` },
+  { nom: 'a-verifier', url: '/a-verifier', pleinePage: true },
+  { nom: 'introuvable', url: '/m/inconnue' },
+];
+
+const FORMATS = [
+  { nom: 'mobile', largeur: 375, hauteur: 812 },
+  { nom: 'ordinateur', largeur: 1280, hauteur: 800 },
+] as const;
+const THEMES = ['clair', 'sombre'] as const;
+
+if (!options.has('--sans-build') || !existsSync(path.join(racine, 'dist', 'index.html'))) {
+  console.log('Build de l’appli…');
+  execSync('npm run build --silent', { cwd: racine, stdio: 'inherit' });
+}
+
+rmSync(dossier, { recursive: true, force: true });
+mkdirSync(dossier, { recursive: true });
+
+const serveur = await preview({
+  configFile: path.join(racine, 'vite.config.ts'),
+  preview: { port: 4317, strictPort: false, open: false },
+  logLevel: 'silent',
+});
+const adresse = serveur.resolvedUrls?.local[0]?.replace(/\/$/, '') ?? 'http://localhost:4317';
+
+const navigateur = await chromium.launch();
+const rapport: string[] = [];
+let problemes = 0;
+
+try {
+  for (const format of FORMATS) {
+    for (const theme of THEMES) {
+      const contexte = await navigateur.newContext({
+        viewport: { width: format.largeur, height: format.hauteur },
+        deviceScaleFactor: 1,
+        colorScheme: theme === 'sombre' ? 'dark' : 'light',
+        locale: 'fr-FR',
+        reducedMotion: 'reduce',
+      });
+      for (const ecran of ECRANS.filter((e) => !ecranDemande || e.nom === ecranDemande)) {
+        const page = await contexte.newPage();
+        const erreurs: string[] = [];
+        page.on('pageerror', (e) => erreurs.push(e.message));
+        page.on('console', (m) => {
+          if (m.type() === 'error') erreurs.push(m.text());
+        });
+        await page.goto(`${adresse}${ecran.url}`, { waitUntil: 'networkidle' });
+        await ecran.preparer?.(page);
+        await page.waitForTimeout(250);
+        const fichier = `${ecran.nom}-${format.nom}-${theme}.png`;
+        await page.screenshot({ path: path.join(dossier, fichier), fullPage: ecran.pleinePage ?? false });
+
+        // Débordement horizontal : rien ne doit dépasser la largeur de l'écran.
+        const deborde = await page.evaluate(() => document.documentElement.scrollWidth > window.innerWidth + 1);
+        const axe = await new AxeBuilder({ page }).withTags(['wcag2a', 'wcag2aa', 'wcag21a', 'wcag21aa']).analyze();
+        const lignes = [
+          ...axe.violations.map(
+            (v) => `axe ${v.id} (${v.impact}) : ${v.help} [${v.nodes.length}] ${v.nodes[0]?.target.join(' ')}`,
+          ),
+          ...(deborde ? ['la page déborde en largeur'] : []),
+          ...erreurs.map((e) => `console : ${e}`),
+        ];
+        problemes += lignes.length;
+        rapport.push(`${fichier}${lignes.length ? `\n  ${lignes.join('\n  ')}` : ' : ok'}`);
+        await page.close();
+      }
+      await contexte.close();
+    }
+  }
+} finally {
+  await navigateur.close();
+  await new Promise<void>((resolve) => serveur.httpServer.close(() => resolve()));
+}
+
+writeFileSync(path.join(dossier, 'rapport.txt'), `${rapport.join('\n')}\n`);
+console.log(rapport.join('\n'));
+console.log(`\nCaptures dans captures/ ; ${problemes === 0 ? 'aucun problème détecté.' : `${problemes} problème(s) à regarder.`}`);

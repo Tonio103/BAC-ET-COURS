@@ -1,0 +1,85 @@
+/* Impression de la fiche : A4, noir et blanc, sans la navigation. */
+@media print {
+  @page {
+    size: A4;
+    margin: 15mm;
+  }
+  :root,
+  [data-theme] {
+    --fond-page: #FFFFFF;
+    --fond-surface: #FFFFFF;
+    --fond-creux: #FFFFFF;
+    --texte: #000000;
+    --texte-discret: #000000;
+    --bordure: #888888;
+    --bordure-forte: #000000;
+    --m-trait: #000000;
+    --m-texte: #000000;
+    --m-teinte: #FFFFFF;
+    color-scheme: light;
+  }
+  html {
+    font-size: 11pt;
+  }
+  body {
+    background: #FFFFFF;
+    color: #000000;
+  }
+  .colonne,
+  .barre-onglets,
+  .en-tete,
+  .fiche-outils,
+  .lien-evitement,
+  .bandeaux,
+  .annonce-zone,
+  .mention-demo {
+    display: none !important;
+  }
+  .cadre {
+    display: block;
+  }
+  .cadre-contenu {
+    padding: 0;
+  }
+  .page {
+    max-width: none;
+    padding: 0;
+  }
+  .titre-impression {
+    display: block;
+    margin-bottom: 4mm;
+    font-size: 16pt;
+  }
+  .bloc {
+    border: 1px solid #888888;
+    box-shadow: none;
+    break-inside: avoid;
+  }
+  .encadre,
+  .hors-cours {
+    background: #FFFFFF !important;
+    break-inside: avoid;
+  }
+  .hors-cours-titre {
+    border: 1px solid #000000;
+    background: #FFFFFF;
+    color: #000000;
+  }
+  .definitions-cachees .definition:not(.revelee) {
+    display: inline;
+    width: auto;
+    min-height: 0;
+    padding: 0;
+    background: none;
+  }
+  .definitions-cachees .definition:not(.revelee) > .definition-texte {
+    display: inline;
+  }
+  .definitions-cachees .definition:not(.revelee)::before {
+    content: none;
+  }
+  * {
+    color: #000000 !important;
+    print-color-adjust: economy;
+  }
+}

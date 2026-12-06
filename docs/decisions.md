@@ -41,6 +41,15 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Série de jours : un jour compte si au moins une carte ou une question de quiz a été faite.
 - « À retravailler » : chapitres dont la moyenne des quiz est sous 60 %, ou dont au moins 30 % des cartes déjà vues ont « Raté » comme dernière réponse ; les trois à cinq plus faibles.
 
+## Écrans (sections 9 et 10)
+
+- Cartes du jour : les cartes à revoir (date atteinte, section 11) puis les nouvelles cartes jusqu’à la limite quotidienne. La pastille de l’onglet Réviser et celles des tuiles comptent les cartes du jour ; sinon, au début, elles resteraient à zéro alors qu’il y a des cartes à apprendre. Le bloc « Aujourd’hui » donne les deux nombres séparément.
+- Le choix Première / Terminale / Tout de l’accueil filtre aussi les cartes du jour.
+- Changer d’onglet dans un chapitre ne crée pas d’étape dans l’historique : le bouton retour ramène à la matière.
+- La visionneuse de photos et le panneau d’un passage à vérifier s’ouvrent avec un paramètre d’adresse : le geste retour du téléphone les ferme.
+- Affichage : espace insécable avant « : ; ! ? » et à l’intérieur des guillemets, seulement là où le cours a déjà une espace. Le texte ne change pas ; on évite un « : » seul en début de ligne.
+- Une formule centrée trop large défile de côté et peut recevoir le focus clavier.
+
 ## Stockage dans le navigateur
 
 - Un seul objet versionné dans localStorage (clé `revisions.progression`), avec une fonction de migration. L’appli demande aussi un stockage persistant (`navigator.storage.persist()`).

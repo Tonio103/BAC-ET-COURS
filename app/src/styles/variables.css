@@ -1,0 +1,104 @@
+/* Couleurs et mesures de l'appli. Les fonds et textes doivent rester synchronisés avec
+   FONDS dans app/src/partage/couleurs.ts (un test le vérifie, ainsi que les contrastes). */
+
+:root {
+  --police: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --police-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
+  --rayon: 16px;
+  --rayon-moyen: 12px;
+  --rayon-petit: 8px;
+  --duree: 200ms;
+  --duree-courte: 150ms;
+  --hauteur-barre: 64px;
+  --largeur-colonne: 264px;
+  --largeur-texte: 68ch;
+  --marge: 16px;
+  --zone-tactile: 44px;
+  --bas-securise: env(safe-area-inset-bottom, 0px);
+  --haut-securise: env(safe-area-inset-top, 0px);
+  color-scheme: light dark;
+}
+
+:root,
+[data-theme='clair'] {
+  --fond-page: #F7F7F5;
+  --fond-surface: #FFFFFF;
+  --fond-creux: #EFEFEC;
+  --texte: #1C1C21;
+  --texte-discret: #5C5C66;
+  --bordure: #E2E2DE;
+  --bordure-forte: #8A8A93;
+  --accent: #2D5BD0;
+  --sur-accent: #FFFFFF;
+  --accent-doux: #E6ECFB;
+  --surlignage: #FFE066;
+  --sur-surlignage: #1C1C21;
+  --masque: #E4E4E0;
+  --point-attention: #D97706;
+  --danger: #C0352B;
+  --sur-danger: #FFFFFF;
+  --attention: #B35400;
+  --sur-attention: #FFFFFF;
+  --succes: #2E7D32;
+  --sur-succes: #FFFFFF;
+  --voile: rgb(20 20 23 / 45%);
+  --ombre: 0 1px 2px rgb(20 20 23 / 6%), 0 2px 8px rgb(20 20 23 / 5%);
+  --ombre-haute: 0 8px 28px rgb(20 20 23 / 18%);
+  color-scheme: light;
+}
+
+[data-theme='sombre'] {
+  --fond-page: #18181B;
+  --fond-surface: #222226;
+  --fond-creux: #2C2C31;
+  --texte: #EDEDF0;
+  --texte-discret: #A5A5AF;
+  --bordure: #34343A;
+  --bordure-forte: #7C7C86;
+  --accent: #8FAAF7;
+  --sur-accent: #111318;
+  --accent-doux: #273152;
+  --surlignage: #E8C547;
+  --sur-surlignage: #18181B;
+  --masque: #34343A;
+  --point-attention: #F59E0B;
+  --danger: #F07167;
+  --sur-danger: #18181B;
+  --attention: #F5A524;
+  --sur-attention: #18181B;
+  --succes: #5CC27A;
+  --sur-succes: #18181B;
+  --voile: rgb(0 0 0 / 60%);
+  --ombre: 0 1px 2px rgb(0 0 0 / 30%);
+  --ombre-haute: 0 8px 28px rgb(0 0 0 / 50%);
+  color-scheme: dark;
+}
+
+/* Couleurs de la matière en cours : posées en ligne (variables --m-clair-* et --m-sombre-*)
+   par styleMatiere(), puis choisies ici selon le thème. */
+.avec-matiere {
+  --m-trait: var(--m-clair-trait, var(--accent));
+  --m-texte: var(--m-clair-texte, var(--accent));
+  --m-teinte: var(--m-clair-teinte, var(--fond-surface));
+  --m-bandeau: var(--m-clair-bandeau, var(--accent));
+  --m-sur-bandeau: var(--m-clair-sur-bandeau, var(--sur-accent));
+}
+
+[data-theme='sombre'] .avec-matiere {
+  --m-trait: var(--m-sombre-trait, var(--accent));
+  --m-texte: var(--m-sombre-texte, var(--accent));
+  --m-teinte: var(--m-sombre-teinte, var(--fond-surface));
+  --m-bandeau: var(--m-sombre-bandeau, var(--accent));
+  --m-sur-bandeau: var(--m-sombre-sur-bandeau, var(--sur-accent));
+}
+
+/* Taille du texte : trois crans (réglages). 17 px par défaut, comme demandé pour le mobile. */
+html {
+  font-size: 106.25%;
+}
+html[data-taille='petit'] {
+  font-size: 96.875%;
+}
+html[data-taille='grand'] {
+  font-size: 118.75%;
+}

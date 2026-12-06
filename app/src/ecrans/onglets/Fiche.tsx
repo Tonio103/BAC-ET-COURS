@@ -1,0 +1,96 @@
+// Onglet Fiche : parties en blocs, « Cacher les définitions », bloc hors cours bien distinct, impression A4.
+import { useEffect, useRef, useState } from 'react';
+import { useSearchParams } from 'react-router';
+import { Interrupteur } from '../../composants/Elements';
+import type { ChapitreDetail } from '../../partage/types';
+
+/** Nom du bouton qui remplace une définition cachée ; commence par le texte affiché (« Voir la définition »). */
+function libelleCache(definition: HTMLElement): string {
+  const terme = definition.previousElementSibling?.textContent?.replace(/\s*:\s*$/, '').trim();
+  return terme ? `Voir la définition : ${terme}` : 'Voir la définition';
+}
+
+export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: string }) {
+  const fiche = detail.fiche!;
+  const [cacher, setCacher] = useState(false);
+  const zone = useRef<HTMLDivElement>(null);
+  const [params, setParams] = useSearchParams();
+  const aDesDefinitions = fiche.parties.some((p) => p.html.includes('class="definition"'));
+
+  // Mode « cacher » : chaque définition devient un bouton accessible au clavier.
+  useEffect(() => {
+    const definitions = zone.current?.querySelectorAll<HTMLElement>('.definition') ?? [];
+    for (const d of definitions) {
+      d.classList.remove('revelee');
+      if (cacher) {
+        d.setAttribute('role', 'button');
+        d.setAttribute('tabindex', '0');
+        d.setAttribute('aria-label', libelleCache(d));
+      } else {
+        d.removeAttribute('role');
+        d.removeAttribute('tabindex');
+        d.removeAttribute('aria-label');
+      }
+    }
+  }, [cacher]);
+
+  // « Imprimer la fiche » depuis le menu du chapitre.
+  useEffect(() => {
+    if (params.get('imprimer') !== '1') return;
+    const suite = new URLSearchParams(params);
+    suite.delete('imprimer');
+    setParams(suite, { replace: true, preventScrollReset: true });
+    const attente = window.setTimeout(() => window.print(), 300);
+    return () => window.clearTimeout(attente);
+  }, [params, setParams]);
+
+  const reveler = (cible: EventTarget | null) => {
+    if (!cacher) return;
+    const d = (cible as HTMLElement | null)?.closest?.('.definition');
+    if (!d || d.classList.contains('revelee')) return;
+    d.classList.add('revelee');
+    d.removeAttribute('role');
+    d.removeAttribute('aria-label');
+    d.removeAttribute('tabindex');
+  };
+
+  const toutReveler = () => {
+    for (const d of zone.current?.querySelectorAll('.definition:not(.revelee)') ?? []) reveler(d);
+  };
+
+  return (
+    <div className="onglet-fiche">
+      <h1 className="titre-impression">{titre}</h1>
+      {aDesDefinitions && (
+        <div className="fiche-outils">
+          <Interrupteur libelle="Cacher les définitions" actif={cacher} onChange={setCacher} />
+          {cacher && (
+            <button type="button" className="bouton bouton-secondaire bouton-petit" onClick={toutReveler}>
+              Tout révéler
+            </button>
+          )}
+        </div>
+      )}
+      <div
+        ref={zone}
+        className={`fiche${cacher ? ' definitions-cachees' : ''}`}
+        onClick={(e) => reveler(e.target)}
+        onKeyDown={(e) => {
+          if ((e.key === 'Enter' || e.key === ' ') && (e.target as HTMLElement).classList.contains('definition')) {
+            e.preventDefault();
+            reveler(e.target);
+          }
+        }}
+      >
+        {fiche.intro && <div className="bloc contenu-html" dangerouslySetInnerHTML={{ __html: fiche.intro }} />}
+        {fiche.parties.map((p) => (
+          <section key={p.ancre} id={p.ancre} className="bloc partie-fiche">
+            <h2>{p.titre}</h2>
+            <div className="contenu-html" dangerouslySetInnerHTML={{ __html: p.html }} />
+          </section>
+        ))}
+        {fiche.horsCours && <div className="contenu-html" dangerouslySetInnerHTML={{ __html: fiche.horsCours }} />}
+      </div>
+    </div>
+  );
+}

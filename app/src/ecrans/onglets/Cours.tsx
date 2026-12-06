@@ -1,0 +1,142 @@
+// Onglet Cours : sommaire repliable, passages mal lus surlignés et reliés à leur photo,
+// arrivée sur une partie précise (« Voir dans le cours ») avec surlignage temporaire.
+import { useEffect, useRef } from 'react';
+import { useLocation } from 'react-router';
+import { Images, TriangleExclamationPoint } from 'lucide-react';
+import { index } from '../../contenu';
+import { Feuille } from '../../composants/Feuille';
+import { entierDeParametre, useParametresFenetre } from '../../outils/navigation';
+import type { ChapitreDetail, ChapitreIndex } from '../../partage/types';
+import { pluriel } from '../../partage/texte';
+
+/** Fait défiler jusqu'à un élément et le surligne une à deux secondes. */
+export function montrer(element: Element) {
+  const reduit = window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+  element.scrollIntoView({ behavior: reduit ? 'auto' : 'smooth', block: 'start' });
+  element.classList.remove('surligne');
+  void (element as HTMLElement).offsetWidth; // relance l'animation
+  element.classList.add('surligne');
+  window.setTimeout(() => element.classList.remove('surligne'), 2200);
+}
+
+export function OngletCours({ detail, chapitre }: { detail: ChapitreDetail; chapitre: ChapitreIndex }) {
+  const cours = detail.cours!;
+  const zone = useRef<HTMLDivElement>(null);
+  const location = useLocation();
+  const { params, ouvrir, fermer } = useParametresFenetre();
+  const marqueurDemande = params.get('marqueur');
+  const passage = entierDeParametre(params.get('passage'));
+  const infoPassage =
+    passage === null ? undefined : index.aVerifier.find((p) => p.cle === chapitre.cle && p.numero === passage);
+  const indexPhoto = (nom: string | null) => (nom ? chapitre.photos.findIndex((p) => p.nom === nom) : -1);
+
+  // Arrivée avec #ancre (depuis une carte, un quiz, la recherche) ou ?marqueur=N (liste à vérifier).
+  useEffect(() => {
+    const racine = zone.current;
+    if (!racine) return;
+    let cible: Element | null = null;
+    if (location.hash) cible = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    else if (marqueurDemande) cible = racine.querySelector(`mark[data-marqueur="${CSS.escape(marqueurDemande)}"]`);
+    if (!cible) return;
+    const attente = window.setTimeout(() => montrer(cible), 60);
+    return () => window.clearTimeout(attente);
+  }, [location.hash, marqueurDemande]);
+
+  const activerPassage = (cible: EventTarget | null) => {
+    const mark = (cible as HTMLElement | null)?.closest?.('mark.a-verifier');
+    if (mark instanceof HTMLElement && mark.dataset.marqueur) ouvrir('passage', mark.dataset.marqueur);
+  };
+
+  const photo = infoPassage ? indexPhoto(infoPassage.photo) : -1;
+
+  return (
+    <div className="onglet-cours">
+      <div className="cours-outils">
+        {cours.sommaire.length > 1 && (
+          <details className="sommaire bloc">
+            <summary>Sommaire</summary>
+            <ol>
+              {cours.sommaire.map((e) => (
+                <li key={e.ancre} className={`sommaire-niveau-${e.niveau}`}>
+                  <a
+                    href={`#${e.ancre}`}
+                    onClick={(ev) => {
+                      ev.preventDefault();
+                      const cible = document.getElementById(e.ancre);
+                      if (cible) montrer(cible);
+                    }}
+                  >
+                    {e.titre}
+                  </a>
+                </li>
+              ))}
+            </ol>
+          </details>
+        )}
+        <div className="cours-boutons">
+          {chapitre.photos.length > 0 && (
+            <button type="button" className="bouton bouton-secondaire bouton-petit" onClick={() => ouvrir('photo', '0')}>
+              <Images size={18} aria-hidden="true" />
+              {chapitre.photos.length === 1 ? 'La photo d’origine' : `Les ${chapitre.photos.length} photos d’origine`}
+            </button>
+          )}
+          {chapitre.aVerifier > 0 && (
+            <p className="petit discret cours-a-verifier">
+              <TriangleExclamationPoint size={16} aria-hidden="true" />
+              {pluriel(chapitre.aVerifier, 'passage')} surligné{chapitre.aVerifier > 1 ? 's' : ''} à vérifier
+            </p>
+          )}
+        </div>
+      </div>
+      <article
+        ref={zone}
+        className="bloc contenu-html cours"
+        onClick={(e) => activerPassage(e.target)}
+        onKeyDown={(e) => {
+          if ((e.key === 'Enter' || e.key === ' ') && (e.target as HTMLElement).matches('mark.a-verifier')) {
+            e.preventDefault();
+            activerPassage(e.target);
+          }
+        }}
+        dangerouslySetInnerHTML={{ __html: cours.html }}
+      />
+      {passage !== null && (
+        <Feuille titre="Passage mal lu à la transcription" onFermer={() => fermer('passage')}>
+          {infoPassage ? (
+            <>
+              <p>
+                <mark className="a-verifier">{infoPassage.marqueur}</mark>
+              </p>
+              <p className="discret">
+                {infoPassage.marqueur.startsWith('[incertain')
+                  ? 'Deux lectures étaient possibles : vérifie sur la photo laquelle est la bonne.'
+                  : 'Ce mot ou ce passage n’a pas pu être lu sur la photo.'}
+              </p>
+              {infoPassage.titreSection && <p className="petit discret">Partie : {infoPassage.titreSection}</p>}
+              {photo >= 0 ? (
+                <button
+                  type="button"
+                  className="bouton bouton-principal bouton-large"
+                  onClick={() => ouvrir('photo', String(photo), ['passage'])}
+                >
+                  <Images size={20} aria-hidden="true" />
+                  Voir la photo ({chapitre.photos[photo].nom})
+                </button>
+              ) : chapitre.photos.length > 0 ? (
+                <button
+                  type="button"
+                  className="bouton bouton-secondaire bouton-large"
+                  onClick={() => ouvrir('photo', '0', ['passage'])}
+                >
+                  Voir les photos d’origine
+                </button>
+              ) : null}
+            </>
+          ) : (
+            <p>Ce passage n’existe plus : le cours a peut-être été corrigé.</p>
+          )}
+        </Feuille>
+      )}
+    </div>
+  );
+}

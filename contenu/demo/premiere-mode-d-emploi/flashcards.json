@@ -29,7 +29,7 @@
   },
   {
     "id": "15x2zn",
-    "type": "date",
+    "type": "notion",
     "recto": "Au bout de combien de temps revient une carte de la boîte 3 ?",
     "verso": "7 jours.",
     "section": "les-formules-et-les-tableaux",
@@ -37,7 +37,7 @@
   },
   {
     "id": "w08b1i",
-    "type": "date",
+    "type": "notion",
     "recto": "Au bout de combien de temps revient une carte de la boîte 5 ?",
     "verso": "30 jours.",
     "section": "les-formules-et-les-tableaux",

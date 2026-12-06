@@ -1,0 +1,180 @@
+/* HTML produit au build à partir du Markdown (cours, fiches, cartes). */
+
+.contenu-html {
+  overflow-wrap: break-word;
+}
+.contenu-html > * + * {
+  margin-top: 0.85em;
+}
+.contenu-html h2 {
+  margin-top: 1.6em;
+  color: var(--m-texte, var(--texte));
+  font-size: 1.3rem;
+  scroll-margin-top: 140px;
+}
+.contenu-html h3 {
+  margin-top: 1.3em;
+  font-size: 1.1rem;
+  scroll-margin-top: 140px;
+}
+.contenu-html > :is(h2, h3):first-child {
+  margin-top: 0;
+}
+.contenu-html :is(ul, ol) {
+  padding-left: 1.4em;
+}
+.contenu-html li + li {
+  margin-top: 0.3em;
+}
+.contenu-html table {
+  display: block;
+  max-width: 100%;
+  overflow-x: auto;
+  border-collapse: collapse;
+  font-size: 0.93rem;
+}
+.contenu-html :is(th, td) {
+  padding: 6px 10px;
+  border: 1px solid var(--bordure-forte);
+  text-align: left;
+  vertical-align: top;
+}
+.contenu-html th {
+  background: var(--fond-creux);
+}
+.contenu-html code {
+  padding: 0.1em 0.35em;
+  border-radius: 4px;
+  background: var(--fond-creux);
+  font-family: var(--police-mono);
+  font-size: 0.88em;
+}
+.contenu-html pre {
+  overflow-x: auto;
+  padding: 12px;
+  border-radius: var(--rayon-petit);
+  background: var(--fond-creux);
+}
+.contenu-html pre code {
+  padding: 0;
+  background: none;
+}
+.contenu-html blockquote {
+  margin: 0;
+  padding-left: 14px;
+  border-left: 3px solid var(--bordure-forte);
+  color: var(--texte-discret);
+}
+.contenu-html .katex {
+  font-size: 1.08em;
+}
+.contenu-html .katex-display {
+  overflow-x: auto;
+  overflow-y: hidden;
+  padding: 4px 0;
+}
+
+/* Encadrés du cours : À retenir, Définition, Exemple… */
+.encadre {
+  margin: 16px 0;
+  padding: 14px 16px;
+  border-left: 4px solid var(--m-trait, var(--accent));
+  border-radius: var(--rayon-moyen);
+  background: var(--m-teinte, var(--fond-creux));
+}
+.encadre > * + * {
+  margin-top: 0.6em;
+}
+.encadre-titre {
+  color: var(--m-texte, var(--texte));
+  font-weight: 750;
+}
+
+/* Bloc hors cours de la fiche : impossible à confondre avec le cours */
+.hors-cours {
+  padding: 16px;
+  border: 2px dashed var(--bordure-forte);
+  border-radius: var(--rayon);
+  background: var(--fond-creux);
+}
+.hors-cours > * + * {
+  margin-top: 0.6em;
+}
+.hors-cours-titre {
+  display: inline-block;
+  padding: 2px 10px;
+  border-radius: 999px;
+  background: var(--texte);
+  color: var(--fond-surface);
+  font-size: 0.78rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+}
+
+/* Passages mal lus */
+mark.a-verifier {
+  padding: 0 0.2em;
+  border-radius: 4px;
+  background: var(--surlignage);
+  color: var(--sur-surlignage);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+.cours mark.a-verifier {
+  cursor: pointer;
+}
+.cours mark.a-verifier:hover {
+  box-shadow: 0 0 0 2px var(--attention);
+}
+
+/* Définitions cachées (mode révision de la fiche) */
+.definitions-cachees .definition:not(.revelee) {
+  display: inline-flex;
+  align-items: center;
+  width: min(100%, 16em);
+  min-height: var(--zone-tactile);
+  padding: 0 12px;
+  border-radius: var(--rayon-petit);
+  background: var(--masque);
+  vertical-align: middle;
+  cursor: pointer;
+  user-select: none;
+}
+.definitions-cachees .definition:not(.revelee) > .definition-texte {
+  display: none;
+}
+/* Même texte que l'aria-label posé par Fiche.tsx (« Voir la définition : terme »). */
+.definitions-cachees .definition:not(.revelee)::before {
+  content: 'Voir la définition';
+  color: var(--texte-discret);
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+.definition.revelee {
+  animation: apparaitre var(--duree) ease-out;
+}
+
+/* Arrivée sur une partie (« Voir dans le cours ») */
+.surligne {
+  border-radius: 6px;
+  animation: surligne 2.2s ease-out;
+}
+@keyframes surligne {
+  0%,
+  45% {
+    background-color: color-mix(in srgb, var(--surlignage) 75%, transparent);
+    box-shadow: 0 0 0 6px color-mix(in srgb, var(--surlignage) 75%, transparent);
+  }
+  100% {
+    background-color: transparent;
+    box-shadow: 0 0 0 6px transparent;
+  }
+}
+@media (prefers-reduced-motion: reduce) {
+  .surligne {
+    animation: none;
+    outline: 3px solid var(--attention);
+    outline-offset: 4px;
+  }
+}

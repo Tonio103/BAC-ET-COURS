@@ -15,6 +15,7 @@ import { toString } from 'mdast-util-to-string';
 import { VFile } from 'vfile';
 import type { Root, RootContent, Nodes, Paragraph, PhrasingContent, Text, Heading } from 'mdast';
 import type { ContainerDirective, LeafDirective, TextDirective } from 'mdast-util-directive';
+import type { Element, ElementContent, Root as RacineHtml } from 'hast';
 import { creerAttributeurAncres } from '../../app/src/partage/texte';
 import type { EntreeSommaire, PartieFiche } from '../../app/src/partage/types';
 
@@ -42,7 +43,60 @@ const REGEX_REPERE_PHOTO = /^<!--\s*photo\s*:\s*([^\s>]+)\s*-->$/i;
 const REGEX_COMMENTAIRE = /^<!--[\s\S]*-->$/;
 
 const analyseur = unified().use(remarkParse).use(remarkGfm).use(remarkMath).use(remarkDirective).freeze();
-const versHtml = unified().use(remarkRehype).use(rehypeKatex).use(rehypeStringify).freeze();
+/**
+ * Une formule centrée ($$…$$) trop large pour l'écran défile horizontalement :
+ * elle doit pouvoir recevoir le focus pour qu'on la fasse défiler au clavier.
+ */
+function rehypeFormulesDefilables() {
+  return (arbre: RacineHtml) => {
+    visit(arbre, 'element', (el: Element) => {
+      const classes = el.properties.className;
+      if (Array.isArray(classes) && classes.includes('katex-display')) {
+        el.properties.tabIndex = 0;
+        return SKIP;
+      }
+    });
+  };
+}
+
+/** Balises dont le texte est laissé tel quel (code, formules). */
+const BALISES_BRUTES = new Set(['code', 'pre', 'kbd', 'samp', 'script', 'style']);
+
+/**
+ * Espaces insécables du français, seulement là où le texte a déjà une espace :
+ * après « et avant », : ; ! ?. Aucun caractère visible ne change ; on empêche
+ * seulement qu'un « : » ou un « » » se retrouve seul en début de ligne.
+ */
+export function insecables(texte: string): string {
+  return texte
+    .replace(/«[ \n]+/g, '«\u00A0')
+    .replace(/[ \n]+»/g, '\u00A0»')
+    .replace(/[ \n]+([:;!?])/g, '\u00A0$1');
+}
+
+function rehypeEspacesInsecables() {
+  const parcourir = (enfants: ElementContent[]) => {
+    for (const n of enfants) {
+      if (n.type === 'text') n.value = insecables(n.value);
+      else if (n.type === 'element') {
+        const classes = n.properties.className;
+        const katex = Array.isArray(classes) && classes.some((c) => String(c).startsWith('katex'));
+        if (!katex && !BALISES_BRUTES.has(n.tagName)) parcourir(n.children);
+      }
+    }
+  };
+  return (arbre: RacineHtml) => {
+    parcourir(arbre.children.filter((n): n is ElementContent => n.type === 'element' || n.type === 'text'));
+  };
+}
+
+const versHtml = unified()
+  .use(remarkRehype)
+  .use(rehypeKatex)
+  .use(rehypeFormulesDefilables)
+  .use(rehypeEspacesInsecables)
+  .use(rehypeStringify)
+  .freeze();
 
 function analyser(source: string): Root {
   return analyseur.parse(source);
@@ -341,8 +395,8 @@ export function rendreCours(source: string): ResultatCours {
 }
 
 /**
- * Dans la fiche, « **Terme** : définition » : la définition est entourée d'un
- * <span class="definition"> pour le mode « Cacher les définitions ».
+ * Dans la fiche, « **Terme** : définition » : la définition est entourée de
+ * <span class="definition"><span class="definition-texte"> pour le mode « Cacher les définitions ».
  * Accepte aussi « **Terme :** définition » et « **Term**: definition ».
  */
 function marquerDefinitions(arbre: Root): number {
@@ -367,10 +421,18 @@ function marquerDefinitions(arbre: Root): number {
     const texteDefinition = apres.map((n) => toString(n)).join('').trim();
     if (!texteDefinition) return;
     total++;
+    // Le texte est dans un second <span> : en mode « cacher », on masque ce texte
+    // (il sort aussi de l'arbre d'accessibilité) et on garde le cadre cliquable.
     const span = {
       type: 'emphasis',
       data: { hName: 'span', hProperties: { className: ['definition'] } },
-      children: apres,
+      children: [
+        {
+          type: 'emphasis',
+          data: { hName: 'span', hProperties: { className: ['definition-texte'] } },
+          children: apres,
+        },
+      ],
     } as PhrasingContent;
     paragraphe.children = [premier, ...(separateur ? [{ type: 'text', value: separateur } as Text] : [{ type: 'text', value: ' ' } as Text]), span];
     return SKIP;

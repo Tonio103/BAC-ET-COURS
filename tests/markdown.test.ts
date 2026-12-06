@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { lireSchemas, rendreCours, rendreEnLigne, rendreFiche, texteBrut } from '../scripts/contenu/markdown';
+import { insecables, lireSchemas, rendreCours, rendreEnLigne, rendreFiche, texteBrut } from '../scripts/contenu/markdown';
 
 const COURS = `<!-- photos : p01.jpg, p02.jpg -->
 
@@ -118,9 +118,9 @@ Un complément.
   it('marque les définitions à cacher', () => {
     expect(r.definitions).toBe(2);
     expect(r.parties[0].html).toContain(
-      '<strong>Souveraineté nationale</strong> : <span class="definition">le pouvoir appartient à la nation.</span>',
+      '<strong>Souveraineté nationale</strong>\u00A0: <span class="definition"><span class="definition-texte">le pouvoir appartient à la nation.</span></span>',
     );
-    expect(r.parties[0].html).toContain('<strong>Tiers état :</strong> <span class="definition">ceux qui');
+    expect(r.parties[0].html).toContain('<strong>Tiers état\u00A0:</strong> <span class="definition"><span class="definition-texte">ceux qui');
     expect(r.parties[0].html).toContain('<p><strong>Seul en gras</strong></p>');
   });
 
@@ -166,5 +166,13 @@ describe('rendreEnLigne', () => {
 
   it('donne le texte brut', () => {
     expect(texteBrut('**Gras** et *italique*\n\n- liste')).toBe('Gras et italique liste');
+  });
+
+  it('empêche la coupure avant : ; ! ? et à l’intérieur des guillemets, sans toucher au code', () => {
+    expect(insecables('« Su » : oui ; non ! quoi ?')).toBe('«\u00A0Su\u00A0»\u00A0: oui\u00A0; non\u00A0! quoi\u00A0?');
+    expect(insecables('Note: rien à faire')).toBe('Note: rien à faire');
+    const r = rendreEnLigne('Voir `a : b` et $x : y$, puis « ici »');
+    expect(r.html).toContain('<code>a : b</code>');
+    expect(r.html).toContain('«\u00A0ici\u00A0»');
   });
 });
