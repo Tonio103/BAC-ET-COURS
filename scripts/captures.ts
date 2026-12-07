@@ -66,6 +66,17 @@ const ECRANS: Ecran[] = [
     },
   },
   { nom: 'chapitre-cartes', url: `${CHAPITRE}/cartes`, pleinePage: true },
+  // Avant « session-fin », qui répond à toutes les cartes (la progression reste d'un écran à l'autre).
+  { nom: 'reviser', url: '/reviser', pleinePage: true },
+  {
+    nom: 'reviser-choix',
+    url: '/reviser',
+    pleinePage: true,
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Choisir des chapitres de Démonstration' }).click();
+      await page.locator('.choix-chapitres input').first().check();
+    },
+  },
   { nom: 'session-recto', url: SESSION },
   {
     nom: 'session-verso',
@@ -94,16 +105,6 @@ const ECRANS: Ecran[] = [
         await page.keyboard.press('Space');
         await page.keyboard.press(i % 3 === 1 ? 'Digit1' : 'Digit3');
       }
-    },
-  },
-  { nom: 'reviser', url: '/reviser', pleinePage: true },
-  {
-    nom: 'reviser-choix',
-    url: '/reviser',
-    pleinePage: true,
-    preparer: async (page) => {
-      await page.getByRole('button', { name: 'Choisir des chapitres de Démonstration' }).click();
-      await page.locator('.choix-chapitres input').first().check();
     },
   },
   {
