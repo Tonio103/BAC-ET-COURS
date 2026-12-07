@@ -1,0 +1,112 @@
+---
+name: ajouter-cours
+description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription fidèle, fiche, schémas, flashcards, quiz, photos compressées dans sources/, vérification, commit, récapitulatif). À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours.
+---
+
+# /ajouter-cours
+
+Transforme le contenu de `inbox/` en chapitres de l'appli. Formats : `CLAUDE.md`. Détail : `docs/cahier-des-charges.md`, sections 5 à 7 et 13.
+
+Règle d'or : un cours incomplet vaut mieux qu'un cours faux. Rien ne vient de tes connaissances : aucune date, aucun chiffre, aucune définition, aucun exemple absent du cours.
+
+## 1. Regarder inbox/
+
+- `npm run photos -- lister` donne les fichiers dans l'ordre des noms, avec leur date de prise de vue.
+- Si `inbox/` est vide : dire « inbox/ est vide : dépose tes photos ou PDF dedans, puis relance /ajouter-cours. » et s'arrêter.
+- Un format non pris en charge : le signaler et le laisser dans `inbox/`.
+- `npm run photos -- apercu` fait une copie JPEG de chaque image hors du dépôt (HEIC compris), à ouvrir avec Read.
+- Un PDF s'ouvre directement avec Read. S'il contient du texte, partir de ce texte plutôt que de l'image.
+
+## 2. Regrouper par chapitre, sans rien écrire encore
+
+- Ordre des pages : celui des noms de fichier, puis la date de prise de vue si les noms ne suivent pas l'ordre.
+- Si la numérotation du cours (I, A, 1…) ou la suite du texte contredit cet ordre, suivre le cours et le signaler.
+- Page photographiée deux fois : garder la plus nette ; l'autre reste dans `inbox/` et on le signale.
+- Matière : un `id` de `contenu/matieres.json`.
+- Niveau : `premiere` pour l'année 2026-2027, `terminale` pour 2027-2028, sauf indication contraire.
+- Programme officiel (`programmes/<matiere>.md`, s'il existe) : seulement pour reconnaître la matière et le chapitre.
+- Chapitre existant : le chercher d'abord dans `contenu/<matiere>/`. Si les photos le complètent, c'est une mise à jour, pas un nouveau chapitre.
+- Au moindre doute (matière, niveau, chapitre, suite d'un chapitre ou non, ordre des pages) : poser la question avec ta meilleure hypothèse, avant d'écrire quoi que ce soit.
+- Nouvelle matière : proposer un nom, une couleur `#RRGGBB` distincte des autres et une icône Lucide qui existe (fichier dans `node_modules/lucide-react/dist/esm/icons/`). Attendre l'accord avant de l'ajouter à `contenu/matieres.json`.
+
+## 3. Ranger les photos
+
+Dossier d'un nouveau chapitre : `<niveau>-<chapitre>`, en minuscules, sans accents, avec des tirets, en trois à cinq mots (`premiere-revolution-francaise`).
+
+```bash
+npm run photos -- ranger sources/<matiere>/<niveau>-<chapitre> inbox/IMG_1.heic inbox/IMG_2.heic
+```
+
+- Les fichiers sont pris dans l'ordre des pages et numérotés à la suite des fichiers déjà rangés (`p01.jpg`, `p02.jpg`…).
+- Une image est redressée, réduite à 1600 px de large et convertie en JPEG qualité 80, sans métadonnées (position GPS comprise). Un HEIC devient un JPEG. Un PDF est copié tel quel.
+- La commande affiche les chemins à mettre dans `sources` de `meta.json`.
+- `inbox/` n'est vidé qu'à la fin (étape 7).
+
+## 4. Transcrire : cours.md (cahier des charges, section 6)
+
+- Recopier fidèlement, dans l'ordre des pages, sans reformuler. Ne jamais corriger le fond, même une erreur probable : elle va dans le bloc `:::hors-cours` de la fiche. Corriger une faute d'orthographe évidente, rien d'autre.
+- Marqueurs :
+  - un mot ou un passage illisible devient `[illisible]` ;
+  - entre deux lectures possibles : `[incertain : lecture 1 / lecture 2]` ;
+  - ce qui est rayé n'est pas recopié ;
+  - une annotation en marge : `(en marge : …)`.
+- Structure : parties en `##`, sous-parties en `###`, jamais de `#`. Garder la numérotation du cours. Encadrés : `:::a-retenir`, `:::definition[Terme]`, `:::exemple`, `:::methode`, `:::remarque`, `:::encadre[Titre]`.
+- Formules en LaTeX (`$…$`, `$$…$$`), tableaux en Markdown.
+- Schéma dessiné sur la page : le redessiner en Mermaid si c'est possible, suivi de « Schéma redessiné d'après la photo ». Sinon, le décrire en une ou deux phrases.
+- Repères de photo :
+  - première ligne : `<!-- photos : p01.jpg, p02.jpg -->` ;
+  - avant le texte de chaque page : `<!-- photo : p02.jpg -->` (pour un PDF : `<!-- photo : p03.pdf -->`).
+- Mise à jour d'un chapitre : ajouter les nouvelles pages à leur place dans le cours, en général à la suite. Ne pas toucher au reste.
+- Relecture : reprendre chaque photo et la comparer, ligne à ligne, au texte transcrit, pour repérer les oublis et les erreurs de lecture.
+
+## 5. Fiche, schémas, flashcards, quiz (section 7)
+
+Tout vient du cours, dans la langue du cours.
+
+- `fiche.md` :
+  - un ou deux écrans de téléphone, une partie `##` par partie du cours ;
+  - à savoir par cœur : `**Terme** : définition` (définitions, dates, formules, notions, erreurs classiques si le cours en signale) ;
+  - un complément ou une erreur probable du cours : seulement dans `:::hors-cours … :::`, à la fin. On y cite la référence du programme quand il sert.
+- `schemas.md` :
+  - un à trois schémas : `mindmap`, `timeline` ou `flowchart` (un cycle : `flowchart` qui boucle) ;
+  - 15 éléments au plus, étiquettes courtes, orientation verticale (`flowchart TD`, `timeline TD`).
+- `flashcards.json` :
+  - 10 à 40 cartes selon la densité du cours, chacune avec une question précise ;
+  - réponse en deux lignes au plus ; pas de doublon ni de réponse qui se devine à la lecture de la question ;
+  - `section` = ancre d'une partie de `cours.md`.
+- `quiz.json` :
+  - 5 à 15 questions ; quatre propositions plausibles, une seule juste ;
+  - `bonneReponse` répartie entre 0 et 3 ;
+  - explication d'une ou deux phrases, tirée du cours.
+- Identifiants : `npm run id -- <nombre>`, jamais à la main.
+- Mise à jour d'un chapitre :
+  - garder les identifiants existants (la progression y est attachée) ;
+  - modifier une carte ou une question seulement si son contenu a changé, et ajouter les nouvelles ;
+  - supprimer seulement si ce qu'elle contenait a disparu du cours, et le signaler ;
+  - un titre modifié change son ancre : mettre à jour les `section`.
+
+## 6. meta.json et vérification
+
+- `meta.json` :
+  - `matiere`, `niveau` ;
+  - `titre` : le titre tel qu'il est écrit, sans « Chapitre 3 : » ;
+  - `ordre` : numéro du chapitre dans le cours s'il est écrit, sinon à la suite des chapitres de la matière ;
+  - `sources` : les chemins donnés par `ranger`, dans l'ordre des pages ;
+  - `derniereMiseAJour` : la date du jour (`date +%F`) ;
+  - `dateCours` : la date écrite en tête du cours. À défaut, la date de prise de vue de la première photo, puis la date du jour ; le dire dans le récapitulatif.
+- `npm run verifier` : corriger toutes les erreurs, jamais en inventant (un passage illisible reste `[illisible]`).
+- Lire les avertissements, en particulier les schémas trop larges.
+- Puis `npm run typecheck` et `npm test`, qui doivent passer avant tout commit.
+
+## 7. Commit, puis vider inbox/
+
+- Un commit par chapitre, avec `contenu/`, `sources/` et `contenu/matieres.json` si une matière a été ajoutée. Message : « Cours : histoire-géo, La Révolution française (nouveau) » ou « (mis à jour) ».
+- Jamais de push sur la branche principale sans l'accord explicite de l'utilisateur.
+- Ensuite seulement : `npm run photos -- vider <fichiers transcrits>`. Les autres restent dans `inbox/`, et on dit pourquoi.
+
+## 8. Récapitulatif, court, en français
+
+- Chapitres créés ou mis à jour (matière, titre).
+- Cartes et questions ajoutées, modifiées, supprimées (avec la raison).
+- Passages à vérifier : chaque `[illisible]` et `[incertain : …]` avec son fichier, sa ligne, sa partie et sa photo (le vérificateur les liste).
+- Ce qui reste à confirmer : ordre des pages changé, doublons, `dateCours` qui n'est pas écrite dans le cours, fichiers laissés dans `inbox/`.

@@ -61,6 +61,16 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Un schéma qui ne s’affiche pas laisse une carte d’erreur avec son code et un bouton « Copier le code », jamais un espace vide.
 - Si le module de dessin ne se télécharge pas (hors connexion), la carte le dit et propose « Réessayer » : le schéma n’est pas en cause. La mise en cache de ces modules pour le hors connexion relève de l’étape 8.
 
+## Photos et skill /ajouter-cours (section 13)
+
+- Le skill est écrit dès maintenant (`.claude/skills/ajouter-cours/SKILL.md`) pour que les premières photos puissent être traitées ; son essai sur de vraies photos reste l’étape 9.
+- `npm run photos` (sharp) fait la partie mécanique : liste de `inbox/` avec la date de prise de vue, copies à regarder, compression et rangement, suppression des fichiers traités.
+  - Les photos sont redressées, réduites à 1600 px de large et enregistrées en JPEG qualité 80.
+  - Elles ne gardent aucune métadonnée, donc aucune position GPS : elles finissent sur un site.
+- HEIC (photos d’iPhone) : sharp ne lit pas ce format ; `heic-decode` (libheif compilé en WebAssembly) le décode, sur Windows comme sur Linux.
+- Un PDF est rangé tel quel (`p03.pdf`) ; la visionneuse propose de l’ouvrir.
+- Les photos sont rangées avant la transcription, pour que les repères `<!-- photo : … -->` aient leur nom définitif. `inbox/` n’est vidé qu’après le commit.
+
 ## Stockage dans le navigateur
 
 - Un seul objet versionné dans localStorage (clé `revisions.progression`), avec une fonction de migration. L’appli demande aussi un stockage persistant (`navigator.storage.persist()`).

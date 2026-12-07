@@ -55,6 +55,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 ## Photos
 
 `/ajouter-cours` (`.claude/skills/ajouter-cours/SKILL.md`) traite `inbox/` : regroupement par chapitre, transcription, génération, compression (1600 px de large au plus, JPEG qualité 80 environ, HEIC converti en JPEG), rangement dans `sources/`, vérification, commit. Un PDF qui contient du texte : extraire le texte au lieu de le lire comme une image.
+Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour regarder les photos, HEIC compris), `ranger <dossier de sources/> <fichiers>` (compression, numérotation à la suite, métadonnées et position GPS retirées), `vider <fichiers>`.
 
 ## Commandes
 
@@ -64,6 +65,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 - `npm run build` : vérificateur puis build dans `dist/` (s’arrête si le contenu a une erreur).
 - `npm run captures` : captures Playwright à 375 et 1280 px, clair et sombre, dans `captures/` (ignoré par git). Les regarder après chaque grosse étape.
 - `npm run id -- 12` : douze identifiants neufs.
+- `npm run photos -- lister` : contenu de `inbox/` (voir « Photos »).
 
 Avant chaque commit : `npm run typecheck`, `npm test` et `npm run verifier` sans erreur.
 
