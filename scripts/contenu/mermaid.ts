@@ -64,6 +64,22 @@ function compterElements(diagramme: { type: string; db: Record<string, unknown> 
 }
 
 /** Analyse un schéma Mermaid : type reconnu et nombre d'éléments, ou message d'erreur. */
+/**
+ * Conseil pour le téléphone : un schéma large, réduit à la largeur de l'écran, devient illisible.
+ * Les organigrammes et les frises se lisent mieux de haut en bas.
+ */
+export function conseilLargeur(code: string, elements: number | null): string | null {
+  const entete = code.split('\n').map((l) => l.trim()).find((l) => l && !l.startsWith('%%')) ?? '';
+  const n = elements ?? 0;
+  if (/^(flowchart|graph)\s+(LR|RL)\b/i.test(entete) && n > 3) {
+    return 'organigramme de gauche à droite, trop large sur téléphone : écrire « flowchart TD »';
+  }
+  if (/^timeline(\s+LR)?\s*$/i.test(entete) && n > 4) {
+    return 'frise horizontale, trop large sur téléphone : écrire « timeline TD »';
+  }
+  return null;
+}
+
 export async function verifierMermaid(code: string): Promise<VerificationMermaid> {
   const mermaid = await chargerMermaid();
   try {

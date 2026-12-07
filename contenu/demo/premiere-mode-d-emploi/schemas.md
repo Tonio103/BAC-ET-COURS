@@ -1,23 +1,37 @@
-## Les cinq boîtes
+## Retour d’une carte selon sa boîte
 
 ```mermaid
-flowchart LR
-  B1[Boîte 1 · 1 jour] -->|Su| B2[Boîte 2 · 3 jours]
-  B2 -->|Su| B3[Boîte 3 · 7 jours]
-  B3 -->|Su| B4[Boîte 4 · 14 jours]
-  B4 -->|Su| B5[Boîte 5 · 30 jours]
+timeline TD
+  Boîte 1 : 1 jour
+  Boîte 2 : 3 jours
+  Boîte 3 : 7 jours
+  Boîte 4 : 14 jours
+  Boîte 5 : 30 jours
 ```
 
-Une carte ratée revient dans la boîte 1, quelle que soit sa boîte.
+Une nouvelle carte entre dans la boîte 1 après sa première révision.
 
-## Les onglets d’un chapitre
+## Les trois réponses
+
+```mermaid
+flowchart TD
+  C[Carte] -->|Su| S[Boîte suivante]
+  C -->|Difficile| D[Même boîte, demain]
+  C -->|Raté| R[Boîte 1]
+```
+
+« Su » fait monter la carte jusqu’à la boîte 5 au plus.
+
+## Plan du chapitre
 
 ```mermaid
 mindmap
-  root((Chapitre))
-    Fiche
-    Cours
-    Schémas
-    Cartes
-    Quiz
+  root((Mode d’emploi))
+    À quoi il sert
+    Transcription
+      Passages mal lus
+      Formules et tableaux
+    Révision
+      Flashcards
+      Quiz
 ```

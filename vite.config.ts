@@ -18,6 +18,9 @@ export default defineConfig({
   build: {
     outDir: path.join(racine, 'dist'),
     emptyOutDir: true,
+    // Les gros fichiers sont des modules de Mermaid, téléchargés seulement à l'ouverture
+    // d'un schéma (le moteur ELK, jamais utilisé par nos schémas, n'est jamais chargé).
+    chunkSizeWarningLimit: 1600,
   },
   server: {
     fs: { allow: [racine] },

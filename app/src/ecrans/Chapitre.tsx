@@ -8,13 +8,15 @@ import { Chargement, EtatVide } from '../composants/Elements';
 import { EnTete } from '../composants/EnTete';
 import { modifierProgression } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
+import { copier } from '../outils/presse-papiers';
 import { entierDeParametre, useParametresFenetre } from '../outils/navigation';
 import { NOMS_NIVEAUX, type ChapitreDetail, type ChapitreIndex, type MatiereIndex } from '../partage/types';
 import { Introuvable } from './Introuvable';
 import { OngletCartes } from './onglets/Cartes';
 import { OngletCours } from './onglets/Cours';
 import { OngletFiche } from './onglets/Fiche';
-import { OngletQuiz, OngletSchemas } from './onglets/AVenir';
+import { OngletQuiz } from './onglets/AVenir';
+import { OngletSchemas } from './onglets/Schemas';
 
 export const NOMS_ONGLETS = {
   fiche: 'Fiche',
@@ -63,30 +65,6 @@ function sectionVisible(): string | null {
   if (!courant) return null;
   const id = courant.id || courant.parentElement?.id || '';
   return `${courant.textContent?.trim() ?? ''}${id ? ` (ancre « ${id} »)` : ''}`;
-}
-
-async function copier(texte: string): Promise<boolean> {
-  try {
-    await navigator.clipboard.writeText(texte);
-    return true;
-  } catch {
-    // Repli pour les navigateurs qui refusent l'accès au presse-papiers.
-    const zone = document.createElement('textarea');
-    zone.value = texte;
-    zone.setAttribute('readonly', '');
-    zone.style.position = 'fixed';
-    zone.style.opacity = '0';
-    document.body.append(zone);
-    zone.select();
-    let ok = false;
-    try {
-      ok = document.execCommand('copy');
-    } catch {
-      ok = false;
-    }
-    zone.remove();
-    return ok;
-  }
 }
 
 function MenuChapitre({ c, m, onglet }: { c: ChapitreIndex; m: MatiereIndex; onglet: Onglet }) {
@@ -257,7 +235,7 @@ function PasEncoreGenere({ onglet }: { onglet: Onglet }) {
   );
 }
 
-function ContenuOnglet({ c, onglet }: { c: ChapitreIndex; onglet: Onglet }) {
+function ContenuOnglet({ c, m, onglet }: { c: ChapitreIndex; m: MatiereIndex; onglet: Onglet }) {
   const detail: ChapitreDetail = use(chargerChapitre(c.cle));
   useEffect(() => {
     // Feuille de style des formules, seulement pour les chapitres qui en ont.
@@ -268,9 +246,9 @@ function ContenuOnglet({ c, onglet }: { c: ChapitreIndex; onglet: Onglet }) {
     case 'fiche':
       return <OngletFiche detail={detail} titre={c.titre} />;
     case 'cours':
-      return <OngletCours detail={detail} chapitre={c} />;
+      return <OngletCours detail={detail} chapitre={c} matiere={m} />;
     case 'schemas':
-      return <OngletSchemas detail={detail} />;
+      return <OngletSchemas detail={detail} chapitre={c} matiere={m} />;
     case 'cartes':
       return <OngletCartes detail={detail} chapitre={c} />;
     case 'quiz':
@@ -314,7 +292,7 @@ export function Chapitre() {
         )}
         <LimiteErreur cle={c.cle}>
           <Suspense fallback={<Chargement />}>
-            <ContenuOnglet c={c} onglet={onglet} />
+            <ContenuOnglet c={c} m={m} onglet={onglet} />
           </Suspense>
         </LimiteErreur>
       </div>

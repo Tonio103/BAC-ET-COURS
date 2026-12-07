@@ -5,7 +5,7 @@
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { LIMITES, lireContenu, tailleDossier, type MessageFichier } from './contenu/lire';
-import { verifierMermaid } from './contenu/mermaid';
+import { conseilLargeur, verifierMermaid } from './contenu/mermaid';
 import { pluriel } from '../app/src/partage/texte';
 
 const racine = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
@@ -23,12 +23,16 @@ for (const s of schemas) {
   const ou = { fichier: s.fichier, ...(s.ligne ? { ligne: s.ligne } : {}) };
   if (!r.ok) {
     messages.push({ ...ou, niveau: 'erreur', message: `schéma « ${s.titre} » illisible par Mermaid : ${r.erreur}` });
-  } else if (r.elements !== null && r.elements > LIMITES.elementsParSchema) {
-    messages.push({
-      ...ou,
-      niveau: 'avertissement',
-      message: `schéma « ${s.titre} » : ${r.elements} éléments, ${LIMITES.elementsParSchema} au maximum pour rester lisible sur téléphone`,
-    });
+  } else {
+    if (r.elements !== null && r.elements > LIMITES.elementsParSchema) {
+      messages.push({
+        ...ou,
+        niveau: 'avertissement',
+        message: `schéma « ${s.titre} » : ${r.elements} éléments, ${LIMITES.elementsParSchema} au maximum pour rester lisible sur téléphone`,
+      });
+    }
+    const conseil = conseilLargeur(s.code, r.elements);
+    if (conseil) messages.push({ ...ou, niveau: 'avertissement', message: `schéma « ${s.titre} » : ${conseil}` });
   }
 }
 

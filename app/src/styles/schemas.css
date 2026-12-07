@@ -1,0 +1,185 @@
+/* Schémas Mermaid : onglet Schémas, schémas du cours, plein écran. */
+
+.onglet-schemas {
+  display: grid;
+  gap: 16px;
+}
+.schema-titre {
+  margin-bottom: 10px;
+  color: var(--m-texte);
+  font-size: 1.15rem;
+}
+.schema-legende {
+  margin-top: 10px;
+  color: var(--texte-discret);
+  font-size: 0.95rem;
+}
+
+.schema {
+  display: grid;
+  gap: 8px;
+}
+/* Ajusté à la largeur, sans dépasser sa taille naturelle ni descendre sous la taille
+   minimale calculée dans Schema.tsx : au-delà, le cadre défile de côté. */
+.schema-dessin {
+  overflow-x: auto;
+  overflow-y: hidden;
+  overscroll-behavior-x: contain;
+  border-radius: var(--rayon-petit);
+}
+/* Le dessin prend aussi la marge intérieure de sa carte : sur téléphone, 30 px de plus,
+   souvent assez pour qu'un schéma tienne sans défiler. */
+.bloc-schema .schema-dessin {
+  margin-inline: -12px;
+}
+.cours .schema-cours .schema-dessin {
+  margin-inline: -14px;
+}
+.schema-dessin:focus-visible {
+  outline-offset: -3px;
+}
+.schema-dessin svg {
+  display: block;
+  width: min(var(--schema-largeur, 100%), max(100%, var(--schema-largeur-min, 0px))) !important;
+  max-width: none !important;
+  height: auto;
+  margin: 0 auto;
+}
+.schema-agrandissable {
+  cursor: zoom-in;
+}
+.schema-actions {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.schema-actions .bouton {
+  flex: none;
+  margin-left: auto;
+}
+
+/* Pendant le dessin : un cadre de la taille d'un petit schéma, jamais un espace vide. */
+.schema-attente {
+  display: grid;
+  place-items: center;
+  min-height: 160px;
+  border-radius: var(--rayon-petit);
+  background: var(--fond-creux);
+  color: var(--texte-discret);
+  font-size: 0.95rem;
+}
+
+.schema-erreur {
+  display: grid;
+  gap: 8px;
+  justify-items: start;
+  padding: 14px;
+  border: 1px solid var(--danger);
+  border-radius: var(--rayon-petit);
+  background: var(--fond-surface);
+}
+.schema-erreur-titre {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  color: var(--texte);
+  font-weight: 650;
+}
+.schema-erreur-titre svg {
+  flex: none;
+  color: var(--danger);
+}
+.schema-erreur pre {
+  width: 100%;
+  margin: 0;
+  overflow-x: auto;
+  padding: 10px;
+  border-radius: var(--rayon-petit);
+  background: var(--fond-creux);
+  font-family: var(--police-mono);
+  font-size: 0.85rem;
+  white-space: pre-wrap;
+}
+.schema-erreur-detail {
+  color: var(--texte-discret);
+}
+
+/* Schéma redessiné dans le cours : le code n'est plus affiché une fois le dessin pris en charge. */
+.contenu-html figure.schema-cours {
+  margin: 16px 0;
+}
+.schema-cours.schema-actif > .schema-source {
+  display: none;
+}
+
+/* Plein écran */
+.schema-plein {
+  width: 100vw;
+  max-width: none;
+  height: 100dvh;
+  max-height: none;
+  margin: 0;
+  padding: 0;
+  border: 0;
+  background: var(--fond-surface);
+  color: var(--texte);
+}
+.schema-plein[open] {
+  display: flex;
+  flex-direction: column;
+}
+.schema-plein::backdrop {
+  background: var(--fond-surface);
+}
+.schema-plein-barre {
+  display: flex;
+  align-items: center;
+  gap: 2px;
+  padding: calc(var(--haut-securise) + 4px) 8px 4px;
+  border-bottom: 1px solid var(--bordure);
+}
+.schema-plein-titre {
+  flex: 1;
+  min-width: 0;
+  overflow: hidden;
+  padding: 0 6px;
+  font-weight: 650;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.schema-plein .bouton-icone:disabled {
+  opacity: 0.4;
+  cursor: default;
+}
+.schema-plein-scene {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  justify-content: center;
+  min-height: 0;
+  overflow: hidden;
+  touch-action: none;
+}
+.schema-plein-dessin {
+  width: 100%;
+  height: 100%;
+  padding: 16px 16px calc(var(--bas-securise) + 16px);
+  user-select: none;
+}
+/* Le dessin remplit l'écran en gardant ses proportions (Mermaid fixe une largeur maximale). */
+.schema-plein-dessin svg {
+  display: block;
+  width: 100% !important;
+  max-width: none !important;
+  height: 100% !important;
+}
+.schema-plein-erreur {
+  width: min(100%, 40rem);
+  max-height: 100%;
+  overflow: auto;
+  padding: 16px;
+  touch-action: auto;
+}
+.schema-plein .schema-attente {
+  width: min(100% - 32px, 30rem);
+}

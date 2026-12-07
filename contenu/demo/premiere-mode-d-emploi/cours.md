@@ -61,7 +61,7 @@ Une carte est maîtrisée quand elle est dans la boîte 4 ou 5.
 Schéma ajouté pour la démonstration (il ne figure pas sur la photo) :
 
 ```mermaid
-flowchart LR
+flowchart TD
   R[Recto] --> V[Réponse]
   V -->|Su| H[Boîte suivante]
   V -->|Difficile| D[Demain]

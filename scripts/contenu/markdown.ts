@@ -59,6 +59,30 @@ function rehypeFormulesDefilables() {
   };
 }
 
+/**
+ * Bloc ```mermaid du cours : une <figure class="schema-cours"> que l'appli dessine.
+ * Le code reste dedans : l'appli le lit, et l'affiche si le dessin échoue.
+ */
+function rehypeSchemasMermaid() {
+  return (arbre: RacineHtml) => {
+    visit(arbre, 'element', (el: Element, i, parent) => {
+      if (el.tagName !== 'pre' || !parent || i === undefined) return;
+      const code = el.children[0];
+      if (code?.type !== 'element' || code.tagName !== 'code') return;
+      const classes = code.properties.className;
+      if (!Array.isArray(classes) || !classes.includes('language-mermaid')) return;
+      const figure: Element = {
+        type: 'element',
+        tagName: 'figure',
+        properties: { className: ['schema-cours'] },
+        children: [{ ...el, properties: { className: ['schema-source'] } }],
+      };
+      parent.children[i] = figure;
+      return SKIP;
+    });
+  };
+}
+
 /** Balises dont le texte est laissé tel quel (code, formules). */
 const BALISES_BRUTES = new Set(['code', 'pre', 'kbd', 'samp', 'script', 'style']);
 
@@ -94,6 +118,7 @@ const versHtml = unified()
   .use(remarkRehype)
   .use(rehypeKatex)
   .use(rehypeFormulesDefilables)
+  .use(rehypeSchemasMermaid)
   .use(rehypeEspacesInsecables)
   .use(rehypeStringify)
   .freeze();

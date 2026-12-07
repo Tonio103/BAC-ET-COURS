@@ -10,6 +10,7 @@ import './styles/composants.css';
 import './styles/ecrans.css';
 import './styles/contenu.css';
 import './styles/visionneuse.css';
+import './styles/schemas.css';
 import './styles/impression.css';
 
 createRoot(document.getElementById('racine')!).render(

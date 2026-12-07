@@ -1,13 +1,23 @@
 // Onglet Cours : sommaire repliable, passages mal lus surlignés et reliés à leur photo,
 // arrivée sur une partie précise (« Voir dans le cours ») avec surlignage temporaire.
-import { useEffect, useRef } from 'react';
+import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react';
+import { createPortal } from 'react-dom';
 import { useLocation } from 'react-router';
 import { Images, TriangleExclamationPoint } from 'lucide-react';
 import { index } from '../../contenu';
 import { Feuille } from '../../composants/Feuille';
+import { Schema } from '../../composants/Schema';
 import { entierDeParametre, useParametresFenetre } from '../../outils/navigation';
-import type { ChapitreDetail, ChapitreIndex } from '../../partage/types';
+import type { ChapitreDetail, ChapitreIndex, MatiereIndex } from '../../partage/types';
 import { pluriel } from '../../partage/texte';
+
+const SchemaPleinEcran = lazy(() => import('../../composants/SchemaPleinEcran'));
+
+/** Schéma redessiné dans le cours : la <figure> préparée au build et le code Mermaid qu'elle contient. */
+interface SchemaDuCours {
+  figure: HTMLElement;
+  code: string;
+}
 
 /** Fait défiler jusqu'à un élément et le surligne une à deux secondes. */
 export function montrer(element: Element) {
@@ -19,11 +29,14 @@ export function montrer(element: Element) {
   window.setTimeout(() => element.classList.remove('surligne'), 2200);
 }
 
-export function OngletCours({ detail, chapitre }: { detail: ChapitreDetail; chapitre: ChapitreIndex }) {
+export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDetail; chapitre: ChapitreIndex; matiere: MatiereIndex }) {
   const cours = detail.cours!;
   const zone = useRef<HTMLDivElement>(null);
+  const [schemas, setSchemas] = useState<SchemaDuCours[]>([]);
+  const fichier = `contenu/${chapitre.cle}/cours.md`;
   const location = useLocation();
   const { params, ouvrir, fermer } = useParametresFenetre();
+  const plein = entierDeParametre(params.get('schema'));
   const marqueurDemande = params.get('marqueur');
   const passage = entierDeParametre(params.get('passage'));
   const infoPassage =
@@ -41,6 +54,17 @@ export function OngletCours({ detail, chapitre }: { detail: ChapitreDetail; chap
     const attente = window.setTimeout(() => montrer(cible), 60);
     return () => window.clearTimeout(attente);
   }, [location.hash, marqueurDemande]);
+
+  // Les schémas du cours sont dessinés dans les <figure> du HTML (le code Mermaid est dedans).
+  useLayoutEffect(() => {
+    const figures = zone.current?.querySelectorAll<HTMLElement>('figure.schema-cours') ?? [];
+    setSchemas(
+      Array.from(figures, (figure) => {
+        figure.classList.add('schema-actif');
+        return { figure, code: figure.querySelector('code')?.textContent ?? '' };
+      }),
+    );
+  }, [cours.html]);
 
   const activerPassage = (cible: EventTarget | null) => {
     const mark = (cible as HTMLElement | null)?.closest?.('mark.a-verifier');
@@ -100,6 +124,30 @@ export function OngletCours({ detail, chapitre }: { detail: ChapitreDetail; chap
         }}
         dangerouslySetInnerHTML={{ __html: cours.html }}
       />
+      {schemas.map((s, i) =>
+        createPortal(
+          <Schema
+            code={s.code}
+            titre={`Schéma ${i + 1} du cours`}
+            couleurs={matiere.couleurs}
+            fichier={fichier}
+            onAgrandir={() => ouvrir('schema', String(i))}
+          />,
+          s.figure,
+          `schema-${i}`,
+        ),
+      )}
+      {plein !== null && schemas[plein] && (
+        <Suspense fallback={null}>
+          <SchemaPleinEcran
+            code={schemas[plein].code}
+            titre={`Schéma ${plein + 1} du cours`}
+            couleurs={matiere.couleurs}
+            fichier={fichier}
+            onFermer={() => fermer('schema')}
+          />
+        </Suspense>
+      )}
       {passage !== null && (
         <Feuille titre="Passage mal lu à la transcription" onFermer={() => fermer('passage')}>
           {infoPassage ? (

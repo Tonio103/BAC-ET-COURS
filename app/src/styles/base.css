@@ -51,10 +51,14 @@ button {
   cursor: pointer;
 }
 
-img,
-svg {
+img {
   display: block;
   max-width: 100%;
+}
+/* Pas de max-width sur les SVG : Mermaid mesure ses textes dans un SVG temporaire,
+   et une largeur maximale fausserait ses mesures (nœuds trop petits). */
+svg {
+  display: block;
 }
 
 :focus-visible {
@@ -89,7 +93,10 @@ svg {
   *::after {
     animation-duration: 1ms !important;
     animation-iteration-count: 1 !important;
-    transition-duration: 1ms !important;
+    /* Aucune transition, plutôt qu'une durée très courte : avec une durée, même de 1 ms,
+       chaque changement de style devient une transition, et Mermaid, qui mesure ses textes
+       aussitôt, lirait les anciennes valeurs (schémas déformés). */
+    transition: none !important;
     scroll-behavior: auto !important;
   }
 }

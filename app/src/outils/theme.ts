@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+import { useEffect, useState, useSyncExternalStore } from 'react';
 import type { ChoixTheme, TailleTexte } from '../etat/progression';
 
 const REQUETE_SOMBRE = '(prefers-color-scheme: dark)';
@@ -37,4 +37,15 @@ export function useAppliquerApparence(choix: ChoixTheme, taille: TailleTexte): '
 /** Thème effectif courant, lu sur <html> (pour Mermaid, par exemple). */
 export function themeCourant(): 'clair' | 'sombre' {
   return document.documentElement.dataset.theme === 'sombre' ? 'sombre' : 'clair';
+}
+
+function abonnerTheme(changement: () => void) {
+  const observateur = new MutationObserver(changement);
+  observateur.observe(document.documentElement, { attributes: true, attributeFilter: ['data-theme'] });
+  return () => observateur.disconnect();
+}
+
+/** Thème effectif, mis à jour quand il change (pour redessiner les schémas). */
+export function useThemeCourant(): 'clair' | 'sombre' {
+  return useSyncExternalStore(abonnerTheme, themeCourant, () => 'clair');
 }

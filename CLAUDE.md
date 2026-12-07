@@ -47,7 +47,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
   - formules `$…$` et `$$…$$`, tableaux Markdown ;
   - schéma dessiné : bloc ` ```mermaid ` suivi de « Schéma redessiné d’après la photo », sinon une description en une ou deux phrases.
 - `fiche.md` : une partie par `##` ; `**Terme** : définition` pour ce qui se cache en mode révision ; `:::hors-cours … :::` à la fin, et seulement là. Un ou deux écrans de téléphone.
-- `schemas.md` : `## Titre`, un bloc ` ```mermaid `, une légende facultative. Un à trois schémas, 15 éléments au plus, étiquettes courtes. Types : `mindmap`, `timeline`, `flowchart` (un cycle s’écrit en `flowchart` qui boucle : `cycle` n’existe pas dans Mermaid).
+- `schemas.md` : `## Titre`, un bloc ` ```mermaid `, une légende facultative. Un à trois schémas, 15 éléments au plus, étiquettes courtes. Types : `mindmap`, `timeline`, `flowchart` (un cycle s’écrit en `flowchart` qui boucle : `cycle` n’existe pas dans Mermaid). Orientation verticale pour le téléphone : `flowchart TD`, `timeline TD` (le vérificateur prévient sinon).
 - `flashcards.json` : `id`, `type` (definition, date, formule, notion, personnage, oeuvre, vocabulaire, autre), `recto`, `verso`, `section` (ancre de `cours.md`), `tags` facultatifs. 10 à 40 cartes, réponse en deux lignes au plus, pas de doublon ni de réponse devinable.
 - `quiz.json` : `id`, `question`, `choix` (4), `bonneReponse` (indice à partir de 0, place variée), `explication` (une ou deux phrases, tirée du cours), `section`. 5 à 15 questions.
 - Identifiants : toujours avec `npm run id -- <nombre>`, jamais à la main ; uniques dans tout le dépôt ; jamais modifiés une fois créés (la progression y est attachée).

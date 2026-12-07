@@ -54,6 +54,16 @@ const ECRANS: Ecran[] = [
     },
   },
   { nom: 'chapitre-photo', url: `${CHAPITRE}/cours?photo=0` },
+  { nom: 'chapitre-schemas', url: `${CHAPITRE}/schemas`, pleinePage: true },
+  { nom: 'chapitre-schema-plein', url: `${CHAPITRE}/schemas?schema=2` },
+  {
+    nom: 'chapitre-schema-zoome',
+    url: `${CHAPITRE}/schemas?schema=0`,
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Zoomer', exact: true }).click();
+      await page.getByRole('button', { name: 'Zoomer', exact: true }).click();
+    },
+  },
   { nom: 'chapitre-cartes', url: `${CHAPITRE}/cartes`, pleinePage: true },
   { nom: 'chapitre-quiz', url: `${CHAPITRE}/quiz` },
   { nom: 'a-verifier', url: '/a-verifier', pleinePage: true },
@@ -71,7 +81,8 @@ if (!options.has('--sans-build') || !existsSync(path.join(racine, 'dist', 'index
   execSync('npm run build --silent', { cwd: racine, stdio: 'inherit' });
 }
 
-rmSync(dossier, { recursive: true, force: true });
+// Avec --ecran, on garde les captures des autres écrans.
+if (!ecranDemande) rmSync(dossier, { recursive: true, force: true });
 mkdirSync(dossier, { recursive: true });
 
 const serveur = await preview({
@@ -103,6 +114,8 @@ try {
           if (m.type() === 'error') erreurs.push(m.text());
         });
         await page.goto(`${adresse}${ecran.url}`, { waitUntil: 'networkidle' });
+        // Les schémas Mermaid se dessinent après le chargement : on attend la fin du dessin.
+        await page.waitForFunction(() => !document.querySelector('.schema-attente'), null, { timeout: 15000 });
         await ecran.preparer?.(page);
         await page.waitForTimeout(250);
         const fichier = `${ecran.nom}-${format.nom}-${theme}.png`;

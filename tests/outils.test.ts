@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { verifierMermaid } from '../scripts/contenu/mermaid';
+import { conseilLargeur, verifierMermaid } from '../scripts/contenu/mermaid';
 import { nouveauxIdentifiants } from '../scripts/nouvel-id';
 
 describe('verifierMermaid', () => {
@@ -22,6 +22,21 @@ describe('verifierMermaid', () => {
     expect(casse.ok === false && casse.erreur).toMatch(/Parse error/);
     const inconnu = await verifierMermaid('cycle\n  A\n  B');
     expect(inconnu.ok === false && inconnu.erreur).toMatch(/type de schéma inconnu/);
+  });
+});
+
+describe('conseilLargeur', () => {
+  it('conseille le sens vertical pour les organigrammes et frises larges', () => {
+    expect(conseilLargeur('flowchart LR\n  A --> B --> C --> D', 4)).toMatch(/flowchart TD/);
+    expect(conseilLargeur('%% commentaire\ngraph RL\n  A --> B', 4)).toMatch(/flowchart TD/);
+    expect(conseilLargeur('timeline\n  1789 : a\n  1791 : b\n  1792 : c', 6)).toMatch(/timeline TD/);
+  });
+
+  it('laisse tranquilles les schémas étroits', () => {
+    expect(conseilLargeur('flowchart LR\n  A --> B', 2)).toBeNull();
+    expect(conseilLargeur('flowchart TD\n  A --> B --> C --> D --> E', 5)).toBeNull();
+    expect(conseilLargeur('timeline TD\n  1789 : a\n  1791 : b\n  1792 : c', 6)).toBeNull();
+    expect(conseilLargeur('mindmap\n  root((A))', 1)).toBeNull();
   });
 });
 

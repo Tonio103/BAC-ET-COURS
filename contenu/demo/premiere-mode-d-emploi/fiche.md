@@ -4,9 +4,9 @@ Chapitre de démonstration : il décrit l’appli elle-même et ne vient d’auc
 
 ## Transcription
 
-**Transcription** : copie fidèle du cours, dans l’ordre des pages, sans rien ajouter ni corriger.
+**Transcription** : elle ne contient que ce qui figure sur les photos ; rien n’est ajouté ni corrigé.
 
-**Passage à vérifier** : mot ou passage mal lu sur la photo, surligné en jaune dans l’onglet Cours.
+**Passage mal lu** : mot illisible, ou passage avec deux lectures possibles, surligné en jaune.
 
 **Annotation en marge** : notée entre parenthèses, « (en marge : …) ».
 

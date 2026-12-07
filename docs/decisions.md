@@ -50,6 +50,17 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Affichage : espace insécable avant « : ; ! ? » et à l’intérieur des guillemets, seulement là où le cours a déjà une espace. Le texte ne change pas ; on évite un « : » seul en début de ligne.
 - Une formule centrée trop large défile de côté et peut recevoir le focus clavier.
 
+## Schémas (section 10)
+
+- Mermaid n’est téléchargé qu’au premier schéma affiché. Les dessins se font un par un et restent en mémoire. La mise en page ELK n’est jamais chargée.
+- Lisibilité sur téléphone : texte à 15 px et réglages plus serrés que ceux de Mermaid. Dans la page, le dessin s’ajuste à la largeur sans descendre sous 0,72 fois sa taille naturelle (texte d’environ 11 px). Au-delà, son cadre défile de côté, avec une indication. Le bouton « Agrandir » ouvre le plein écran : zoom au pincement, à la molette, aux boutons et au clavier.
+- Le dessin prend aussi la marge intérieure de sa carte, ce qui suffit souvent pour qu’il tienne sans défiler.
+- Orientation verticale : `flowchart TD` et `timeline TD`. Le vérificateur prévient pour un organigramme de gauche à droite de plus de 3 éléments et pour une frise horizontale de plus de 4. La frise verticale de Mermaid a une largeur fixe d’environ 600 px : sur téléphone, elle défile un peu.
+- Couleurs : thème « base » de Mermaid avec les couleurs de la matière. Ce thème assombrit les couleurs de section des cartes mentales et des frises ; on les impose donc par CSS.
+- Animations réduites : aucune transition, plutôt qu’une durée très courte. Mermaid mesure ses textes juste après avoir posé ses styles ; avec une transition, même brève, il lisait les anciennes valeurs et les schémas sortaient déformés.
+- Un schéma qui ne s’affiche pas laisse une carte d’erreur avec son code et un bouton « Copier le code », jamais un espace vide.
+- Si le module de dessin ne se télécharge pas (hors connexion), la carte le dit et propose « Réessayer » : le schéma n’est pas en cause. La mise en cache de ces modules pour le hors connexion relève de l’étape 8.
+
 ## Stockage dans le navigateur
 
 - Un seul objet versionné dans localStorage (clé `revisions.progression`), avec une fonction de migration. L’appli demande aussi un stockage persistant (`navigator.storage.persist()`).
