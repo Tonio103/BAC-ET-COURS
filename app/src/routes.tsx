@@ -7,6 +7,8 @@ import { Chapitre } from './ecrans/Chapitre';
 import { EnConstruction } from './ecrans/EnConstruction';
 import { Introuvable } from './ecrans/Introuvable';
 import { Matiere } from './ecrans/Matiere';
+import { Reviser } from './ecrans/Reviser';
+import { EcranSession } from './ecrans/Session';
 
 function ErreurRoute() {
   const erreur = useRouteError();
@@ -37,16 +39,8 @@ export const routeur = createBrowserRouter([
       { path: '/m/:matiere/:chapitre', element: <Chapitre /> },
       { path: '/m/:matiere/:chapitre/:onglet', element: <Chapitre /> },
       { path: '/a-verifier', element: <AVerifier /> },
-      {
-        path: '/reviser',
-        element: (
-          <EnConstruction titre="Réviser" etape={5} description="Les cartes du jour, la révision libre et le quiz mélangé." />
-        ),
-      },
-      {
-        path: '/session',
-        element: <EnConstruction titre="Session de flashcards" etape={5} description="La session de flashcards en plein écran." />,
-      },
+      { path: '/reviser', element: <Reviser /> },
+      { path: '/session', element: <EcranSession /> },
       { path: '/quiz', element: <EnConstruction titre="Quiz" etape={6} description="Le quiz, question par question." /> },
       {
         path: '/rechercher',

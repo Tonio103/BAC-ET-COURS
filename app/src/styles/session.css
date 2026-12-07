@@ -1,0 +1,332 @@
+/* Session de flashcards en plein écran (cahier des charges, section 10). */
+
+/* Bouton d'apparence lien (« Annuler »), avec une zone tactile d'au moins 44 px. */
+.bouton-lien {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  min-height: var(--zone-tactile);
+  padding: 6px 12px;
+  border: 0;
+  border-radius: var(--rayon-petit);
+  background: none;
+  color: var(--accent);
+  font-weight: 600;
+}
+.bouton-lien:hover:not(:disabled) {
+  text-decoration: underline;
+}
+.bouton-lien:disabled {
+  color: var(--texte-discret);
+  opacity: 0.6;
+  cursor: default;
+}
+
+.session {
+  display: grid;
+  grid-template-rows: auto 1fr auto;
+  min-height: 100vh;
+  min-height: 100dvh;
+  background: var(--fond-page);
+}
+
+.session-tete {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: calc(var(--haut-securise) + 8px) 12px 8px;
+}
+.session-barre {
+  flex: 1;
+  height: 8px;
+  overflow: hidden;
+  border-radius: 4px;
+  background: var(--fond-creux);
+}
+.session-barre-valeur {
+  display: block;
+  height: 100%;
+  border-radius: 4px;
+  background: var(--m-bandeau);
+  transition: width var(--duree);
+}
+.session-compteur {
+  min-width: 4.5em;
+  color: var(--texte-discret);
+  font-variant-numeric: tabular-nums;
+  font-weight: 600;
+  text-align: right;
+}
+
+.session-scene {
+  display: grid;
+  place-items: center;
+  padding: 8px 16px;
+  perspective: 1600px;
+}
+
+/* La carte : recto et verso l'un sur l'autre, retournés en 3D. */
+.carte-session {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  cursor: pointer;
+  touch-action: pan-y;
+  user-select: none;
+  -webkit-user-select: none;
+}
+.carte-session.retournee {
+  cursor: grab;
+}
+/* Retour en place après un glissement trop court. */
+.carte-session:not(.en-glissement) {
+  transition: transform var(--duree);
+}
+.carte-session-interieur {
+  display: grid;
+  transform-style: preserve-3d;
+  transition: transform 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+}
+.carte-session.retournee .carte-session-interieur {
+  transform: rotateY(180deg);
+}
+.carte-face {
+  display: flex;
+  grid-area: 1 / 1;
+  flex-direction: column;
+  min-height: min(56vh, 440px);
+  overflow: hidden;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  background: var(--fond-surface);
+  box-shadow: var(--ombre-haute);
+  backface-visibility: hidden;
+  -webkit-backface-visibility: hidden;
+}
+.carte-face:focus {
+  outline: none;
+}
+.carte-verso {
+  transform: rotateY(180deg);
+}
+.carte-bandeau {
+  display: flex;
+  justify-content: space-between;
+  gap: 12px;
+  padding: 10px 16px;
+  background: var(--m-bandeau);
+  color: var(--m-sur-bandeau);
+  font-size: 0.85rem;
+}
+.carte-type {
+  flex: none;
+  font-weight: 750;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.carte-chapitre {
+  min-width: 0;
+  overflow: hidden;
+  text-align: right;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+.carte-texte {
+  display: grid;
+  flex: 1;
+  align-content: center;
+  padding: 24px 20px;
+  font-size: 1.25rem;
+  line-height: 1.45;
+  text-align: center;
+}
+.carte-rappel {
+  padding: 14px 20px 0;
+  text-align: center;
+}
+.carte-verso .carte-texte {
+  padding-top: 12px;
+  font-weight: 600;
+}
+.carte-indication {
+  padding: 0 20px 16px;
+  text-align: center;
+}
+.carte-lien-cours {
+  display: inline-flex;
+  align-items: center;
+  align-self: center;
+  gap: 6px;
+  min-height: var(--zone-tactile);
+  margin: 0 0 12px;
+  padding: 6px 14px;
+  border: 0;
+  border-radius: var(--rayon-petit);
+  background: none;
+  color: var(--m-texte);
+  font-weight: 650;
+}
+.carte-lien-cours:hover {
+  background: var(--fond-creux);
+}
+
+/* Pendant un glissement : la carte suit le doigt, l'indication « Su » ou « Raté » apparaît. */
+.glisse-indice {
+  position: absolute;
+  top: 56px;
+  padding: 4px 14px;
+  border: 3px solid currentColor;
+  border-radius: var(--rayon-petit);
+  background: var(--fond-surface);
+  font-size: 1.3rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  pointer-events: none;
+}
+.glisse-su {
+  left: 16px;
+  color: var(--succes);
+  transform: rotate(-8deg);
+}
+.glisse-rate {
+  right: 16px;
+  color: var(--danger);
+  transform: rotate(8deg);
+}
+
+.session-pied {
+  display: grid;
+  gap: 6px;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 8px 16px calc(var(--bas-securise) + 10px);
+}
+.reponses {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+}
+.bouton-reponse {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  min-height: 58px;
+  padding: 8px;
+  border: 0;
+  border-radius: var(--rayon-moyen);
+  font-size: 1.05rem;
+  font-weight: 750;
+}
+.bouton-reponse:active {
+  transform: scale(0.97);
+}
+.reponse-rate {
+  background: var(--danger);
+  color: var(--sur-danger);
+}
+.reponse-difficile {
+  background: var(--attention);
+  color: var(--sur-attention);
+}
+.reponse-su {
+  background: var(--succes);
+  color: var(--sur-succes);
+}
+/* Raccourcis clavier, montrés seulement avec une souris. */
+.bouton-reponse kbd {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .bouton-reponse kbd {
+    display: inline-block;
+    min-width: 1.6em;
+    padding: 0 4px;
+    border: 1px solid currentColor;
+    border-radius: 4px;
+    font-family: var(--police);
+    font-size: 0.8rem;
+    font-weight: 600;
+    opacity: 0.85;
+  }
+}
+.session-annuler {
+  justify-self: center;
+}
+
+/* Écran de fin. */
+.session-fin {
+  display: grid;
+  align-content: start;
+  gap: 12px;
+  width: 100%;
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 32px 16px calc(var(--bas-securise) + 24px);
+  text-align: center;
+}
+.session-fin-titre {
+  font-size: 1.5rem;
+}
+.session-fin-titre:focus {
+  outline: none;
+}
+.chiffres-session {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  margin: 8px 0;
+}
+.chiffre-su dd {
+  color: var(--succes);
+}
+.chiffre-difficile dd {
+  color: var(--attention);
+}
+.chiffre-rate dd {
+  color: var(--danger);
+}
+.session-fin-actions {
+  display: grid;
+  justify-items: stretch;
+  gap: 10px;
+  margin-top: 8px;
+}
+.session-fin-actions .bouton-lien {
+  justify-self: center;
+}
+
+.extrait-cours {
+  padding-bottom: 8px;
+}
+
+/* Animations réduites : un simple fondu entre le recto et le verso, sans rotation. */
+@media (prefers-reduced-motion: reduce) {
+  .carte-session .carte-session-interieur,
+  .carte-session.retournee .carte-session-interieur {
+    transform: none;
+  }
+  .carte-session .carte-face {
+    transition: opacity 200ms ease !important;
+  }
+  .carte-session .carte-verso {
+    transform: none;
+    opacity: 0;
+  }
+  .carte-session.retournee .carte-recto {
+    opacity: 0;
+  }
+  .carte-session.retournee .carte-verso {
+    opacity: 1;
+  }
+}
+
+@media (min-width: 1024px) {
+  .carte-texte {
+    padding: 32px 28px;
+    font-size: 1.4rem;
+  }
+}

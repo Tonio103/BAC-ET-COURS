@@ -11,6 +11,7 @@ import './styles/ecrans.css';
 import './styles/contenu.css';
 import './styles/visionneuse.css';
 import './styles/schemas.css';
+import './styles/session.css';
 import './styles/impression.css';
 
 createRoot(document.getElementById('racine')!).render(

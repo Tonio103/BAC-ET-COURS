@@ -50,6 +50,23 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Affichage : espace insécable avant « : ; ! ? » et à l’intérieur des guillemets, seulement là où le cours a déjà une espace. Le texte ne change pas ; on évite un « : » seul en début de ligne.
 - Une formule centrée trop large défile de côté et peut recevoir le focus clavier.
 
+## Session de flashcards et écran Réviser (section 10, étape 5)
+
+- Adresse `/session?mode=…`, avec `chapitre`, `chapitres` (liste) ou `matiere` ; sans eux, tous les chapitres du niveau choisi. Quatre modes :
+  - `jour` : les cartes à revoir (les plus anciennes d’abord), puis les nouvelles jusqu’à la limite quotidienne ;
+  - `tout` : toutes les cartes, dans l’ordre du cours ;
+  - `ratees` : celles dont la dernière réponse est « Raté » ;
+  - `libre` (révision libre) : à revoir, jamais vues, puis les autres des boîtes basses aux hautes, jusqu’au nombre choisi.
+- Cartes du jour d’une matière : sa part des cartes du jour du niveau. La limite de nouvelles cartes est partagée entre les matières ; sans ce calcul, la session d’une matière pourrait contenir plus de cartes que sa pastille n’en annonce. Un chapitre ouvert, lui, prend ses propres nouvelles cartes dans ce qui reste de la limite.
+- La liste des cartes est fixée au début : une carte répondue ne disparaît pas de la session en cours.
+- « Annuler » rend à la carte son état d’avant et retire la réponse de l’activité du jour, sans écraser ce qui a pu être fait ailleurs entre-temps.
+- Glissement : seulement une fois la carte retournée, à partir de 90 px ; un geste surtout vertical reste un défilement.
+- Raccourcis clavier ignorés avec Ctrl, Alt ou Cmd, en touche maintenue, et quand le panneau du cours est ouvert.
+- « Voir dans le cours » : le panneau montre la partie du cours de la carte. Les schémas y sont remplacés par une mention, pour ne pas charger Mermaid pendant une session. Le panneau s’ouvre avec un paramètre d’adresse (le geste retour le ferme).
+- Session vide : l’écran dit pourquoi (prochaine date de révision, limite du jour atteinte, ou nouvelles cartes du jour prises dans d’autres matières) et propose de continuer : tout le chapitre, ou une révision libre de la matière.
+- Écran Réviser : les choix de la révision libre ne montrent que les chapitres du niveau qui ont des cartes (ou des questions, pour un quiz). Nombre : 10, 20, 40 ou toutes les cartes ; 5, 10, 20 ou toutes les questions. Le quiz s’ouvre sur `/quiz`, écrit à l’étape 6.
+- « À retravailler » mène à l’onglet Cartes si des cartes sont souvent ratées, sinon à la fiche.
+
 ## Schémas (section 10)
 
 - Mermaid n’est téléchargé qu’au premier schéma affiché. Les dessins se font un par un et restent en mémoire. La mise en page ELK n’est jamais chargée.

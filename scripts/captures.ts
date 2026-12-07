@@ -26,6 +26,7 @@ interface Ecran {
 }
 
 const CHAPITRE = '/m/demo/premiere-mode-d-emploi';
+const SESSION = `/session?mode=tout&chapitre=${encodeURIComponent('demo/premiere-mode-d-emploi')}`;
 const ECRANS: Ecran[] = [
   { nom: 'accueil', url: '/', pleinePage: true },
   { nom: 'matiere', url: '/m/demo', pleinePage: true },
@@ -65,6 +66,59 @@ const ECRANS: Ecran[] = [
     },
   },
   { nom: 'chapitre-cartes', url: `${CHAPITRE}/cartes`, pleinePage: true },
+  { nom: 'session-recto', url: SESSION },
+  {
+    nom: 'session-verso',
+    url: SESSION,
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Afficher la réponse' }).click();
+      await page.getByRole('group', { name: 'Ta réponse' }).waitFor();
+      await page.waitForTimeout(400); // fin du fondu
+    },
+  },
+  {
+    nom: 'session-cours',
+    url: SESSION,
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Afficher la réponse' }).click();
+      await page.getByRole('button', { name: 'Voir dans le cours' }).click();
+      await page.getByRole('dialog').waitFor();
+    },
+  },
+  {
+    nom: 'session-fin',
+    url: SESSION,
+    preparer: async (page) => {
+      // Répond à toutes les cartes au clavier : « Su », sauf une sur trois « Raté ».
+      for (let i = 0; i < 60 && !(await page.locator('.session-fin').count()); i++) {
+        await page.keyboard.press('Space');
+        await page.keyboard.press(i % 3 === 1 ? 'Digit1' : 'Digit3');
+      }
+    },
+  },
+  { nom: 'reviser', url: '/reviser', pleinePage: true },
+  {
+    nom: 'reviser-choix',
+    url: '/reviser',
+    pleinePage: true,
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Choisir des chapitres de Démonstration' }).click();
+      await page.locator('.choix-chapitres input').first().check();
+    },
+  },
+  {
+    nom: 'reviser-apres-session',
+    url: SESSION,
+    pleinePage: true,
+    preparer: async (page) => {
+      // Une carte sur deux ratée : le chapitre passe dans « À retravailler ».
+      for (let i = 0; i < 60 && !(await page.locator('.session-fin').count()); i++) {
+        await page.keyboard.press('Space');
+        await page.keyboard.press(i % 2 === 0 ? 'Digit1' : 'Digit3');
+      }
+      await page.goto(new URL('/reviser', page.url()).href, { waitUntil: 'networkidle' });
+    },
+  },
   { nom: 'chapitre-quiz', url: `${CHAPITRE}/quiz` },
   { nom: 'a-verifier', url: '/a-verifier', pleinePage: true },
   { nom: 'introuvable', url: '/m/inconnue' },

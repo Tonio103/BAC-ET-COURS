@@ -46,9 +46,13 @@
   padding: 8px 14px;
   font-size: 0.92rem;
 }
-.bouton-inactif {
+.bouton-inactif,
+.bouton:disabled {
   opacity: 0.5;
   cursor: not-allowed;
+}
+.bouton:disabled:active {
+  transform: none;
 }
 .bouton-icone {
   display: inline-grid;

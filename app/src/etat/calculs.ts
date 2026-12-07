@@ -4,7 +4,8 @@ import { tousLesChapitres } from '../contenu';
 import type { ChapitreIndex } from '../partage/types';
 import { jourDe, prochainChangement } from './jour';
 import { cartesDuJour, repartition, type CarteRef, type EtatCarte } from './leitner';
-import { useProgression, type Activite, type Progression } from './progression';
+import { useProgression, type Activite } from './progression';
+import { nouvellesRestantes } from './session';
 
 /** Jour de révision courant, mis à jour à 4 h et au retour sur l'appli. */
 export function useJour(): number {
@@ -37,10 +38,6 @@ export function useJour(): number {
 
 export function cartesDe(chapitres: ChapitreIndex[]): CarteRef[] {
   return chapitres.flatMap((c) => c.cartes.map((k) => ({ id: k.id, cle: c.cle, matiere: c.matiere })));
-}
-
-export function nouvellesRestantes(p: Progression, jour: number): number {
-  return Math.max(0, p.reglages.nouvellesParJour - (p.activite[jour]?.nouvelles ?? 0));
 }
 
 export interface CartesDuJour {
