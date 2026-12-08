@@ -1,0 +1,321 @@
+/* Progrès (cahier des charges, section 10). */
+
+/* Calendrier : une seule teinte, du clair au foncé (en sombre, du foncé au clair).
+   Rampe vérifiée (ordre de luminosité, écarts, contraste de la case la plus claire). */
+:root,
+[data-theme='clair'] {
+  --activite-1: #84b9f3;
+  --activite-2: #338ced;
+  --activite-3: #1b64be;
+  --activite-4: #0e3d7e;
+}
+[data-theme='sombre'] {
+  --activite-1: #1757ac;
+  --activite-2: #2370cd;
+  --activite-3: #519ced;
+  --activite-4: #9dc8f7;
+}
+
+.progres {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+  padding-top: var(--haut-securise);
+}
+.progres .bloc {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.progres .bloc-titre {
+  margin-bottom: 0;
+}
+
+/* Trois chiffres clés */
+.chiffres-cles {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.chiffre-cle {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  padding: 12px;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-surface);
+  box-shadow: var(--ombre);
+}
+.chiffre-cle-valeur {
+  font-size: 1.9rem;
+  font-weight: 750;
+  line-height: 1.1;
+}
+.chiffre-cle-libelle {
+  color: var(--texte-discret);
+  font-size: 0.82rem;
+  line-height: 1.3;
+}
+
+/* Calendrier des douze dernières semaines */
+.activite-contenu {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+}
+.calendrier {
+  width: 100%;
+  max-width: 26rem;
+  border-collapse: separate;
+  border-spacing: 3px;
+  table-layout: fixed;
+}
+.calendrier th,
+.calendrier td {
+  padding: 0;
+}
+.calendrier thead td,
+.calendrier-jour {
+  width: 16px;
+}
+.calendrier-mois {
+  overflow: visible;
+  color: var(--texte-discret);
+  font-size: 0.72rem;
+  font-weight: 600;
+  text-align: left;
+  white-space: nowrap;
+}
+.calendrier-jour {
+  color: var(--texte-discret);
+  font-size: 0.7rem;
+  font-weight: 600;
+  text-align: left;
+}
+.case-activite {
+  display: block;
+  width: 100%;
+  aspect-ratio: 1;
+  padding: 0;
+  border: 0;
+  border-radius: 4px;
+  background: var(--fond-creux);
+  cursor: pointer;
+}
+.case-activite:hover,
+.case-choisie {
+  outline: 2px solid var(--texte);
+  outline-offset: 1px;
+}
+.case-activite:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 1px;
+}
+/* La case de légende est déclarée avant les niveaux : sa couleur par défaut ne doit pas les écraser. */
+.case-legende {
+  display: inline-block;
+  flex: none;
+  width: 12px;
+  height: 12px;
+  border-radius: 3px;
+  background: var(--fond-creux);
+}
+.niveau-1 {
+  background: var(--activite-1);
+}
+.niveau-2 {
+  background: var(--activite-2);
+}
+.niveau-3 {
+  background: var(--activite-3);
+}
+.niveau-4 {
+  background: var(--activite-4);
+}
+.case-aujourdhui:not(.case-choisie) {
+  box-shadow: inset 0 0 0 2px var(--texte-discret);
+}
+.activite-textes {
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+.calendrier-detail {
+  min-height: 3.2em;
+}
+.legende-activite {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.legende-activite ul {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 4px 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  color: var(--texte-discret);
+  font-size: 0.8rem;
+}
+.legende-activite li {
+  display: inline-flex;
+  align-items: center;
+  gap: 4px;
+  white-space: nowrap;
+}
+
+/* Filtre de niveau : il porte sur ce qui suit. */
+.progres-filtre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px 16px;
+}
+.progres-filtre .intertitre {
+  margin: 8px 0 0;
+}
+.progres-grille {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+/* Maîtrise par matière : un nom, une barre et un chiffre par ligne. */
+.liste-progres {
+  margin: 0 -16px -16px;
+  padding: 0;
+  list-style: none;
+  border-top: 1px solid var(--bordure);
+}
+.liste-progres li + li .ligne-progres {
+  border-top: 1px solid var(--bordure);
+}
+.ligne-progres {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  padding: 12px 16px;
+  color: var(--texte);
+  text-decoration: none;
+}
+.ligne-progres:hover {
+  background: var(--fond-creux);
+}
+.ligne-progres-tete {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+.ligne-progres-tete .icone-matiere {
+  flex: none;
+  color: var(--m-trait);
+}
+.ligne-progres-nom {
+  flex: 1;
+  min-width: 0;
+  font-weight: 650;
+}
+.ligne-progres-valeur {
+  font-weight: 750;
+}
+
+/* Répartition dans les boîtes : barres sur une même ligne de base, nombre au bout. */
+.barres-boites {
+  width: 100%;
+  border-collapse: collapse;
+}
+.barres-boites th {
+  width: 42%;
+  padding: 6px 10px 6px 0;
+  text-align: left;
+  vertical-align: middle;
+}
+.barre-nom {
+  display: block;
+  font-weight: 650;
+  font-size: 0.95rem;
+}
+.barre-detail {
+  display: block;
+  color: var(--texte-discret);
+  font-size: 0.78rem;
+  font-weight: 400;
+  line-height: 1.3;
+}
+.barre-piste {
+  padding: 6px 0;
+  vertical-align: middle;
+}
+.barre {
+  display: block;
+  height: 12px;
+  border-radius: 0 4px 4px 0;
+}
+.barre.boite-neuve {
+  background: var(--bordure-forte);
+}
+.barre-nombre {
+  width: 3.5em;
+  padding-left: 8px;
+  font-variant-numeric: tabular-nums;
+  font-weight: 650;
+  text-align: right;
+  vertical-align: middle;
+}
+.barres-boites tr:last-child th,
+.barres-boites tr:last-child td {
+  border-top: 1px solid var(--bordure);
+}
+
+@media (min-width: 1024px) {
+  .progres {
+    padding-top: 16px;
+  }
+  .chiffres-cles {
+    max-width: 48rem;
+  }
+  .chiffre-cle {
+    padding: 14px 16px;
+  }
+  .chiffre-cle-valeur {
+    font-size: 2.2rem;
+  }
+  .activite-contenu {
+    flex-direction: row;
+    align-items: flex-start;
+    gap: 32px;
+  }
+  .calendrier {
+    flex: none;
+    width: 26rem;
+  }
+  .activite-textes {
+    max-width: 22rem;
+    padding-top: 18px;
+  }
+  .progres-grille {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
+    grid-template-areas:
+      'matieres boites'
+      'retravailler boites';
+    grid-template-rows: auto 1fr;
+    align-items: start;
+    gap: 16px 24px;
+  }
+  .bloc-matieres-progres {
+    grid-area: matieres;
+  }
+  .bloc-boites {
+    grid-area: boites;
+  }
+  .progres-retravailler {
+    grid-area: retravailler;
+  }
+}

@@ -1,11 +1,14 @@
 // Onglet Cartes : résumé, boutons de révision et liste des cartes (le verso apparaît au toucher).
-import { useMemo, useState } from 'react';
-import { Link } from 'react-router';
+import { useEffect, useMemo, useState } from 'react';
+import { Link, useSearchParams } from 'react-router';
 import { useJour } from '../../etat/calculs';
 import { estARevoir, repartition } from '../../etat/leitner';
 import { useProgression } from '../../etat/progression';
+import { termesASurligner } from '../../outils/recherche';
+import { surligner } from '../../outils/surligner';
 import { NOMS_TYPES_CARTE, type ChapitreDetail, type ChapitreIndex, type TypeCarte } from '../../partage/types';
 import { pluriel } from '../../partage/texte';
+import { montrer } from './Cours';
 
 export function OngletCartes({ detail, chapitre }: { detail: ChapitreDetail; chapitre: ChapitreIndex }) {
   const p = useProgression();
@@ -17,6 +20,24 @@ export function OngletCartes({ detail, chapitre }: { detail: ChapitreDetail; cha
   const types = useMemo(() => [...new Set(detail.cartes.map((c) => c.type))], [detail.cartes]);
   const visibles = filtre === 'toutes' ? detail.cartes : detail.cartes.filter((c) => c.type === filtre);
   const base = `/session?chapitre=${encodeURIComponent(chapitre.cle)}`;
+  const [params] = useSearchParams();
+  const carteDemandee = params.get('carte');
+  const motsCherches = params.get('surligner');
+
+  // Arrivée sur une carte (depuis la recherche) : elle s'ouvre, défile jusqu'à l'écran et ses mots sont surlignés.
+  useEffect(() => {
+    if (!carteDemandee) return;
+    const element = document.getElementById(`carte-${carteDemandee}`);
+    if (!element) return;
+    const details = element.querySelector('details');
+    if (details) details.open = true;
+    const { retirer } = surligner([element], termesASurligner(motsCherches));
+    const attente = window.setTimeout(() => montrer(element), 60);
+    return () => {
+      window.clearTimeout(attente);
+      retirer();
+    };
+  }, [carteDemandee, motsCherches]);
 
   return (
     <div className="onglet-cartes">
@@ -76,7 +97,7 @@ export function OngletCartes({ detail, chapitre }: { detail: ChapitreDetail; cha
       <p className="petit discret">{pluriel(visibles.length, 'carte')} : touche une carte pour voir la réponse.</p>
       <ul className="liste-cartes">
         {visibles.map((c) => (
-          <li key={c.id}>
+          <li key={c.id} id={`carte-${c.id}`}>
             <details className="carte-liste">
               <summary>
                 <span className="carte-liste-type">{NOMS_TYPES_CARTE[c.type]}</span>

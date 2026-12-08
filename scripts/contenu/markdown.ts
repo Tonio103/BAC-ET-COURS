@@ -152,9 +152,41 @@ const CONTENEURS_DE_BLOCS = new Set([
   'footnoteDefinition',
 ]);
 
-/** Texte lisible d'un nœud, blocs séparés par des espaces, sans HTML brut. */
+const SYMBOLES: Record<string, string> = {
+  times: '×', cdot: '·', div: '÷', pm: '±', mp: '∓', leq: '≤', le: '≤', geq: '≥', ge: '≥', neq: '≠', ne: '≠',
+  approx: '≈', simeq: '≃', equiv: '≡', infty: '∞', to: '→', rightarrow: '→', leftarrow: '←', Rightarrow: '⇒',
+  Leftrightarrow: '⇔', iff: '⇔', in: '∈', notin: '∉', subset: '⊂', cup: '∪', cap: '∩', emptyset: '∅',
+  forall: '∀', exists: '∃', sum: 'Σ', prod: 'Π', int: '∫', partial: '∂', nabla: '∇', degree: '°', circ: '°',
+  alpha: 'α', beta: 'β', gamma: 'γ', Gamma: 'Γ', delta: 'δ', Delta: 'Δ', epsilon: 'ε', varepsilon: 'ε',
+  zeta: 'ζ', eta: 'η', theta: 'θ', Theta: 'Θ', lambda: 'λ', Lambda: 'Λ', mu: 'μ', nu: 'ν', xi: 'ξ', pi: 'π',
+  Pi: 'Π', rho: 'ρ', sigma: 'σ', Sigma: 'Σ', tau: 'τ', phi: 'φ', varphi: 'φ', Phi: 'Φ', chi: 'χ', psi: 'ψ',
+  Psi: 'Ψ', omega: 'ω', Omega: 'Ω', ldots: '…', dots: '…', cdots: '…', quad: ' ', qquad: ' ',
+};
+
+/**
+ * Texte lisible d'une formule LaTeX, pour la recherche et les extraits :
+ * « \frac{\text{masse}}{\text{volume}} \times 100 » → « (masse) / (volume) × 100 ».
+ */
+export function texteFormule(latex: string): string {
+  let t = latex.replace(
+    /\\(?:text|textbf|textit|mathrm|mathbf|mathit|mathbb|operatorname|vec|overrightarrow|bar|hat)\s*\{([^{}]*)\}/g,
+    '$1',
+  );
+  for (let i = 0; i < 4 && /\\[dt]?frac/.test(t); i++) {
+    t = t.replace(/\\[dt]?frac\s*\{([^{}]*)\}\s*\{([^{}]*)\}/g, '($1) / ($2)');
+  }
+  t = t.replace(/\\sqrt\s*\{([^{}]*)\}/g, '√($1)');
+  t = t.replace(/\\(?:left|right|big|Big|bigg|Bigg)(?![a-zA-Z])/g, '');
+  t = t.replace(/\\([a-zA-Z]+)/g, (_, nom: string) => SYMBOLES[nom] ?? ' ');
+  t = t.replace(/\\[,;:! ]/g, ' ').replace(/\\\\/g, ' ').replace(/[{}&]/g, '');
+  return espacesNormalises(t);
+}
+
+/** Texte lisible d'un nœud, blocs séparés par des espaces, sans HTML brut ni code Mermaid. */
 export function texteDe(noeud: Nodes): string {
   if (noeud.type === 'html') return '';
+  if (noeud.type === 'code' && noeud.lang === 'mermaid') return '';
+  if (noeud.type === 'math' || noeud.type === 'inlineMath') return texteFormule(noeud.value);
   if (noeud.type === 'break') return ' ';
   if ('value' in noeud && typeof noeud.value === 'string') return noeud.value;
   if ('children' in noeud) {
@@ -271,11 +303,23 @@ function traiterHtml(arbre: Root, messages: Message[]) {
   return { liste: listeTrouvee ? liste : null, reperes };
 }
 
+/** Texte d'une partie (cours ou fiche), pour la recherche. */
+export interface PassageTexte {
+  /** Ancre du titre, ou null pour le texte placé avant le premier titre. */
+  ancre: string | null;
+  titre: string | null;
+  /** Pour une sous-partie « ### » : le titre « ## » au-dessus. */
+  parent: string | null;
+  texte: string;
+}
+
 export interface ResultatCours {
   html: string;
   sommaire: EntreeSommaire[];
   /** Toutes les ancres de titres (## et ###). */
   ancres: Map<string, string>;
+  /** Texte de chaque partie, dans l'ordre (un passage par titre ## ou ###). */
+  passages: PassageTexte[];
   marqueurs: MarqueurTrouve[];
   photosListe: string[] | null;
   photosReperes: string[];
@@ -320,6 +364,12 @@ export function rendreCours(source: string): ResultatCours {
   let ancreCourante: string | null = null;
   let titreCourant: string | null = null;
   let photoCourante: string | null = null;
+  let titrePartie: string | null = null;
+  const passages: PassageTexte[] = [{ ancre: null, titre: null, parent: null, texte: '' }];
+  const ajouterTexte = (texte: string) => {
+    const dernier = passages[passages.length - 1];
+    dernier.texte = espacesNormalises(`${dernier.texte} ${texte}`);
+  };
 
   // Parcours des blocs de premier niveau, dans l'ordre, pour savoir à quelle partie
   // et à quelle photo appartient chaque passage.
@@ -355,7 +405,13 @@ export function rendreCours(source: string): ResultatCours {
         sommaire.push({ niveau: bloc.depth, titre, ancre });
         ancreCourante = ancre;
         titreCourant = titre;
+        if (bloc.depth === 2) titrePartie = titre;
+        passages.push({ ancre, titre, parent: bloc.depth === 3 ? titrePartie : null, texte: '' });
+      } else {
+        ajouterTexte(texteDe(bloc));
       }
+    } else {
+      ajouterTexte(texteDe(bloc));
     }
     visit(bloc, 'code', (code) => {
       if (code.lang === 'mermaid') schemasMermaid.push({ code: code.value, ligne: code.position?.start.line });
@@ -410,6 +466,8 @@ export function rendreCours(source: string): ResultatCours {
     html: html(arbre, messages),
     sommaire,
     ancres,
+    // Le texte d'avant le premier titre n'est gardé que s'il existe.
+    passages: passages.filter((p) => p.ancre !== null || p.texte !== ''),
     marqueurs,
     photosListe,
     photosReperes,
@@ -469,6 +527,8 @@ export interface ResultatFiche {
   intro: string | null;
   parties: PartieFiche[];
   horsCours: string | null;
+  /** Texte de l'introduction et de chaque partie, pour la recherche (sans le bloc hors cours). */
+  passages: PassageTexte[];
   definitions: number;
   formules: boolean;
   messages: Message[];
@@ -524,10 +584,19 @@ export function rendreFiche(source: string): ResultatFiche {
   if (parties.length === 0) {
     messages.push({ niveau: 'avertissement', message: 'aucune partie « ## » dans la fiche' });
   }
+  const passages: PassageTexte[] = groupes
+    .map((g) => ({
+      ancre: g.ancre,
+      titre: g.titre,
+      parent: null,
+      texte: espacesNormalises(g.blocs.map(texteDe).join(' ')),
+    }))
+    .filter((p) => p.ancre !== null || p.texte !== '');
   return {
     intro,
     parties,
     horsCours: horsCours.length ? html({ type: 'root', children: horsCours }, messages) : null,
+    passages,
     definitions,
     formules: aDesFormules(arbre),
     messages,

@@ -1,8 +1,11 @@
 // Onglet Fiche : parties en blocs, « Cacher les définitions », bloc hors cours bien distinct, impression A4.
 import { useEffect, useRef, useState } from 'react';
-import { useSearchParams } from 'react-router';
+import { useLocation, useSearchParams } from 'react-router';
 import { Interrupteur } from '../../composants/Elements';
+import { termesASurligner } from '../../outils/recherche';
+import { montrerMarque, surligner } from '../../outils/surligner';
 import type { ChapitreDetail } from '../../partage/types';
+import { montrer } from './Cours';
 
 /** Nom du bouton qui remplace une définition cachée ; commence par le texte affiché (« Voir la définition »). */
 function libelleCache(definition: HTMLElement): string {
@@ -16,6 +19,27 @@ export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: 
   const zone = useRef<HTMLDivElement>(null);
   const [params, setParams] = useSearchParams();
   const aDesDefinitions = fiche.parties.some((p) => p.html.includes('class="definition"'));
+  const location = useLocation();
+  const motsCherches = params.get('surligner');
+
+  // Arrivée sur une partie (#ancre, depuis la recherche) : défilement, surlignage de la partie et des mots trouvés.
+  useEffect(() => {
+    const racine = zone.current;
+    if (!racine) return;
+    const ancre = location.hash ? decodeURIComponent(location.hash.slice(1)) : null;
+    const partie = ancre ? document.getElementById(ancre) : null;
+    const cible = partie ?? (ancre === null ? racine.querySelector('.fiche-intro') : null);
+    if (!cible) return;
+    const { marques, retirer } = surligner([cible], termesASurligner(motsCherches));
+    const attente = window.setTimeout(() => {
+      if (partie) montrer(partie);
+      else if (marques[0]) montrerMarque(marques[0]);
+    }, 60);
+    return () => {
+      window.clearTimeout(attente);
+      retirer();
+    };
+  }, [location.hash, motsCherches]);
 
   // Mode « cacher » : chaque définition devient un bouton accessible au clavier.
   useEffect(() => {
@@ -82,7 +106,7 @@ export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: 
           }
         }}
       >
-        {fiche.intro && <div className="bloc contenu-html" dangerouslySetInnerHTML={{ __html: fiche.intro }} />}
+        {fiche.intro && <div className="bloc contenu-html fiche-intro" dangerouslySetInnerHTML={{ __html: fiche.intro }} />}
         {fiche.parties.map((p) => (
           <section key={p.ancre} id={p.ancre} className="bloc partie-fiche">
             <h2>{p.titre}</h2>

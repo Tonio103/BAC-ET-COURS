@@ -4,9 +4,11 @@ import { EtatVide } from './composants/Elements';
 import { Accueil } from './ecrans/Accueil';
 import { AVerifier } from './ecrans/AVerifier';
 import { Chapitre } from './ecrans/Chapitre';
-import { EnConstruction } from './ecrans/EnConstruction';
 import { Introuvable } from './ecrans/Introuvable';
 import { Matiere } from './ecrans/Matiere';
+import { Progres } from './ecrans/Progres';
+import { Rechercher } from './ecrans/Rechercher';
+import { Reglages } from './ecrans/Reglages';
 import { EcranQuiz } from './ecrans/Quiz';
 import { Reviser } from './ecrans/Reviser';
 import { EcranSession } from './ecrans/Session';
@@ -43,18 +45,9 @@ export const routeur = createBrowserRouter([
       { path: '/reviser', element: <Reviser /> },
       { path: '/session', element: <EcranSession /> },
       { path: '/quiz', element: <EcranQuiz /> },
-      {
-        path: '/rechercher',
-        element: <EnConstruction titre="Rechercher" etape={7} description="La recherche dans les cours, les fiches et les cartes." />,
-      },
-      {
-        path: '/progres',
-        element: <EnConstruction titre="Progrès" etape={7} description="Les statistiques de révision." />,
-      },
-      {
-        path: '/reglages',
-        element: <EnConstruction titre="Réglages" etape={7} description="Le thème, la taille du texte, les dates et la sauvegarde." />,
-      },
+      { path: '/rechercher', element: <Rechercher /> },
+      { path: '/progres', element: <Progres /> },
+      { path: '/reglages', element: <Reglages /> },
       { path: '*', element: <Introuvable /> },
     ],
   },

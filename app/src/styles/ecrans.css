@@ -534,7 +534,7 @@
 .chevron-ouvert {
   transform: rotate(180deg);
 }
-.reviser-retravailler .liste-chapitres {
+.bloc-retravailler .liste-chapitres {
   margin: 0 -16px -16px;
   padding: 0;
   border-top: 1px solid var(--bordure);

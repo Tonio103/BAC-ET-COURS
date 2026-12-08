@@ -10,6 +10,7 @@ import { normaliser } from '../../app/src/partage/texte';
 import type {
   CarteDetail,
   ChapitreDetail,
+  DocumentRecherche,
   ChapitreIndex,
   DateEvenement,
   IndexContenu,
@@ -19,7 +20,7 @@ import type {
   QuestionDetail,
   SchemaDetail,
 } from '../../app/src/partage/types';
-import { lireSchemas, rendreCours, rendreEnLigne, rendreFiche, type Message } from './markdown';
+import { lireSchemas, rendreCours, rendreEnLigne, rendreFiche, type Message, type PassageTexte } from './markdown';
 import {
   messagesZod,
   schemaCarte,
@@ -51,6 +52,8 @@ export interface ResultatLecture {
   messages: MessageFichier[];
   /** Blocs Mermaid de schemas.md et de cours.md, que le vérificateur fait analyser. */
   schemas: SchemaAVerifier[];
+  /** Textes indexés par la recherche (module virtual:contenu/recherche). */
+  recherche: DocumentRecherche[];
 }
 
 export const FICHIERS_CHAPITRE = ['meta.json', 'cours.md', 'fiche.md', 'schemas.md', 'flashcards.json', 'quiz.json'];
@@ -196,6 +199,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
   const details: Record<string, ChapitreDetail> = {};
   const aVerifier: PassageAVerifier[] = [];
   const schemasAVerifier: SchemaAVerifier[] = [];
+  const recherche: DocumentRecherche[] = [];
   const identifiants = new Map<string, string>();
 
   const noterIdentifiant = (id: string, ou: string, signaler: Signaler) => {
@@ -285,6 +289,9 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
 
     // cours.md
     let cours: ChapitreDetail['cours'] = null;
+    let passagesCours: PassageTexte[] = [];
+    let passagesFiche: PassageTexte[] = [];
+    const textesCartes: { id: string; recto: string; verso: string }[] = [];
     let ancres = new Map<string, string>();
     let formules = false;
     let nbAVerifier = 0;
@@ -295,6 +302,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       const r = rendreCours(lireTexte(chemin('cours.md')));
       for (const m of r.messages) signalerCours(m.niveau, m.message, m.ligne);
       cours = { html: r.html, sommaire: r.sommaire };
+      passagesCours = r.passages;
       ancres = r.ancres;
       formules ||= r.formules;
       nbAVerifier = r.marqueurs.length;
@@ -341,6 +349,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       const r = rendreFiche(lireTexte(chemin('fiche.md')));
       for (const m of r.messages) signalerFiche(m.niveau, m.message, m.ligne);
       fiche = { intro: r.intro, parties: r.parties, horsCours: r.horsCours };
+      passagesFiche = r.passages;
       formules ||= r.formules;
     }
 
@@ -380,6 +389,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
           signalerCartes('avertissement', `carte ${c.id} : réponse longue (${verso.texte.length} caractères), deux lignes au maximum`);
         }
         cartes.push({ id: c.id, type: c.type, recto: recto.html, verso: verso.html, section: c.section, tags: c.tags ?? [] });
+        textesCartes.push({ id: c.id, recto: recto.texte, verso: verso.texte });
       }
       if (lues.length < LIMITES.cartes.min || lues.length > LIMITES.cartes.max) {
         signalerCartes(
@@ -428,6 +438,24 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
     }
 
     details[cle] = { cle, cours, fiche, schemas, cartes, quiz, formules };
+    recherche.push({ id: `c:${cle}`, type: 'chapitre', cle, titre: meta.titre, texte: '', ancre: null });
+    const ajouterPassages = (type: 'cours' | 'fiche', passages: PassageTexte[]) =>
+      passages.forEach((p, n) =>
+        recherche.push({
+          id: `${type === 'cours' ? 'p' : 'f'}:${cle}:${n}`,
+          type,
+          cle,
+          titre: p.titre ?? '',
+          texte: p.texte,
+          ancre: p.ancre,
+          ...(p.parent ? { parent: p.parent } : {}),
+        }),
+      );
+    ajouterPassages('cours', passagesCours);
+    ajouterPassages('fiche', passagesFiche);
+    for (const k of textesCartes) {
+      recherche.push({ id: `k:${k.id}`, type: 'carte', cle, titre: k.recto, texte: k.verso, ancre: k.id });
+    }
     return {
       cle,
       matiere: idMatiere,
@@ -513,7 +541,9 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       questions: chapitres.reduce((s, c) => s + c.onglets.quiz, 0),
     },
   };
-  return { index, details, messages, schemas: schemasAVerifier };
+  // Recherche : dans l'ordre des chapitres de l'index.
+  recherche.sort((a, b) => (rangChapitre.get(a.cle) ?? 0) - (rangChapitre.get(b.cle) ?? 0));
+  return { index, details, messages, schemas: schemasAVerifier, recherche };
 }
 
 /** Taille d'un dossier en octets (pour le compte rendu du vérificateur). */

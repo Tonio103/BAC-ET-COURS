@@ -1,14 +1,14 @@
 // Écran Réviser (cahier des charges, section 10) : cartes du jour par matière, révision libre,
 // quiz mélangé et chapitres à retravailler. Tout suit le niveau choisi (Première, Terminale, Tout).
-import { useMemo, useState } from 'react';
+import { useState } from 'react';
 import { Link, useNavigate } from 'react-router';
-import { ChevronDown, ChevronRight, Inbox } from 'lucide-react';
-import { chapitresDe, contenuVide, index, tousLesChapitres, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
+import { ChevronDown, Inbox } from 'lucide-react';
+import { chapitresDe, contenuVide, index, tousLesChapitres } from '../contenu';
+import { ARetravailler } from '../composants/ARetravailler';
 import { EtatVide, Segments } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
 import { dureeEstimee, useCartesDuJour } from '../etat/calculs';
 import { modifierReglages, useProgression, type FiltreNiveau } from '../etat/progression';
-import { chapitresARetravailler, SEUIL_QUIZ } from '../etat/retravailler';
 import { styleMatiere } from '../outils/matiere';
 import { pluriel } from '../partage/texte';
 import type { ChapitreIndex } from '../partage/types';
@@ -248,54 +248,6 @@ function QuizMelange({ niveau }: { niveau: FiltreNiveau }) {
   );
 }
 
-function ARetravailler({ niveau }: { niveau: FiltreNiveau }) {
-  const p = useProgression();
-  const faibles = useMemo(() => chapitresARetravailler(tousLesChapitres(niveau), p), [niveau, p]);
-  return (
-    <section className="bloc reviser-retravailler" aria-labelledby="titre-retravailler">
-      <h2 id="titre-retravailler" className="bloc-titre">
-        À retravailler
-      </h2>
-      {faibles.length === 0 ? (
-        <p className="discret">
-          Rien pour l’instant. Un chapitre apparaît ici quand la moyenne de ses quiz passe sous {SEUIL_QUIZ} % ou quand
-          beaucoup de ses cartes sont ratées.
-        </p>
-      ) : (
-        <ul className="liste-chapitres">
-          {faibles.map((f) => {
-            const c = trouverChapitre(f.cle);
-            if (!c) return null;
-            const m = trouverMatiere(c.matiere);
-            const raisons = [
-              f.quiz !== null ? `moyenne des quiz : ${f.quiz} %` : null,
-              f.ratees !== null ? `${f.ratees} % des cartes vues ratées` : null,
-            ].filter(Boolean);
-            return (
-              <li key={f.cle}>
-                <Link
-                  to={urlChapitre(c, f.ratees !== null ? 'cartes' : 'fiche')}
-                  className="ligne-chapitre avec-matiere"
-                  style={styleMatiere(m)}
-                >
-                  <IconeMatiere nom={m?.icone ?? ''} taille={22} />
-                  <span className="ligne-chapitre-textes">
-                    <span className="ligne-chapitre-titre">{c.titre}</span>
-                    <span className="petit discret">
-                      {m?.nom} · {raisons.join(', ')}
-                    </span>
-                  </span>
-                  <ChevronRight size={20} aria-hidden="true" className="discret" />
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
-      )}
-    </section>
-  );
-}
-
 export function Reviser() {
   const { reglages } = useProgression();
   const niveau = reglages.niveau;
@@ -315,7 +267,7 @@ export function Reviser() {
             <CartesDuJour />
             <RevisionLibre niveau={niveau} />
             <QuizMelange niveau={niveau} />
-            <ARetravailler niveau={niveau} />
+            <ARetravailler niveau={niveau} className="reviser-retravailler" />
           </div>
         </>
       )}

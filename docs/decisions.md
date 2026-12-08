@@ -81,6 +81,36 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - « Voir dans le cours » ouvre la partie du cours dans un panneau, sans quitter le quiz ; à la fermeture, le focus revient sur le bouton.
 - Clavier : 1 à 4 ou A à D, puis Entrée. Entrée passe aussi à la suite quand le focus est resté sur la réponse choisie.
 
+## Recherche (section 10, étape 7)
+
+- L’index est construit au build : titres des chapitres, passages du cours (un par partie ou sous-partie), passages des fiches (sans le bloc hors cours), cartes (recto et verso). Il n’est téléchargé qu’à l’ouverture de l’écran Rechercher (MiniSearch).
+- Les accents, les majuscules et les ligatures (œ, æ) ne comptent pas. Les mots d’une lettre et les mots très courants sont ignorés : au, aux, ce, ces, dans, de, des, du, en, et, il, la, le, les, ne, ou, par, qu, que, qui, sa, se, ses, sur, un, une (et en anglais : an, and, in, is, of, on, the, to).
+- Les formules sont indexées en texte simple (fraction écrite « (a) / (b) », lettres grecques en symboles). Le code des schémas Mermaid n’est pas indexé.
+- Tous les mots tapés doivent se trouver dans le résultat. Le dernier mot peut être incomplet (la recherche se fait pendant la frappe). Une faute de frappe est tolérée à partir de 6 lettres, deux à partir de 9. Un mot du titre compte double.
+- Résultats en trois groupes : chapitres (5 affichés), passages des cours et des fiches (8), cartes (8), avec « Afficher les autres ». Chaque résultat montre un extrait d’environ 160 caractères autour du premier mot trouvé.
+- En ouvrant un résultat, la partie du cours ou de la fiche s’affiche avec les mots surlignés ; une carte s’ouvre dépliée dans l’onglet Cartes.
+- Les cinq dernières recherches sont gardées dans la progression, avec un bouton pour les effacer.
+
+## Progrès (section 10, étape 7)
+
+- « Cette semaine » : du lundi à aujourd’hui.
+- Les chiffres du haut et le calendrier portent sur tous les niveaux : l’activité de chaque jour n’est pas enregistrée par niveau. Le choix Première, Terminale ou Tout s’applique à la partie « Cartes et quiz » en dessous.
+- Calendrier : une colonne par semaine, du lundi au dimanche, sans les jours à venir. Une seule teinte, de la plus claire à la plus foncée (l’inverse en thème sombre), en quatre niveaux : 1 à 9 cartes, 10 à 24, 25 à 49, 50 et plus. Ces seuils sont un choix de ma part, pas une règle du cahier des charges. Un toucher, le survol ou les flèches du clavier donnent le chiffre exact du jour.
+- Répartition des cartes : mêmes couleurs de boîtes que l’onglet Cartes (boîte 1 en rouge, boîte 5 en vert), et le nombre au bout de chaque barre.
+- Moyenne des quiz d’une matière : celle des cinq derniers quiz faits sur ses chapitres ou sur la matière entière.
+
+## Réglages et sauvegarde (section 10, étape 7)
+
+- Thème et taille du texte s’appliquent tout de suite, sans bouton « Enregistrer ».
+- Nouvelles cartes par jour : de 0 à 100, par pas de 5 avec les boutons, ou au chiffre près dans le champ.
+- Dates : un toucher sur une date ouvre sa modification, avec le bouton de suppression. Une date passée reste dans la liste (marquée « passée ») jusqu’à ce qu’on la supprime. Les dates de `contenu/dates.json` sont affichées à part et ne se modifient pas dans l’appli.
+- Export : fichier `revisions-progression-AAAA-MM-JJ.json`, qui contient la progression telle qu’elle est enregistrée, avec une marque de format, la date d’export et la version de l’appli.
+- Import :
+  - accepte un fichier exporté ou une copie brute du stockage ; refuse tout autre JSON, un fichier de plus de 5 Mo et une sauvegarde d’une version plus récente de l’appli ;
+  - les entrées abîmées sont écartées par la migration plutôt que de refuser tout le fichier ;
+  - avant de remplacer, un tableau compare ce qui est enregistré et ce que contient le fichier (cartes révisées, quiz, jours de révision, dates). Les réglages sont remplacés aussi.
+- Réinitialisation : efface les cartes, les scores de quiz, l’activité, le dernier chapitre ouvert et les recherches. Elle garde les réglages et les dates, qui ne sont pas de la progression. La fenêtre de confirmation dit que c’est définitif et propose d’exporter d’abord.
+
 ## Schémas (section 10)
 
 - Mermaid n’est téléchargé qu’au premier schéma affiché. Les dessins se font un par un et restent en mémoire. La mise en page ELK n’est jamais chargée.

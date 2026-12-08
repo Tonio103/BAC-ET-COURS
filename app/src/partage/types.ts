@@ -89,6 +89,23 @@ export interface DateEvenement {
   date: string;
 }
 
+/** Ce que la recherche indexe : titre d'un chapitre, partie du cours ou de la fiche, flashcard. */
+export interface DocumentRecherche {
+  /** « c:<clé> », « p:<clé>:<n> » (cours), « f:<clé>:<n> » (fiche) ou « k:<identifiant de la carte> ». */
+  id: string;
+  type: 'chapitre' | 'cours' | 'fiche' | 'carte';
+  /** Clé du chapitre. */
+  cle: string;
+  /** Titre du chapitre, titre de la partie (vide avant le premier titre) ou recto de la carte. */
+  titre: string;
+  /** Texte de la partie ou verso de la carte (vide pour un chapitre). */
+  texte: string;
+  /** Ancre de la partie, ou identifiant de la carte. */
+  ancre: string | null;
+  /** Pour une sous-partie du cours : le titre de la partie au-dessus. */
+  parent?: string;
+}
+
 export interface IndexContenu {
   genereLe: string;
   derniereMiseAJour: string | null;

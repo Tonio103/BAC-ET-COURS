@@ -173,6 +173,42 @@ const ECRANS: Ecran[] = [
       await page.waitForSelector('.quiz-fin');
     },
   },
+  // Après les sessions et les quiz : Progrès montre leur activité.
+  { nom: 'rechercher', url: '/rechercher' },
+  {
+    nom: 'rechercher-resultats',
+    url: '/rechercher?q=cartes',
+    pleinePage: true,
+    preparer: async (page) => {
+      await page.locator('#groupe-passages').waitFor();
+    },
+  },
+  {
+    nom: 'rechercher-arrivee',
+    url: '/rechercher?q=cartes',
+    preparer: async (page) => {
+      await page.locator('section[aria-labelledby="groupe-passages"] .resultat').first().click();
+      await page.locator('mark.surlignage').first().waitFor();
+    },
+  },
+  { nom: 'progres', url: '/progres', pleinePage: true },
+  { nom: 'reglages', url: '/reglages', pleinePage: true },
+  {
+    nom: 'reglages-date',
+    url: '/reglages',
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Ajouter une date' }).click();
+      await page.getByRole('dialog', { name: 'Nouvelle date' }).getByLabel('Nom').fill('Contrôle d’histoire');
+    },
+  },
+  {
+    nom: 'reglages-reinitialiser',
+    url: '/reglages',
+    preparer: async (page) => {
+      await page.getByRole('button', { name: 'Réinitialiser la progression' }).click();
+      await page.getByRole('dialog').waitFor();
+    },
+  },
   { nom: 'a-verifier', url: '/a-verifier', pleinePage: true },
   { nom: 'introuvable', url: '/m/inconnue' },
 ];

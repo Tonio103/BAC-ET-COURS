@@ -8,6 +8,8 @@ import { index } from '../../contenu';
 import { Feuille } from '../../composants/Feuille';
 import { Schema } from '../../composants/Schema';
 import { entierDeParametre, useParametresFenetre } from '../../outils/navigation';
+import { termesASurligner } from '../../outils/recherche';
+import { elementsDePartie, montrerMarque, surligner } from '../../outils/surligner';
 import type { ChapitreDetail, ChapitreIndex, MatiereIndex } from '../../partage/types';
 import { pluriel } from '../../partage/texte';
 
@@ -38,6 +40,7 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
   const { params, ouvrir, fermer } = useParametresFenetre();
   const plein = entierDeParametre(params.get('schema'));
   const marqueurDemande = params.get('marqueur');
+  const motsCherches = params.get('surligner');
   const passage = entierDeParametre(params.get('passage'));
   const infoPassage =
     passage === null ? undefined : index.aVerifier.find((p) => p.cle === chapitre.cle && p.numero === passage);
@@ -54,6 +57,20 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
     const attente = window.setTimeout(() => montrer(cible), 60);
     return () => window.clearTimeout(attente);
   }, [location.hash, marqueurDemande]);
+
+  // Arrivée depuis la recherche : les mots trouvés sont surlignés dans la partie ouverte.
+  useEffect(() => {
+    const racine = zone.current;
+    if (!racine || !motsCherches) return;
+    const ancre = location.hash ? decodeURIComponent(location.hash.slice(1)) : null;
+    const { marques, retirer } = surligner(elementsDePartie(racine, ancre), termesASurligner(motsCherches));
+    // Sans ancre (texte d'avant le premier titre), on va au premier mot trouvé.
+    const attente = ancre === null && marques[0] ? window.setTimeout(() => montrerMarque(marques[0]), 60) : 0;
+    return () => {
+      window.clearTimeout(attente);
+      retirer();
+    };
+  }, [location.hash, motsCherches, cours.html]);
 
   // Les schémas du cours sont dessinés dans les <figure> du HTML (le code Mermaid est dedans).
   useLayoutEffect(() => {

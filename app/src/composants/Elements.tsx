@@ -66,20 +66,26 @@ export function Interrupteur({
   libelle,
   actif,
   onChange,
+  aide,
+  className = '',
 }: {
   libelle: string;
   actif: boolean;
   onChange: (actif: boolean) => void;
+  /** Identifiant d'un texte d'explication, lu après le libellé. */
+  aide?: string;
+  className?: string;
 }) {
   const id = useId();
   return (
-    <label className="interrupteur" htmlFor={id}>
+    <label className={`interrupteur ${className}`} htmlFor={id}>
       <span>{libelle}</span>
       <input
         id={id}
         type="checkbox"
         role="switch"
         checked={actif}
+        aria-describedby={aide}
         onChange={(e) => onChange(e.target.checked)}
       />
       <span className="interrupteur-piste" aria-hidden="true">

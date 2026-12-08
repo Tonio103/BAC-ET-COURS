@@ -52,6 +52,10 @@ export function creerAttributeurAncres(): (titre: string) => string {
 
 /** Accord à la française (singulier pour 0 et 1) : pluriel(3, 'carte') → « 3 cartes ». */
 export function pluriel(n: number, singulier: string, plurielForme?: string): string {
-  const mot = Math.abs(n) >= 2 ? (plurielForme ?? `${singulier}s`) : singulier;
-  return `${n.toLocaleString('fr-FR')} ${mot}`;
+  return `${n.toLocaleString('fr-FR')} ${accord(n, singulier, plurielForme)}`;
+}
+
+/** Le mot seul, accordé au nombre (pluriel à partir de 2, comme en français : « 0 carte », « 1 jour »). */
+export function accord(n: number, singulier: string, plurielForme?: string): string {
+  return Math.abs(n) >= 2 ? (plurielForme ?? `${singulier}s`) : singulier;
 }
