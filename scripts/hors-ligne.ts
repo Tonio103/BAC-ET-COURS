@@ -64,6 +64,8 @@ try {
     ['/reviser', 'h1'],
     ['/progres', '.calendrier'],
     ['/reglages', '.reglages'],
+    ['/bac', '.bac-tuiles'],
+    ['/bac/francais', '.etat-vide'],
   ];
   for (const [chemin, selecteur] of ecrans) {
     await page.goto(`${adresse}${chemin}`, { waitUntil: 'load' }).catch(() => {});

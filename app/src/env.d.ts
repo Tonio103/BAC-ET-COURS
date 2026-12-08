@@ -11,6 +11,11 @@ declare module 'virtual:contenu/recherche' {
   export const documents: import('./partage/types').DocumentRecherche[];
 }
 
+declare module 'virtual:contenu/bac' {
+  const bac: import('./partage/types').DetailBac;
+  export default bac;
+}
+
 declare module 'virtual:contenu/icones' {
   export const icones: Record<string, import('lucide-react').LucideIcon>;
 }

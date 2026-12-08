@@ -1,6 +1,6 @@
 ---
 name: ajouter-cours
-description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription fidèle, fiche, schémas, flashcards, quiz, photos compressées dans sources/, vérification, commit, récapitulatif). À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours.
+description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription fidèle, fiche, schémas, flashcards, quiz, photos compressées dans sources/, vérification, commit, récapitulatif), ainsi que la liste des textes et des œuvres de français pour l'espace Bac. À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours ou son récapitulatif de français.
 ---
 
 # /ajouter-cours
@@ -26,6 +26,7 @@ Règle d'or : un cours incomplet vaut mieux qu'un cours faux. Rien ne vient de t
 - Niveau : `premiere` pour l'année 2026-2027, `terminale` pour 2027-2028, sauf indication contraire.
 - Programme officiel (`programmes/<matiere>.md`, s'il existe) : seulement pour reconnaître la matière et le chapitre.
 - Chapitre existant : le chercher d'abord dans `contenu/<matiere>/`. Si les photos le complètent, c'est une mise à jour, pas un nouveau chapitre.
+- Le récapitulatif de français (liste des textes et des œuvres étudiés dans l'année, pour l'oral) n'est pas un chapitre : il remplit l'espace Bac (section 9).
 - Au moindre doute (matière, niveau, chapitre, suite d'un chapitre ou non, ordre des pages) : poser la question avec ta meilleure hypothèse, avant d'écrire quoi que ce soit.
 - Nouvelle matière : proposer un nom, une couleur `#RRGGBB` distincte des autres et une icône Lucide qui existe (fichier dans `node_modules/lucide-react/dist/esm/icons/`). Attendre l'accord avant de l'ajouter à `contenu/matieres.json`.
 
@@ -51,6 +52,7 @@ npm run photos -- ranger sources/<matiere>/<niveau>-<chapitre> inbox/IMG_1.heic 
   - ce qui est rayé n'est pas recopié ;
   - une annotation en marge : `(en marge : …)`.
 - Structure : parties en `##`, sous-parties en `###`, jamais de `#`. Garder la numérotation du cours. Encadrés : `:::a-retenir`, `:::definition[Terme]`, `:::exemple`, `:::methode`, `:::remarque`, `:::encadre[Titre]`.
+- Une méthode que le cours présente comme telle va dans `:::methode`, avec son titre s'il est écrit (`:::methode[Titre]`) : l'espace Bac rassemble ces encadrés.
 - Formules en LaTeX (`$…$`, `$$…$$`), tableaux en Markdown.
 - Schéma dessiné sur la page : le redessiner en Mermaid si c'est possible, suivi de « Schéma redessiné d'après la photo ». Sinon, le décrire en une ou deux phrases.
 - Repères de photo :
@@ -73,7 +75,8 @@ Tout vient du cours, dans la langue du cours.
 - `flashcards.json` :
   - 10 à 40 cartes selon la densité du cours, chacune avec une question précise ;
   - réponse en deux lignes au plus ; pas de doublon ni de réponse qui se devine à la lecture de la question ;
-  - `section` = ancre d'une partie de `cours.md`.
+  - `section` = ancre d'une partie de `cours.md` ;
+  - en maths, chaque formule à connaître du cours a sa carte de type `formule` (recto : ce qu'elle donne, verso : la formule) : l'espace Bac en fait le formulaire.
 - `quiz.json` :
   - 5 à 15 questions ; quatre propositions plausibles, une seule juste ;
   - `bonneReponse` répartie entre 0 et 3 ;
@@ -110,3 +113,35 @@ Tout vient du cours, dans la langue du cours.
 - Cartes et questions ajoutées, modifiées, supprimées (avec la raison).
 - Passages à vérifier : chaque `[illisible]` et `[incertain : …]` avec son fichier, sa ligne, sa partie et sa photo (le vérificateur les liste).
 - Ce qui reste à confirmer : ordre des pages changé, doublons, `dateCours` qui n'est pas écrite dans le cours, fichiers laissés dans `inbox/`.
+
+## 9. Espace Bac : récapitulatif de français, maths
+
+Formats : `CLAUDE.md`, « contenu/bac/ ». Rien n'est inventé : ni texte, ni œuvre, ni modalité d'épreuve (durée, barème, date, nombre de textes). Les dates d'épreuve, l'élève les ajoute dans Réglages.
+
+### Récapitulatif de français : `contenu/bac/francais.json`
+
+- Il porte souvent des noms (élève, professeur, établissement) : ne pas les recopier. Avant de ranger la photo, prévenir l'utilisateur qu'elle sera publiée avec l'appli et lui demander s'il veut la garder.
+- Photos : `npm run photos -- ranger sources/bac/francais inbox/IMG_3.heic`, puis les chemins dans `sources`.
+- `matiere` : l'`id` du français dans `contenu/matieres.json` (une nouvelle matière : section 2).
+- `textes`, dans l'ordre du document, un objet par texte :
+  - `numero` : celui du document ; s'il n'y en a pas, l'ordre du document, et le dire ;
+  - `titre`, `auteur`, `oeuvre`, `objetEtude`, `parcours` : recopiés tels qu'ils sont écrits, un titre d'œuvre en italique (`*Titre*`), avec les marqueurs d'un cours (`[illisible]`, `[incertain : … / …]`). Un champ absent du document reste absent, jamais complété de mémoire ;
+  - `chapitre` (`<matiere>/<dossier>`) et `section` (ancre de `cours.md` où le texte est expliqué) : seulement quand l'explication est dans un cours transcrit. Sinon, les ajouter quand ce cours arrive.
+- `oeuvres`, dans l'ordre du document : `titre`, `auteur`, `objetEtude`, `parcours`, `nature` (ce que le document en dit, s'il le dit), `chapitre`, et `resume` :
+  - l'ancre d'une partie `##` de la fiche du chapitre, si le cours résume l'œuvre ;
+  - sinon, `hors-cours` : tout le bloc `:::hors-cours` de la fiche s'affiche comme résumé, sous le titre « Hors cours, à vérifier ». Seulement si ce bloc ne contient rien d'autre, et un résumé court de ce qui est sûr : ni citation, ni date ou chiffre douteux. Au moindre doute, pas de `resume` : l'appli dit qu'il n'y a pas de résumé dans les cours.
+- Identifiants : `npm run id -- <nombre>`, un par texte et par œuvre. Jamais changés ensuite : l'état de chaque texte (à travailler, en cours, maîtrisé) y est attaché.
+- Mise à jour : garder les identifiants, modifier ou ajouter ; supprimer seulement ce qui a disparu du document, et le signaler.
+- Les méthodes viennent seules des encadrés `:::methode` des cours de la matière.
+
+### Maths : `contenu/bac/maths.json`
+
+- Avec le premier chapitre de maths : `{ "matiere": "<id>" }`. Sans autre champ, l'espace Bac prend tous les chapitres de première de la matière.
+- `chapitres` (clés `<matiere>/<dossier>`, dans l'ordre voulu) : seulement si l'utilisateur veut choisir.
+- Formulaire (cartes de type `formule`) et méthodes (encadrés `:::methode`) : rien d'autre à écrire.
+
+### Vérifier, committer, résumer
+
+- `npm run verifier` contrôle les clés de chapitre, les ancres et les identifiants ; puis `npm run typecheck` et `npm test`.
+- Commit : « Bac : récapitulatif de français (nouveau) » ou « (mis à jour) ». `maths.json` part avec le premier chapitre de maths.
+- Dans le récapitulatif de fin (section 8) : textes et œuvres ajoutés, textes sans explication dans les cours, œuvres sans résumé, résumés écrits hors cours.

@@ -3,6 +3,9 @@ import { Cadre } from './composants/Cadre';
 import { EtatVide } from './composants/Elements';
 import { Accueil } from './ecrans/Accueil';
 import { AVerifier } from './ecrans/AVerifier';
+import { Bac } from './ecrans/Bac';
+import { BacFrancais } from './ecrans/BacFrancais';
+import { BacMaths } from './ecrans/BacMaths';
 import { Chapitre } from './ecrans/Chapitre';
 import { Introuvable } from './ecrans/Introuvable';
 import { Matiere } from './ecrans/Matiere';
@@ -48,6 +51,9 @@ export const routeur = createBrowserRouter([
       { path: '/rechercher', element: <Rechercher /> },
       { path: '/progres', element: <Progres /> },
       { path: '/reglages', element: <Reglages /> },
+      { path: '/bac', element: <Bac /> },
+      { path: '/bac/francais', element: <BacFrancais /> },
+      { path: '/bac/maths', element: <BacMaths /> },
       { path: '*', element: <Introuvable /> },
     ],
   },

@@ -36,6 +36,10 @@ describe('outils de scripts/photos.ts', () => {
     expect(dossierSourcesValide('sources/maths/seconde-suites')).toBe(false);
     expect(dossierSourcesValide('sources/Maths/premiere-suites')).toBe(false);
     expect(dossierSourcesValide('contenu/maths/premiere-suites')).toBe(false);
+    // Récapitulatif de français ; « bac » n'est pas une matière.
+    expect(dossierSourcesValide('sources/bac/francais')).toBe(true);
+    expect(dossierSourcesValide('sources/bac/maths')).toBe(false);
+    expect(dossierSourcesValide('sources/bac/premiere-recapitulatif')).toBe(false);
   });
 
   it('numérote à la suite des fichiers déjà rangés', () => {

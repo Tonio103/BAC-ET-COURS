@@ -5,7 +5,8 @@ import { useSyncExternalStore } from 'react';
 import type { EtatCarte } from './leitner';
 
 export const CLE_STOCKAGE = 'revisions.progression';
-export const VERSION_PROGRESSION = 1;
+/** Version 2 : ajout de « bac » (état des textes du récapitulatif de français). */
+export const VERSION_PROGRESSION = 2;
 
 export type ChoixTheme = 'systeme' | 'clair' | 'sombre';
 export type TailleTexte = 'petit' | 'moyen' | 'grand';
@@ -33,6 +34,10 @@ export interface ScoreQuiz {
   total: number;
 }
 
+/** État d'un texte du bac choisi par l'élève ; sans état, le texte est « à travailler ». */
+export type StatutTexte = 'en-cours' | 'maitrise';
+export const STATUTS_TEXTE: readonly StatutTexte[] = ['en-cours', 'maitrise'];
+
 export interface Activite {
   cartes: number;
   nouvelles: number;
@@ -51,6 +56,8 @@ export interface Progression {
   /** Dernier chapitre ouvert, pour le bloc « Reprendre ». */
   reprise: { cle: string; onglet: string } | null;
   recherches: string[];
+  /** Espace Bac : état de chaque texte, par identifiant. Gardé même si le texte disparaît du contenu. */
+  bac: { textes: Record<string, StatutTexte> };
 }
 
 export const REGLAGES_PAR_DEFAUT: Reglages = {
@@ -71,6 +78,7 @@ export function progressionVide(): Progression {
     reglages: { ...REGLAGES_PAR_DEFAUT, dates: [] },
     reprise: null,
     recherches: [],
+    bac: { textes: {} },
   };
 }
 
@@ -149,7 +157,14 @@ export function migrer(brut: unknown): Progression {
   const recherches = Array.isArray(brut.recherches)
     ? brut.recherches.filter((s): s is string => typeof s === 'string').slice(0, 5)
     : [];
-  return { version: VERSION_PROGRESSION, cartes, quiz, activite, reglages, reprise, recherches };
+  // Version 1 → 2 : « bac » n'existait pas ; il commence vide.
+  const textes: Record<string, StatutTexte> = {};
+  if (estObjet(brut.bac) && estObjet(brut.bac.textes)) {
+    for (const [id, statut] of Object.entries(brut.bac.textes)) {
+      if (STATUTS_TEXTE.includes(statut as StatutTexte)) textes[id] = statut as StatutTexte;
+    }
+  }
+  return { version: VERSION_PROGRESSION, cartes, quiz, activite, reglages, reprise, recherches, bac: { textes } };
 }
 
 // --- Accès au stockage, toujours protégés ---
@@ -246,6 +261,16 @@ export function useReglages(): Reglages {
 
 export function modifierReglages(changement: Partial<Reglages>): void {
   modifierProgression((p) => ({ ...p, reglages: { ...p.reglages, ...changement } }));
+}
+
+/** Change l'état d'un texte du bac (null : « à travailler »). */
+export function modifierStatutTexte(id: string, statut: StatutTexte | null): void {
+  modifierProgression((p) => {
+    const textes = { ...p.bac.textes };
+    if (statut) textes[id] = statut;
+    else delete textes[id];
+    return { ...p, bac: { ...p.bac, textes } };
+  });
 }
 
 /** Demande au navigateur de ne pas effacer les données de l'appli (sans effet si refusé). */

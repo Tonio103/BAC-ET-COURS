@@ -1,6 +1,7 @@
 // Réglages (cahier des charges, section 10) : apparence, révisions, dates du compte à rebours,
 // sauvegarde (export, import, réinitialisation) et informations sur l'appli.
 import { useEffect, useId, useRef, useState, type ChangeEvent, type FormEvent } from 'react';
+import { useLocation } from 'react-router';
 import {
   CalendarDays,
   CalendarPlus,
@@ -73,6 +74,7 @@ function decrire(r: Resume): string {
     r.cartes > 0 ? `${pluriel(r.cartes, 'carte révisée', 'cartes révisées')}` : null,
     r.quiz > 0 ? pluriel(r.quiz, 'quiz', 'quiz') : null,
     r.jours > 0 ? `${pluriel(r.jours, 'jour')} de révision` : null,
+    r.textes > 0 ? `${pluriel(r.textes, 'texte du bac suivi', 'textes du bac suivis')}` : null,
   ].filter((p): p is string => p !== null);
   if (parties.length === 0) return 'rien pour l’instant';
   return parties.length === 1 ? parties[0] : `${parties.slice(0, -1).join(', ')} et ${parties[parties.length - 1]}`;
@@ -353,7 +355,7 @@ function Dates({ reglages }: { reglages: ReglagesType }) {
     aujourdhui,
   );
   return (
-    <section className="bloc reglages-bloc" aria-labelledby="titre-dates-reglages">
+    <section id="dates" className="bloc reglages-bloc" aria-labelledby="titre-dates-reglages">
       <h2 id="titre-dates-reglages" className="bloc-titre">
         Dates à venir
       </h2>
@@ -401,11 +403,12 @@ function Dates({ reglages }: { reglages: ReglagesType }) {
 
 // --- Sauvegarde ---
 
-const LIGNES_RESUME: { libelle: string; cle: keyof Resume }[] = [
+const LIGNES_RESUME: { libelle: string; cle: keyof Resume; seulementSiUtilise?: boolean }[] = [
   { libelle: 'Cartes révisées', cle: 'cartes' },
   { libelle: 'Quiz terminés', cle: 'quiz' },
   { libelle: 'Jours de révision', cle: 'jours' },
   { libelle: 'Dates du compte à rebours', cle: 'dates' },
+  { libelle: 'Textes du bac suivis', cle: 'textes', seulementSiUtilise: true },
 ];
 
 function FeuilleImport({
@@ -441,7 +444,7 @@ function FeuilleImport({
           </tr>
         </thead>
         <tbody>
-          {LIGNES_RESUME.map((l) => (
+          {LIGNES_RESUME.filter((l) => !l.seulementSiUtilise || actuel[l.cle] + lecture.resume[l.cle] > 0).map((l) => (
             <tr key={l.cle}>
               <th scope="row">{l.libelle}</th>
               <td>{actuel[l.cle].toLocaleString('fr-FR')}</td>
@@ -472,6 +475,7 @@ function FeuilleImport({
 
 function FeuilleReinitialiser({ onFermer, onExporter }: { onFermer: () => void; onExporter: () => void }) {
   const annoncer = useAnnonce();
+  const avecTextes = Object.keys(useProgression().bac.textes).length > 0;
   const effacer = () => {
     remplacerProgression(progressionReinitialisee(lireProgression()));
     annoncer('Progression réinitialisée');
@@ -480,8 +484,8 @@ function FeuilleReinitialiser({ onFermer, onExporter }: { onFermer: () => void; 
   return (
     <Feuille titre="Réinitialiser la progression ?" onFermer={onFermer}>
       <p>
-        Les cartes (boîtes et dates de révision), les scores de quiz et le calendrier d’activité seront effacés de ce
-        navigateur.
+        Les cartes (boîtes et dates de révision), les scores de quiz{avecTextes ? ', l’état de tes textes du bac' : ''} et
+        le calendrier d’activité seront effacés de ce navigateur.
       </p>
       <p>
         <strong>C’est définitif</strong> : sans fichier exporté, rien ne pourra être récupéré. Les réglages et les dates
@@ -622,6 +626,12 @@ function APropos() {
 
 export function Reglages() {
   const { reglages } = useProgression();
+  const location = useLocation();
+  // Arrivée sur une partie (« /reglages#dates » depuis l'espace Bac).
+  useEffect(() => {
+    if (!location.hash) return;
+    document.getElementById(decodeURIComponent(location.hash.slice(1)))?.scrollIntoView({ block: 'start' });
+  }, [location.hash]);
   return (
     <div>
       <EnTete titre="Réglages" parent="/" />

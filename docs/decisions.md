@@ -135,7 +135,7 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 ## Hors connexion et mises à jour (sections 2 et 10, étape 8)
 
 - vite-plugin-pwa (Workbox) produit le manifeste et le service worker (`scripts/pwa.ts`).
-- Gardé dès la première visite : l’appli, tous les chapitres, l’index de recherche, la feuille de style et les polices des formules (format woff2 seulement), les icônes, et les modules de Mermaid utiles aux organigrammes, cartes mentales et frises. Avec le chapitre de démonstration, cela fait environ 2,3 Mo avant compression.
+- Gardé dès la première visite : l’appli, tous les chapitres, l’index de recherche, le contenu de l’espace Bac, la feuille de style et les polices des formules (format woff2 seulement), les icônes, et les modules de Mermaid utiles aux organigrammes, cartes mentales et frises. Avec le chapitre de démonstration, cela fait environ 2,3 Mo avant compression.
 - Pas gardés d’avance : les modules des autres types de diagrammes Mermaid, le moteur de mise en page ELK (1,5 Mo à lui seul) et KaTeX en JavaScript (il ne sert qu’aux formules dans les schémas ; celles des cours sont rendues au build). Ils sont gardés s’ils sont un jour téléchargés.
 - Photos et PDF d’origine : gardés une fois affichés (500 au plus), pour ne pas télécharger des dizaines de mégaoctets à la première visite. Hors connexion, une photo jamais affichée laisse un message qui l’explique.
 - « Nouvelle version disponible » avec « Recharger » : une carte au-dessus de la barre d’onglets. Elle attend la fin d’une session de cartes ou d’un quiz, et « Plus tard » la ferme jusqu’au prochain chargement. Une appli restée ouverte vérifie toutes les heures s’il y a une nouvelle version.
@@ -143,6 +143,29 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Icônes PNG produites par `scripts/icones.ts` à partir du dessin de `icone.svg` : 192 et 512 px, une version « masquable » (fond plein, dessin réduit à 80 % pour rester dans la zone sûre) et l’icône d’écran d’accueil d’iOS (180 px).
 - Les captures se font sans service worker ; `npm run hors-ligne` vérifie le hors connexion et la mise à jour.
 - `npm audit` signale des failles modérées dans des outils de build (glob et minimatch, utilisés par workbox-build ; KaTeX, utilisé par remark-math et rehype-katex pour nos propres cours) et aucune dans ce que l’appli télécharge (`npm audit --omit=dev`).
+
+## Espace Bac (demande de l’utilisateur, hors cahier des charges)
+
+- Demande : une partie spéciale pour préparer le bac de français et de maths de fin de première, avec les textes à apprendre et les œuvres avec un petit résumé. Dans la demande dictée, « toutes les heures » est compris comme « toutes les œuvres ».
+- Rien n’y vient d’ailleurs que du récapitulatif de français (la liste des textes et des œuvres donnée par le professeur) et des cours. Les modalités des épreuves (durée, barème, nombre de textes, dates) n’ont pas pu être vérifiées sur une source officielle : l’appli n’en affiche aucune. Les dates d’épreuve s’ajoutent dans Réglages, comme les autres.
+- Contenu : `contenu/bac/francais.json` et `contenu/bac/maths.json` (format dans `CLAUDE.md`), contrôlés au build avec le reste (clés de chapitre, ancres, identifiants). Le module `virtual:contenu/bac` n’est chargé que dans l’espace Bac.
+- Accès : depuis l’accueil et l’écran Réviser, et dans la colonne de gauche sur ordinateur. La barre d’onglets du téléphone ne change pas.
+- Français :
+  - les textes sont rangés par objet d’étude, avec leur numéro du récapitulatif et un lien vers leur explication dans le cours ;
+  - l’élève donne à chaque texte un état : à travailler, en cours, maîtrisé (icône et mot, jamais la couleur seule) ;
+  - un tirage au sort propose un texte (on peut laisser de côté les textes maîtrisés), avec un chronomètre qui compte vers le haut : aucune durée n’est imposée, faute de l’avoir vérifiée ;
+  - le résumé d’une œuvre est une partie de la fiche de son chapitre, ou son bloc hors cours, affiché sous « Hors cours, à vérifier ». Sans résumé, l’appli le dit ;
+  - les méthodes sont les encadrés `:::methode` des cours de la matière, rangés par chapitre, avec un lien vers leur place dans le cours.
+- Maths :
+  - le formulaire réunit les cartes de type `formule` des chapitres retenus (par défaut, ceux de première) ; un interrupteur cache les formules pour s’interroger ;
+  - les méthodes, comme en français ;
+  - les chapitres, avec leur maîtrise, et de quoi réviser leurs cartes et faire leurs quiz.
+- L’état des textes est dans la progression (version 2 ; la migration depuis la version 1 ajoute un état vide). Il est exporté, importé et effacé par la réinitialisation avec le reste.
+- Les photos du récapitulatif vont dans `sources/bac/francais/` (`npm run photos -- ranger sources/bac/francais …`). Il porte souvent des noms : le skill ne les recopie pas et demande avant de publier la photo.
+
+## Formules : une seule version de KaTeX
+
+rehype-katex 7.0.1 rendait les formules avec sa propre copie de KaTeX (0.16.47), alors que la feuille de style de l’appli vient de KaTeX 0.19.1. Les classes de taille n’ont pas le même nom dans les deux versions (`sizing` et `katex-sizing`) : indices et exposants s’affichaient à la taille du texte. Un `overrides` dans `package.json` impose la version 0.19.1 à rehype-katex, et `tests/markdown.test.ts` vérifie que les deux versions sont identiques et que les classes produites existent dans la feuille de style.
 
 ## Stockage dans le navigateur
 
@@ -163,3 +186,4 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 - Les dates à afficher en compte à rebours.
 - L’accord pour créer et pousser sur la branche principale (déploiement Cloudflare).
 - Les PDF des programmes officiels, et les premières photos de cours.
+- Pour l’espace Bac : le récapitulatif de français (textes et œuvres) et les cours de maths.

@@ -25,7 +25,7 @@ import {
 } from '../etat/quiz';
 import { useDetails } from '../outils/details';
 import { styleMatiere } from '../outils/matiere';
-import { entierDeParametre, useParametresFenetre, useRetour } from '../outils/navigation';
+import { entierDeParametre, retourDemande, useParametresFenetre, useRetour } from '../outils/navigation';
 import type { ChapitreIndex, QuestionDetail } from '../partage/types';
 
 const LETTRES = ['A', 'B', 'C', 'D'];
@@ -60,7 +60,7 @@ function lireDemande(params: URLSearchParams, niveau: FiltreNiveau): DemandeQuiz
       chapitres,
       nombre,
       cleScore: chapitres.length === 1 ? chapitres[0].cle : 'libre',
-      parent: '/reviser',
+      parent: retourDemande(params) ?? '/reviser',
       libelleRetour: 'Retour',
     };
   }

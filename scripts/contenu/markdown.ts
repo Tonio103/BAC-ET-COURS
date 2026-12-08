@@ -313,8 +313,17 @@ export interface PassageTexte {
   texte: string;
 }
 
+/** Encadré :::methode du cours, rendu à part pour l'espace Bac. */
+export interface MethodeLue {
+  /** Ancre de la partie où se trouve l'encadré (null avant le premier titre). */
+  ancre: string | null;
+  titre: string;
+  html: string;
+}
+
 export interface ResultatCours {
   html: string;
+  methodes: MethodeLue[];
   sommaire: EntreeSommaire[];
   /** Toutes les ancres de titres (## et ###). */
   ancres: Map<string, string>;
@@ -364,6 +373,7 @@ export function rendreCours(source: string): ResultatCours {
   let ancreCourante: string | null = null;
   let titreCourant: string | null = null;
   let photoCourante: string | null = null;
+  const encadresMethode: { ancre: string | null; titre: string; noeud: ContainerDirective }[] = [];
   let titrePartie: string | null = null;
   const passages: PassageTexte[] = [{ ancre: null, titre: null, parent: null, texte: '' }];
   const ajouterTexte = (texte: string) => {
@@ -416,6 +426,12 @@ export function rendreCours(source: string): ResultatCours {
     visit(bloc, 'code', (code) => {
       if (code.lang === 'mermaid') schemasMermaid.push({ code: code.value, ligne: code.position?.start.line });
     });
+    // Copie prise avant le repérage des marqueurs : « [illisible] » y reste écrit tel quel.
+    visit(bloc, 'containerDirective', (encadre: ContainerDirective) => {
+      if (encadre.name !== 'methode') return;
+      encadresMethode.push({ ancre: ancreCourante, titre: toString(encadre.children[0]).trim(), noeud: structuredClone(encadre) });
+      return SKIP;
+    });
     findAndReplace(bloc, [
       [
         REGEX_MARQUEUR,
@@ -464,6 +480,8 @@ export function rendreCours(source: string): ResultatCours {
 
   return {
     html: html(arbre, messages),
+    // Les erreurs de formules d'un encadré sont déjà signalées avec le reste du cours.
+    methodes: encadresMethode.map((m) => ({ ancre: m.ancre, titre: m.titre, html: html({ type: 'root', children: [m.noeud] }, []) })),
     sommaire,
     ancres,
     // Le texte d'avant le premier titre n'est gardé que s'il existe.

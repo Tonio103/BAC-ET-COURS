@@ -5,6 +5,7 @@ import { CalendarDays, ChevronRight, Flame, Inbox, Settings, TriangleExclamation
 import { chapitresDe, contenuVide, index, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
 import { BarreMaitrise, EtatVide, Segments } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
+import { LienBac } from '../composants/LienBac';
 import { dureeEstimee, maitrise, serie, useCartesDuJour, useJour } from '../etat/calculs';
 import { formaterDate, formaterEcart, isoVersJour, jourCalendaire } from '../etat/jour';
 import { modifierReglages, useProgression, type FiltreNiveau } from '../etat/progression';
@@ -193,6 +194,7 @@ export function Accueil() {
           <BlocAujourdhui />
           <BlocReprendre />
           <BlocCompteARebours />
+          <LienBac />
           <section aria-labelledby="titre-matieres" className="section-matieres">
             <div className="section-matieres-tete">
               <h2 id="titre-matieres" className="intertitre">

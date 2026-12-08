@@ -2,7 +2,7 @@
 // bandeaux « Hors ligne » et « progression non enregistrée ».
 import { useEffect, useState } from 'react';
 import { NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router';
-import { ChartColumn, House, Layers, Search, WifiOff, TriangleExclamationPoint } from 'lucide-react';
+import { ChartColumn, GraduationCap, House, Layers, Search, WifiOff, TriangleExclamationPoint } from 'lucide-react';
 import { index } from '../contenu';
 import { useCartesDuJour } from '../etat/calculs';
 import { demanderStockagePersistant, stockageFonctionne, useProgression } from '../etat/progression';
@@ -77,6 +77,14 @@ export function Cadre() {
                 </NavLink>
               </li>
             ))}
+          </ul>
+          <ul className="colonne-entrees colonne-entrees-bac">
+            <li>
+              <NavLink to="/bac" className="colonne-lien">
+                <GraduationCap size={22} aria-hidden="true" />
+                <span>Bac</span>
+              </NavLink>
+            </li>
           </ul>
           {index.matieres.length > 0 && (
             <>

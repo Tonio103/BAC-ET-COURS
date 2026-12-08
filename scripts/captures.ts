@@ -209,6 +209,10 @@ const ECRANS: Ecran[] = [
       await page.getByRole('dialog').waitFor();
     },
   },
+  // Sans contenu/bac/ : les écrans disent ce qui les remplira.
+  { nom: 'bac', url: '/bac', pleinePage: true },
+  { nom: 'bac-francais', url: '/bac/francais', pleinePage: true },
+  { nom: 'bac-maths', url: '/bac/maths', pleinePage: true },
   { nom: 'a-verifier', url: '/a-verifier', pleinePage: true },
   { nom: 'introuvable', url: '/m/inconnue' },
 ];

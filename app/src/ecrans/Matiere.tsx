@@ -14,7 +14,7 @@ import { pluriel } from '../partage/texte';
 import { moyenneQuiz } from './quiz-scores';
 import { Introuvable } from './Introuvable';
 
-function LigneChapitre({ c }: { c: ChapitreIndex }) {
+export function LigneChapitre({ c }: { c: ChapitreIndex }) {
   const p = useProgression();
   const valeur = maitrise(
     c.cartes.map((k) => k.id),

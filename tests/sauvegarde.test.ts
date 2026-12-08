@@ -49,8 +49,9 @@ describe('export de la progression', () => {
 
 describe('import d’une sauvegarde', () => {
   it('résume ce que contient le fichier', () => {
-    expect(resumer(exemple())).toEqual({ cartes: 2, quiz: 2, jours: 1, dates: 1 });
-    expect(resumer(progressionVide())).toEqual({ cartes: 0, quiz: 0, jours: 0, dates: 0 });
+    expect(resumer(exemple())).toEqual({ cartes: 2, quiz: 2, jours: 1, dates: 1, textes: 0 });
+    expect(resumer(progressionVide())).toEqual({ cartes: 0, quiz: 0, jours: 0, dates: 0, textes: 0 });
+    expect(resumer({ ...progressionVide(), bac: { textes: { t1: 'maitrise', t2: 'en-cours' } } }).textes).toBe(2);
   });
 
   it('refuse ce qui n’est pas du JSON', () => {

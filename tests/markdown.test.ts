@@ -1,3 +1,5 @@
+import { readFileSync } from 'node:fs';
+import { createRequire } from 'node:module';
 import { describe, expect, it } from 'vitest';
 import { insecables, lireSchemas, rendreCours, rendreEnLigne, rendreFiche, texteBrut } from '../scripts/contenu/markdown';
 
@@ -174,5 +176,23 @@ describe('rendreEnLigne', () => {
     const r = rendreEnLigne('Voir `a : b` et $x : y$, puis « ici »');
     expect(r.html).toContain('<code>a : b</code>');
     expect(r.html).toContain('«\u00A0ici\u00A0»');
+  });
+});
+
+describe('formules : HTML du build et feuille de style de l’appli', () => {
+  it('viennent de la même version de KaTeX', () => {
+    const exiger = createRequire(import.meta.url);
+    const versionAppli = (exiger('katex/package.json') as { version: string }).version;
+    const versionBuild = (createRequire(exiger.resolve('rehype-katex'))('katex/package.json') as { version: string }).version;
+    expect(versionBuild).toBe(versionAppli);
+  });
+
+  it('les classes des indices et exposants existent dans la feuille de style', () => {
+    const { html } = rendreEnLigne('$u_0 + x^2$');
+    const classes = new Set([...html.matchAll(/class="([^"]*)"/g)].flatMap((m) => m[1].split(' ')));
+    const tailles = [...classes].filter((c) => /sizing$/.test(c));
+    expect(tailles.length).toBeGreaterThan(0);
+    const css = readFileSync(createRequire(import.meta.url).resolve('katex/dist/katex.min.css'), 'utf8');
+    for (const c of tailles) expect(css, `.${c}`).toContain(`.${c}.`);
   });
 });

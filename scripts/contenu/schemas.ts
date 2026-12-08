@@ -64,6 +64,51 @@ export const schemaDates = z.array(
   }),
 );
 
+// --- Espace Bac : contenu/bac/francais.json et contenu/bac/maths.json ---
+
+const texteFacultatif = z.string().trim().min(1).optional();
+const cleChapitre = z
+  .string()
+  .regex(/^[a-z0-9]+(?:-[a-z0-9]+)*\/(premiere|terminale)-[a-z0-9]+(?:-[a-z0-9]+)*$/, 'clé de chapitre « matiere/dossier »');
+
+/** Un texte du récapitulatif, recopié du document de l'élève. */
+export const schemaTexteBac = z.strictObject({
+  id: identifiant,
+  numero: z.number().int().min(1),
+  titre: z.string().trim().min(1),
+  auteur: texteFacultatif,
+  oeuvre: texteFacultatif,
+  objetEtude: texteFacultatif,
+  parcours: texteFacultatif,
+  chapitre: cleChapitre.optional(),
+  section: motCle.optional(),
+});
+
+export const schemaOeuvreBac = z.strictObject({
+  id: identifiant,
+  titre: z.string().trim().min(1),
+  auteur: texteFacultatif,
+  objetEtude: texteFacultatif,
+  parcours: texteFacultatif,
+  nature: texteFacultatif,
+  chapitre: cleChapitre.optional(),
+  /** Ancre d'une partie « ## » de la fiche du chapitre, ou « hors-cours » pour le bloc de fin de fiche. */
+  resume: motCle.optional(),
+});
+
+export const schemaBacFrancais = z.strictObject({
+  matiere: motCle,
+  sources: z.array(z.string().min(1)).optional(),
+  textes: z.array(z.unknown()).optional(),
+  oeuvres: z.array(z.unknown()).optional(),
+});
+
+export const schemaBacMaths = z.strictObject({
+  matiere: motCle,
+  /** Chapitres à revoir, dans l'ordre ; par défaut, tous les chapitres de première de la matière. */
+  chapitres: z.array(cleChapitre).optional(),
+});
+
 export type Matiere = z.infer<typeof schemaMatiere>;
 export type Meta = z.infer<typeof schemaMeta>;
 export type Carte = z.infer<typeof schemaCarte>;

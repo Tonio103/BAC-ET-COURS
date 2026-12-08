@@ -5,6 +5,7 @@
 //   virtual:contenu/chapitre/<clé>  détail d'un chapitre, chargé seulement quand on l'ouvre
 //   virtual:contenu/icones          icônes Lucide des matières (seulement celles utilisées)
 //   virtual:contenu/recherche       textes indexés par la recherche, chargés à l'ouverture de Rechercher
+//   virtual:contenu/bac             espace Bac (textes, œuvres, méthodes, formules), chargé à son ouverture
 import { cpSync, createReadStream, existsSync, statSync } from 'node:fs';
 import path from 'node:path';
 import type { Plugin } from 'vite';
@@ -13,6 +14,7 @@ import { lireContenu, nomComposantIcone, type MessageFichier, type ResultatLectu
 export const MODULE_INDEX = 'virtual:contenu';
 export const MODULE_ICONES = 'virtual:contenu/icones';
 export const MODULE_RECHERCHE = 'virtual:contenu/recherche';
+export const MODULE_BAC = 'virtual:contenu/bac';
 export const PREFIXE_CHAPITRE = 'virtual:contenu/chapitre/';
 const RESOLU = '\0';
 
@@ -60,7 +62,7 @@ export function pluginContenu({ racine }: { racine: string }): Plugin {
     },
 
     resolveId(id) {
-      if (id === MODULE_INDEX || id === MODULE_ICONES || id === MODULE_RECHERCHE || id.startsWith(PREFIXE_CHAPITRE)) {
+      if ([MODULE_INDEX, MODULE_ICONES, MODULE_RECHERCHE, MODULE_BAC].includes(id) || id.startsWith(PREFIXE_CHAPITRE)) {
         return RESOLU + id;
       }
       return null;
@@ -68,9 +70,10 @@ export function pluginContenu({ racine }: { racine: string }): Plugin {
 
     load(id) {
       if (!id.startsWith(`${RESOLU}${MODULE_INDEX}`)) return null;
-      const { index, details, recherche } = lire();
+      const { index, details, recherche, bac } = lire();
       const nom = id.slice(RESOLU.length);
       if (nom === MODULE_RECHERCHE) return `export const documents = ${moduleJson(recherche)};\n`;
+      if (nom === MODULE_BAC) return `export default ${moduleJson(bac)};\n`;
       if (nom === MODULE_INDEX) {
         const chargeurs = Object.keys(details)
           .map((cle) => `  ${JSON.stringify(cle)}: () => import(${JSON.stringify(PREFIXE_CHAPITRE + cle)}),`)

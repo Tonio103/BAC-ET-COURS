@@ -30,6 +30,8 @@ export interface Resume {
   jours: number;
   /** Dates du compte à rebours. */
   dates: number;
+  /** Textes du bac marqués « en cours » ou « maîtrisé ». */
+  textes: number;
 }
 
 export function resumer(p: Progression): Resume {
@@ -38,6 +40,7 @@ export function resumer(p: Progression): Resume {
     quiz: Object.values(p.quiz).reduce((n, scores) => n + scores.length, 0),
     jours: Object.values(p.activite).filter((a) => a.cartes + a.questions > 0).length,
     dates: p.reglages.dates.length,
+    textes: Object.keys(p.bac.textes).length,
   };
 }
 

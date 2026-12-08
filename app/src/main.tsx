@@ -16,6 +16,7 @@ import './styles/quiz.css';
 import './styles/recherche.css';
 import './styles/progres.css';
 import './styles/reglages.css';
+import './styles/bac.css';
 import './styles/impression.css';
 
 createRoot(document.getElementById('racine')!).render(

@@ -114,6 +114,95 @@ export interface IndexContenu {
   aVerifier: PassageAVerifier[];
   dates: DateEvenement[];
   stats: { matieres: number; chapitres: number; cartes: number; questions: number };
+  /** Résumé de l'espace Bac (contenu/bac/) ; le détail est dans virtual:contenu/bac. */
+  bac: ResumeBac;
+}
+
+// --- Espace Bac (contenu/bac/francais.json et contenu/bac/maths.json) ---
+
+export interface ResumeBac {
+  francais: { matiere: string; textes: string[]; oeuvres: number; methodes: number } | null;
+  maths: { matiere: string; chapitres: string[]; formules: number; methodes: number } | null;
+}
+
+/** Un texte du récapitulatif de français, tel que l'élève l'a recopié de son document. */
+export interface TexteBac {
+  id: string;
+  numero: number;
+  /** HTML en ligne (italique possible). */
+  titre: string;
+  /** Même titre en texte brut (annonces, libellés). */
+  titreTexte: string;
+  auteur: string | null;
+  oeuvre: string | null;
+  objetEtude: string | null;
+  parcours: string | null;
+  /** Clé du chapitre où le texte est étudié. */
+  chapitre: string | null;
+  /** Ancre de la partie de cours.md consacrée au texte. */
+  section: string | null;
+  titreSection: string | null;
+}
+
+export interface ResumeOeuvre {
+  html: string;
+  /** Vrai si le résumé est le bloc « Hors cours, à vérifier » de la fiche. */
+  horsCours: boolean;
+  /** Ancre de la partie de la fiche (null pour le bloc hors cours). */
+  ancre: string | null;
+}
+
+export interface OeuvreBac {
+  id: string;
+  titre: string;
+  titreTexte: string;
+  auteur: string | null;
+  objetEtude: string | null;
+  parcours: string | null;
+  /** Mention du document (« œuvre intégrale », « lecture cursive »…), recopiée telle quelle. */
+  nature: string | null;
+  chapitre: string | null;
+  resume: ResumeOeuvre | null;
+}
+
+/** Encadré :::methode d'un cours. */
+export interface MethodeBac {
+  /** Clé du chapitre. */
+  cle: string;
+  /** Ancre de la partie du cours où se trouve l'encadré (null avant le premier titre). */
+  ancre: string | null;
+  titre: string;
+  html: string;
+}
+
+export interface FormuleBac {
+  id: string;
+  recto: string;
+  verso: string;
+  section: string;
+}
+
+export interface BacFrancais {
+  matiere: string;
+  photos: PhotoSource[];
+  textes: TexteBac[];
+  oeuvres: OeuvreBac[];
+  methodes: MethodeBac[];
+}
+
+export interface BacMaths {
+  matiere: string;
+  chapitres: string[];
+  /** Cartes de type « formule », par chapitre, dans l'ordre des chapitres. */
+  formules: { cle: string; cartes: FormuleBac[] }[];
+  methodes: MethodeBac[];
+}
+
+export interface DetailBac {
+  francais: BacFrancais | null;
+  maths: BacMaths | null;
+  /** Vrai s'il y a des formules (pour charger la feuille de style KaTeX). */
+  formules: boolean;
 }
 
 export interface EntreeSommaire {

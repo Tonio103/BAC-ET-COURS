@@ -44,9 +44,14 @@ export function trierNoms(noms: string[]): string[] {
   return [...noms].sort((a, b) => a.localeCompare(b, 'fr', { numeric: true, sensitivity: 'base' }));
 }
 
-/** Dossier attendu dans sources/ : sources/<matiere>/<niveau>-<chapitre> (mêmes règles que contenu/). */
+/**
+ * Dossier attendu dans sources/ : sources/<matiere>/<niveau>-<chapitre> (mêmes règles que contenu/),
+ * ou sources/bac/francais pour le récapitulatif de français (« bac » n'est pas une matière).
+ */
 export function dossierSourcesValide(dossier: string): boolean {
-  return /^sources\/[a-z0-9]+(?:-[a-z0-9]+)*\/(?:premiere|terminale)-[a-z0-9]+(?:-[a-z0-9]+)*$/.test(dossier);
+  if (dossier === 'sources/bac/francais') return true;
+  const m = /^sources\/([a-z0-9]+(?:-[a-z0-9]+)*)\/(?:premiere|terminale)-[a-z0-9]+(?:-[a-z0-9]+)*$/.exec(dossier);
+  return m !== null && m[1] !== 'bac';
 }
 
 /** Premier numéro libre (p01, p02…) après les fichiers déjà rangés. */
@@ -234,7 +239,9 @@ async function principal([commande, ...args]: string[]): Promise<number> {
     if (!cible || fichiers.length === 0) return usage();
     const dossier = posix(cible);
     if (!dossierSourcesValide(dossier)) {
-      console.error(`Dossier invalide : ${dossier} (attendu : sources/<matiere>/<niveau>-<chapitre>, en minuscules et tirets)`);
+      console.error(
+        `Dossier invalide : ${dossier} (attendu : sources/<matiere>/<niveau>-<chapitre>, en minuscules et tirets, ou sources/bac/francais)`,
+      );
       return 1;
     }
     const ranges = await ranger(path.join(racine, dossier), fichiers);
@@ -242,7 +249,7 @@ async function principal([commande, ...args]: string[]): Promise<number> {
       const dim = r.largeur ? `, ${r.largeur} × ${r.hauteur}` : '';
       console.log(`${posix(r.source)} → ${posix(r.cible)} (${taille(r.avant)} → ${taille(r.apres)}${dim})`);
     }
-    console.log('\nÀ ajouter à « sources » dans meta.json :');
+    console.log(`\nÀ ajouter à « sources » dans ${dossier === 'sources/bac/francais' ? 'contenu/bac/francais.json' : 'meta.json'} :`);
     for (const r of ranges) console.log(`  "${posix(r.cible)}",`);
     return 0;
   }
@@ -262,6 +269,7 @@ function usage(): number {
       '  npm run photos -- lister',
       '  npm run photos -- apercu',
       '  npm run photos -- ranger sources/<matiere>/<niveau>-<chapitre> inbox/a.jpg inbox/b.heic …',
+      '  npm run photos -- ranger sources/bac/francais inbox/recapitulatif.jpg   (récapitulatif de français)',
       '  npm run photos -- vider inbox/a.jpg inbox/b.heic …',
     ].join('\n'),
   );

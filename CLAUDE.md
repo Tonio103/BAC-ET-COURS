@@ -20,9 +20,12 @@ Les choix faits en cours de route sont dans `docs/decisions.md`.
 inbox/                          photos et PDF à traiter (ignoré par git, sauf .gitkeep)
 contenu/matieres.json           matières : id, nom, couleur, icône, ordre
 contenu/dates.json              facultatif : dates du compte à rebours [{ "nom", "date" }]
+contenu/bac/francais.json       facultatif : textes et œuvres du récapitulatif de français (espace Bac)
+contenu/bac/maths.json          facultatif : matière et chapitres de maths de l’espace Bac
 contenu/<matiere>/<niveau>-<chapitre>/
   meta.json  cours.md  fiche.md  schemas.md  flashcards.json  quiz.json
 sources/<matiere>/<niveau>-<chapitre>/p01.jpg …   photos d’origine compressées
+sources/bac/francais/p01.jpg …  photos du récapitulatif de français
 programmes/<matiere>.md         programme officiel, fourni par l’utilisateur
 app/                            l’appli (Vite, React, TypeScript)
 scripts/                        vérificateur, lecture du contenu, outils
@@ -50,12 +53,18 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 - `schemas.md` : `## Titre`, un bloc ` ```mermaid `, une légende facultative. Un à trois schémas, 15 éléments au plus, étiquettes courtes. Types : `mindmap`, `timeline`, `flowchart` (un cycle s’écrit en `flowchart` qui boucle : `cycle` n’existe pas dans Mermaid). Orientation verticale pour le téléphone : `flowchart TD`, `timeline TD` (le vérificateur prévient sinon).
 - `flashcards.json` : `id`, `type` (definition, date, formule, notion, personnage, oeuvre, vocabulaire, autre), `recto`, `verso`, `section` (ancre de `cours.md`), `tags` facultatifs. 10 à 40 cartes, réponse en deux lignes au plus, pas de doublon ni de réponse devinable.
 - `quiz.json` : `id`, `question`, `choix` (4), `bonneReponse` (indice à partir de 0, place variée), `explication` (une ou deux phrases, tirée du cours), `section`. 5 à 15 questions.
+- `contenu/bac/` (espace Bac ; `bac` ne peut pas être un `id` de matière). Rien n’y vient d’ailleurs que du récapitulatif et des cours, et aucune modalité d’épreuve (durée, barème, nombre de textes) n’est affichée.
+  - `francais.json` : `matiere`, `sources` (photos de `sources/bac/francais/`), `textes` et `oeuvres`.
+  - Un texte : `id`, `numero`, `titre`, et s’ils sont écrits `auteur`, `oeuvre`, `objetEtude`, `parcours`, `chapitre`, `section`.
+  - Une œuvre : `id`, `titre`, et s’ils sont écrits `auteur`, `objetEtude`, `parcours`, `nature`, `chapitre`, `resume`.
+  - `titre`, `auteur` et `oeuvre` acceptent le Markdown en ligne (`*titre d’œuvre*`, `$…$`). `chapitre` : clé `<matiere>/<dossier>`. `section` : ancre de son `cours.md`. `resume` : ancre d’une partie `##` de sa `fiche.md`, ou `hors-cours` pour tout son bloc `:::hors-cours`.
+  - `maths.json` : `matiere`, et `chapitres` (clés, dans l’ordre) seulement pour choisir ; par défaut, les chapitres de première de la matière. Le formulaire vient des cartes de type `formule`, les méthodes des encadrés `:::methode` des cours.
 - Identifiants : toujours avec `npm run id -- <nombre>`, jamais à la main ; uniques dans tout le dépôt ; jamais modifiés une fois créés (la progression y est attachée).
 
 ## Photos
 
 `/ajouter-cours` (`.claude/skills/ajouter-cours/SKILL.md`) traite `inbox/` : regroupement par chapitre, transcription, génération, compression (1600 px de large au plus, JPEG qualité 80 environ, HEIC converti en JPEG), rangement dans `sources/`, vérification, commit. Un PDF qui contient du texte : extraire le texte au lieu de le lire comme une image.
-Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour regarder les photos, HEIC compris), `ranger <dossier de sources/> <fichiers>` (compression, numérotation à la suite, métadonnées et position GPS retirées), `vider <fichiers>`.
+Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour regarder les photos, HEIC compris), `ranger <dossier> <fichiers>` (dossier `sources/<matiere>/<niveau>-<chapitre>` ou `sources/bac/francais` ; compression, numérotation à la suite, métadonnées et position GPS retirées), `vider <fichiers>`.
 
 ## Commandes
 
@@ -73,10 +82,10 @@ Avant chaque commit : `npm run typecheck`, `npm test` et `npm run verifier` sans
 ## Code
 
 - `app/src/partage/` : code commun au build et à l’appli (types, texte, couleurs). `FONDS` dans `couleurs.ts` doit rester synchronisé avec les variables CSS.
-- `scripts/contenu/` : lecture et contrôle du contenu (Zod, remark, rehype, KaTeX, Mermaid via jsdom) et plugin Vite. L’appli importe `virtual:contenu` (index), `virtual:contenu/chapitre/<clé>` (détail chargé à la demande) et `virtual:contenu/icones`.
-- Le Markdown est converti en HTML au build : l’appli ne charge ni remark ni KaTeX (seulement la feuille de style KaTeX si un chapitre a des formules). Mermaid se charge seulement sur les écrans qui en ont besoin.
-- Hors connexion : `scripts/pwa.ts` (vite-plugin-pwa, Workbox). Le service worker garde dès la première visite l’appli, les chapitres, l’index de recherche et les seuls modules de Mermaid utiles à `flowchart`, `mindmap` et `timeline` (liste `MERMAID_UTILES`). Un autre type de schéma n’est gardé qu’après avoir été affiché une fois en ligne : l’ajouter à la liste s’il devient courant.
-- Progression : un seul objet versionné dans localStorage (`revisions.progression`), avec migration ; chaque accès est dans un try/catch.
+- `scripts/contenu/` : lecture et contrôle du contenu (Zod, remark, rehype, KaTeX, Mermaid via jsdom) et plugin Vite. L’appli importe `virtual:contenu` (index), `virtual:contenu/chapitre/<clé>` (détail chargé à la demande), `virtual:contenu/icones`, et à la demande `virtual:contenu/recherche` (écran Rechercher) et `virtual:contenu/bac` (espace Bac).
+- Le Markdown est converti en HTML au build : l’appli ne charge ni remark ni KaTeX (seulement la feuille de style KaTeX si un chapitre a des formules). rehype-katex doit produire le HTML de la même version de KaTeX que cette feuille de style : `overrides` dans `package.json`, contrôlé par `tests/markdown.test.ts`. Mermaid se charge seulement sur les écrans qui en ont besoin.
+- Hors connexion : `scripts/pwa.ts` (vite-plugin-pwa, Workbox). Le service worker garde dès la première visite l’appli, les chapitres, l’index de recherche, l’espace Bac et les seuls modules de Mermaid utiles à `flowchart`, `mindmap` et `timeline` (liste `MERMAID_UTILES`). Un autre type de schéma n’est gardé qu’après avoir été affiché une fois en ligne : l’ajouter à la liste s’il devient courant.
+- Progression : un seul objet versionné dans localStorage (`revisions.progression`), avec migration (version 2 : état des textes du bac) ; chaque accès est dans un try/catch.
 - CSS à variables, sans bibliothèque de composants. Mobile d’abord (375 px), mise en page ordinateur à partir de 1024 px, zones tactiles d’au moins 44 px, contrastes AA.
 
 ## Chapitre de démonstration

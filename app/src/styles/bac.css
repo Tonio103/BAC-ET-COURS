@@ -1,0 +1,359 @@
+/* Espace Bac : page d'entrée, bac de français, bac de maths. */
+
+.bac {
+  padding-top: 12px;
+}
+.bac-intro {
+  color: var(--texte-discret);
+}
+.bac-aide {
+  margin-bottom: 10px;
+}
+
+/* Liens vers l'espace Bac (accueil, Réviser) */
+.lien-bac-icone {
+  flex: none;
+  color: var(--accent);
+}
+.reviser-bac {
+  margin-top: 4px;
+}
+
+/* Page d'entrée */
+.bac-tuiles {
+  display: grid;
+  gap: 12px;
+  margin: 16px 0 0;
+  padding: 0;
+  list-style: none;
+}
+@media (min-width: 640px) {
+  .bac-tuiles {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+.bac-tuile {
+  display: flex;
+  align-items: center;
+  gap: 14px;
+  height: 100%;
+  min-height: 96px;
+  border-top: 4px solid var(--m-trait);
+  color: inherit;
+  text-decoration: none;
+}
+.bac-tuile:hover .bac-tuile-nom {
+  text-decoration: underline;
+}
+.bac-tuile-icone {
+  display: flex;
+  flex: none;
+  color: var(--m-trait);
+}
+.bac-tuile-textes {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+}
+.bac-tuile-nom {
+  font-size: 1.15rem;
+  font-weight: 750;
+}
+.bac-tuile .barre-maitrise {
+  margin-top: 6px;
+}
+.bac-lien-dates {
+  margin-top: 4px;
+  margin-left: -12px;
+}
+
+/* Groupes (objet d'étude, chapitre) */
+.bac-groupe + .bac-groupe {
+  margin-top: 18px;
+}
+.bac-groupe-titre {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  margin-bottom: 8px;
+  color: var(--m-texte, var(--texte));
+  font-size: 1rem;
+  font-weight: 700;
+}
+.bac-groupe-parcours {
+  color: var(--texte-discret);
+  font-size: 0.88rem;
+  font-weight: 500;
+}
+
+/* Bac de français : chiffres, tirage */
+.bac .chiffres {
+  margin-bottom: 10px;
+}
+.bac-tirer {
+  margin-top: 16px;
+}
+
+/* Liste des textes */
+.bac-textes {
+  margin: 0;
+  padding: 4px 0;
+  list-style: none;
+}
+.bac-textes li + li .bac-ligne-texte {
+  border-top: 1px solid var(--bordure);
+}
+.bac-ligne-texte {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 64px;
+  padding: 12px 14px;
+  border: 0;
+  background: none;
+  color: inherit;
+  font: inherit;
+  text-align: left;
+  cursor: pointer;
+}
+.bac-ligne-texte:hover .bac-ligne-titre {
+  text-decoration: underline;
+}
+.bac-numero {
+  display: flex;
+  flex: none;
+  align-items: center;
+  justify-content: center;
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background: var(--m-teinte, var(--fond-creux));
+  color: var(--m-texte, var(--texte));
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+}
+.bac-ligne-textes {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+  align-items: flex-start;
+  gap: 2px;
+  min-width: 0;
+}
+.bac-ligne-titre {
+  font-weight: 650;
+  line-height: 1.3;
+}
+
+/* État d'un texte : icône et mot, jamais la couleur seule */
+.bac-etat {
+  display: inline-flex;
+  align-items: center;
+  gap: 5px;
+  margin-top: 4px;
+  padding: 2px 10px 2px 7px;
+  border: 1px solid currentColor;
+  border-radius: 999px;
+  font-size: 0.8rem;
+  font-weight: 650;
+  line-height: 1.4;
+}
+.bac-etat-a-travailler {
+  border-color: var(--bordure-forte);
+  color: var(--texte-discret);
+}
+.bac-etat-en-cours {
+  color: var(--attention);
+}
+.bac-etat-maitrise {
+  color: var(--succes);
+}
+
+/* Feuille d'un texte */
+.bac-feuille-numero {
+  color: var(--texte-discret);
+  font-size: 0.85rem;
+  font-weight: 700;
+  letter-spacing: 0.04em;
+  text-transform: uppercase;
+}
+.bac-feuille-titre {
+  margin-bottom: 2px;
+  font-size: 1.2rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+.bac-feuille-bloc {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-top: 22px;
+}
+.bac-feuille-bloc .segments {
+  align-self: flex-start;
+}
+.bac-feuille-liens {
+  flex-flow: row wrap;
+}
+.bac-feuille-tirage {
+  gap: 12px;
+}
+
+/* Chronomètre */
+.chrono {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 14px;
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-creux);
+}
+.chrono-temps {
+  font-size: 2.6rem;
+  font-weight: 750;
+  font-variant-numeric: tabular-nums;
+  line-height: 1.1;
+  letter-spacing: 0.01em;
+}
+.chrono-boutons {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 8px;
+}
+
+/* Œuvres */
+.bac-oeuvres {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bac-oeuvre {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.bac-oeuvre-titre {
+  font-size: 1.1rem;
+  font-weight: 750;
+  line-height: 1.3;
+}
+.bac-resume {
+  margin-top: 10px;
+}
+.bac-resume-absent {
+  margin-top: 6px;
+}
+.bac-oeuvre .lien-discret {
+  align-self: flex-start;
+  margin: 4px 0 -8px -12px;
+}
+
+/* Méthodes : encadrés du cours repliés */
+.bac-methodes {
+  display: grid;
+  gap: 8px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.bac-methode {
+  padding: 0;
+}
+.bac-methode-resume {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  min-height: var(--zone-tactile);
+  padding: 12px 16px;
+  font-weight: 650;
+  list-style: none;
+  cursor: pointer;
+}
+.bac-methode-resume::-webkit-details-marker {
+  display: none;
+}
+.bac-methode-chevron {
+  flex: none;
+  color: var(--texte-discret);
+  transition: transform var(--duree-courte);
+}
+.bac-methode[open] .bac-methode-chevron {
+  transform: rotate(90deg);
+}
+.bac-methode-texte {
+  padding: 0 16px 4px;
+}
+/* L'encadré garde sa couleur, sans répéter son titre (déjà dans la ligne repliable). */
+.bac-methode-texte .encadre {
+  margin: 0;
+}
+.bac-methode-texte .encadre-titre {
+  display: none;
+}
+.bac-methode-texte .encadre-titre + * {
+  margin-top: 0;
+}
+.bac-methode .lien-discret {
+  margin: 0 4px 4px;
+}
+
+/* Formulaire de maths */
+.bac-formules {
+  margin: 0;
+  padding: 4px 0;
+}
+.bac-formule {
+  display: grid;
+  gap: 6px;
+  padding: 12px 16px;
+}
+.bac-formule + .bac-formule {
+  border-top: 1px solid var(--bordure);
+}
+@media (min-width: 640px) {
+  .bac-formule {
+    grid-template-columns: minmax(0, 2fr) minmax(0, 3fr);
+    align-items: center;
+    gap: 16px;
+  }
+}
+.bac-formule dt {
+  font-weight: 600;
+  line-height: 1.35;
+}
+.bac-formule dd {
+  min-width: 0;
+  margin: 0;
+  overflow-x: auto;
+}
+.bac-formule-cachee {
+  width: 100%;
+  min-height: var(--zone-tactile);
+  padding: 8px 12px;
+  border: 1px dashed var(--bordure-forte);
+  border-radius: var(--rayon-petit);
+  background: var(--fond-creux);
+  color: var(--texte-discret);
+  font: inherit;
+  font-size: 0.9rem;
+  cursor: pointer;
+}
+.bac-formule-cachee:hover {
+  color: var(--texte);
+}
+.bac-groupe > .lien-discret {
+  margin-left: -12px;
+}
+
+/* Récapitulatif d'origine */
+.bac-origine .bouton {
+  align-self: flex-start;
+}

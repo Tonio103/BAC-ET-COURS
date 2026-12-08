@@ -27,7 +27,7 @@ import {
 } from '../etat/session';
 import { useDetails } from '../outils/details';
 import { styleMatiere } from '../outils/matiere';
-import { entierDeParametre, useParametresFenetre, useRetour } from '../outils/navigation';
+import { entierDeParametre, retourDemande, useParametresFenetre, useRetour } from '../outils/navigation';
 import { pluriel } from '../partage/texte';
 import { NOMS_TYPES_CARTE, type CarteDetail, type ChapitreIndex } from '../partage/types';
 
@@ -60,7 +60,7 @@ function lireDemande(params: URLSearchParams, niveau: FiltreNiveau): Demande {
   const liste = params.get('chapitres');
   if (liste) {
     const chapitres = liste.split(',').flatMap((k) => trouverChapitre(k) ?? []);
-    return { mode, nombre, chapitres, parent: '/reviser' };
+    return { mode, nombre, chapitres, parent: retourDemande(params) ?? '/reviser' };
   }
   const matiere = params.get('matiere');
   if (matiere) {

@@ -1,7 +1,7 @@
 // Accès au contenu compilé au build (voir scripts/contenu/plugin-vite.ts).
 import { charger, index } from 'virtual:contenu';
 import type { FiltreNiveau } from './etat/progression';
-import type { ChapitreDetail, ChapitreIndex, MatiereIndex } from './partage/types';
+import type { ChapitreDetail, ChapitreIndex, DetailBac, MatiereIndex } from './partage/types';
 
 export { index };
 
@@ -58,4 +58,18 @@ export function chargerChapitre(cle: string): Promise<ChapitreDetail> {
     promesses.set(cle, promesse);
   }
   return promesse;
+}
+
+let promesseBac: Promise<DetailBac> | null = null;
+
+/** Charge l'espace Bac (textes, œuvres, méthodes, formules), une seule fois. */
+export function chargerBac(): Promise<DetailBac> {
+  if (!promesseBac) {
+    const promesse = import('virtual:contenu/bac').then((m) => m.default);
+    promesse.catch(() => {
+      promesseBac = null;
+    });
+    promesseBac = promesse;
+  }
+  return promesseBac;
 }

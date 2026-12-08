@@ -14,6 +14,12 @@ export function useRetour(parent: string): () => void {
   }, [location.key, navigate, parent]);
 }
 
+/** Page où revenir après une session ou un quiz lancés depuis l'espace Bac (« ?retour=/bac/maths »). */
+export function retourDemande(params: URLSearchParams): string | null {
+  const retour = params.get('retour');
+  return retour && /^\/bac(?:\/(?:francais|maths))?$/.test(retour) ? retour : null;
+}
+
 /** Lit un paramètre entier positif de l'URL (index de photo, numéro de passage…). */
 export function entierDeParametre(valeur: string | null): number | null {
   if (valeur === null || !/^\d+$/.test(valeur)) return null;

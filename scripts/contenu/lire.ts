@@ -8,26 +8,44 @@ import { icons } from 'lucide-react';
 import { couleursMatiere } from '../../app/src/partage/couleurs';
 import { normaliser } from '../../app/src/partage/texte';
 import type {
+  BacFrancais,
+  BacMaths,
   CarteDetail,
   ChapitreDetail,
+  DetailBac,
   DocumentRecherche,
   ChapitreIndex,
   DateEvenement,
   IndexContenu,
   MatiereIndex,
+  MethodeBac,
+  OeuvreBac,
   PassageAVerifier,
   PhotoSource,
   QuestionDetail,
   SchemaDetail,
+  TexteBac,
 } from '../../app/src/partage/types';
-import { lireSchemas, rendreCours, rendreEnLigne, rendreFiche, type Message, type PassageTexte } from './markdown';
+import {
+  lireSchemas,
+  rendreCours,
+  rendreEnLigne,
+  rendreFiche,
+  type Message,
+  type MethodeLue,
+  type PassageTexte,
+} from './markdown';
 import {
   messagesZod,
+  schemaBacFrancais,
+  schemaBacMaths,
   schemaCarte,
   schemaDates,
   schemaMatieres,
   schemaMeta,
+  schemaOeuvreBac,
   schemaQuestion,
+  schemaTexteBac,
   type Matiere,
   type Meta,
 } from './schemas';
@@ -54,12 +72,19 @@ export interface ResultatLecture {
   schemas: SchemaAVerifier[];
   /** Textes indexés par la recherche (module virtual:contenu/recherche). */
   recherche: DocumentRecherche[];
+  /** Espace Bac (module virtual:contenu/bac). */
+  bac: DetailBac;
 }
 
 export const FICHIERS_CHAPITRE = ['meta.json', 'cours.md', 'fiche.md', 'schemas.md', 'flashcards.json', 'quiz.json'];
 const REGEX_DOSSIER_CHAPITRE = /^(premiere|terminale)-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const EXTENSIONS_IMAGE = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const IGNORES = new Set(['.gitkeep', '.DS_Store', 'Thumbs.db']);
+/** Dossier de contenu/ et de sources/ réservé à l'espace Bac : ce n'est pas une matière. */
+export const DOSSIER_BAC = 'bac';
+export const FICHIERS_BAC = ['francais.json', 'maths.json'];
+/** Valeur de « resume » qui désigne le bloc :::hors-cours de la fiche. */
+export const RESUME_HORS_COURS = 'hors-cours';
 
 /** Repères tirés du cahier des charges (section 7) : hors limites, simple avertissement. */
 export const LIMITES = {
@@ -140,6 +165,15 @@ function lireListeJson<T extends { id: string }>(
     signaler('erreur', 'le fichier doit contenir une liste [ … ]');
     return [];
   }
+  return validerListe(brut, schema, nomElement, signaler);
+}
+
+function validerListe<T extends { id: string }>(
+  brut: unknown[],
+  schema: z.ZodType<T>,
+  nomElement: string,
+  signaler: Signaler,
+): T[] {
   const valides: T[] = [];
   brut.forEach((element, i) => {
     const r = schema.safeParse(element);
@@ -160,6 +194,9 @@ function typePhoto(nom: string): PhotoSource['type'] | null {
 }
 
 const ORDRE_NIVEAU = { premiere: 0, terminale: 1 } as const;
+
+/** Vrai si un HTML rendu contient une formule KaTeX. */
+const contientFormule = (html: string) => html.includes('class="katex');
 
 /** Lit tout le contenu du dépôt dont la racine est donnée. */
 export function lireContenu(racine: string, options: { maintenant?: Date } = {}): ResultatLecture {
@@ -186,6 +223,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
     const signaler = pour(fichierMatieres);
     if (matieresParId.has(m.id)) signaler('erreur', `matière « ${m.id} » présente deux fois`);
     matieresParId.set(m.id, m);
+    if (m.id === DOSSIER_BAC) signaler('erreur', `« ${DOSSIER_BAC} » est réservé à l’espace Bac (contenu/bac/) : choisir un autre identifiant`);
     if (!iconeExiste(m.icone)) {
       signaler('erreur', `matière « ${m.id} » : l’icône « ${m.icone} » n’existe pas dans Lucide (voir lucide.dev/icons)`);
     }
@@ -201,6 +239,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
   const schemasAVerifier: SchemaAVerifier[] = [];
   const recherche: DocumentRecherche[] = [];
   const identifiants = new Map<string, string>();
+  const methodesParChapitre = new Map<string, MethodeLue[]>();
 
   const noterIdentifiant = (id: string, ou: string, signaler: Signaler) => {
     const deja = identifiants.get(id);
@@ -209,6 +248,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
   };
 
   for (const idMatiere of sousDossiers(dossierContenu)) {
+    if (idMatiere === DOSSIER_BAC) continue;
     const dossierMatiere = path.join(dossierContenu, idMatiere);
     if (!matieresParId.has(idMatiere)) {
       pour(relatif(racine, dossierMatiere))('erreur', `dossier de matière inconnu : ajouter « ${idMatiere} » à contenu/matieres.json`);
@@ -302,6 +342,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       const r = rendreCours(lireTexte(chemin('cours.md')));
       for (const m of r.messages) signalerCours(m.niveau, m.message, m.ligne);
       cours = { html: r.html, sommaire: r.sommaire };
+      if (r.methodes.length) methodesParChapitre.set(cle, r.methodes);
       passagesCours = r.passages;
       ancres = r.ancres;
       formules ||= r.formules;
@@ -482,6 +523,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
 
   // Dossiers de photos sans chapitre correspondant
   for (const idMatiere of sousDossiers(dossierSources)) {
+    if (idMatiere === DOSSIER_BAC) continue;
     for (const dossier of sousDossiers(path.join(dossierSources, idMatiere))) {
       if (!existsSync(path.join(dossierContenu, idMatiere, dossier))) {
         pour(relatif(racine, path.join(dossierSources, idMatiere, dossier)))(
@@ -526,6 +568,208 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       chapitres: chapitres.filter((c) => c.matiere === m.id).map((c) => c.cle),
     }));
 
+  // --- Espace Bac ---
+  const bac = lireBac();
+
+  function lireBac(): DetailBac {
+    const dossierBac = path.join(dossierContenu, DOSSIER_BAC);
+    for (const f of fichiersDe(dossierBac)) {
+      if (!FICHIERS_BAC.includes(f)) {
+        pour(relatif(racine, path.join(dossierBac, f)))('avertissement', `fichier ignoré : contenu/bac/ ne contient que ${FICHIERS_BAC.join(' et ')}`);
+      }
+    }
+    for (const d of sousDossiers(dossierBac)) {
+      pour(relatif(racine, path.join(dossierBac, d)))('avertissement', 'dossier ignoré : contenu/bac/ ne contient pas de dossier');
+    }
+    const francais = lireBacFrancais(path.join(dossierBac, 'francais.json'));
+    const maths = lireBacMaths(path.join(dossierBac, 'maths.json'));
+    // Photos du récapitulatif : seulement dans sources/bac/francais/, déclarées dans francais.json.
+    const sourcesBac = path.join(dossierSources, DOSSIER_BAC);
+    for (const d of sousDossiers(sourcesBac)) {
+      if (d === 'francais' && francais) continue;
+      pour(relatif(racine, path.join(sourcesBac, d)))(
+        'avertissement',
+        d === 'francais' ? 'photos sans fichier contenu/bac/francais.json' : 'dossier ignoré : seul sources/bac/francais/ est lu',
+      );
+    }
+    const htmls = [
+      ...(francais?.textes.map((t) => t.titre) ?? []),
+      ...(francais?.oeuvres.flatMap((o) => [o.titre, o.resume?.html ?? '']) ?? []),
+      ...(francais?.methodes.map((m) => m.html) ?? []),
+      ...(maths?.formules.flatMap((g) => g.cartes.flatMap((k) => [k.recto, k.verso])) ?? []),
+      ...(maths?.methodes.map((m) => m.html) ?? []),
+    ];
+    return { francais, maths, formules: htmls.some(contientFormule) };
+  }
+
+  /** Vérifie la matière d'un fichier du bac et rend ses chapitres, dans l'ordre. */
+  function matiereBac(idMatiere: string, signaler: Signaler): ChapitreIndex[] {
+    if (!matieresParId.has(idMatiere)) {
+      signaler('erreur', `matière « ${idMatiere} » absente de contenu/matieres.json`);
+      return [];
+    }
+    return chapitres.filter((c) => c.matiere === idMatiere);
+  }
+
+  /** Vérifie la clé de chapitre d'un texte, d'une œuvre ou d'un chapitre de maths. */
+  function chapitreBac(cle: string, idMatiere: string, quoi: string, signaler: Signaler): ChapitreDetail | null {
+    const detail = details[cle];
+    if (!detail) {
+      signaler('erreur', `${quoi} : chapitre « ${cle} » introuvable dans contenu/`);
+      return null;
+    }
+    if (!cle.startsWith(`${idMatiere}/`)) signaler('avertissement', `${quoi} : le chapitre « ${cle} » n’est pas dans la matière « ${idMatiere} »`);
+    return detail;
+  }
+
+  function methodesDe(liste: ChapitreIndex[]): MethodeBac[] {
+    return liste.flatMap((c) => (methodesParChapitre.get(c.cle) ?? []).map((m) => ({ cle: c.cle, ...m })));
+  }
+
+  /** Champ de texte facultatif rendu en HTML en ligne (italique, formules). */
+  function enLigne(valeur: string | undefined, quoi: string, signaler: Signaler): { html: string; texte: string } | null {
+    if (valeur === undefined) return null;
+    const r = rendreEnLigne(valeur);
+    for (const m of r.messages) signaler(m.niveau, `${quoi} : ${m.message}`);
+    return { html: r.html, texte: r.texte };
+  }
+
+  function lireBacFrancais(chemin: string): BacFrancais | null {
+    if (!existsSync(chemin)) return null;
+    const fichier = relatif(racine, chemin);
+    const signaler = pour(fichier);
+    const brut = lireJson(chemin, schemaBacFrancais, signaler);
+    if (!brut) return null;
+    const chapitresMatiere = matiereBac(brut.matiere, signaler);
+
+    // Photos ou PDF du récapitulatif
+    const prefixe = `sources/${DOSSIER_BAC}/francais/`;
+    const photos: PhotoSource[] = [];
+    for (const source of brut.sources ?? []) {
+      const nom = path.posix.basename(source);
+      const type = typePhoto(nom);
+      if (!source.startsWith(prefixe)) signaler('avertissement', `photo « ${source} » rangée hors de ${prefixe}`);
+      if (!type) {
+        signaler('erreur', `format non pris en charge pour « ${source} » (JPEG, PNG, WebP ou PDF)`);
+        continue;
+      }
+      if (!existsSync(path.join(racine, source))) {
+        signaler('erreur', `photo introuvable : ${source}`);
+        continue;
+      }
+      photos.push({ src: `/${source}`, nom, type });
+    }
+    for (const f of fichiersDe(path.join(racine, prefixe))) {
+      if (!(brut.sources ?? []).includes(`${prefixe}${f}`)) {
+        pour(`${prefixe}${f}`)('avertissement', 'photo absente de « sources » dans contenu/bac/francais.json');
+      }
+    }
+
+    // Textes du récapitulatif
+    const textes: TexteBac[] = [];
+    const numeros = new Map<number, string>();
+    for (const t of validerListe(brut.textes ?? [], schemaTexteBac, 'texte', signaler)) {
+      const quoi = `texte ${t.id}`;
+      noterIdentifiant(t.id, fichier, signaler);
+      const autre = numeros.get(t.numero);
+      if (autre) signaler('avertissement', `${quoi} : même numéro (${t.numero}) que le texte ${autre}`);
+      numeros.set(t.numero, t.id);
+      const detail = t.chapitre ? chapitreBac(t.chapitre, brut.matiere, quoi, signaler) : null;
+      let titreSection: string | null = null;
+      if (t.section) {
+        if (!t.chapitre) signaler('erreur', `${quoi} : « section » sans « chapitre »`);
+        else if (detail) {
+          const entree = detail.cours?.sommaire.find((e) => e.ancre === t.section);
+          if (!entree) signaler('erreur', `${quoi} : la section « ${t.section} » n’est pas une ancre de cours.md du chapitre`);
+          titreSection = entree?.titre ?? null;
+        }
+      }
+      const titre = enLigne(t.titre, quoi, signaler)!;
+      textes.push({
+        id: t.id,
+        numero: t.numero,
+        titre: titre.html,
+        titreTexte: titre.texte,
+        auteur: enLigne(t.auteur, quoi, signaler)?.html ?? null,
+        oeuvre: enLigne(t.oeuvre, quoi, signaler)?.html ?? null,
+        objetEtude: t.objetEtude ?? null,
+        parcours: t.parcours ?? null,
+        chapitre: detail ? t.chapitre! : null,
+        section: detail && titreSection ? t.section! : null,
+        titreSection,
+      });
+    }
+    textes.sort((a, b) => a.numero - b.numero);
+
+    // Œuvres
+    const oeuvres: OeuvreBac[] = [];
+    for (const o of validerListe(brut.oeuvres ?? [], schemaOeuvreBac, 'œuvre', signaler)) {
+      const quoi = `œuvre ${o.id}`;
+      noterIdentifiant(o.id, fichier, signaler);
+      const detail = o.chapitre ? chapitreBac(o.chapitre, brut.matiere, quoi, signaler) : null;
+      let resume: OeuvreBac['resume'] = null;
+      if (o.resume) {
+        if (!o.chapitre) signaler('erreur', `${quoi} : « resume » sans « chapitre »`);
+        else if (detail) {
+          if (!detail.fiche) signaler('erreur', `${quoi} : le chapitre n’a pas de fiche.md où prendre le résumé`);
+          else if (o.resume === RESUME_HORS_COURS) {
+            if (detail.fiche.horsCours) resume = { html: detail.fiche.horsCours, horsCours: true, ancre: null };
+            else signaler('erreur', `${quoi} : « resume » vaut « ${RESUME_HORS_COURS} » mais la fiche n’a pas de bloc :::hors-cours`);
+          } else {
+            const partie = detail.fiche.parties.find((p) => p.ancre === o.resume);
+            if (partie) resume = { html: partie.html, horsCours: false, ancre: partie.ancre };
+            else signaler('erreur', `${quoi} : « ${o.resume} » n’est pas une partie « ## » de la fiche du chapitre`);
+          }
+        }
+      }
+      const titre = enLigne(o.titre, quoi, signaler)!;
+      oeuvres.push({
+        id: o.id,
+        titre: titre.html,
+        titreTexte: titre.texte,
+        auteur: enLigne(o.auteur, quoi, signaler)?.html ?? null,
+        objetEtude: o.objetEtude ?? null,
+        parcours: o.parcours ?? null,
+        nature: o.nature ?? null,
+        chapitre: detail ? o.chapitre! : null,
+        resume,
+      });
+    }
+    if (textes.length === 0 && oeuvres.length === 0) signaler('avertissement', 'aucun texte ni aucune œuvre');
+    return { matiere: brut.matiere, photos, textes, oeuvres, methodes: methodesDe(chapitresMatiere) };
+  }
+
+  function lireBacMaths(chemin: string): BacMaths | null {
+    if (!existsSync(chemin)) return null;
+    const signaler = pour(relatif(racine, chemin));
+    const brut = lireJson(chemin, schemaBacMaths, signaler);
+    if (!brut) return null;
+    const chapitresMatiere = matiereBac(brut.matiere, signaler);
+    let retenus: ChapitreIndex[];
+    if (brut.chapitres) {
+      const vus = new Set<string>();
+      retenus = [];
+      for (const cle of brut.chapitres) {
+        if (vus.has(cle)) signaler('avertissement', `chapitre « ${cle} » listé deux fois`);
+        vus.add(cle);
+        if (chapitreBac(cle, brut.matiere, 'chapitres', signaler) && !retenus.some((c) => c.cle === cle)) {
+          retenus.push(chapitres.find((c) => c.cle === cle)!);
+        }
+      }
+    } else {
+      retenus = chapitresMatiere.filter((c) => c.niveau === 'premiere');
+    }
+    const formules = retenus
+      .map((c) => ({
+        cle: c.cle,
+        cartes: details[c.cle].cartes
+          .filter((k) => k.type === 'formule')
+          .map((k) => ({ id: k.id, recto: k.recto, verso: k.verso, section: k.section })),
+      }))
+      .filter((g) => g.cartes.length > 0);
+    return { matiere: brut.matiere, chapitres: retenus.map((c) => c.cle), formules, methodes: methodesDe(retenus) };
+  }
+
   const dernieres = chapitres.map((c) => c.derniereMiseAJour).sort();
   const index: IndexContenu = {
     genereLe: (options.maintenant ?? new Date()).toISOString(),
@@ -540,10 +784,24 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       cartes: chapitres.reduce((s, c) => s + c.onglets.cartes, 0),
       questions: chapitres.reduce((s, c) => s + c.onglets.quiz, 0),
     },
+    bac: {
+      francais: bac.francais && {
+        matiere: bac.francais.matiere,
+        textes: bac.francais.textes.map((t) => t.id),
+        oeuvres: bac.francais.oeuvres.length,
+        methodes: bac.francais.methodes.length,
+      },
+      maths: bac.maths && {
+        matiere: bac.maths.matiere,
+        chapitres: bac.maths.chapitres,
+        formules: bac.maths.formules.reduce((n, g) => n + g.cartes.length, 0),
+        methodes: bac.maths.methodes.length,
+      },
+    },
   };
   // Recherche : dans l'ordre des chapitres de l'index.
   recherche.sort((a, b) => (rangChapitre.get(a.cle) ?? 0) - (rangChapitre.get(b.cle) ?? 0));
-  return { index, details, messages, schemas: schemasAVerifier, recherche };
+  return { index, details, messages, schemas: schemasAVerifier, recherche, bac };
 }
 
 /** Taille d'un dossier en octets (pour le compte rendu du vérificateur). */
