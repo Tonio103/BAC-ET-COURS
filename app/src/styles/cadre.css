@@ -342,3 +342,47 @@
   font-style: italic;
   font-weight: 450;
 }
+
+/* Nouvelle version disponible : carte au-dessus de la barre d'onglets (sous les messages temporaires). */
+.mise-a-jour {
+  position: fixed;
+  right: var(--marge);
+  bottom: calc(var(--hauteur-barre) + var(--bas-securise) + 12px);
+  left: var(--marge);
+  z-index: 55;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  max-width: 30rem;
+  margin: 0 auto;
+  padding: 8px 8px 8px 14px;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-surface);
+  box-shadow: var(--ombre-haute);
+  animation: monter var(--duree) ease-out;
+}
+.mise-a-jour-icone {
+  flex: none;
+  color: var(--accent);
+}
+.mise-a-jour-texte {
+  flex: 1;
+  min-width: 0;
+  font-size: 0.95rem;
+  font-weight: 650;
+  line-height: 1.3;
+}
+/* Sur un petit écran, l'icône laisse la place au texte. */
+@media (max-width: 400px) {
+  .mise-a-jour-icone {
+    display: none;
+  }
+}
+@media (min-width: 1024px) {
+  .mise-a-jour {
+    bottom: 24px;
+    left: auto;
+    width: 26rem;
+  }
+}

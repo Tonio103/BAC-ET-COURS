@@ -1,0 +1,150 @@
+// npm run hors-ligne : vérifie avec Playwright que l'appli construite marche sans réseau après une
+// première visite (écrans, schémas, recherche, photo déjà vue) et que le message « Nouvelle version
+// disponible » apparaît puis installe la nouvelle version. Code de sortie 1 si un point échoue.
+//
+// Option : --sans-build (utilise dist/ tel quel).
+import { execSync } from 'node:child_process';
+import { existsSync, readFileSync, writeFileSync } from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { chromium } from 'playwright';
+import { preview } from 'vite';
+
+const racine = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
+const options = new Set(process.argv.slice(2));
+if (!options.has('--sans-build') || !existsSync(path.join(racine, 'dist', 'sw.js'))) {
+  console.log('Build de l’appli…');
+  execSync('npm run build --silent', { cwd: racine, stdio: 'inherit' });
+}
+
+const CHAPITRE = '/m/demo/premiere-mode-d-emploi';
+let echecs = 0;
+const noter = (nom: string, reussi: boolean, detail = '') => {
+  if (!reussi) echecs++;
+  console.log(`${reussi ? 'ok    ' : 'ÉCHEC '} ${nom}${detail ? ` (${detail})` : ''}`);
+};
+
+const serveur = await preview({
+  configFile: path.join(racine, 'vite.config.ts'),
+  preview: { port: 4318, strictPort: false, open: false },
+  logLevel: 'silent',
+});
+const adresse = serveur.resolvedUrls?.local[0]?.replace(/\/$/, '') ?? 'http://localhost:4318';
+const navigateur = await chromium.launch();
+const fichierSw = path.join(racine, 'dist', 'sw.js');
+const swOriginal = readFileSync(fichierSw, 'utf8');
+
+try {
+  const contexte = await navigateur.newContext({ viewport: { width: 375, height: 812 }, locale: 'fr-FR', reducedMotion: 'reduce' });
+  const page = await contexte.newPage();
+  const erreurs: string[] = [];
+  page.on('pageerror', (e) => erreurs.push(e.message));
+
+  // Première visite : le service worker s'installe et garde les fichiers essentiels.
+  await page.goto(`${adresse}/`, { waitUntil: 'networkidle' });
+  noter(
+    'annonce « marche hors connexion »',
+    await page
+      .locator('.annonce', { hasText: 'hors connexion' })
+      .waitFor({ timeout: 20_000 })
+      .then(() => true)
+      .catch(() => false),
+  );
+  // Une photo affichée en ligne est gardée.
+  await page.goto(`${adresse}${CHAPITRE}/cours?photo=0`, { waitUntil: 'networkidle' });
+  await page.locator('.visionneuse img').waitFor();
+
+  await contexte.setOffline(true);
+  const ecrans: [string, string][] = [
+    ['/', 'h1'],
+    ['/m/demo', 'h1'],
+    [`${CHAPITRE}/fiche`, '.contenu-html'],
+    [`${CHAPITRE}/cours`, '.katex'],
+    [`${CHAPITRE}/cartes`, '.liste-cartes'],
+    ['/reviser', 'h1'],
+    ['/progres', '.calendrier'],
+    ['/reglages', '.reglages'],
+  ];
+  for (const [chemin, selecteur] of ecrans) {
+    await page.goto(`${adresse}${chemin}`, { waitUntil: 'load' }).catch(() => {});
+    noter(
+      `hors connexion : ${chemin}`,
+      await page
+        .locator(selecteur)
+        .first()
+        .waitFor({ timeout: 8_000 })
+        .then(() => true)
+        .catch(() => false),
+    );
+  }
+  noter('bandeau « Hors ligne »', await page.locator('.bandeau-etat', { hasText: 'Hors ligne' }).isVisible());
+
+  await page.goto(`${adresse}${CHAPITRE}/schemas`, { waitUntil: 'load' });
+  // Le chapitre se charge, puis chaque schéma attend son dessin (ou affiche une erreur).
+  await page.locator('.schema, .schema-attente, .schema-erreur').first().waitFor({ timeout: 10_000 }).catch(() => {});
+  await page.waitForFunction(() => !document.querySelector('.schema-attente'), null, { timeout: 20_000 }).catch(() => {});
+  const schemas = await page.evaluate(() => ({
+    dessins: document.querySelectorAll('.schema svg').length,
+    erreurs: document.querySelectorAll('.schema-erreur').length,
+  }));
+  noter('hors connexion : schémas dessinés', schemas.dessins > 0 && schemas.erreurs === 0, JSON.stringify(schemas));
+
+  await page.goto(`${adresse}/rechercher?q=cartes`, { waitUntil: 'load' });
+  noter(
+    'hors connexion : recherche',
+    await page
+      .locator('.resultat')
+      .first()
+      .waitFor({ timeout: 8_000 })
+      .then(() => true)
+      .catch(() => false),
+  );
+
+  await page.goto(`${adresse}${CHAPITRE}/cours?photo=0`, { waitUntil: 'load' });
+  const largeur = await page
+    .locator('.visionneuse img')
+    .evaluate(
+      (img: HTMLImageElement) =>
+        new Promise<number>((resolve) => {
+          if (img.complete) resolve(img.naturalWidth);
+          img.addEventListener('load', () => resolve(img.naturalWidth));
+          img.addEventListener('error', () => resolve(0));
+        }),
+    )
+    .catch(() => 0);
+  noter('hors connexion : photo déjà affichée', largeur > 0);
+  await contexte.setOffline(false);
+
+  // Nouvelle version : un autre service worker est publié.
+  await page.goto(`${adresse}/`, { waitUntil: 'networkidle' });
+  writeFileSync(fichierSw, `${swOriginal}\n// essai de mise à jour ${Date.now()}\n`);
+  await page.evaluate(async () => {
+    await (await navigator.serviceWorker.getRegistration())?.update();
+  });
+  const message = page.locator('.mise-a-jour');
+  noter(
+    'message « Nouvelle version disponible »',
+    await message
+      .waitFor({ timeout: 20_000 })
+      .then(() => true)
+      .catch(() => false),
+  );
+  if (await message.isVisible()) {
+    await Promise.all([page.waitForEvent('load', { timeout: 20_000 }), message.getByRole('button', { name: 'Recharger' }).click()]);
+    await page.waitForLoadState('networkidle');
+    const apres = await page.evaluate(async () => ({
+      enAttente: Boolean((await navigator.serviceWorker.getRegistration())?.waiting),
+      message: Boolean(document.querySelector('.mise-a-jour')),
+    }));
+    noter('« Recharger » installe la nouvelle version', !apres.enAttente && !apres.message, JSON.stringify(apres));
+  }
+  noter('aucune erreur dans la page', erreurs.length === 0, erreurs.join(' | '));
+  await contexte.close();
+} finally {
+  writeFileSync(fichierSw, swOriginal);
+  await navigateur.close();
+  await new Promise<void>((resolve) => serveur.httpServer.close(() => resolve()));
+}
+
+console.log(echecs === 0 ? '\nHors connexion : tout va bien.' : `\n${echecs} point(s) en échec.`);
+process.exit(echecs === 0 ? 0 : 1);

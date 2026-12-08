@@ -248,6 +248,8 @@ try {
         colorScheme: theme === 'sombre' ? 'dark' : 'light',
         locale: 'fr-FR',
         reducedMotion: 'reduce',
+        // Sans service worker : son annonce « marche hors connexion » changerait les captures (voir npm run hors-ligne).
+        serviceWorkers: 'block',
       });
       // Hasard reproductible (ordre des questions et des réponses) : les captures ne changent pas d'une fois à l'autre.
       await contexte.addInitScript(() => {

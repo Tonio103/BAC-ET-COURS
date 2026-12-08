@@ -1,3 +1,4 @@
+/// <reference types="vite-plugin-pwa/react" />
 /// <reference types="vite/client" />
 
 // Modules virtuels fournis par scripts/contenu/plugin-vite.ts.

@@ -120,7 +120,7 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Couleurs : thème « base » de Mermaid avec les couleurs de la matière. Ce thème assombrit les couleurs de section des cartes mentales et des frises ; on les impose donc par CSS.
 - Animations réduites : aucune transition, plutôt qu’une durée très courte. Mermaid mesure ses textes juste après avoir posé ses styles ; avec une transition, même brève, il lisait les anciennes valeurs et les schémas sortaient déformés.
 - Un schéma qui ne s’affiche pas laisse une carte d’erreur avec son code et un bouton « Copier le code », jamais un espace vide.
-- Si le module de dessin ne se télécharge pas (hors connexion), la carte le dit et propose « Réessayer » : le schéma n’est pas en cause. La mise en cache de ces modules pour le hors connexion relève de l’étape 8.
+- Si le module de dessin ne se télécharge pas (hors connexion), la carte le dit et propose « Réessayer » : le schéma n’est pas en cause. Les modules utiles à nos schémas sont gardés hors connexion dès la première visite (voir plus bas).
 
 ## Photos et skill /ajouter-cours (section 13)
 
@@ -131,6 +131,18 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - HEIC (photos d’iPhone) : sharp ne lit pas ce format ; `heic-decode` (libheif compilé en WebAssembly) le décode, sur Windows comme sur Linux.
 - Un PDF est rangé tel quel (`p03.pdf`) ; la visionneuse propose de l’ouvrir.
 - Les photos sont rangées avant la transcription, pour que les repères `<!-- photo : … -->` aient leur nom définitif. `inbox/` n’est vidé qu’après le commit.
+
+## Hors connexion et mises à jour (sections 2 et 10, étape 8)
+
+- vite-plugin-pwa (Workbox) produit le manifeste et le service worker (`scripts/pwa.ts`).
+- Gardé dès la première visite : l’appli, tous les chapitres, l’index de recherche, la feuille de style et les polices des formules (format woff2 seulement), les icônes, et les modules de Mermaid utiles aux organigrammes, cartes mentales et frises. Avec le chapitre de démonstration, cela fait environ 2,3 Mo avant compression.
+- Pas gardés d’avance : les modules des autres types de diagrammes Mermaid, le moteur de mise en page ELK (1,5 Mo à lui seul) et KaTeX en JavaScript (il ne sert qu’aux formules dans les schémas ; celles des cours sont rendues au build). Ils sont gardés s’ils sont un jour téléchargés.
+- Photos et PDF d’origine : gardés une fois affichés (500 au plus), pour ne pas télécharger des dizaines de mégaoctets à la première visite. Hors connexion, une photo jamais affichée laisse un message qui l’explique.
+- « Nouvelle version disponible » avec « Recharger » : une carte au-dessus de la barre d’onglets. Elle attend la fin d’une session de cartes ou d’un quiz, et « Plus tard » la ferme jusqu’au prochain chargement. Une appli restée ouverte vérifie toutes les heures s’il y a une nouvelle version.
+- À la première installation, un message dit que l’appli marche maintenant hors connexion.
+- Icônes PNG produites par `scripts/icones.ts` à partir du dessin de `icone.svg` : 192 et 512 px, une version « masquable » (fond plein, dessin réduit à 80 % pour rester dans la zone sûre) et l’icône d’écran d’accueil d’iOS (180 px).
+- Les captures se font sans service worker ; `npm run hors-ligne` vérifie le hors connexion et la mise à jour.
+- `npm audit` signale des failles modérées dans des outils de build (glob et minimatch, utilisés par workbox-build ; KaTeX, utilisé par remark-math et rehype-katex pour nos propres cours) et aucune dans ce que l’appli télécharge (`npm audit --omit=dev`).
 
 ## Stockage dans le navigateur
 

@@ -9,6 +9,7 @@ import { demanderStockagePersistant, stockageFonctionne, useProgression } from '
 import { styleMatiere } from '../outils/matiere';
 import { useAppliquerApparence } from '../outils/theme';
 import { IconeMatiere } from './IconeMatiere';
+import { MiseAJour } from './MiseAJour';
 
 const ENTREES = [
   { vers: '/', libelle: 'Accueil', Icone: House, fin: true },
@@ -127,6 +128,7 @@ export function Cadre() {
           ))}
         </nav>
       )}
+      <MiseAJour masquer={pleinEcran} />
       <ScrollRestoration />
     </div>
   );
