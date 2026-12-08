@@ -15,7 +15,7 @@ import { Introuvable } from './Introuvable';
 import { OngletCartes } from './onglets/Cartes';
 import { OngletCours } from './onglets/Cours';
 import { OngletFiche } from './onglets/Fiche';
-import { OngletQuiz } from './onglets/AVenir';
+import { OngletQuiz } from './onglets/Quiz';
 import { OngletSchemas } from './onglets/Schemas';
 
 export const NOMS_ONGLETS = {
@@ -252,7 +252,7 @@ function ContenuOnglet({ c, m, onglet }: { c: ChapitreIndex; m: MatiereIndex; on
     case 'cartes':
       return <OngletCartes detail={detail} chapitre={c} />;
     case 'quiz':
-      return <OngletQuiz detail={detail} />;
+      return <OngletQuiz detail={detail} chapitre={c} />;
   }
 }
 

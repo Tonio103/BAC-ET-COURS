@@ -1,0 +1,285 @@
+/* Quiz (cahier des charges, section 10) : même cadre que la session de cartes (session.css). */
+
+.quiz-scene {
+  display: grid;
+  align-content: start;
+  gap: 14px;
+  width: 100%;
+  max-width: 640px;
+  margin: 0 auto;
+  padding: 8px 16px 16px;
+}
+
+.quiz-carte {
+  overflow: hidden;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon);
+  background: var(--fond-surface);
+  box-shadow: var(--ombre);
+}
+.quiz-question {
+  padding: 18px 18px 20px;
+  font-size: 1.2rem;
+  font-weight: 650;
+  line-height: 1.45;
+}
+.quiz-question:focus {
+  outline: none;
+}
+
+.choix-liste {
+  display: grid;
+  gap: 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.choix-quiz {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  width: 100%;
+  min-height: 56px;
+  padding: 10px 14px 10px 10px;
+  border: 2px solid var(--bordure);
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-surface);
+  color: var(--texte);
+  font-size: 1rem;
+  line-height: 1.4;
+  text-align: left;
+  transition:
+    border-color var(--duree-courte),
+    background-color var(--duree-courte);
+}
+.choix-quiz:hover:not(:disabled) {
+  border-color: var(--bordure-forte);
+  background: var(--fond-creux);
+}
+.choix-quiz:active:not(:disabled) {
+  transform: scale(0.99);
+}
+.choix-quiz:disabled {
+  color: var(--texte);
+  cursor: default;
+}
+.choix-lettre {
+  display: inline-grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border: 2px solid var(--bordure-forte);
+  border-radius: 50%;
+  font-weight: 750;
+}
+.choix-texte {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.choix-icone {
+  flex: none;
+}
+.choix-juste {
+  border-color: var(--succes);
+  background: color-mix(in srgb, var(--succes) 12%, var(--fond-surface));
+}
+.choix-juste .choix-lettre {
+  border-color: var(--succes);
+  background: var(--succes);
+  color: var(--sur-succes);
+}
+.choix-juste .choix-icone {
+  color: var(--succes);
+}
+.choix-faux {
+  border-color: var(--danger);
+  background: color-mix(in srgb, var(--danger) 12%, var(--fond-surface));
+}
+.choix-faux .choix-lettre {
+  border-color: var(--danger);
+  background: var(--danger);
+  color: var(--sur-danger);
+}
+.choix-faux .choix-icone {
+  color: var(--danger);
+}
+.choix-autre {
+  color: var(--texte-discret);
+}
+.choix-quiz.choix-autre:disabled {
+  color: var(--texte-discret);
+}
+
+/* Retour après une réponse : juste ou faux, explication du cours, lien vers le cours. */
+.quiz-retour {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--bordure);
+  border-left: 5px solid var(--succes);
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-surface);
+  animation: apparaitre var(--duree-courte) ease-out;
+}
+.quiz-retour:focus {
+  outline: none;
+}
+.quiz-retour:focus-visible {
+  outline: 3px solid var(--accent);
+  outline-offset: 2px;
+}
+.quiz-retour-faux {
+  border-left-color: var(--danger);
+}
+.quiz-retour-titre {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-size: 1.05rem;
+  font-weight: 750;
+}
+.quiz-retour-juste .quiz-retour-titre svg {
+  color: var(--succes);
+}
+.quiz-retour-faux .quiz-retour-titre svg {
+  color: var(--danger);
+}
+.quiz-lien-cours {
+  justify-self: start;
+  margin-left: -12px;
+}
+
+/* Le bouton « Suivante » reste à portée de pouce, même quand l'explication est longue. */
+.quiz-pied {
+  position: sticky;
+  bottom: 0;
+  z-index: 5;
+  background: var(--fond-page);
+  box-shadow: 0 -1px 0 var(--bordure);
+}
+.quiz-consigne {
+  min-height: 54px;
+  display: grid;
+  place-items: center;
+  text-align: center;
+}
+.quiz-touches {
+  display: none;
+}
+@media (hover: hover) and (pointer: fine) {
+  .quiz-touches {
+    display: inline;
+  }
+}
+
+/* Écran de fin. */
+.quiz-fin {
+  max-width: 640px;
+}
+.quiz-score {
+  display: grid;
+  justify-items: center;
+  gap: 2px;
+  margin: 4px 0;
+}
+.quiz-score-valeur {
+  font-size: 2.6rem;
+  font-weight: 800;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+}
+.quiz-score-total {
+  color: var(--texte-discret);
+  font-size: 1.6rem;
+  font-weight: 700;
+}
+.quiz-score-pourcentage {
+  color: var(--m-texte);
+  font-size: 1.15rem;
+  font-weight: 750;
+}
+.quiz-erreurs {
+  text-align: left;
+}
+.quiz-erreurs .intertitre {
+  margin-top: 20px;
+}
+.liste-erreurs {
+  display: grid;
+  gap: 12px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+.erreur-quiz {
+  display: grid;
+  gap: 8px;
+  padding: 14px 16px;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-surface);
+}
+.erreur-question {
+  font-weight: 650;
+}
+.erreur-ligne {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 4px 8px;
+}
+.etiquette {
+  display: inline-flex;
+  flex: none;
+  align-items: center;
+  gap: 4px;
+  padding: 1px 8px;
+  border-radius: 999px;
+  font-size: 0.78rem;
+  font-weight: 750;
+}
+.etiquette-faux {
+  background: var(--danger);
+  color: var(--sur-danger);
+}
+.etiquette-juste {
+  background: var(--succes);
+  color: var(--sur-succes);
+}
+.erreur-explication {
+  color: var(--texte-discret);
+  font-size: 0.92rem;
+}
+.erreur-quiz .bouton-lien {
+  justify-self: start;
+  margin-left: -12px;
+}
+
+/* Onglet Quiz du chapitre : écran de départ. */
+.onglet-quiz {
+  display: grid;
+  gap: 14px;
+}
+.chiffres-3 {
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+}
+.quiz-depart-note {
+  margin-top: 8px;
+  text-align: center;
+}
+.quiz-depart-nombre {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  justify-content: space-between;
+  gap: 6px 12px;
+}
+@media (min-width: 640px) {
+  .onglet-quiz .bouton-large {
+    justify-self: start;
+    width: auto;
+    min-width: 260px;
+  }
+}

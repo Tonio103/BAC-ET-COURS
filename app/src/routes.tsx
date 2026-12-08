@@ -7,6 +7,7 @@ import { Chapitre } from './ecrans/Chapitre';
 import { EnConstruction } from './ecrans/EnConstruction';
 import { Introuvable } from './ecrans/Introuvable';
 import { Matiere } from './ecrans/Matiere';
+import { EcranQuiz } from './ecrans/Quiz';
 import { Reviser } from './ecrans/Reviser';
 import { EcranSession } from './ecrans/Session';
 
@@ -41,7 +42,7 @@ export const routeur = createBrowserRouter([
       { path: '/a-verifier', element: <AVerifier /> },
       { path: '/reviser', element: <Reviser /> },
       { path: '/session', element: <EcranSession /> },
-      { path: '/quiz', element: <EnConstruction titre="Quiz" etape={6} description="Le quiz, question par question." /> },
+      { path: '/quiz', element: <EcranQuiz /> },
       {
         path: '/rechercher',
         element: <EnConstruction titre="Rechercher" etape={7} description="La recherche dans les cours, les fiches et les cartes." />,

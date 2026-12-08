@@ -5,10 +5,11 @@
 // ou matiere=<id> (sinon : tous les chapitres du niveau choisi), et nombre=<n> en révision libre.
 import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { BookOpen, CloudOff, Undo2, X } from 'lucide-react';
-import { chapitresDe, chargerChapitre, tousLesChapitres, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
+import { BookOpen, CloudOff, Undo2 } from 'lucide-react';
+import { chapitresDe, tousLesChapitres, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
+import { BarreSession } from '../composants/BarreSession';
 import { Chargement, EtatVide } from '../composants/Elements';
-import { Feuille } from '../composants/Feuille';
+import { PanneauCours } from '../composants/PanneauCours';
 import { cartesDe } from '../etat/calculs';
 import { formaterEcart, jourDe } from '../etat/jour';
 import type { CarteRef, Reponse } from '../etat/leitner';
@@ -24,11 +25,11 @@ import {
   type Annulation,
   type ModeSession,
 } from '../etat/session';
-import { extraireSection } from '../outils/extrait-cours';
+import { useDetails } from '../outils/details';
 import { styleMatiere } from '../outils/matiere';
 import { entierDeParametre, useParametresFenetre, useRetour } from '../outils/navigation';
 import { pluriel } from '../partage/texte';
-import { NOMS_TYPES_CARTE, type CarteDetail, type ChapitreDetail, type ChapitreIndex } from '../partage/types';
+import { NOMS_TYPES_CARTE, type CarteDetail, type ChapitreIndex } from '../partage/types';
 
 interface Demande {
   mode: ModeSession;
@@ -69,38 +70,6 @@ function lireDemande(params: URLSearchParams, niveau: FiltreNiveau): Demande {
     return { mode, nombre, chapitres: chapitresDe(matiere, niveau), parent: `/m/${matiere}` };
   }
   return { mode, nombre, chapitres: tousLesChapitres(niveau), parent: mode === 'jour' ? '/' : '/reviser' };
-}
-
-/** Détails des chapitres de la session, chargés en parallèle (un fichier par chapitre). */
-function useDetails(cles: string[]) {
-  const [details, setDetails] = useState<Record<string, ChapitreDetail>>({});
-  const [erreur, setErreur] = useState(false);
-  const [essai, setEssai] = useState(0);
-  const cle = cles.join('|');
-  useEffect(() => {
-    let actif = true;
-    for (const c of cle ? cle.split('|') : []) {
-      chargerChapitre(c).then(
-        (d) => {
-          if (!actif) return;
-          setDetails((x) => (x[c] ? x : { ...x, [c]: d }));
-          // Feuille de style des formules, seulement si un chapitre en a.
-          if (d.formules) void import('katex/dist/katex.min.css');
-        },
-        () => {
-          if (actif) setErreur(true);
-        },
-      );
-    }
-    return () => {
-      actif = false;
-    };
-  }, [cle, essai]);
-  const reessayer = useCallback(() => {
-    setErreur(false);
-    setEssai((n) => n + 1);
-  }, []);
-  return { details, erreur, reessayer };
 }
 
 interface Passage {
@@ -275,30 +244,19 @@ function Session() {
 
   const m = trouverMatiere(ref?.matiere ?? file[0]?.matiere);
   const c = trouverChapitre(ref?.cle);
-  const section = coursOuvert && carte && detail?.cours ? extraireSection(detail.cours.html, carte.section) : null;
   const total = file.length;
 
   if (total === 0 && !boucle) return <SessionVide demande={demande} onRetour={retour} />;
 
   const barre = (
-    <div className="session-tete">
-      <button type="button" className="bouton-icone" onClick={retour} aria-label="Quitter la session">
-        <X size={24} aria-hidden="true" />
-      </button>
-      <div
-        className="session-barre"
-        role="progressbar"
-        aria-label="Cartes faites"
-        aria-valuemin={0}
-        aria-valuemax={total}
-        aria-valuenow={Math.min(position, total)}
-      >
-        <span className="session-barre-valeur" style={{ width: `${total ? (Math.min(position, total) / total) * 100 : 0}%` }} />
-      </div>
-      <span className="session-compteur" aria-hidden="true">
-        {Math.min(position + 1, total)} / {total}
-      </span>
-    </div>
+    <BarreSession
+      faits={position}
+      numero={position + 1}
+      total={total}
+      libelleQuitter="Quitter la session"
+      libelleProgression="Cartes faites"
+      onQuitter={retour}
+    />
   );
 
   if (termine) {
@@ -466,18 +424,7 @@ function Session() {
         </button>
       </div>
       {coursOuvert && (
-        <Feuille titre={section?.titre || 'Dans le cours'} onFermer={() => fermer('cours')}>
-          {section ? (
-            <div className="contenu-html extrait-cours" dangerouslySetInnerHTML={{ __html: section.html }} />
-          ) : (
-            <p className="discret">Cette partie du cours est introuvable.</p>
-          )}
-          {c && (
-            <p className="petit">
-              <Link to={`${urlChapitre(c, 'cours')}#${carte.section}`}>Ouvrir le cours en entier</Link> (quitte la session)
-            </p>
-          )}
-        </Feuille>
+        <PanneauCours detail={detail} chapitre={c} ancre={carte.section} quitte="la session" onFermer={() => fermer('cours')} />
       )}
     </div>
   );

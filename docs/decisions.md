@@ -67,6 +67,20 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - Écran Réviser : les choix de la révision libre ne montrent que les chapitres du niveau qui ont des cartes (ou des questions, pour un quiz). Nombre : 10, 20, 40 ou toutes les cartes ; 5, 10, 20 ou toutes les questions. Le quiz s’ouvre sur `/quiz`, écrit à l’étape 6.
 - « À retravailler » mène à l’onglet Cartes si des cartes sont souvent ratées, sinon à la fiche.
 
+## Quiz (section 10, étape 6)
+
+- Adresse `/quiz`, avec `chapitre`, `chapitres` (révision libre), `matiere` ou `mode=melange`, et `nombre`. Les questions sont tirées au hasard à chaque tentative, et l’ordre des réponses est mélangé à chaque fois.
+- Nombre de questions :
+  - chapitre : 5, 10 ou toutes ; seuls les nombres plus petits que le total sont proposés ;
+  - matière et quiz mélangé : dix, ou toutes s’il y en a moins ;
+  - révision libre : le nombre choisi.
+- Score enregistré à la fin d’une tentative, sous la clé du chapitre, `matiere:<id>`, `melange`, ou `libre` (plusieurs chapitres). On en garde cent par quiz.
+- Meilleur score : le pourcentage le plus haut ; à égalité, celui qui porte sur le plus de questions.
+- Chaque question répondue compte tout de suite dans l’activité du jour (série de jours, écran Progrès), même si on quitte avant la fin.
+- « Refaire les erreurs » n’enregistre ni score ni activité : ces réponses ont déjà été comptées.
+- « Voir dans le cours » ouvre la partie du cours dans un panneau, sans quitter le quiz ; à la fermeture, le focus revient sur le bouton.
+- Clavier : 1 à 4 ou A à D, puis Entrée. Entrée passe aussi à la suite quand le focus est resté sur la réponse choisie.
+
 ## Schémas (section 10)
 
 - Mermaid n’est téléchargé qu’au premier schéma affiché. Les dessins se font un par un et restent en mémoire. La mise en page ELK n’est jamais chargée.

@@ -4,7 +4,7 @@
 //
 // Options : --sans-build (utilise dist/ tel quel), --ecran=<nom> (un seul écran).
 import { execSync } from 'node:child_process';
-import { existsSync, mkdirSync, rmSync, writeFileSync } from 'node:fs';
+import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium, type Page } from 'playwright';
@@ -26,6 +26,25 @@ interface Ecran {
 }
 
 const CHAPITRE = '/m/demo/premiere-mode-d-emploi';
+const QUIZ = `/quiz?chapitre=${encodeURIComponent('demo/premiere-mode-d-emploi')}`;
+
+// Réponses justes et fausses du quiz de démonstration, pour répondre sans dépendre de l'ordre (mélangé).
+const quizDemo = JSON.parse(
+  readFileSync(path.join(racine, 'contenu/demo/premiere-mode-d-emploi/quiz.json'), 'utf8'),
+) as { choix: string[]; bonneReponse: number }[];
+const sansMarkdown = (t: string) => t.replace(/`/g, '').trim();
+const JUSTES = new Set(quizDemo.map((q) => sansMarkdown(q.choix[q.bonneReponse])));
+async function repondre(page: Page, juste: boolean) {
+  const boutons = page.locator('.choix-quiz');
+  for (let i = 0; i < (await boutons.count()); i++) {
+    const texte = sansMarkdown(await boutons.nth(i).locator('.choix-texte').innerText());
+    if (JUSTES.has(texte) === juste) {
+      await boutons.nth(i).click();
+      return;
+    }
+  }
+  throw new Error('réponse introuvable');
+}
 const SESSION = `/session?mode=tout&chapitre=${encodeURIComponent('demo/premiere-mode-d-emploi')}`;
 const ECRANS: Ecran[] = [
   { nom: 'accueil', url: '/', pleinePage: true },
@@ -121,6 +140,39 @@ const ECRANS: Ecran[] = [
     },
   },
   { nom: 'chapitre-quiz', url: `${CHAPITRE}/quiz` },
+  { nom: 'quiz-question', url: QUIZ },
+  {
+    nom: 'quiz-reponse',
+    url: QUIZ,
+    pleinePage: true,
+    preparer: async (page) => {
+      await repondre(page, false);
+      await page.waitForSelector('.quiz-retour');
+    },
+  },
+  {
+    nom: 'quiz-cours',
+    url: QUIZ,
+    preparer: async (page) => {
+      await repondre(page, false);
+      await page.getByRole('button', { name: 'Voir dans le cours' }).click();
+      await page.waitForSelector('dialog.feuille[open]');
+    },
+  },
+  {
+    nom: 'quiz-fin',
+    url: QUIZ,
+    pleinePage: true,
+    preparer: async (page) => {
+      // Deux erreurs, le reste juste.
+      for (let i = 0; i < 20 && !(await page.locator('.quiz-fin').count()); i++) {
+        await repondre(page, i >= 2);
+        await page.waitForSelector('.quiz-retour');
+        await page.keyboard.press('Enter');
+      }
+      await page.waitForSelector('.quiz-fin');
+    },
+  },
   { nom: 'a-verifier', url: '/a-verifier', pleinePage: true },
   { nom: 'introuvable', url: '/m/inconnue' },
 ];
@@ -160,6 +212,14 @@ try {
         colorScheme: theme === 'sombre' ? 'dark' : 'light',
         locale: 'fr-FR',
         reducedMotion: 'reduce',
+      });
+      // Hasard reproductible (ordre des questions et des réponses) : les captures ne changent pas d'une fois à l'autre.
+      await contexte.addInitScript(() => {
+        let x = 42;
+        Math.random = () => {
+          x = (x * 1_103_515_245 + 12_345) % 2_147_483_648;
+          return x / 2_147_483_648;
+        };
       });
       for (const ecran of ECRANS.filter((e) => !ecranDemande || e.nom === ecranDemande)) {
         const page = await contexte.newPage();

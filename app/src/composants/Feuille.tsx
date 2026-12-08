@@ -17,9 +17,13 @@ export function Feuille({
   const id = useId();
   useEffect(() => {
     const dialogue = ref.current;
+    // Le panneau se ferme souvent en changeant d'adresse : il est alors retiré de la page avant
+    // d'être fermé, et le navigateur ne rend pas le focus. On le rend nous-mêmes à ce qui l'avait.
+    const precedent = document.activeElement instanceof HTMLElement ? document.activeElement : null;
     if (dialogue && !dialogue.open) dialogue.showModal();
     return () => {
       if (dialogue?.open) dialogue.close();
+      if (precedent?.isConnected && !precedent.closest('dialog')) precedent.focus({ preventScroll: true });
     };
   }, []);
   return (
