@@ -1,0 +1,261 @@
+[
+  {
+    "id": "imje2m",
+    "type": "date",
+    "recto": "Consulat : dates et chef",
+    "verso": "1799-1804 ; Bonaparte, Premier consul.",
+    "section": "les-regimes"
+  },
+  {
+    "id": "i18js4",
+    "type": "date",
+    "recto": "Premier Empire : dates",
+    "verso": "1804-1814, puis les Cent-Jours en 1815 ; Napoléon Ier.",
+    "section": "les-regimes"
+  },
+  {
+    "id": "w6xi0n",
+    "type": "date",
+    "recto": "Restauration : dates et rois",
+    "verso": "1814-1830 : Louis XVIII puis Charles X.",
+    "section": "les-regimes"
+  },
+  {
+    "id": "bggoe7",
+    "type": "date",
+    "recto": "Monarchie de Juillet : dates et roi",
+    "verso": "1830-1848 : Louis-Philippe Ier ; monarchie libérale et bourgeoise.",
+    "section": "les-regimes"
+  },
+  {
+    "id": "wxvlz0",
+    "type": "definition",
+    "recto": "Démocratie autoritaire",
+    "verso": "Suffrage universel + pouvoir personnel.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "m8l0iy",
+    "type": "definition",
+    "recto": "Plébiscite",
+    "verso": "Vote par oui ou non qui approuve un homme.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "il69a3",
+    "type": "definition",
+    "recto": "Candidature officielle",
+    "verso": "Candidat choisi et favorisé par l’administration.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "o2zy92",
+    "type": "definition",
+    "recto": "Code civil",
+    "verso": "Loi commune à tous (1804) : égalité, propriété, autorité du père.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "hy8y9c",
+    "type": "date",
+    "recto": "Chute de Napoléon : les étapes",
+    "verso": "Île d’Elbe (1814), Cent-Jours et Waterloo (1815), Sainte-Hélène (mort en 1821).",
+    "section": "seance-6-napoleon-1799-1815"
+  },
+  {
+    "id": "8dogdl",
+    "type": "notion",
+    "recto": "Napoléon : légende dorée et légende noire",
+    "verso": "Dorée : Goethe voit en lui « un demi-dieu ». Noire : dès 1814.",
+    "section": "seance-6-napoleon-1799-1815"
+  },
+  {
+    "id": "g4t6q4",
+    "type": "notion",
+    "recto": "Congrès de Vienne : les vainqueurs",
+    "verso": "Autriche, Prusse, Russie, Royaume-Uni.",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "8ku78d",
+    "type": "personnage",
+    "recto": "Metternich",
+    "verso": "Figure centrale du Congrès de Vienne ; pour lui, l’Italie est une « expression géographique ».",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "79bd78",
+    "type": "notion",
+    "recto": "Congrès de Vienne : les deux principes",
+    "verso": "Légitimité dynastique et équilibre des puissances.",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "b9orz5",
+    "type": "definition",
+    "recto": "Légitimité dynastique",
+    "verso": "Le trône revient à la famille d’avant la Révolution.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "103jww",
+    "type": "definition",
+    "recto": "Équilibre des puissances",
+    "verso": "Aucun État ne doit dominer les autres.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "h56cix",
+    "type": "definition",
+    "recto": "Concert européen",
+    "verso": "Les grandes puissances négocient ensemble pour garder la paix et l’ordre.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "p90m25",
+    "type": "definition",
+    "recto": "Sainte-Alliance",
+    "verso": "Pacte chrétien Russie-Autriche-Prusse (26 septembre 1815) contre les révolutions.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "qhcah8",
+    "type": "date",
+    "recto": "Quadruple-Alliance",
+    "verso": "Novembre 1815 : la Sainte-Alliance avec le Royaume-Uni.",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "k1dwpc",
+    "type": "notion",
+    "recto": "Congrès de Vienne : les États tampons autour de la France",
+    "verso": "Pays-Bas avec la Belgique, Suisse, Savoie et Nice.",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "baw18n",
+    "type": "definition",
+    "recto": "Mouvement des nationalités",
+    "verso": "Volonté d’un peuple d’avoir son État ; pas encore le nationalisme (fin XIXe).",
+    "section": "notions-cles"
+  },
+  {
+    "id": "c691oz",
+    "type": "date",
+    "recto": "Massacre de Chio",
+    "verso": "1822, par les Ottomans ; tableau de Delacroix en 1824.",
+    "section": "seance-8-l-eveil-des-nationalites-1815-1830"
+  },
+  {
+    "id": "1gcnrq",
+    "type": "definition",
+    "recto": "Philhellénisme",
+    "verso": "Soutien européen à la cause grecque.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "1b67kn",
+    "type": "date",
+    "recto": "Indépendance de la Grèce",
+    "verso": "1830.",
+    "section": "seance-8-l-eveil-des-nationalites-1815-1830"
+  },
+  {
+    "id": "rtdxts",
+    "type": "definition",
+    "recto": "Charte de 1814",
+    "verso": "Texte accordé par le roi, pas une constitution votée ; compromis avec 1789.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "on863k",
+    "type": "definition",
+    "recto": "Suffrage censitaire",
+    "verso": "Seuls votent ceux qui paient assez d’impôt (environ 100 000 électeurs sous la Restauration).",
+    "section": "notions-cles"
+  },
+  {
+    "id": "lzmm3b",
+    "type": "definition",
+    "recto": "Ultras",
+    "verso": "Royalistes extrêmes, « plus royalistes que le roi ».",
+    "section": "notions-cles"
+  },
+  {
+    "id": "q55k6x",
+    "type": "definition",
+    "recto": "Libéralisme",
+    "verso": "Défense des libertés individuelles, État limité.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "6x4kj1",
+    "type": "notion",
+    "recto": "Restauration : les trois tendances",
+    "verso": "Ultras (contre-révolution), constitutionnels (la Charte), libéraux (Benjamin Constant).",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "uxp2c6",
+    "type": "notion",
+    "recto": "Charles X : le virage ultra",
+    "verso": "Roi en 1824 ; milliard des émigrés (1825), ministère Polignac (1829).",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "90uvaa",
+    "type": "notion",
+    "recto": "Ordonnances de Saint-Cloud",
+    "verso": "Juillet 1830 : presse suspendue, Chambre dissoute, vote restreint.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "77ea2o",
+    "type": "date",
+    "recto": "Trois Glorieuses",
+    "verso": "27-29 juillet 1830 : bourgeoisie et peuple contre la noblesse.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "9a0h3y",
+    "type": "personnage",
+    "recto": "Louis-Philippe",
+    "verso": "« Roi des Français » de 1830 à 1848 ; régime bourgeois, suffrage toujours censitaire.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "op40ko",
+    "type": "notion",
+    "recto": "Les trois droites (René Rémond)",
+    "verso": "Bonapartiste, légitimiste, orléaniste.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "2ll0m4",
+    "type": "definition",
+    "recto": "Ordonnance",
+    "verso": "Décision du roi seul.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "xn2b7v",
+    "type": "definition",
+    "recto": "Émigrés",
+    "verso": "Nobles partis pendant la Révolution, biens confisqués.",
+    "section": "notions-cles"
+  },
+  {
+    "id": "1ojcuj",
+    "type": "definition",
+    "recto": "Romantisme",
+    "verso": "Art des sentiments et des peuples (Delacroix, Hugo, Byron).",
+    "section": "notions-cles"
+  },
+  {
+    "id": "ie6332",
+    "type": "vocabulaire",
+    "recto": "Musulman, islamique, islamiste",
+    "verso": "Qui pratique l’islam / où l’islam domine / projet politique.",
+    "section": "notions-cles"
+  }
+]

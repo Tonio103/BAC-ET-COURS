@@ -1,0 +1,16 @@
+{
+  "matiere": "physique-chimie",
+  "niveau": "premiere",
+  "titre": "Suivi et modélisation d’un système chimique",
+  "ordre": 4,
+  "origine": "fiche-claude",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Fiche de révision : chap. 4, Suivi et modélisation d’un système chimique",
+      "auteur": "Claude",
+      "date": "1er novembre 2026"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-09"
+}

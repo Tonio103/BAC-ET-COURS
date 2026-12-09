@@ -1,0 +1,45 @@
+{
+  "matiere": "enseignement-scientifique",
+  "niveau": "premiere",
+  "titre": "La cellule vivante et la membrane plasmique",
+  "ordre": 2,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "L’essentiel sur la théorie cellulaire : des progrès techniques à la théorie scientifique",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "2019",
+      "url": "https://eduscol.education.fr/document/25354/download",
+      "consulte": "2026-12-09"
+    },
+    {
+      "titre": "L’essentiel sur la théorie cellulaire : débats et controverse",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "2019",
+      "url": "https://eduscol.education.fr/document/25357/download",
+      "consulte": "2026-12-09"
+    },
+    {
+      "titre": "L’essentiel sur la membrane plasmique",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "2019",
+      "url": "https://eduscol.education.fr/document/25360/download",
+      "consulte": "2026-12-09"
+    },
+    {
+      "titre": "Histoire de la construction du modèle de la membrane plasmique",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "2019",
+      "url": "https://eduscol.education.fr/document/25366/download",
+      "consulte": "2026-12-09"
+    },
+    {
+      "titre": "Programme d’enseignement scientifique de première générale, partie 1.3",
+      "auteur": "Bulletin officiel n° 25 du 22 juin 2023",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Annexe%20%E2%80%93%20Programme%20d%E2%80%99enseignement%20scientifique%20de%20%20premi%C3%A8re%20g%C3%A9n%C3%A9rale-365055.pdf",
+      "consulte": "2026-12-09"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-09"
+}

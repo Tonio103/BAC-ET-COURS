@@ -1,0 +1,145 @@
+[
+  {
+    "id": "u0rmjs",
+    "question": "Qu’est-ce qu’un oxydant ?",
+    "choix": [
+      "Une espèce qui donne des électrons",
+      "Une espèce qui reçoit des électrons",
+      "Une perte d’électrons",
+      "Un atome seul et neutre"
+    ],
+    "bonneReponse": 1,
+    "explication": "L’oxydant reçoit (capte) des électrons : il est réduit.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "a6utb4",
+    "question": "Dans la demi-équation Al = Al³⁺ + 3e⁻, que fait l’aluminium Al ?",
+    "choix": [
+      "Il reçoit 3 électrons : c’est un oxydant",
+      "Il est réduit",
+      "Il donne 3 électrons : c’est un réducteur",
+      "Il ne change pas"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les électrons sont de l’autre côté de Al : il les donne, c’est un réducteur, et il est oxydé.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "xvxsm7",
+    "question": "Pour équilibrer les O d’une demi-équation, on ajoute :",
+    "choix": [
+      "des H₂O",
+      "des H⁺",
+      "des e⁻",
+      "des O₂"
+    ],
+    "bonneReponse": 0,
+    "explication": "On équilibre les O avec des H₂O, puis les H avec des H⁺, puis les charges avec des e⁻.",
+    "section": "methode-ecrire-une-demi-equation"
+  },
+  {
+    "id": "hbqyjd",
+    "question": "Pour combiner deux demi-équations, que faut-il égaliser ?",
+    "choix": [
+      "Les charges",
+      "Les masses",
+      "Les coefficients des réactifs",
+      "Le nombre d’électrons donnés et reçus"
+    ],
+    "bonneReponse": 3,
+    "explication": "On multiplie les demi-équations pour avoir autant d’e⁻ donnés que reçus ; ils s’éliminent quand on additionne.",
+    "section": "methode-ecrire-l-equation-d-oxydoreduction"
+  },
+  {
+    "id": "1ty810",
+    "question": "Pour I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻, quelle est la quantité finale de S₂O₃²⁻ ?",
+    "choix": [
+      "n(S₂O₃²⁻)ᵢ − x_f",
+      "n(S₂O₃²⁻)ᵢ − 2x_f",
+      "n(S₂O₃²⁻)ᵢ + 2x_f",
+      "2n(S₂O₃²⁻)ᵢ − x_f"
+    ],
+    "bonneReponse": 1,
+    "explication": "C’est un réactif de coefficient 2 : n_f = nᵢ − 2x_f. Le coefficient multiplie x, jamais n.",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "1pu7vd",
+    "question": "Au départ, 0,30 mol de I₂ et 0,50 mol de S₂O₃²⁻ (I₂ + 2 S₂O₃²⁻ → …). Quel réactif est limitant ?",
+    "choix": [
+      "I₂, car 0,30 < 0,50",
+      "I₂, avec x_max = 0,30 mol",
+      "Aucun : le mélange est stœchiométrique",
+      "S₂O₃²⁻, avec x_max = 0,25 mol"
+    ],
+    "bonneReponse": 3,
+    "explication": "I₂ donne x = 0,30 mol et S₂O₃²⁻ donne x = 0,25 mol : le plus petit l’emporte.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "drvl9o",
+    "question": "Fe³⁺ + 3 HO⁻ → Fe(OH)₃, avec 1,0 mmol de Fe³⁺ et 5,0 mmol de HO⁻ : que vaut x_max ?",
+    "choix": [
+      "5,0 mmol",
+      "1,7 mmol",
+      "1,0 mmol",
+      "3,0 mmol"
+    ],
+    "bonneReponse": 2,
+    "explication": "Hypothèse Fe³⁺ : 1,0 mmol ; hypothèse HO⁻ : 5,0 / 3 ≈ 1,7 mmol. On garde le plus petit.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "qgbp2a",
+    "question": "Une transformation est non totale quand :",
+    "choix": [
+      "x_f < x_max",
+      "x_f = x_max",
+      "tous les réactifs sont limitants",
+      "x vaut 0 à l’état initial"
+    ],
+    "bonneReponse": 0,
+    "explication": "Dans ce cas, x_f se détermine avec une mesure à l’état final (masse, volume…).",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "h9d6ls",
+    "question": "Que représente l’avancement x ?",
+    "choix": [
+      "La masse de produit formée",
+      "Le nombre de fois que la « recette » de l’équation a été faite, en moles",
+      "Une quantité différente pour chaque espèce",
+      "La charge totale des réactifs"
+    ],
+    "bonneReponse": 1,
+    "explication": "x est un compteur, en moles : il vaut 0 au début et a la même valeur pour toutes les espèces.",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "buwf94",
+    "question": "Dans une équation, S₄O₆²⁻ est écrit sans rien devant. Que vaut son coefficient ?",
+    "choix": [
+      "4",
+      "6",
+      "1",
+      "2"
+    ],
+    "bonneReponse": 2,
+    "explication": "Rien devant = coefficient 1 ; 4 et 6 sont des indices, 2− est la charge.",
+    "section": "raisonnements-types-et-pieges"
+  },
+  {
+    "id": "8am0h1",
+    "question": "Comment calcule-t-on n à partir d’une solution ?",
+    "choix": [
+      "n = m / M",
+      "n = V / V_m",
+      "n = m × M",
+      "n = C × V, avec V en L"
+    ],
+    "bonneReponse": 3,
+    "explication": "Rappel de seconde : n = C × V pour une solution, n = m / M pour une masse, n = V / V_m pour un gaz.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  }
+]

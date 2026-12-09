@@ -1,0 +1,16 @@
+{
+  "matiere": "anglais-llce",
+  "niveau": "premiere",
+  "titre": "The Great Gatsby",
+  "ordre": 1,
+  "origine": "fiche-claude",
+  "sources": [],
+  "references": [
+    {
+      "titre": "The Great Gatsby : fiche de révision pour le commentaire LLCE",
+      "auteur": "Claude",
+      "date": "3 novembre 2026"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-09"
+}

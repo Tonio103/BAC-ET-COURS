@@ -1,0 +1,171 @@
+[
+  {
+    "id": "tlrwdf",
+    "question": "Quand *The Importance of Being Earnest* a-t-elle été créée ?",
+    "choix": [
+      "Le 14 février 1895",
+      "En 1890",
+      "Le 25 mai 1895",
+      "En 1899"
+    ],
+    "bonneReponse": 0,
+    "explication": "Créée le 14 février 1895 au St James’s Theatre de Londres, la pièce est publiée en 1899.",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "slfhx0",
+    "question": "Que signifie l’adjectif *earnest* ?",
+    "choix": [
+      "Joyeux, plein d’entrain",
+      "Riche, bien né",
+      "Sérieux, sincère, honnête",
+      "Oisif, désœuvré"
+    ],
+    "bonneReponse": 2,
+    "explication": "*earnest* veut dire sérieux, sincère, honnête ; *Ernest* est le prénom, d’où le jeu de mots du titre.",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "ysvlin",
+    "question": "Qu’est-ce que le *Bunburying* ?",
+    "choix": [
+      "Un baptême à l’âge adulte",
+      "Un prétexte inventé pour s’éclipser",
+      "Un sermon passe-partout",
+      "Une demande en mariage dans les formes"
+    ],
+    "bonneReponse": 1,
+    "explication": "Algernon invente l’ami malade Bunbury pour partir quand il veut ; Jack s’invente de même un frère débauché.",
+    "section": "l-hypocrisie-la-double-vie-le-bunburying"
+  },
+  {
+    "id": "wmxzb2",
+    "question": "Pourquoi Lady Bracknell refuse-t-elle que Gwendolen épouse Jack ?",
+    "choix": [
+      "Il n’a pas de revenus",
+      "Il est libéral",
+      "Il habite à la campagne",
+      "Il a été trouvé bébé dans un sac à main"
+    ],
+    "bonneReponse": 3,
+    "explication": "Jack a été trouvé au vestiaire de la gare Victoria : elle refuse que sa fille épouse « un vestiaire ».",
+    "section": "acte-i-londres-chez-algernon"
+  },
+  {
+    "id": "6k3jt0",
+    "question": "Pourquoi Lady Bracknell trouve-t-elle soudain Cecily séduisante ?",
+    "choix": [
+      "Elle apprend sa fortune",
+      "Elle découvre que Cecily est sa nièce",
+      "Cecily lui parle de Bunbury",
+      "Chasuble fait l’éloge de Cecily"
+    ],
+    "bonneReponse": 0,
+    "explication": "« A hundred and thirty thousand pounds! » : elle ignore Cecily jusqu’à connaître sa dot (acte III).",
+    "section": "le-mariage-l-argent-et-le-rang"
+  },
+  {
+    "id": "3ih4bp",
+    "question": "Qui dit « All women become like their mothers. That is their tragedy. No man does. That’s his. » ?",
+    "choix": [
+      "Lady Bracknell",
+      "Gwendolen",
+      "Jack",
+      "Algernon"
+    ],
+    "bonneReponse": 3,
+    "explication": "C’est Algernon, à l’acte I ; la fiche cite la réplique comme exemple d’*epigram*.",
+    "section": "les-femmes-et-les-roles-de-genre"
+  },
+  {
+    "id": "3j4gro",
+    "question": "Qui a perdu le bébé Jack, 28 ans plus tôt ?",
+    "choix": [
+      "Lady Bracknell",
+      "Miss Prism",
+      "Lane",
+      "Le Dr Chasuble"
+    ],
+    "bonneReponse": 1,
+    "explication": "Par distraction, Miss Prism a mis son manuscrit dans le landau et le bébé dans le sac à main, oublié à la gare Victoria.",
+    "section": "acte-iii-le-salon-du-manoir"
+  },
+  {
+    "id": "14f5t1",
+    "question": "Quel procédé reconnaît-on dans « It is awfully hard work doing nothing » ?",
+    "choix": [
+      "Une ironie dramatique",
+      "Une didascalie",
+      "Un paradoxe",
+      "Un nom parlant"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le paradoxe réunit deux idées contradictoires : travailler dur à ne rien faire.",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "cchtr5",
+    "question": "En quoi consiste l’ironie dramatique dans la pièce ?",
+    "choix": [
+      "Le public sait que « Ernest » n’existe pas, les jeunes filles non",
+      "Les jeunes filles parlent en chœur",
+      "Lady Bracknell gouverne la famille",
+      "Lane ment sur les concombres"
+    ],
+    "bonneReponse": 0,
+    "explication": "Gwendolen fait ainsi l’éloge de la sincérité de Jack, qui lui ment depuis le début.",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "pprbt0",
+    "question": "Que reproche George Bernard Shaw à la pièce ?",
+    "choix": [
+      "Son immoralité",
+      "Son manque de rythme",
+      "Une satire trop violente",
+      "De faire rire sans émouvoir"
+    ],
+    "bonneReponse": 3,
+    "explication": "Pour Shaw, une comédie doit toucher autant qu’amuser ; dans une lettre plus tardive, il juge la pièce *heartless*.",
+    "section": "en-1895"
+  },
+  {
+    "id": "77i4im",
+    "question": "Comment Jack découvre-t-il qu’il s’appelle vraiment Ernest ?",
+    "choix": [
+      "Par le journal de Cecily",
+      "Par son billet de train",
+      "Par les listes de l’armée",
+      "Par le registre de Chasuble"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les *Army Lists* donnent le prénom de son père, Ernest John : Jack s’appelle donc vraiment Ernest.",
+    "section": "acte-iii-le-salon-du-manoir"
+  },
+  {
+    "id": "dgqkw4",
+    "question": "D’où vient le nom de Jack, Worthing ?",
+    "choix": [
+      "Du nom de son père",
+      "D’un billet de train pour une station balnéaire",
+      "D’un roman de Miss Prism",
+      "D’un domaine de Lady Bracknell"
+    ],
+    "bonneReponse": 1,
+    "explication": "Son nom vient d’un billet de train (Worthing, une station balnéaire) : son identité tient dans un sac à main.",
+    "section": "le-nom-l-identite-l-apparence"
+  },
+  {
+    "id": "wu5n5l",
+    "question": "À l’acte II, pourquoi Jack arrive-t-il en grand deuil ?",
+    "choix": [
+      "Pour annoncer la mort de son frère Ernest",
+      "Pour l’enterrement de Bunbury",
+      "Pour la mort de son tuteur",
+      "Pour pleurer son père"
+    ],
+    "bonneReponse": 0,
+    "explication": "Il annonce la mort d’Ernest alors que « Ernest », c’est-à-dire Algernon, est dans la salle à manger : comique de situation pur.",
+    "section": "acte-ii-le-jardin-du-manoir-de-jack"
+  }
+]

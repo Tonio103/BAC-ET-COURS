@@ -1,0 +1,142 @@
+[
+  {
+    "id": "j4iikh",
+    "type": "notion",
+    "recto": "D’où viennent les noyaux des éléments chimiques stables ?",
+    "verso": "De réactions nucléaires dans les étoiles, à partir de l’hydrogène initial.",
+    "section": "des-elements-chimiques-nes-dans-les-etoiles"
+  },
+  {
+    "id": "agogc8",
+    "type": "notion",
+    "recto": "De quels éléments l’Univers connu est-il surtout formé ?",
+    "verso": "D’hydrogène et d’hélium.",
+    "section": "des-elements-chimiques-nes-dans-les-etoiles"
+  },
+  {
+    "id": "fsrond",
+    "type": "notion",
+    "recto": "De quels éléments la Terre est-elle surtout constituée, d’après le programme ?",
+    "verso": "Oxygène, hydrogène, fer, silicium, magnésium.",
+    "section": "des-elements-chimiques-nes-dans-les-etoiles"
+  },
+  {
+    "id": "uktsec",
+    "type": "notion",
+    "recto": "De quels éléments les êtres vivants sont-ils surtout constitués ?",
+    "verso": "Carbone, hydrogène, oxygène, azote.",
+    "section": "des-elements-chimiques-nes-dans-les-etoiles"
+  },
+  {
+    "id": "d1zro1",
+    "type": "definition",
+    "recto": "Nucléons",
+    "verso": "Les particules du noyau : les protons et les neutrons.",
+    "section": "le-noyau-et-son-ecriture"
+  },
+  {
+    "id": "yq4asz",
+    "type": "notion",
+    "recto": "Dans l’écriture $^{235}_{92}\\text{U}$, que donnent 235 et 92 ?",
+    "verso": "235 : le nombre de nucléons. 92 : le nombre de protons.",
+    "section": "le-noyau-et-son-ecriture"
+  },
+  {
+    "id": "if2v1q",
+    "type": "notion",
+    "recto": "Combien de neutrons compte le noyau d’uranium 235 ?",
+    "verso": "143 : 235 nucléons, dont 92 protons.",
+    "section": "le-noyau-et-son-ecriture"
+  },
+  {
+    "id": "txqk0e",
+    "type": "definition",
+    "recto": "Fission nucléaire",
+    "verso": "Un noyau lourd se casse en deux noyaux plus légers, en libérant quelques neutrons.",
+    "section": "la-fission"
+  },
+  {
+    "id": "htxs5x",
+    "type": "notion",
+    "recto": "Quelle particule peut provoquer la fission d’un noyau d’uranium 235 ?",
+    "verso": "Un neutron, par son impact sur le noyau.",
+    "section": "la-fission"
+  },
+  {
+    "id": "69lg1t",
+    "type": "definition",
+    "recto": "Réaction en chaîne",
+    "verso": "Les neutrons libérés par une fission font fissionner d’autres noyaux d’uranium 235, et ainsi de suite.",
+    "section": "la-fission"
+  },
+  {
+    "id": "z9t5tu",
+    "type": "notion",
+    "recto": "Combien de neutrons libère chaque fission d’uranium 235 ?",
+    "verso": "De 2 à 3.",
+    "section": "la-fission"
+  },
+  {
+    "id": "51y4la",
+    "type": "date",
+    "recto": "Quand et où la fission a-t-elle été découverte ?",
+    "verso": "À Berlin, en décembre 1938 (Lise Meitner, Otto Hahn, Fritz Strassmann).",
+    "section": "la-fission"
+  },
+  {
+    "id": "cbube1",
+    "type": "definition",
+    "recto": "Fusion nucléaire",
+    "verso": "Des noyaux très légers se combinent pour former un noyau plus lourd.",
+    "section": "la-fusion"
+  },
+  {
+    "id": "fg4bpr",
+    "type": "notion",
+    "recto": "Que sont le deutérium et le tritium ?",
+    "verso": "Deux isotopes de l’hydrogène : leurs noyaux comptent 2 et 3 nucléons.",
+    "section": "la-fusion"
+  },
+  {
+    "id": "k3to25",
+    "type": "notion",
+    "recto": "Comment reconnaître une fusion ou une fission dans une équation ?",
+    "verso": "Noyau lourd cassé en noyaux plus légers : fission. Noyaux légers réunis : fusion.",
+    "section": "la-fusion"
+  },
+  {
+    "id": "sv624m",
+    "type": "notion",
+    "recto": "Quelle énergie libère la fission d’un noyau d’uranium ?",
+    "verso": "Environ 200 MeV, contre de l’ordre de 1 eV par atome pour une combustion.",
+    "section": "l-energie-liberee"
+  },
+  {
+    "id": "icda58",
+    "type": "formule",
+    "recto": "Quelle relation relie la perte de masse à l’énergie libérée ?",
+    "verso": "$E = \\Delta m \\cdot c^2$, la relation d’Einstein (1905).",
+    "section": "l-energie-liberee"
+  },
+  {
+    "id": "dri620",
+    "type": "notion",
+    "recto": "Par nucléon, quelle réaction libère le plus d’énergie, la fusion ou la fission ?",
+    "verso": "La fusion.",
+    "section": "l-energie-liberee"
+  },
+  {
+    "id": "t8kzac",
+    "type": "definition",
+    "recto": "Nucléosynthèse primordiale",
+    "verso": "Formation de noyaux légers (hélium, deutérium, un peu de lithium) dans les premières minutes après le Big Bang.",
+    "section": "juste-apres-le-big-bang"
+  },
+  {
+    "id": "rsg0so",
+    "type": "notion",
+    "recto": "Où se forment les éléments plus lourds que le fer ?",
+    "verso": "Lors de l’explosion des étoiles massives.",
+    "section": "dans-les-etoiles"
+  }
+]

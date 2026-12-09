@@ -1,0 +1,132 @@
+[
+  {
+    "id": "4l4q16",
+    "question": "Quel régime gouverne la France de 1814 à 1830 ?",
+    "choix": [
+      "Le Premier Empire",
+      "La Monarchie de Juillet",
+      "La Restauration",
+      "Le Consulat"
+    ],
+    "bonneReponse": 2,
+    "explication": "La Restauration (1814-1830) voit régner Louis XVIII puis Charles X.",
+    "section": "les-regimes"
+  },
+  {
+    "id": "ywwek7",
+    "question": "Comment la fiche définit-elle la démocratie autoritaire de Napoléon ?",
+    "choix": [
+      "Le suffrage universel associé à un pouvoir personnel",
+      "Le vote réservé à ceux qui paient assez d’impôt",
+      "Un pouvoir partagé entre le roi et deux chambres",
+      "Les grandes puissances qui négocient ensemble"
+    ],
+    "bonneReponse": 0,
+    "explication": "Suffrage universel + pouvoir personnel, avec plébiscites, censure et candidature officielle.",
+    "section": "seance-6-napoleon-1799-1815"
+  },
+  {
+    "id": "55o814",
+    "question": "Que garde le Code civil de 1804, malgré l’égalité devant la loi ?",
+    "choix": [
+      "Le suffrage censitaire",
+      "La légitimité dynastique",
+      "La censure des journaux",
+      "La domination du père, du mari et du patron"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le Code civil, diffusé en Europe, affirme l’égalité devant la loi et la propriété, mais garde la domination du père, du mari et du patron.",
+    "section": "seance-6-napoleon-1799-1815"
+  },
+  {
+    "id": "613lgk",
+    "question": "Quels sont les deux principes du Congrès de Vienne ?",
+    "choix": [
+      "Souveraineté nationale et égalité devant la loi",
+      "Légitimité dynastique et équilibre des puissances",
+      "Libéralisme et mouvement des nationalités",
+      "Démocratie autoritaire et plébiscite"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le trône revient à la famille d’avant la Révolution, et aucun État ne doit dominer les autres.",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "3f8g1q",
+    "question": "Quels pays forment la Sainte-Alliance le 26 septembre 1815 ?",
+    "choix": [
+      "La France, l’Autriche et le Royaume-Uni",
+      "La Prusse, le Royaume-Uni et l’Espagne",
+      "La Russie, l’Autriche et la Prusse",
+      "La Russie, la France et la Grèce"
+    ],
+    "bonneReponse": 2,
+    "explication": "Russie, Autriche et Prusse ; le Royaume-Uni s’y joint en novembre 1815 (Quadruple-Alliance).",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "q3hu2b",
+    "question": "Quel événement de 1822 indigne l’Europe ?",
+    "choix": [
+      "Le massacre de Chio",
+      "La bataille de Waterloo",
+      "Les ordonnances de Saint-Cloud",
+      "Le milliard des émigrés"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le massacre de Chio par les Ottomans (1822) mobilise Delacroix, Hugo, Byron et les comités philhellènes.",
+    "section": "seance-8-l-eveil-des-nationalites-1815-1830"
+  },
+  {
+    "id": "d7szos",
+    "question": "Que décident les ordonnances de Saint-Cloud, en juillet 1830 ?",
+    "choix": [
+      "Le Code civil et les 130 départements",
+      "La Charte et les deux chambres",
+      "Le milliard des émigrés",
+      "Presse suspendue, Chambre dissoute, vote restreint"
+    ],
+    "bonneReponse": 3,
+    "explication": "Elles déclenchent les Trois Glorieuses (27-29 juillet 1830).",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "1x8gav",
+    "question": "Sous la Restauration, qui élit les députés ?",
+    "choix": [
+      "Tous les citoyens, au suffrage universel",
+      "Ceux qui paient assez d’impôt, environ 100 000 électeurs",
+      "Le roi seul, par ordonnance",
+      "Les pairs nommés par le roi"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le suffrage est censitaire : environ 100 000 électeurs. Les pairs, eux, sont nommés par le roi.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "joznow",
+    "question": "Quelle formule, à l’attribution discutée, est associée à Guizot ?",
+    "choix": [
+      "« Un demi-dieu »",
+      "« Expression géographique »",
+      "« Enrichissez-vous »",
+      "« Plus royalistes que le roi »"
+    ],
+    "bonneReponse": 2,
+    "explication": "La fiche cite « Enrichissez-vous » pour Guizot et précise que cette attribution est discutée.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "y1xkx7",
+    "question": "Selon René Rémond, quelles sont les trois droites françaises ?",
+    "choix": [
+      "Ultra, constitutionnelle, libérale",
+      "Bonapartiste, légitimiste, orléaniste",
+      "Consulaire, impériale, royale",
+      "Catholique, libérale, nationale"
+    ],
+    "bonneReponse": 1,
+    "explication": "C’est le bilan de la séance 9 : droites bonapartiste, légitimiste et orléaniste.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  }
+]

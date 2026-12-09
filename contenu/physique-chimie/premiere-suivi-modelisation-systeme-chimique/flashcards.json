@@ -1,0 +1,240 @@
+[
+  {
+    "id": "56j2s5",
+    "type": "definition",
+    "recto": "Atome",
+    "verso": "La plus petite « brique », seule et neutre (ex. : I, Cu, Al).",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "hhk9qj",
+    "type": "definition",
+    "recto": "Molécule",
+    "verso": "Plusieurs atomes liés, sans charge (ex. : I₂, O₂).",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "vh6aph",
+    "type": "definition",
+    "recto": "Ion",
+    "verso": "Atome ou groupe d’atomes qui a gagné ou perdu des électrons, donc chargé (ex. : Cu²⁺).",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "p638cy",
+    "type": "definition",
+    "recto": "Mole (mol)",
+    "verso": "Un nombre de particules (6,02 × 10²³), comme une douzaine ; ce n’est pas une masse.",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "9x804u",
+    "type": "definition",
+    "recto": "Réactif et produit",
+    "verso": "Réactif : consommé, à gauche de la flèche. Produit : formé, à droite.",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "qgdm1i",
+    "type": "notion",
+    "recto": "Lire une formule : chiffre en bas, signe en haut, chiffre devant",
+    "verso": "En bas : nombre d’atomes. En haut : charge de l’ion. Devant : coefficient stœchiométrique.",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "kk081b",
+    "type": "notion",
+    "recto": "Conservation de la matière",
+    "verso": "Les atomes ne sont ni créés ni détruits : ils se réarrangent.",
+    "section": "vocabulaire-de-base"
+  },
+  {
+    "id": "glrsos",
+    "type": "definition",
+    "recto": "Réaction d’oxydoréduction",
+    "verso": "Transfert d’électrons entre deux réactifs.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "c9mppb",
+    "type": "definition",
+    "recto": "Réducteur",
+    "verso": "Espèce qui donne (cède) des électrons.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "u7mj9k",
+    "type": "definition",
+    "recto": "Oxydant",
+    "verso": "Espèce qui reçoit (capte) des électrons.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "3lorbr",
+    "type": "definition",
+    "recto": "Oxydation",
+    "verso": "Perte d’électrons, subie par le réducteur.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "c9s9zj",
+    "type": "definition",
+    "recto": "Réduction",
+    "verso": "Gain d’électrons, subi par l’oxydant.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "frny3b",
+    "type": "definition",
+    "recto": "Couple redox",
+    "verso": "Un oxydant et un réducteur conjugués, notés Ox / Red (oxydant en premier).",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "hhqknz",
+    "type": "notion",
+    "recto": "Que subit l’oxydant ? Et le réducteur ?",
+    "verso": "L’oxydant est réduit ; le réducteur est oxydé.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "rzvgk0",
+    "type": "notion",
+    "recto": "Demi-équation : électrons du même côté que l’espèce",
+    "verso": "Elle les reçoit : c’est un oxydant (ex. : Cu²⁺ + 2e⁻ = Cu).",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "dcjcpj",
+    "type": "notion",
+    "recto": "Avec quoi réagit l’oxydant d’un couple ?",
+    "verso": "Avec le réducteur de l’autre couple ; jamais deux oxydants ni deux réducteurs parmi les réactifs.",
+    "section": "oxydoreduction-les-definitions"
+  },
+  {
+    "id": "64jbdh",
+    "type": "autre",
+    "recto": "Demi-équation : les étapes",
+    "verso": "Les deux espèces de part et d’autre du = ; éléments autres que H et O ; O avec H₂O ; H avec H⁺ ; charges avec e⁻.",
+    "section": "methode-ecrire-une-demi-equation"
+  },
+  {
+    "id": "25kerw",
+    "type": "formule",
+    "recto": "Demi-équation du couple MnO₄⁻ / Mn²⁺",
+    "verso": "MnO₄⁻ + 8H⁺ + 5e⁻ = Mn²⁺ + 4H₂O",
+    "section": "methode-ecrire-une-demi-equation"
+  },
+  {
+    "id": "05ljir",
+    "type": "autre",
+    "recto": "Combiner deux demi-équations",
+    "verso": "Multiplier pour avoir autant d’e⁻ donnés que reçus, puis additionner : les e⁻ s’éliminent.",
+    "section": "methode-ecrire-l-equation-d-oxydoreduction"
+  },
+  {
+    "id": "jqx7qx",
+    "type": "formule",
+    "recto": "Aluminium + ions cuivre(II) : l’équation",
+    "verso": "3 Cu²⁺(aq) + 2 Al(s) → 3 Cu(s) + 2 Al³⁺(aq)",
+    "section": "methode-ecrire-l-equation-d-oxydoreduction"
+  },
+  {
+    "id": "dq2olz",
+    "type": "notion",
+    "recto": "Demi-équation, combinaison, équation finale : qu’équilibre-t-on ?",
+    "verso": "Demi-équation : les charges (avec e⁻). Combinaison : les électrons. Équation finale : contrôle des charges.",
+    "section": "methode-ecrire-l-equation-d-oxydoreduction"
+  },
+  {
+    "id": "oyflr9",
+    "type": "definition",
+    "recto": "Avancement x",
+    "verso": "Grandeur (en mol) proportionnelle aux quantités consommées et formées ; 0 à l’état initial.",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "unez7h",
+    "type": "formule",
+    "recto": "Quantité consommée ou formée",
+    "verso": "$n_{\\text{consommé ou formé}} = \\text{coefficient} \\times x$",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "pqpij0",
+    "type": "formule",
+    "recto": "Quantité finale d’un réactif",
+    "verso": "$n_f = n_i - \\text{coefficient} \\times x_f$",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "kltxr4",
+    "type": "formule",
+    "recto": "Quantité finale d’un produit",
+    "verso": "$n_f = n_i + \\text{coefficient} \\times x_f$",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "b2y59r",
+    "type": "autre",
+    "recto": "Piège : écrire n(3 HO⁻) ?",
+    "verso": "Non : l’espèce est HO⁻, le 3 est le coefficient et va devant x (n(HO⁻)ᵢ − 3x).",
+    "section": "l-avancement-x"
+  },
+  {
+    "id": "iak0b6",
+    "type": "definition",
+    "recto": "Réactif limitant",
+    "verso": "Réactif épuisé qui arrête la réaction : celui qui donne le x_max le plus petit.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "ai7b0o",
+    "type": "notion",
+    "recto": "Trouver x_max",
+    "verso": "Supposer chaque réactif limitant (quantité finale = 0), calculer x_max pour chacun, garder le plus petit.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "9dveic",
+    "type": "formule",
+    "recto": "Raccourci pour x_max",
+    "verso": "x_max = nᵢ du réactif limitant / son coefficient.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "l3hg1b",
+    "type": "definition",
+    "recto": "Mélange stœchiométrique",
+    "verso": "Les x_max de tous les réactifs sont égaux : ils s’épuisent en même temps.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "tppbqm",
+    "type": "notion",
+    "recto": "Transformation totale ou non totale ?",
+    "verso": "Totale : x_f = x_max. Non totale : x_f < x_max, trouvé par une mesure à l’état final.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "9pyrkt",
+    "type": "formule",
+    "recto": "Quantité de matière : masse, solution, gaz",
+    "verso": "n = m / M ; n = C × V (V en L) ; n = V / V_m.",
+    "section": "tableau-d-avancement-et-avancement-maximal"
+  },
+  {
+    "id": "m9sbnb",
+    "type": "autre",
+    "recto": "Unité pour comparer des quantités de réactifs",
+    "verso": "Les moles, jamais les grammes.",
+    "section": "raisonnements-types-et-pieges"
+  },
+  {
+    "id": "wgkyd0",
+    "type": "autre",
+    "recto": "1 mmol en mol",
+    "verso": "10⁻³ mol : à convertir avant m = n × M.",
+    "section": "raisonnements-types-et-pieges"
+  }
+]

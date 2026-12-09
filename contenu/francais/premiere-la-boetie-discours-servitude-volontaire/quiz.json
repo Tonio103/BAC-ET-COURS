@@ -1,0 +1,158 @@
+[
+  {
+    "id": "oiel0c",
+    "question": "En quelle année La Boétie écrit-il le *Discours de la servitude volontaire* ?",
+    "choix": [
+      "1513",
+      "1548",
+      "1764",
+      "1776"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le *Discours* date de 1548 ; *Le Prince* de Machiavel est de 1513.",
+    "section": "le-parcours-en-un-coup-d-oeil"
+  },
+  {
+    "id": "y7m7eg",
+    "question": "Qu’est-ce qu’un réquisitoire ?",
+    "choix": [
+      "Un discours d’accusation",
+      "Un récit dont on tire une morale",
+      "Un mot inventé",
+      "L’introduction d’un discours"
+    ],
+    "bonneReponse": 0,
+    "explication": "La fiche 1 présente le *Discours* comme un réquisitoire contre la tyrannie.",
+    "section": "fiche-1-un-requisitoire-contre-la-tyrannie"
+  },
+  {
+    "id": "fe7fh8",
+    "question": "Quelle est la quatrième cause de la soumission ?",
+    "choix": [
+      "L’habitude",
+      "La force ou la tromperie",
+      "L’abêtissement du peuple",
+      "L’organisation pyramidale du pouvoir"
+    ],
+    "bonneReponse": 3,
+    "explication": "Six courtisans tiennent six cents hommes, qui en tiennent six mille : « Ainsi le tyran asservit les sujets les uns par les autres ».",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "mann1k",
+    "question": "Quel exemple illustre la tromperie, première cause de la soumission ?",
+    "choix": [
+      "Les Cimmériens",
+      "Ulysse",
+      "Denys de Syracuse",
+      "Les deux chiens de Lycurgue"
+    ],
+    "bonneReponse": 2,
+    "explication": "Capitaine victorieux, Denys devient roi puis tyran en abusant de la crédulité du peuple.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "f2e4e7",
+    "question": "Que montre l’exemple des Cimmériens ?",
+    "choix": [
+      "Que la force soumet les cités",
+      "Que l’habitude fait accepter une situation comme naturelle",
+      "Que la religion sert de bouclier au tyran",
+      "Que les animaux veulent être libres"
+    ],
+    "bonneReponse": 1,
+    "explication": "Ils vivent six mois dans la nuit sans regretter le soleil qu’ils n’ont jamais vu : on confond nature et coutume.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "gt3abe",
+    "question": "Quel procédé est « mange-peuple » ?",
+    "choix": [
+      "Une question rhétorique",
+      "Une gradation",
+      "Une apostrophe",
+      "Un néologisme"
+    ],
+    "bonneReponse": 3,
+    "explication": "C’est un mot inventé, qui traduit le grec *demoboros* d’Homère et dénonce la cupidité des courtisans.",
+    "section": "les-procedes-du-registre-polemique"
+  },
+  {
+    "id": "h10w3m",
+    "question": "Quelle est, pour La Boétie, la solution principale pour vivre libre ?",
+    "choix": [
+      "La révolte armée",
+      "Le tyrannicide",
+      "L’éducation",
+      "Le partage du butin"
+    ],
+    "bonneReponse": 2,
+    "explication": "« Le naturel se perd – si bon soit-il – s’il n’est entretenu par l’éducation. »",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "ub8s1l",
+    "question": "Que montre l’apologue des deux chiens de Lycurgue ?",
+    "choix": [
+      "Que l’éducation forme soit « une cité d’hommes », soit « un parc de bêtes »",
+      "Que les animaux préfèrent mourir plutôt que d’être pris",
+      "Que le tyran n’est qu’un « hommeau »",
+      "Que la religion trompe le peuple"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le chien élevé en cuisine court à l’écuelle, celui élevé à la chasse court après le lièvre.",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "rdy5yt",
+    "question": "Quels sont les trois moyens de persuasion antiques que mobilise le *Discours* ?",
+    "choix": [
+      "Exorde, développement, péroraison",
+      "Logos, pathos, ethos",
+      "Force, habitude, religion",
+      "Défendre, entretenir, éduquer"
+    ],
+    "bonneReponse": 1,
+    "explication": "Logos : l’argumentation ; pathos : toucher la sensibilité ; ethos : un énonciateur crédible.",
+    "section": "un-exercice-d-eloquence-d-un-jeune-humaniste-eloquence-art-de-bien-parler"
+  },
+  {
+    "id": "qqrxri",
+    "question": "Que signifie la devise de La Boétie, *Pax et Lex* ?",
+    "choix": [
+      "La paix et la loi",
+      "La liberté et la raison",
+      "Le peuple et le roi",
+      "La nature et la coutume"
+    ],
+    "bonneReponse": 0,
+    "explication": "Magistrat, il a servi loyalement le roi : sa vie confirme la modération du texte.",
+    "section": "un-texte-qui-n-incite-jamais-explicitement-a-agir-contre-l-ordre-etabli"
+  },
+  {
+    "id": "wni0rn",
+    "question": "Pourquoi la typologie des tyrans (p.54) est-elle subversive ?",
+    "choix": [
+      "Elle fait l’éloge de Néron",
+      "Elle défend *Le Prince* de Machiavel",
+      "Elle range la succession dynastique parmi les façons de devenir tyran",
+      "Elle propose de supprimer l’éducation"
+    ],
+    "bonneReponse": 2,
+    "explication": "Tyran par l’élection, par les armes ou par la succession dynastique : cette dernière vise la monarchie héréditaire.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "f9ijhm",
+    "question": "Qui relit le *Discours* en 1937 pour critiquer le stalinisme ?",
+    "choix": [
+      "Voltaire",
+      "Robespierre",
+      "Jean-Paul Marat",
+      "Simone Weil"
+    ],
+    "bonneReponse": 3,
+    "explication": "Dans *Méditation sur l’obéissance et la liberté*, Simone Weil cherche pourquoi les peuples échouent à sortir de la soumission.",
+    "section": "conclusion-du-cours-une-oeuvre-toujours-relue"
+  }
+]

@@ -1,0 +1,31 @@
+{
+  "matiere": "enseignement-scientifique",
+  "niveau": "premiere",
+  "titre": "Fusion et fission : l’origine des éléments chimiques",
+  "ordre": 1,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "L’essentiel sur les réactions nucléaires : fusion, fission, nucléosynthèse stellaire",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "2019",
+      "url": "https://eduscol.education.fr/document/25363/download",
+      "consulte": "2026-12-09"
+    },
+    {
+      "titre": "L’essentiel sur l’énergie nucléaire",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "2025",
+      "url": "https://eduscol.education.fr/document/5168/download",
+      "consulte": "2026-12-09"
+    },
+    {
+      "titre": "Programme d’enseignement scientifique de première générale, partie 1.1",
+      "auteur": "Bulletin officiel n° 25 du 22 juin 2023",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Annexe%20%E2%80%93%20Programme%20d%E2%80%99enseignement%20scientifique%20de%20%20premi%C3%A8re%20g%C3%A9n%C3%A9rale-365055.pdf",
+      "consulte": "2026-12-09"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-09"
+}

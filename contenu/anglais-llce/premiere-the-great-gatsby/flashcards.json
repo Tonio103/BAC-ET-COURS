@@ -1,0 +1,261 @@
+[
+  {
+    "id": "947q0v",
+    "type": "oeuvre",
+    "recto": "*The Great Gatsby* : auteur et publication",
+    "verso": "F. Scott Fitzgerald ; publié chez Scribner’s le 10 avril 1925.",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "f67myy",
+    "type": "date",
+    "recto": "*The Great Gatsby* : temps de l’histoire",
+    "verso": "L’été 1922, entre Long Island et New York ; récit rétrospectif de Nick.",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "9uyh7s",
+    "type": "notion",
+    "recto": "West Egg et East Egg",
+    "verso": "West Egg : nouveaux riches (Gatsby). East Egg : vieilles fortunes (les Buchanan).",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "edgiu4",
+    "type": "notion",
+    "recto": "Contexte historique du roman",
+    "verso": "Prohibition (1920-1933), essor de la consommation, de l’automobile et de la Bourse, jazz, après-guerre.",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "ts49jk",
+    "type": "autre",
+    "recto": "Titre envisagé par Fitzgerald",
+    "verso": "*Under the Red White and Blue* ; son éditeur Maxwell Perkins l’en a dissuadé.",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "6wk4l1",
+    "type": "personnage",
+    "recto": "Nick Carraway",
+    "verso": "Narrateur venu du Midwest ; se dit honnête mais est complice ; fasciné puis dégoûté par l’Est.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "006z7d",
+    "type": "personnage",
+    "recto": "Jay Gatsby (James Gatz)",
+    "verso": "Self-made man mystérieux enrichi par la contrebande d’alcool ; tout sert à reconquérir Daisy.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "jasmi9",
+    "type": "personnage",
+    "recto": "Daisy Buchanan",
+    "verso": "Cousine de Nick, de Louisville ; charme, voix envoûtante, lâcheté finale ; objet du rêve de Gatsby.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "e3npgp",
+    "type": "personnage",
+    "recto": "Tom Buchanan",
+    "verso": "Ancien sportif de Yale, « old money » ; brutal, infidèle, raciste.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "6z97vd",
+    "type": "personnage",
+    "recto": "Jordan Baker",
+    "verso": "Golfeuse, amie de Daisy ; moderne, cynique, soupçonnée d’avoir triché en tournoi.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "2nfihg",
+    "type": "personnage",
+    "recto": "Myrtle Wilson",
+    "verso": "Maîtresse de Tom, femme de George ; rêve de s’élever grâce à Tom.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "jppbsc",
+    "type": "personnage",
+    "recto": "George Wilson",
+    "verso": "Garagiste de la valley of ashes ; manipulé par Tom, il tue Gatsby puis se suicide.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "cj8ak3",
+    "type": "personnage",
+    "recto": "Meyer Wolfshiem",
+    "verso": "Gangster associé de Gatsby ; il aurait truqué les World Series de 1919.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "27szr6",
+    "type": "notion",
+    "recto": "Ce que Jordan révèle au ch. 4",
+    "verso": "En 1917 à Louisville, Daisy et le lieutenant Gatsby se sont aimés ; elle a épousé Tom en 1919.",
+    "section": "l-histoire-chapitre-par-chapitre"
+  },
+  {
+    "id": "b5lh6k",
+    "type": "notion",
+    "recto": "Ch. 6 : la vérité sur Gatsby",
+    "verso": "Il s’appelle James Gatz, fils de fermiers du Dakota du Nord ; réinventé à 17 ans auprès de Dan Cody.",
+    "section": "l-histoire-chapitre-par-chapitre"
+  },
+  {
+    "id": "wwt9d6",
+    "type": "notion",
+    "recto": "Ch. 7 : la scène du Plaza Hotel",
+    "verso": "Tom affronte Gatsby et révèle qu’il est bootlegger ; Daisy se détache de Gatsby.",
+    "section": "l-histoire-chapitre-par-chapitre"
+  },
+  {
+    "id": "7a7y97",
+    "type": "notion",
+    "recto": "Ch. 7 : qui conduit la voiture qui écrase Myrtle ?",
+    "verso": "Daisy, au volant de la voiture de Gatsby.",
+    "section": "l-histoire-chapitre-par-chapitre"
+  },
+  {
+    "id": "fh354j",
+    "type": "autre",
+    "recto": "« Can’t repeat the past? […] Why of course you can! »",
+    "verso": "Gatsby, ch. 6 : il croit pouvoir effacer cinq ans.",
+    "section": "le-temps-et-le-passe"
+  },
+  {
+    "id": "19okc3",
+    "type": "autre",
+    "recto": "« So we beat on, boats against the current, borne back ceaselessly into the past. »",
+    "verso": "Dernière phrase du roman : l’effort vers l’avenir ramène toujours au passé.",
+    "section": "le-temps-et-le-passe"
+  },
+  {
+    "id": "f68ld3",
+    "type": "autre",
+    "recto": "« They were careless people, Tom and Daisy »",
+    "verso": "Ch. 9 : l’argent rend irresponsable ; ils cassent les choses et les gens.",
+    "section": "argent-et-classes-sociales-old-money-vs-new-money"
+  },
+  {
+    "id": "r8sr7k",
+    "type": "autre",
+    "recto": "Nick, ch. 2 : « I was within and without, … » (la suite)",
+    "verso": "« simultaneously enchanted and repelled by the inexhaustible variety of life »",
+    "section": "les-personnages"
+  },
+  {
+    "id": "eekrsi",
+    "type": "notion",
+    "recto": "The green light",
+    "verso": "Au bout du ponton de Daisy : espoir, désir, futur inaccessible ; vert de l’argent et du « new world ».",
+    "section": "symboles-lieux-et-motifs"
+  },
+  {
+    "id": "veyb63",
+    "type": "notion",
+    "recto": "The eyes of Doctor T. J. Eckleburg",
+    "verso": "Panneau publicitaire d’oculiste : regard d’un Dieu absent ou commercial ; Wilson y voit Dieu.",
+    "section": "symboles-lieux-et-motifs"
+  },
+  {
+    "id": "86261z",
+    "type": "notion",
+    "recto": "The valley of ashes",
+    "verso": "Terrain vague gris entre West Egg et New York : l’envers pauvre de la richesse.",
+    "section": "symboles-lieux-et-motifs"
+  },
+  {
+    "id": "i8alqr",
+    "type": "notion",
+    "recto": "Le sens des couleurs",
+    "verso": "Blanc : pureté de façade (Daisy) ; or et jaune : argent ; vert : espoir ; gris : pauvreté.",
+    "section": "symboles-lieux-et-motifs"
+  },
+  {
+    "id": "ieh20d",
+    "type": "vocabulaire",
+    "recto": "First-person, homodiegetic narrator",
+    "verso": "Narrateur à la première personne, témoin et acteur de l’histoire, sans en être le héros.",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "54z31g",
+    "type": "notion",
+    "recto": "Nick, unreliable narrator ?",
+    "verso": "Il dit réserver ses jugements mais juge sans cesse, cache des choses et est fasciné par Gatsby.",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "wymkqr",
+    "type": "notion",
+    "recto": "Le paradoxe du narrateur",
+    "verso": "Sans Nick, Gatsby ne serait qu’un bootlegger : c’est son récit qui le rend « great ».",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "4599sj",
+    "type": "notion",
+    "recto": "La structure du roman",
+    "verso": "Non linéaire : le passé de Gatsby arrive par morceaux (ch. 4, 6, 8) ; la lumière verte ouvre et ferme le roman.",
+    "section": "la-structure"
+  },
+  {
+    "id": "t3tfaf",
+    "type": "vocabulaire",
+    "recto": "Synaesthesia : l’exemple de la voix de Daisy",
+    "verso": "« full of money », avec « the jingle of it, the cymbals’ song of it » (ch. 7).",
+    "section": "le-style"
+  },
+  {
+    "id": "3pm30t",
+    "type": "notion",
+    "recto": "« Old sport »",
+    "verso": "Tic de langage de Gatsby : une formule affectée qui trahit son imposture sociale.",
+    "section": "le-style"
+  },
+  {
+    "id": "254ylq",
+    "type": "date",
+    "recto": "Le premier tirage (1925)",
+    "verso": "20 870 exemplaires à 2 $, épuisés seulement en juin 1926.",
+    "section": "accueil-en-1925"
+  },
+  {
+    "id": "x4uepa",
+    "type": "personnage",
+    "recto": "T. S. Eliot sur le roman (lettre de 1925)",
+    "verso": "« the first step that American fiction has taken since Henry James »",
+    "section": "accueil-en-1925"
+  },
+  {
+    "id": "2k6m30",
+    "type": "personnage",
+    "recto": "H. L. Mencken sur le roman (1925)",
+    "verso": "« in form no more than a glorified anecdote », tout en saluant l’écriture.",
+    "section": "accueil-en-1925"
+  },
+  {
+    "id": "eydzgq",
+    "type": "notion",
+    "recto": "La lecture de Lionel Trilling (1950)",
+    "verso": "Gatsby, « divided between power and dream », finit par représenter l’Amérique elle-même.",
+    "section": "grandes-lectures-critiques"
+  },
+  {
+    "id": "8xooi0",
+    "type": "notion",
+    "recto": "Judith Fetterley, *The Resisting Reader* (1978)",
+    "verso": "Lecture féministe : critique un canon américain écrit du point de vue masculin.",
+    "section": "grandes-lectures-critiques"
+  },
+  {
+    "id": "070ui3",
+    "type": "notion",
+    "recto": "Les pièges du commentaire",
+    "verso": "Raconter au lieu d’analyser ; confondre Nick et Fitzgerald ; prendre le film de 2013 pour le texte.",
+    "section": "pieges-a-eviter"
+  }
+]

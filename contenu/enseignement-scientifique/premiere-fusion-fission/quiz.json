@@ -1,0 +1,74 @@
+[
+  {
+    "id": "lerba0",
+    "question": "Dans l’équation ${}^{1}_{0}\\text{n} + {}^{235}_{92}\\text{U} \\rightarrow {}^{94}_{38}\\text{Sr} + {}^{140}_{54}\\text{Xe} + 2\\,{}^{1}_{0}\\text{n}$, de quelle réaction s’agit-il ?",
+    "choix": ["Une fusion", "Une fission", "Une combustion", "Une nucléosynthèse primordiale"],
+    "bonneReponse": 1,
+    "explication": "Un noyau lourd (235 nucléons) donne deux noyaux plus légers (94 et 140 nucléons) : c’est une fission.",
+    "section": "la-fission"
+  },
+  {
+    "id": "eiqz1s",
+    "question": "Dans l’équation ${}^{2}_{1}\\text{H} + {}^{3}_{1}\\text{H} \\rightarrow {}^{4}_{2}\\text{He} + {}^{1}_{0}\\text{n}$, de quelle réaction s’agit-il ?",
+    "choix": ["Une fission", "Une réaction en chaîne", "Une fusion", "Une combustion"],
+    "bonneReponse": 2,
+    "explication": "Deux noyaux légers (2 et 3 nucléons) donnent un noyau plus lourd, l’hélium (4 nucléons) : c’est une fusion.",
+    "section": "la-fusion"
+  },
+  {
+    "id": "snpqcf",
+    "question": "Combien de protons compte le noyau $^{235}_{92}\\text{U}$ ?",
+    "choix": ["235", "143", "327", "92"],
+    "bonneReponse": 3,
+    "explication": "Le nombre du bas, 92, est le nombre de protons ; 235 est le nombre de nucléons.",
+    "section": "le-noyau-et-son-ecriture"
+  },
+  {
+    "id": "52u68o",
+    "question": "De quoi l’Univers connu est-il principalement formé ?",
+    "choix": ["D’hydrogène et d’hélium", "D’oxygène et de fer", "De carbone et d’azote", "De silicium et de magnésium"],
+    "bonneReponse": 0,
+    "explication": "D’après le programme, la matière connue de l’Univers est formée principalement d’hydrogène et d’hélium.",
+    "section": "des-elements-chimiques-nes-dans-les-etoiles"
+  },
+  {
+    "id": "cws17n",
+    "question": "Où se forment les éléments plus lourds que le fer ?",
+    "choix": ["Au cœur du Soleil", "Lors de l’explosion des étoiles massives", "Juste après le Big Bang", "Dans les réacteurs nucléaires"],
+    "bonneReponse": 1,
+    "explication": "Les étoiles fabriquent par fusion les éléments jusqu’au fer ; les plus lourds se forment lors de l’explosion des étoiles massives.",
+    "section": "dans-les-etoiles"
+  },
+  {
+    "id": "uwpiz2",
+    "question": "Par nucléon, quelle réaction libère le plus d’énergie ?",
+    "choix": ["La fission", "La combustion", "La fusion", "Elles libèrent la même énergie"],
+    "bonneReponse": 2,
+    "explication": "Rapportée au nombre de nucléons, la fusion libère bien plus d’énergie que la fission.",
+    "section": "l-energie-liberee"
+  },
+  {
+    "id": "evgu89",
+    "question": "Que libère la fission d’un noyau d’uranium 235, en plus de deux noyaux plus légers ?",
+    "choix": ["Un noyau d’hélium", "De 2 à 3 neutrons", "Des noyaux de deutérium", "Rien d’autre"],
+    "bonneReponse": 1,
+    "explication": "Chaque fission d’uranium 235 libère de 2 à 3 neutrons, qui peuvent provoquer d’autres fissions.",
+    "section": "la-fission"
+  },
+  {
+    "id": "ioosyz",
+    "question": "Quelle fusion commence quand une étoile se forme ?",
+    "choix": ["La fusion du carbone", "La fusion de l’hélium", "La fusion du fer", "La fusion de l’hydrogène"],
+    "bonneReponse": 3,
+    "explication": "Le gaz qui s’effondre s’échauffe jusqu’à ce que la fusion de l’hydrogène commence ; l’énergie dégagée arrête l’effondrement.",
+    "section": "dans-les-etoiles"
+  },
+  {
+    "id": "s6acs1",
+    "question": "Quels noyaux la nucléosynthèse primordiale a-t-elle formés ?",
+    "choix": ["Des noyaux légers : hélium, deutérium, lithium", "Du carbone et de l’oxygène", "Du fer", "De l’uranium"],
+    "bonneReponse": 0,
+    "explication": "Dans les premières minutes après le Big Bang, des noyaux légers apparaissent : hélium, deutérium et un peu de lithium.",
+    "section": "juste-apres-le-big-bang"
+  }
+]

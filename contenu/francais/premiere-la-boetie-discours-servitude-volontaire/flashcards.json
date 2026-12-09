@@ -1,0 +1,268 @@
+[
+  {
+    "id": "0t5s25",
+    "type": "oeuvre",
+    "recto": "*Discours de la servitude volontaire* : date et genre",
+    "verso": "1548 ; un essai (= texte d’idées).",
+    "section": "le-parcours-en-un-coup-d-oeil"
+  },
+  {
+    "id": "rysue8",
+    "type": "notion",
+    "recto": "La question que se pose La Boétie",
+    "verso": "Comment les hommes perdent le goût de la liberté et acceptent de se soumettre à un tyran.",
+    "section": "le-parcours-en-un-coup-d-oeil"
+  },
+  {
+    "id": "f8n6ay",
+    "type": "vocabulaire",
+    "recto": "« Défendre » la liberté (parcours)",
+    "verso": "Secourir, protéger, soutenir quelque chose contre une attaque.",
+    "section": "le-parcours-en-un-coup-d-oeil"
+  },
+  {
+    "id": "lx8i76",
+    "type": "vocabulaire",
+    "recto": "« Entretenir » la liberté (parcours)",
+    "verso": "Maintenir en bon état, faire durer.",
+    "section": "le-parcours-en-un-coup-d-oeil"
+  },
+  {
+    "id": "k3dryo",
+    "type": "definition",
+    "recto": "Réquisitoire",
+    "verso": "Discours d’accusation.",
+    "section": "fiche-1-un-requisitoire-contre-la-tyrannie"
+  },
+  {
+    "id": "s9vtxd",
+    "type": "notion",
+    "recto": "Les crimes du tyran",
+    "verso": "Guerres, ruine par les taxes, censure, assassinats de ses proches, débauche.",
+    "section": "une-denonciation-de-la-tyrannie-et-de-ses-effets"
+  },
+  {
+    "id": "7w0p35",
+    "type": "notion",
+    "recto": "Que reproche La Boétie au peuple ?",
+    "verso": "De supporter la tyrannie par passivité ou bêtise : il consent à son mal.",
+    "section": "une-denonciation-de-la-tyrannie-et-de-ses-effets"
+  },
+  {
+    "id": "8ykjpa",
+    "type": "notion",
+    "recto": "Les « tyranneaux »",
+    "verso": "Courtisans ambitieux et cupides qui servent le tyran ; le peuple les déteste encore plus que lui.",
+    "section": "une-denonciation-de-la-tyrannie-et-de-ses-effets"
+  },
+  {
+    "id": "w6ypja",
+    "type": "definition",
+    "recto": "Néologisme",
+    "verso": "Mot inventé (ex. : « hommeau », « tyranneau », « mange-peuple »).",
+    "section": "les-procedes-du-registre-polemique"
+  },
+  {
+    "id": "1ff7tp",
+    "type": "notion",
+    "recto": "« Mange-peuple »",
+    "verso": "Traduit le grec *demoboros* d’Homère (*Iliade*, chant I) : la cupidité des courtisans.",
+    "section": "les-procedes-du-registre-polemique"
+  },
+  {
+    "id": "x9bar2",
+    "type": "notion",
+    "recto": "« Mal-encontre »",
+    "verso": "Le basculement inexplicable de la liberté vers la soumission.",
+    "section": "les-procedes-du-registre-polemique"
+  },
+  {
+    "id": "0tcp51",
+    "type": "notion",
+    "recto": "Le tyran et la tyrannie : deux métaphores",
+    "verso": "Le tyran est une flamme qui consume ; la tyrannie, une maladie.",
+    "section": "les-procedes-du-registre-polemique"
+  },
+  {
+    "id": "4kvmij",
+    "type": "notion",
+    "recto": "Les quatre causes de la soumission",
+    "verso": "La force ou la tromperie ; l’habitude ; l’abêtissement du peuple ; l’organisation pyramidale du pouvoir.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "xj1m0a",
+    "type": "personnage",
+    "recto": "Denys de Syracuse",
+    "verso": "Capitaine victorieux devenu roi puis tyran en abusant de la crédulité du peuple.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "mitgbg",
+    "type": "notion",
+    "recto": "L’habitude, 2e cause de la soumission",
+    "verso": "Nés dans un pays dominé, les hommes confondent nature et coutume.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "ncixee",
+    "type": "notion",
+    "recto": "Les Cimmériens d’Homère",
+    "verso": "Six mois dans la nuit, ils ne regrettent pas le soleil qu’ils n’ont jamais vu.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "5sqq6j",
+    "type": "notion",
+    "recto": "Les quatre moyens d’abêtir le peuple",
+    "verso": "Divertissements grossiers, offrandes et banquets, tyran « défenseur du peuple », religion.",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "w1ei7s",
+    "type": "notion",
+    "recto": "L’organisation pyramidale du pouvoir",
+    "verso": "Six courtisans tiennent six cents hommes, qui en tiennent six mille…",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "w31atn",
+    "type": "notion",
+    "recto": "Pourquoi la soumission est-elle contre-nature ?",
+    "verso": "L’homme est « le seul être né pour vivre librement » : se soumettre, c’est trahir sa nature.",
+    "section": "pour-la-boetie-la-vraie-nature-de-l-homme-est-d-etre-libre"
+  },
+  {
+    "id": "577b50",
+    "type": "notion",
+    "recto": "L’éléphant (fiche 2)",
+    "verso": "Il préfère briser ses défenses et les laisser au chasseur plutôt que d’être capturé.",
+    "section": "pour-la-boetie-la-vraie-nature-de-l-homme-est-d-etre-libre"
+  },
+  {
+    "id": "wnccf1",
+    "type": "notion",
+    "recto": "Ce « quelque chose » qui rappelle à l’homme qu’il est né libre",
+    "verso": "La raison : les hommes ont « un germe de raison ».",
+    "section": "pour-la-boetie-la-vraie-nature-de-l-homme-est-d-etre-libre"
+  },
+  {
+    "id": "u9686a",
+    "type": "personnage",
+    "recto": "Ulysse (fiche 2)",
+    "verso": "Il n’oublie jamais sa terre natale après vingt ans : l’esprit clairvoyant sent que la soumission n’est pas naturelle.",
+    "section": "pour-la-boetie-la-vraie-nature-de-l-homme-est-d-etre-libre"
+  },
+  {
+    "id": "dsb59s",
+    "type": "notion",
+    "recto": "La résistance passive, 1re solution",
+    "verso": "« Soyez résolus à ne plus servir, et vous voilà libres » ; limite : les hommes ne veulent pas être libres.",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "ikrdp8",
+    "type": "notion",
+    "recto": "La solution principale",
+    "verso": "L’éducation : « Le naturel se perd – si bon soit-il – s’il n’est entretenu par l’éducation ».",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "zk4nvo",
+    "type": "definition",
+    "recto": "Apologue",
+    "verso": "Récit dont on tire une morale (ex. : les deux chiens de Lycurgue).",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "s7g8qk",
+    "type": "notion",
+    "recto": "Les deux chiens de Lycurgue",
+    "verso": "L’un, élevé en cuisine, court à l’écuelle ; l’autre, élevé à la chasse, court après le lièvre.",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "6uzvdh",
+    "type": "notion",
+    "recto": "Les trois modèles éducatifs",
+    "verso": "Humaniste (lecture et étude), aristocratique (action), selon la nature.",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "l2zci4",
+    "type": "notion",
+    "recto": "Les trois moyens de persuasion antiques",
+    "verso": "Logos (l’argumentation), pathos (la sensibilité), ethos (un énonciateur crédible).",
+    "section": "un-exercice-d-eloquence-d-un-jeune-humaniste-eloquence-art-de-bien-parler"
+  },
+  {
+    "id": "6vf1ol",
+    "type": "vocabulaire",
+    "recto": "Exorde et péroraison",
+    "verso": "Exorde : introduction. Péroraison : conclusion.",
+    "section": "un-exercice-d-eloquence-d-un-jeune-humaniste-eloquence-art-de-bien-parler"
+  },
+  {
+    "id": "13mqdw",
+    "type": "notion",
+    "recto": "La devise de La Boétie",
+    "verso": "*Pax et Lex* : la paix et la loi.",
+    "section": "un-texte-qui-n-incite-jamais-explicitement-a-agir-contre-l-ordre-etabli"
+  },
+  {
+    "id": "jyskpd",
+    "type": "notion",
+    "recto": "Monarchie et tyrannie chez les Grecs (Platon)",
+    "verso": "Le roi règne selon les lois, pour le bien commun ; le tyran gouverne par la peur, la violence et son caprice.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "xjdjsn",
+    "type": "notion",
+    "recto": "Les trois façons de devenir tyran (p.54)",
+    "verso": "Par l’élection du peuple, par la force des armes, par la succession dynastique.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "k6v4c4",
+    "type": "oeuvre",
+    "recto": "*Le Prince* de Machiavel",
+    "verso": "Écrit en 1513, dédié à Laurent de Médicis : apprend au prince à conserver le pouvoir.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "ku3pu3",
+    "type": "notion",
+    "recto": "La thèse originale de La Boétie",
+    "verso": "La puissance du tyran repose exclusivement sur le consentement populaire.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "v9v83q",
+    "type": "notion",
+    "recto": "Les quatre espoirs des ambitieux, réfutés",
+    "verso": "Le bonheur, la richesse, l’amitié du tyran, la gratitude du peuple.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "pguhlc",
+    "type": "oeuvre",
+    "recto": "Voltaire, article « Tyrannie »",
+    "verso": "1764, *Dictionnaire philosophique* : écho à l’exorde, critique de l’absolutisme.",
+    "section": "conclusion-du-cours-une-oeuvre-toujours-relue"
+  },
+  {
+    "id": "gk5fm4",
+    "type": "oeuvre",
+    "recto": "Marat, *Les Chaînes de l’esclavage*",
+    "verso": "1776 : « Le peuple ne se laisse pas seulement enchaîner : il présente lui-même sa tête au joug. »",
+    "section": "conclusion-du-cours-une-oeuvre-toujours-relue"
+  },
+  {
+    "id": "fcqlfu",
+    "type": "oeuvre",
+    "recto": "Simone Weil, *Méditation sur l’obéissance et la liberté*",
+    "verso": "1937 : relit le *Discours* pour comprendre pourquoi les peuples échouent à sortir de la soumission.",
+    "section": "conclusion-du-cours-une-oeuvre-toujours-relue"
+  }
+]

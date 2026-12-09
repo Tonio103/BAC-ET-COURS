@@ -1,0 +1,275 @@
+[
+  {
+    "id": "vzlg7e",
+    "type": "oeuvre",
+    "recto": "*The Importance of Being Earnest* : création et publication",
+    "verso": "Créée le 14 février 1895 au St James’s Theatre de Londres ; publiée en 1899.",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "mnehli",
+    "type": "autre",
+    "recto": "Sous-titre de *The Importance of Being Earnest*",
+    "verso": "*A Trivial Comedy for Serious People* : une comédie « triviale » pour des gens « sérieux ».",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "d4xkp6",
+    "type": "notion",
+    "recto": "Genre de *The Importance of Being Earnest*",
+    "verso": "Comédie de mœurs (*comedy of manners*), farce et satire de la haute société victorienne.",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "h53hx6",
+    "type": "notion",
+    "recto": "Le jeu de mots du titre",
+    "verso": "*earnest* : sérieux, sincère, honnête ; *Ernest* : le prénom. Aucun « Ernest » n’est *earnest*.",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "a2gc1y",
+    "type": "autre",
+    "recto": "Dernière réplique de la pièce (Jack, acte III)",
+    "verso": "« I’ve now realised for the first time in my life the vital Importance of Being Earnest. »",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "m9aeer",
+    "type": "personnage",
+    "recto": "Oscar Wilde : origine et études",
+    "verso": "Né à Dublin en 1854 ; Trinity College de Dublin, puis Oxford (Magdalen College).",
+    "section": "l-auteur-oscar-wilde-1854-1900"
+  },
+  {
+    "id": "uc3qb0",
+    "type": "definition",
+    "recto": "L’esthétisme (*Aestheticism*)",
+    "verso": "L’art n’a pas à être utile ni moral : il vaut pour sa beauté.",
+    "section": "l-auteur-oscar-wilde-1854-1900"
+  },
+  {
+    "id": "mp0srj",
+    "type": "oeuvre",
+    "recto": "Les quatre comédies de salon de Wilde",
+    "verso": "*Lady Windermere’s Fan* (1892), *A Woman of No Importance* (1893), *An Ideal Husband* et *Earnest* (1895).",
+    "section": "l-auteur-oscar-wilde-1854-1900"
+  },
+  {
+    "id": "29b4i3",
+    "type": "date",
+    "recto": "Condamnation de Wilde",
+    "verso": "Le 25 mai 1895, pour « grossière indécence » : deux ans de travaux forcés, la peine maximale.",
+    "section": "l-auteur-oscar-wilde-1854-1900"
+  },
+  {
+    "id": "iqhn6o",
+    "type": "notion",
+    "recto": "La vie de Wilde et le *Bunburying* (interprétation)",
+    "verso": "Wilde menait une double vie, respectable en public, cachée en privé : le *Bunburying* en serait un écho.",
+    "section": "l-auteur-oscar-wilde-1854-1900"
+  },
+  {
+    "id": "zyjz0a",
+    "type": "notion",
+    "recto": "L’*earnestness*, idéal victorien",
+    "verso": "Être sérieux, sincère, moral ; un idéal qui pousse à la vertu de façade et à la double vie.",
+    "section": "le-contexte-victorien"
+  },
+  {
+    "id": "qu5qrr",
+    "type": "date",
+    "recto": "Émeutes de Trafalgar Square et du West End",
+    "verso": "Le 8 février 1886 : les classes dirigeantes craignent les socialistes et l’agitation ouvrière.",
+    "section": "le-contexte-victorien"
+  },
+  {
+    "id": "i5u97z",
+    "type": "personnage",
+    "recto": "Jack (John) Worthing",
+    "verso": "Jeune homme riche, juge de paix, tuteur de Cecily ; « Ernest » en ville, Jack à la campagne.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "p6acd1",
+    "type": "personnage",
+    "recto": "Algernon Moncrieff",
+    "verso": "Neveu de Lady Bracknell, dandy oisif couvert de dettes ; se fait passer pour Ernest auprès de Cecily.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "rfakp5",
+    "type": "personnage",
+    "recto": "Gwendolen Fairfax",
+    "verso": "Fille de Lady Bracknell, citadine sophistiquée et sûre d’elle ; veut épouser un « Ernest ».",
+    "section": "les-personnages"
+  },
+  {
+    "id": "h1f82w",
+    "type": "personnage",
+    "recto": "Cecily Cardew",
+    "verso": "Pupille de Jack, 18 ans, héritière de 130 000 livres ; s’invente dans son journal des fiançailles avec « Ernest ».",
+    "section": "les-personnages"
+  },
+  {
+    "id": "lt7ii8",
+    "type": "personnage",
+    "recto": "Lady Bracknell",
+    "verso": "Tante d’Algernon, mère de Gwendolen : le snobisme aristocratique (argent, rang, naissance).",
+    "section": "les-personnages"
+  },
+  {
+    "id": "ygrtvd",
+    "type": "personnage",
+    "recto": "Miss Prism",
+    "verso": "Gouvernante de Cecily : morale rigide en façade, auteure d’un roman sentimental en trois volumes.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "aj9mkd",
+    "type": "personnage",
+    "recto": "Dr Chasuble",
+    "verso": "Pasteur du village : sermons interchangeables, flirt déguisé avec Miss Prism.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "fcw4ur",
+    "type": "autre",
+    "recto": "Acte I : l’objet qui trahit la double vie de Jack",
+    "verso": "Un étui à cigarettes gravé « from little Cecily ».",
+    "section": "acte-i-londres-chez-algernon"
+  },
+  {
+    "id": "k7ujkv",
+    "type": "definition",
+    "recto": "Le *Bunburying*",
+    "verso": "Inventer un prétexte, comme l’ami malade Bunbury d’Algernon, pour s’éclipser quand on veut.",
+    "section": "l-hypocrisie-la-double-vie-le-bunburying"
+  },
+  {
+    "id": "b9vdyu",
+    "type": "autre",
+    "recto": "Où Jack a-t-il été trouvé bébé ?",
+    "verso": "Dans un sac à main, au vestiaire de la gare Victoria.",
+    "section": "acte-i-londres-chez-algernon"
+  },
+  {
+    "id": "2ohl1k",
+    "type": "autre",
+    "recto": "Acte II : la scène de Jack en grand deuil",
+    "verso": "Il annonce la mort de son frère Ernest, alors que « Ernest » (Algernon) est dans la salle à manger.",
+    "section": "acte-ii-le-jardin-du-manoir-de-jack"
+  },
+  {
+    "id": "jt8kky",
+    "type": "autre",
+    "recto": "Acte II : le thé entre Gwendolen et Cecily",
+    "verso": "Chacune se croit fiancée à Ernest Worthing ; guerre polie devant les domestiques (sucre, gâteau).",
+    "section": "acte-ii-le-jardin-du-manoir-de-jack"
+  },
+  {
+    "id": "6yjvd6",
+    "type": "autre",
+    "recto": "Acte III : l’aveu de Miss Prism",
+    "verso": "Par distraction, elle a mis son manuscrit dans le landau et le bébé dans le sac à main.",
+    "section": "acte-iii-le-salon-du-manoir"
+  },
+  {
+    "id": "yvfm0o",
+    "type": "autre",
+    "recto": "Comment Jack apprend-il qu’il s’appelle vraiment Ernest ?",
+    "verso": "Les listes de l’armée (*Army Lists*) donnent le prénom de son père : Ernest John.",
+    "section": "acte-iii-le-salon-du-manoir"
+  },
+  {
+    "id": "47wuww",
+    "type": "autre",
+    "recto": "« To lose one parent, Mr. Worthing, may be regarded as a misfortune… »",
+    "verso": "« …to lose both looks like carelessness. » Lady Bracknell, acte I.",
+    "section": "le-mariage-l-argent-et-le-rang"
+  },
+  {
+    "id": "1xdvnb",
+    "type": "autre",
+    "recto": "« A hundred and thirty thousand pounds! » : qui parle, et que montre la réplique ?",
+    "verso": "Lady Bracknell (acte III) : elle ignore Cecily jusqu’à connaître sa dot, puis la trouve séduisante.",
+    "section": "le-mariage-l-argent-et-le-rang"
+  },
+  {
+    "id": "79x50f",
+    "type": "autre",
+    "recto": "« In matters of grave importance, style, not sincerity is the vital thing. »",
+    "verso": "Gwendolen, acte III : le futile pris au sérieux, le sens du sous-titre.",
+    "section": "le-trivial-contre-le-serieux"
+  },
+  {
+    "id": "lno2cq",
+    "type": "autre",
+    "recto": "« Really, if the lower orders don’t set us a good example, what on earth is the use of them? »",
+    "verso": "Algernon sur Lane (acte I) : l’aristocratie exige des pauvres la morale qu’elle n’a pas.",
+    "section": "les-classes-sociales-et-les-domestiques"
+  },
+  {
+    "id": "y7rvr8",
+    "type": "autre",
+    "recto": "« The good ended happily, and the bad unhappily. That is what Fiction means. »",
+    "verso": "Miss Prism (acte II) : la pièce s’en moque, puis applique ce schéma dans son dénouement.",
+    "section": "la-litterature-l-imagination-et-la-verite"
+  },
+  {
+    "id": "od013y",
+    "type": "definition",
+    "recto": "Epigram",
+    "verso": "Phrase courte, bien frappée, qui sonne comme une maxime : « All women become like their mothers… »",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "s16c98",
+    "type": "definition",
+    "recto": "Paradox",
+    "verso": "Deux idées contradictoires réunies : « It is awfully hard work doing nothing. »",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "at7wom",
+    "type": "definition",
+    "recto": "Inversion",
+    "verso": "Renverser une idée reçue ou une formule connue : « Divorces are made in Heaven. »",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "pmrt93",
+    "type": "notion",
+    "recto": "Dramatic irony dans la pièce",
+    "verso": "Le public sait que « Ernest » n’existe pas, les jeunes filles non.",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "0yrtw3",
+    "type": "notion",
+    "recto": "Parody of melodrama",
+    "verso": "Enfant trouvé, secret de naissance, reconnaissance finale : les clichés du mélodrame, repris pour en rire.",
+    "section": "procedes-comiques-et-satiriques"
+  },
+  {
+    "id": "adaztg",
+    "type": "autre",
+    "recto": "George Bernard Shaw sur la pièce",
+    "verso": "Elle fait rire sans émouvoir ; dans une lettre plus tardive, il la dit *heartless* (sans cœur).",
+    "section": "en-1895"
+  },
+  {
+    "id": "5ieel5",
+    "type": "autre",
+    "recto": "William Archer (*The World*) sur la pièce",
+    "verso": "Il s’amuse, mais se dit désarmé devant une pièce qui ne défend aucun principe : un pur jeu d’esprit.",
+    "section": "en-1895"
+  },
+  {
+    "id": "potwb2",
+    "type": "oeuvre",
+    "recto": "Film d’Anthony Asquith (1952)",
+    "verso": "Edith Evans y joue Lady Bracknell, célèbre pour sa façon de dire « A hand-bag? ».",
+    "section": "adaptations-a-connaitre"
+  }
+]

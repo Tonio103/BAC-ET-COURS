@@ -1,0 +1,219 @@
+[
+  {
+    "id": "k6opvj",
+    "type": "personnage",
+    "recto": "Qui a nommé « cellules » les cavités observées dans du liège ?",
+    "verso": "Robert Hooke (1635-1702), scientifique anglais.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "dpjn7x",
+    "type": "notion",
+    "recto": "Qu’a vraiment vu Hooke dans le liège ?",
+    "verso": "Seulement les parois : les cellules du liège sont mortes et vidées de leur contenu.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "pntutx",
+    "type": "date",
+    "recto": "Qui a observé pour la première fois des cellules vivantes, et en quelle année ?",
+    "verso": "Antoni van Leeuwenhoek, en 1674.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "z3sxzm",
+    "type": "notion",
+    "recto": "Quelle était la particularité des microscopes de Leeuwenhoek ?",
+    "verso": "Une seule lentille, mais d’une qualité inconnue à son époque.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "7op3ya",
+    "type": "date",
+    "recto": "En quelle année Schwann pose-t-il que tous les organismes sont faits de cellules ?",
+    "verso": "En 1839.",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "ccrner",
+    "type": "personnage",
+    "recto": "Qui repère en 1838 un noyau dans chaque cellule végétale ?",
+    "verso": "Matthias Jakob Schleiden.",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "6cymnq",
+    "type": "notion",
+    "recto": "Quelle idée fausse de Schleiden sur la naissance des cellules a été abandonnée ?",
+    "verso": "La cellule naîtrait à partir du noyau, dans un « cytoblastème ».",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "mcevwe",
+    "type": "personnage",
+    "recto": "Qui énonce en 1855 que toute cellule provient d’une autre cellule ?",
+    "verso": "Rudolf Virchow : « omnis cellula e cellula ».",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "1tbrcs",
+    "type": "notion",
+    "recto": "Quels sont les trois principes de la théorie cellulaire ?",
+    "verso": "Organismes faits de cellules ; cellule = unité de structure et de fonction ; toute cellule vient d’une cellule.",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "oswukl",
+    "type": "definition",
+    "recto": "Organisme pluricellulaire",
+    "verso": "Organisme formé de plusieurs cellules, différentes par leur forme et leur fonction.",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "rme9u4",
+    "type": "date",
+    "recto": "Quand le microscope électronique a-t-il été mis au point ?",
+    "verso": "Dans les années 1930.",
+    "section": "le-microscope-electronique"
+  },
+  {
+    "id": "w4r5j0",
+    "type": "notion",
+    "recto": "Quelle différence entre le MET et le MEB ?",
+    "verso": "MET : le faisceau d’électrons traverse une coupe très fine. MEB : il observe la surface de l’échantillon.",
+    "section": "le-microscope-electronique"
+  },
+  {
+    "id": "h7lvaf",
+    "type": "notion",
+    "recto": "Qu’a permis d’explorer le microscope électronique à transmission ?",
+    "verso": "L’intérieur des cellules, leur ultrastructure, en particulier leurs organites.",
+    "section": "le-microscope-electronique"
+  },
+  {
+    "id": "onxer1",
+    "type": "notion",
+    "recto": "Range du plus petit au plus grand : cellule, atome, organisme, organite, molécule.",
+    "verso": "Atome, molécule, organite, cellule, organisme.",
+    "section": "le-microscope-electronique"
+  },
+  {
+    "id": "zjvu2c",
+    "type": "definition",
+    "recto": "Membrane plasmique",
+    "verso": "Frontière qui sépare la cellule de l’extérieur tout en contrôlant les échanges.",
+    "section": "une-frontiere-avec-l-exterieur"
+  },
+  {
+    "id": "ixyjwf",
+    "type": "notion",
+    "recto": "Quels sont les deux modes de passage à travers la membrane plasmique ?",
+    "verso": "La diffusion passive, et le transport actif, qui demande une protéine de transport et de l’énergie.",
+    "section": "une-frontiere-avec-l-exterieur"
+  },
+  {
+    "id": "aihmu2",
+    "type": "notion",
+    "recto": "Pourquoi la cellule est-elle en interaction permanente avec son environnement ?",
+    "verso": "Son fonctionnement demande un apport d’énergie : elle réalise de nombreux échanges.",
+    "section": "une-frontiere-avec-l-exterieur"
+  },
+  {
+    "id": "hd8oem",
+    "type": "notion",
+    "recto": "De quelles molécules la membrane plasmique est-elle surtout faite ?",
+    "verso": "De lipides (phospholipides, cholestérol) et de protéines.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "7po8pl",
+    "type": "definition",
+    "recto": "Molécule amphiphile",
+    "verso": "Molécule qui a à la fois une partie hydrophile et une partie hydrophobe.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "e4nzel",
+    "type": "notion",
+    "recto": "Dans un phospholipide, quelle partie est hydrophile ?",
+    "verso": "La tête (le groupement phosphate) ; les queues, formées d’acides gras, sont hydrophobes.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "wazh8d",
+    "type": "notion",
+    "recto": "Pourquoi les phospholipides de la membrane forment-ils une double couche ?",
+    "verso": "Les deux côtés de la membrane sont aqueux : les têtes vont vers l’eau, les queues hydrophobes se cachent au milieu.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "g8g6pn",
+    "type": "vocabulaire",
+    "recto": "Quel mot employé en physique-chimie signifie la même chose qu’hydrophobe ?",
+    "verso": "Lipophile.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "gxr1vn",
+    "type": "definition",
+    "recto": "Protéine transmembranaire",
+    "verso": "Protéine qui traverse la bicouche : partie hydrophobe dans la bicouche, parties hydrophiles de chaque côté.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "dduyze",
+    "type": "notion",
+    "recto": "Pourquoi parle-t-on de « mosaïque fluide » pour la membrane ?",
+    "verso": "Ses constituants ne sont pas fixés les uns aux autres : ils sont en mouvement permanent.",
+    "section": "une-mosaique-fluide"
+  },
+  {
+    "id": "g6giid",
+    "type": "definition",
+    "recto": "Flip-flop (membrane)",
+    "verso": "Passage d’un phospholipide d’une couche de la membrane à l’autre.",
+    "section": "une-mosaique-fluide"
+  },
+  {
+    "id": "ikauib",
+    "type": "notion",
+    "recto": "Quel effet a une hausse de la température sur la membrane plasmique ?",
+    "verso": "Elle la rend plus fluide.",
+    "section": "une-mosaique-fluide"
+  },
+  {
+    "id": "lacdkl",
+    "type": "date",
+    "recto": "Qui a proposé le modèle de la mosaïque fluide, et en quelle année ?",
+    "verso": "Singer et Nicolson, en 1972.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  },
+  {
+    "id": "mcg1vz",
+    "type": "notion",
+    "recto": "Comment Gorter et Grendel ont-ils montré, en 1925, que la membrane est une double couche de lipides ?",
+    "verso": "Étalés en une seule couche, les lipides d’un globule rouge couvrent deux fois la surface du globule.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  },
+  {
+    "id": "z46sx3",
+    "type": "notion",
+    "recto": "Quel modèle de membrane Danielli et Davson proposent-ils en 1935 ?",
+    "verso": "Une bicouche de lipides recouverte de protéines sur ses deux faces.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  },
+  {
+    "id": "1148sz",
+    "type": "notion",
+    "recto": "Quelles images ont remis en cause le modèle de Danielli et Davson ?",
+    "verso": "Celles obtenues par cryofracture, qui semblent montrer des protéines à l’intérieur de la bicouche.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  },
+  {
+    "id": "1ufyif",
+    "type": "notion",
+    "recto": "Qu’a déduit Overton du passage rapide des substances solubles dans les lipides ?",
+    "verso": "Que la membrane est faite de lipides.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  }
+]

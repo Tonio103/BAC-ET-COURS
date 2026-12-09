@@ -1,3 +1,14 @@
 [
+  { "id": "francais", "nom": "Français", "couleur": "#1D4ED8", "icone": "book-open", "ordre": 1 },
+  { "id": "histoire-geo", "nom": "Histoire-géographie", "couleur": "#B45309", "icone": "landmark", "ordre": 2 },
+  {
+    "id": "enseignement-scientifique",
+    "nom": "Enseignement scientifique",
+    "couleur": "#0F766E",
+    "icone": "atom",
+    "ordre": 3
+  },
+  { "id": "physique-chimie", "nom": "Physique-chimie", "couleur": "#BE123C", "icone": "flask-conical", "ordre": 4 },
+  { "id": "anglais-llce", "nom": "Anglais LLCE", "couleur": "#A21CAF", "icone": "languages", "ordre": 5 },
   { "id": "demo", "nom": "Démonstration", "couleur": "#6D28D9", "icone": "info", "ordre": 99 }
 ]

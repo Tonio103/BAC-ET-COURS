@@ -1,0 +1,158 @@
+[
+  {
+    "id": "j8wyta",
+    "question": "Qui raconte l’histoire de *The Great Gatsby* ?",
+    "choix": [
+      "Jay Gatsby",
+      "Daisy Buchanan",
+      "Nick Carraway",
+      "Jordan Baker"
+    ],
+    "bonneReponse": 2,
+    "explication": "Nick Carraway, narrateur à la première personne, témoin et acteur secondaire.",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "q31z2k",
+    "question": "Quand se déroule l’action ?",
+    "choix": [
+      "À l’été 1917",
+      "À l’été 1922",
+      "En 1925",
+      "En 1933"
+    ],
+    "bonneReponse": 1,
+    "explication": "L’action se déroule à l’été 1922 ; le roman est publié en 1925.",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "415g9u",
+    "question": "Où vivent les vieilles fortunes, comme les Buchanan ?",
+    "choix": [
+      "East Egg",
+      "West Egg",
+      "La valley of ashes",
+      "Le Midwest"
+    ],
+    "bonneReponse": 0,
+    "explication": "East Egg (old money) méprise West Egg, où vit Gatsby (new money).",
+    "section": "argent-et-classes-sociales-old-money-vs-new-money"
+  },
+  {
+    "id": "60gw2m",
+    "question": "Quel est le vrai nom de Gatsby ?",
+    "choix": [
+      "Dan Cody",
+      "Henry C. Gatz",
+      "Meyer Wolfshiem",
+      "James Gatz"
+    ],
+    "bonneReponse": 3,
+    "explication": "Fils de fermiers pauvres du Dakota du Nord, il s’est réinventé à 17 ans auprès de Dan Cody (ch. 6).",
+    "section": "l-histoire-chapitre-par-chapitre"
+  },
+  {
+    "id": "h16lna",
+    "question": "Qui conduit la voiture qui écrase Myrtle ?",
+    "choix": [
+      "Gatsby",
+      "Tom",
+      "Daisy",
+      "Nick"
+    ],
+    "bonneReponse": 2,
+    "explication": "La voiture de Gatsby est conduite par Daisy ; Wilson, renseigné par Tom, tuera Gatsby.",
+    "section": "l-histoire-chapitre-par-chapitre"
+  },
+  {
+    "id": "h58x8p",
+    "question": "Que symbolise d’abord la lumière verte ?",
+    "choix": [
+      "L’espoir et un futur inaccessible",
+      "Le regard d’un Dieu absent",
+      "La pauvreté de la valley of ashes",
+      "La vitesse des années 1920"
+    ],
+    "bonneReponse": 0,
+    "explication": "C’est la lumière au bout du ponton de Daisy ; au ch. 5, le rêve atteint perd sa magie.",
+    "section": "symboles-lieux-et-motifs"
+  },
+  {
+    "id": "kl3pnn",
+    "question": "Que sont les yeux du Dr T. J. Eckleburg ?",
+    "choix": [
+      "Un tableau dans la maison de Gatsby",
+      "Un panneau publicitaire d’oculiste",
+      "Les lunettes d’Owl Eyes",
+      "Une enseigne du Plaza Hotel"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le panneau domine la valley of ashes ; Wilson y voit le regard de Dieu.",
+    "section": "symboles-lieux-et-motifs"
+  },
+  {
+    "id": "edb0f8",
+    "question": "Pourquoi peut-on dire que Nick est un « unreliable narrator » ?",
+    "choix": [
+      "Il ment sur son nom",
+      "Il n’assiste à aucun événement",
+      "Il dit réserver ses jugements mais juge sans cesse",
+      "Il raconte l’histoire au présent"
+    ],
+    "bonneReponse": 2,
+    "explication": "Il cache aussi certaines choses, est fasciné par Gatsby et reconstruit des scènes qu’il n’a pas vues.",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "dhrxyb",
+    "question": "Quelle est la dernière phrase du roman ?",
+    "choix": [
+      "« Can’t repeat the past? Why of course you can! »",
+      "« So we beat on, boats against the current, borne back ceaselessly into the past. »",
+      "« They were careless people, Tom and Daisy »",
+      "« I’m inclined to reserve all judgements »"
+    ],
+    "bonneReponse": 1,
+    "explication": "L’effort vers l’avenir ramène toujours au passé.",
+    "section": "le-temps-et-le-passe"
+  },
+  {
+    "id": "6buvkh",
+    "question": "Que dit T. S. Eliot du roman, dans sa lettre du 31 décembre 1925 ?",
+    "choix": [
+      "« in form no more than a glorified anecdote »",
+      "« divided between power and dream »",
+      "« a beautiful little fool »",
+      "« the first step that American fiction has taken since Henry James »"
+    ],
+    "bonneReponse": 3,
+    "explication": "Mencken, lui, le jugeait « in form no more than a glorified anecdote » ; Trilling écrira « divided between power and dream ».",
+    "section": "accueil-en-1925"
+  },
+  {
+    "id": "ki4dhs",
+    "question": "Dans un commentaire, comment désigne-t-on la voix qui raconte ?",
+    "choix": [
+      "« the author »",
+      "« Fitzgerald »",
+      "« the narrator »",
+      "« the reader »"
+    ],
+    "bonneReponse": 2,
+    "explication": "Il ne faut pas confondre Nick et Fitzgerald : on dit « the narrator ».",
+    "section": "pieges-a-eviter"
+  },
+  {
+    "id": "urt9db",
+    "question": "Quel critique voit en Gatsby une figure de l’Amérique elle-même (1950) ?",
+    "choix": [
+      "Lionel Trilling",
+      "Judith Fetterley",
+      "H. L. Mencken",
+      "Maxwell Perkins"
+    ],
+    "bonneReponse": 0,
+    "explication": "Dans *The Liberal Imagination*, Trilling décrit un Gatsby « divided between power and dream ».",
+    "section": "grandes-lectures-critiques"
+  }
+]

@@ -167,6 +167,8 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 
 rehype-katex 7.0.1 rendait les formules avec sa propre copie de KaTeX (0.16.47), alors que la feuille de style de l’appli vient de KaTeX 0.19.1. Les classes de taille n’ont pas le même nom dans les deux versions (`sizing` et `katex-sizing`) : indices et exposants s’affichaient à la taille du texte. Un `overrides` dans `package.json` impose la version 0.19.1 à rehype-katex, et `tests/markdown.test.ts` vérifie que les deux versions sont identiques et que les classes produites existent dans la feuille de style.
 
+Une formule `$$…$$` seule dans son paragraphe est centrée même écrite sur une ligne : remark-math en faisait une formule en ligne, que rien ne faisait défiler sur un écran étroit. Les formules centrées et les tableaux, qui peuvent défiler, reçoivent le focus pour qu’on les fasse défiler au clavier (règle `scrollable-region-focusable` d’axe-core).
+
 ## Déploiement (section 14)
 
 Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation de Cloudflare consultée les 8 et 9 décembre 2026.
@@ -181,6 +183,26 @@ Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation 
 - Manifeste chargé avec `crossorigin="use-credentials"` (`useCredentials`) : derrière Access, il ne se charge qu’avec le cookie de session, et sans cet attribut l’appli ne s’installerait pas (MDN, « Web application manifest »).
 - La branche `main` a été créée à la demande de l’utilisateur (« Met tout sur main »). La branche par défaut du dépôt n’a pas pu être changée depuis la session (réglages refusés par le proxy) : le guide fait choisir `main` dans Cloudflare.
 
+## Chapitres qui ne viennent pas d’un cours (demande de l’utilisateur)
+
+- Demande du 9 décembre 2026, faute de photos de ces cours : reprendre les fiches de révision que l’utilisateur a faites avec Claude sur claude.ai (« je t’autorise a mettre les fiches faites avec Claude »), et rédiger l’enseignement scientifique d’après le programme (« regarde le programme et débrouille toi »).
+- Format : `origine` dans `meta.json` (`cours` par défaut, `fiche-claude`, `sources`) et `references` (voir `CLAUDE.md`). Le vérificateur refuse des photos sur un chapitre qui n’est pas un cours, et une origine `sources` sans référence.
+- Affichage : l’encadré « Pas d’après ton cours » en tête de chaque onglet du chapitre, avec ses références ; dans les listes, « Fiche faite avec Claude, pas ton cours » ou « D’après des sources, pas ton cours » à la place de la date du cours.
+- Fiches reprises : histoire « De Napoléon à 1848 », français *Discours de la servitude volontaire* (La Boétie), physique-chimie « Suivi et modélisation d’un système chimique », anglais LLCE *The Great Gatsby* et *The Importance of Being Earnest*.
+  - Exportées en Markdown depuis claude.ai. `cours.md` est le texte de la fiche, sans son titre ni sa signature ; les blocs de LaTeX sont devenus des formules `$$…$$`.
+  - La frise interactive de la fiche d’histoire ne s’exporte pas : une phrase la signale à sa place.
+  - Le nom du professeur et celui de l’établissement ont été retirés de la fiche de français.
+  - Fiche, cartes, quiz et schémas viennent de ces fiches seulement. Les erreurs qu’elles relèvent elles-mêmes (dans les notes de l’élève ou dans des documents distribués) sont reprises dans le bloc hors cours.
+  - Les citations de la fiche sur *Earnest* n’ont pas pu être revérifiées sur le texte de la pièce : le site du projet Gutenberg n’est pas autorisé dans l’environnement de travail.
+- Enseignement scientifique : « La cellule vivante et la membrane plasmique » et « Fusion et fission : l’origine des éléments chimiques », rédigés d’après le programme de première (Bulletin officiel n° 25 du 22 juin 2023, parties 1.1 et 1.3) et des documents « L’essentiel sur… » d’Éduscol, cités dans leur `meta.json`. Rien n’est recopié des manuels, dont le texte est protégé.
+- Points des sources laissés de côté ou tranchés :
+  - fusion deutérium-tritium : un document Éduscol donne « ΔE = -28,4 MeV ». La valeur paraît erronée et n’a pas été recoupée pendant la session : elle n’est pas reprise ;
+  - *Micrographia* de Hooke : 1667 selon Éduscol, 1665 selon la page Wikipédia anglaise « Cell theory » : pas de date ;
+  - premières images de Robertson datées de 1950 par Éduscol, sans autre source pour recouper : pas de date ;
+  - « En 1939, Theodor Schwann » dans un document Éduscol, 1839 dans un autre : 1839.
+- Matières créées pour ces chapitres, à confirmer par l’utilisateur : Français (#1D4ED8, `book-open`), Histoire-géographie (#B45309, `landmark`), Enseignement scientifique (#0F766E, `atom`), Physique-chimie (#BE123C, `flask-conical`), Anglais LLCE (#A21CAF, `languages`).
+- Quand les photos d’un de ces cours arriveront, le chapitre deviendra un cours ordinaire, en gardant l’identifiant des cartes et des questions qui restent justes (voir `/ajouter-cours`).
+
 ## Stockage dans le navigateur
 
 - Un seul objet versionné dans localStorage (clé `revisions.progression`), avec une fonction de migration. L’appli demande aussi un stockage persistant (`navigator.storage.persist()`).
@@ -188,7 +210,7 @@ Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation 
 
 ## Programme officiel
 
-Il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` avec sa référence, jamais à remplir un cours. Les sites education.gouv.fr et eduscol.education.fr refusent les requêtes automatiques depuis l’environnement de travail : l’utilisateur fournit les PDF, rangés dans `programmes/`.
+Il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` avec sa référence, jamais à remplir un cours. L’utilisateur fournit les PDF, rangés dans `programmes/`. Depuis le 9 décembre 2026, avec son accord, l’environnement de travail peut joindre www.education.gouv.fr et eduscol.education.fr : les PDF s’y téléchargent, certaines pages HTML restent refusées (code 403).
 
 ## Chapitre de démonstration (section 15)
 
@@ -196,7 +218,7 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 
 ## En attente de l’utilisateur
 
-- La liste des matières de première et de terminale (nom, couleur et icône seront proposés).
+- La confirmation des cinq matières créées (nom, couleur, icône) et la liste des autres matières de première et de terminale.
 - Les dates à afficher en compte à rebours.
 - La mise en place sur Cloudflare, de son côté (`docs/deploiement.md`), et le choix de restreindre ou non l’accès.
 - Les PDF des programmes officiels, et les premières photos de cours.

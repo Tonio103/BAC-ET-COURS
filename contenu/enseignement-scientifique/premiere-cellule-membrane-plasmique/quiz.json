@@ -1,0 +1,82 @@
+[
+  {
+    "id": "jdezbc",
+    "question": "Qui a observé pour la première fois des cellules vivantes ?",
+    "choix": ["Robert Hooke", "Antoni van Leeuwenhoek", "Rudolf Virchow", "Theodor Schwann"],
+    "bonneReponse": 1,
+    "explication": "En 1674, Leeuwenhoek observe pour la première fois des cellules vivantes ; Hooke n’avait vu que les parois des cellules mortes du liège.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "5ci185",
+    "question": "Que voyait vraiment Hooke dans le liège ?",
+    "choix": ["Des cellules vivantes", "Des noyaux", "Les parois de cellules mortes et vides", "Des protozoaires"],
+    "bonneReponse": 2,
+    "explication": "Les cellules du liège sont mortes et vidées de leur contenu : Hooke n’en voyait que les parois.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "i266nr",
+    "question": "Que dit le troisième principe de la théorie cellulaire ?",
+    "choix": ["Toute cellule provient d’une autre cellule", "Toute cellule possède un noyau", "La cellule naît d’un cytoblastème", "Tout organisme a plusieurs cellules"],
+    "bonneReponse": 0,
+    "explication": "Énoncé par Virchow en 1855 : « omnis cellula e cellula », toute cellule provient d’une autre cellule.",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "h2qe6i",
+    "question": "Quand le microscope électronique a-t-il été mis au point ?",
+    "choix": ["Au XVIIe siècle", "En 1839", "Dans les années 1930", "En 1972"],
+    "bonneReponse": 2,
+    "explication": "Le microscope électronique a été mis au point dans les années 1930 ; les premières images de cellules ont été publiées en 1945.",
+    "section": "le-microscope-electronique"
+  },
+  {
+    "id": "xm5hdc",
+    "question": "Comment les phospholipides de la membrane sont-ils organisés ?",
+    "choix": ["En une seule couche, queues vers l’eau", "En double couche, têtes hydrophiles vers l’eau", "En double couche, queues vers l’eau", "Dispersés un par un dans la cellule"],
+    "bonneReponse": 1,
+    "explication": "L’intérieur et l’extérieur de la cellule sont aqueux : les têtes hydrophiles se tournent vers l’eau, les queues hydrophobes sont au milieu.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "ljckut",
+    "question": "Quelle partie d’une protéine transmembranaire est enchâssée dans la bicouche ?",
+    "choix": ["Sa partie hydrophile", "Une tête de phospholipide", "Sa partie hydrophobe", "Une molécule de cholestérol"],
+    "bonneReponse": 2,
+    "explication": "La partie hydrophobe de la protéine est dans la bicouche ; ses deux parties hydrophiles sont de part et d’autre.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "rmhtjp",
+    "question": "Que demande le transport actif à travers la membrane ?",
+    "choix": ["Rien : il se fait seul", "Une protéine de transport et de l’énergie", "Une rupture de la membrane", "Un passage par le noyau"],
+    "bonneReponse": 1,
+    "explication": "Les passages se font par diffusion passive ou par transport actif, qui demande une protéine de transport et de l’énergie.",
+    "section": "une-frontiere-avec-l-exterieur"
+  },
+  {
+    "id": "uokaya",
+    "question": "Quel effet a une hausse de la température sur la membrane plasmique ?",
+    "choix": ["Elle la rend plus rigide", "Elle n’a aucun effet", "Elle supprime ses protéines", "Elle la rend plus fluide"],
+    "bonneReponse": 3,
+    "explication": "Quand la température augmente, la membrane devient plus fluide.",
+    "section": "une-mosaique-fluide"
+  },
+  {
+    "id": "0lo2o5",
+    "question": "Qu’ont conclu Gorter et Grendel en 1925 ?",
+    "choix": ["La membrane est une double couche de lipides", "La membrane n’est faite que de protéines", "La cellule naît à partir du noyau", "La membrane est une mosaïque fluide"],
+    "bonneReponse": 0,
+    "explication": "Les lipides d’un globule rouge, étalés en une couche, couvrent deux fois sa surface : la membrane est une double couche de lipides.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  },
+  {
+    "id": "br3k96",
+    "question": "Qui a proposé en 1972 le modèle de la mosaïque fluide ?",
+    "choix": ["Danielli et Davson", "Gorter et Grendel", "Singer et Nicolson", "Overton"],
+    "bonneReponse": 2,
+    "explication": "Singer et Nicolson proposent en 1972 une bicouche fluide dans laquelle des protéines sont insérées plus ou moins profondément.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  }
+]
