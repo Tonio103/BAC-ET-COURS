@@ -200,7 +200,7 @@ Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation 
   - *Micrographia* de Hooke : 1667 selon Éduscol, 1665 selon la page Wikipédia anglaise « Cell theory » : pas de date ;
   - premières images de Robertson datées de 1950 par Éduscol, sans autre source pour recouper : pas de date ;
   - « En 1939, Theodor Schwann » dans un document Éduscol, 1839 dans un autre : 1839.
-- Matières créées pour ces chapitres, à confirmer par l’utilisateur : Français (#1D4ED8, `book-open`), Histoire-géographie (#B45309, `landmark`), Enseignement scientifique (#0F766E, `atom`), Physique-chimie (#BE123C, `flask-conical`), Anglais LLCE (#A21CAF, `languages`).
+- Matières créées pour ces chapitres, confirmées par l’utilisateur le 9 décembre 2026 : Français (#1D4ED8, `book-open`), Histoire-géographie (#B45309, `landmark`), Enseignement scientifique (#0F766E, `atom`), Physique-chimie (#BE123C, `flask-conical`), Anglais LLCE (#A21CAF, `languages`).
 - Quand les photos d’un de ces cours arriveront, le chapitre deviendra un cours ordinaire, en gardant l’identifiant des cartes et des questions qui restent justes (voir `/ajouter-cours`).
 
 ## Stockage dans le navigateur
@@ -218,7 +218,7 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 
 ## En attente de l’utilisateur
 
-- La confirmation des cinq matières créées (nom, couleur, icône) et la liste des autres matières de première et de terminale.
+- La liste des autres matières de première et de terminale (nom, couleur et icône seront proposés).
 - Les dates à afficher en compte à rebours.
 - La mise en place sur Cloudflare, de son côté (`docs/deploiement.md`), et le choix de restreindre ou non l’accès.
 - Les PDF des programmes officiels, et les premières photos de cours.
