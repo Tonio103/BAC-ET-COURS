@@ -47,6 +47,18 @@ export interface PhotoSource {
   type: 'image' | 'pdf';
 }
 
+/** D'où vient un chapitre : un cours en photos, une fiche faite avec Claude, ou des sources citées. */
+export const ORIGINES = ['cours', 'fiche-claude', 'sources'] as const;
+export type Origine = (typeof ORIGINES)[number];
+
+export interface Reference {
+  titre: string;
+  auteur?: string;
+  date?: string;
+  url?: string;
+  consulte?: string;
+}
+
 export interface ChapitreIndex {
   /** « matiere/dossier », par exemple « histoire-geo/premiere-revolution-francaise ». */
   cle: string;
@@ -56,8 +68,12 @@ export interface ChapitreIndex {
   niveau: Niveau;
   titre: string;
   ordre: number;
-  dateCours: string;
+  origine: Origine;
+  /** Absente pour un chapitre qui ne vient pas d'un cours. */
+  dateCours: string | null;
   derniereMiseAJour: string;
+  /** Sources citées (chapitre « sources ») ou fiche d'origine (chapitre « fiche-claude »). */
+  references: Reference[];
   onglets: {
     fiche: boolean;
     cours: boolean;

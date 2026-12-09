@@ -44,14 +44,14 @@ const REGEX_COMMENTAIRE = /^<!--[\s\S]*-->$/;
 
 const analyseur = unified().use(remarkParse).use(remarkGfm).use(remarkMath).use(remarkDirective).freeze();
 /**
- * Une formule centrée ($$…$$) trop large pour l'écran défile horizontalement :
- * elle doit pouvoir recevoir le focus pour qu'on la fasse défiler au clavier.
+ * Une formule centrée ($$…$$) ou un tableau trop large pour l'écran défile horizontalement :
+ * il doit pouvoir recevoir le focus pour qu'on le fasse défiler au clavier.
  */
-function rehypeFormulesDefilables() {
+function rehypeBlocsDefilables() {
   return (arbre: RacineHtml) => {
     visit(arbre, 'element', (el: Element) => {
       const classes = el.properties.className;
-      if (Array.isArray(classes) && classes.includes('katex-display')) {
+      if (el.tagName === 'table' || (Array.isArray(classes) && classes.includes('katex-display'))) {
         el.properties.tabIndex = 0;
         return SKIP;
       }
@@ -117,14 +117,36 @@ function rehypeEspacesInsecables() {
 const versHtml = unified()
   .use(remarkRehype)
   .use(rehypeKatex)
-  .use(rehypeFormulesDefilables)
+  .use(rehypeBlocsDefilables)
   .use(rehypeSchemasMermaid)
   .use(rehypeEspacesInsecables)
   .use(rehypeStringify)
   .freeze();
 
+/**
+ * `$$…$$` seul dans son paragraphe, même sur une seule ligne : une formule centrée,
+ * comme avec `$$` sur des lignes à part (remark-math en ferait une formule en ligne).
+ */
+function centrerFormulesSeules(arbre: Root, source: string) {
+  visit(arbre, 'paragraph', (p: Paragraph, i, parent) => {
+    if (!parent || i === undefined) return;
+    const enfants = p.children.filter((n) => n.type !== 'text' || n.value.trim() !== '');
+    const formule = enfants[0];
+    if (enfants.length !== 1 || formule.type !== 'inlineMath') return;
+    const debut = formule.position?.start.offset;
+    if (debut === undefined || !source.startsWith('$$', debut)) return;
+    const bloc = analyseur.parse(`$$\n${formule.value}\n$$`).children[0];
+    if (bloc?.type !== 'math') return;
+    bloc.position = p.position;
+    (parent.children as RootContent[])[i] = bloc;
+    return SKIP;
+  });
+}
+
 function analyser(source: string): Root {
-  return analyseur.parse(source);
+  const arbre = analyseur.parse(source);
+  centrerFormulesSeules(arbre, source);
+  return arbre;
 }
 
 /** Convertit un arbre mdast en HTML ; les erreurs de formules KaTeX remontent dans `messages`. */

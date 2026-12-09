@@ -294,8 +294,29 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
     if (!dossier.startsWith(`${meta.niveau}-`)) {
       signalerMeta('erreur', `niveau vaut « ${meta.niveau} » mais le nom du dossier commence autrement`);
     }
-    if (meta.derniereMiseAJour < meta.dateCours) {
+    if (meta.dateCours && meta.derniereMiseAJour < meta.dateCours) {
       signalerMeta('avertissement', 'derniereMiseAJour est antérieure à dateCours');
+    }
+    // Un chapitre qui ne vient pas d'un cours n'a pas de photos et le dit (voir docs/decisions.md).
+    const deCours = meta.origine === 'cours';
+    if (deCours && !meta.dateCours) {
+      signalerMeta('erreur', 'dateCours manquante : elle est obligatoire pour un cours');
+    }
+    if (!deCours && meta.sources.length > 0) {
+      signalerMeta(
+        'erreur',
+        `origine vaut « ${meta.origine} » : un chapitre avec des photos de cours doit avoir l’origine « cours »`,
+      );
+    }
+    if (meta.origine === 'sources' && meta.references.length === 0) {
+      signalerMeta('erreur', 'origine « sources » : references doit citer au moins une source');
+    }
+    if (meta.origine === 'sources') {
+      for (const r of meta.references) {
+        if (!r.url && !r.auteur) {
+          signalerMeta('avertissement', `source « ${r.titre} » sans adresse ni auteur : difficile à retrouver`);
+        }
+      }
     }
 
     // Photos d'origine déclarées dans meta.json
@@ -348,7 +369,9 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       formules ||= r.formules;
       nbAVerifier = r.marqueurs.length;
       if (r.sommaire.length === 0) signalerCours('avertissement', 'aucun titre « ## » : pas de sommaire ni d’ancres');
-      if (!r.photosListe) {
+      if (!deCours) {
+        if (r.photosListe) signalerCours('avertissement', 'liste de photos en tête alors que le chapitre n’a pas de photos');
+      } else if (!r.photosListe) {
         signalerCours('avertissement', 'liste des photos absente en tête du fichier (<!-- photos : p01.jpg, p02.jpg -->)');
       } else {
         for (const nom of r.photosListe) {
@@ -504,8 +527,10 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       niveau: meta.niveau,
       titre: meta.titre,
       ordre: meta.ordre,
-      dateCours: meta.dateCours,
+      origine: meta.origine,
+      dateCours: meta.dateCours ?? null,
       derniereMiseAJour: meta.derniereMiseAJour,
+      references: meta.references,
       onglets: {
         fiche: fiche !== null && (fiche.parties.length > 0 || fiche.intro !== null),
         cours: cours !== null,

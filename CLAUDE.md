@@ -42,14 +42,16 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 
 - `matieres.json` : `icone` est un nom Lucide en minuscules avec tirets (voir lucide.dev/icons). Pour une nouvelle matière, proposer nom, couleur et icône à l’utilisateur et attendre son accord.
 - `meta.json` : `matiere`, `niveau`, `titre`, `ordre`, `dateCours`, `sources` (chemins depuis la racine : `sources/<matiere>/<dossier>/p01.jpg`), `derniereMiseAJour`. Dates au format AAAA-MM-JJ.
+  - `origine` : `cours` par défaut (d’après les photos) ; `fiche-claude` (fiche faite avec Claude, reprise telle quelle) ; `sources` (rédigé d’après des sources citées). L’appli affiche « Pas d’après ton cours » sur ces deux derniers.
+  - Hors `cours` : pas de photos (`sources` vide, pas de liste de photos dans `cours.md`), `dateCours` facultative, et `references` : `[{ "titre", "auteur", "date", "url", "consulte" }]`, seul `titre` obligatoire (`date` en texte libre, `url` en http ou https, `consulte` en AAAA-MM-JJ). Au moins une référence pour `sources`.
 - `cours.md` :
-  - première ligne : la liste des photos, `<!-- photos : p01.jpg, p02.jpg -->` ;
+  - première ligne (origine `cours`) : la liste des photos, `<!-- photos : p01.jpg, p02.jpg -->` ;
   - avant le texte de chaque page : `<!-- photo : p02.jpg -->` (relie les passages mal lus à leur photo) ;
   - parties en `##`, sous-parties en `###`, jamais de `#` ; on garde la numérotation du cours (I, A, 1…) ;
   - l’ancre d’un titre est calculée : titre sans numérotation, sans accents, minuscules et tirets (« II. Les causes » → `les-causes`), « -2 » en cas de doublon. Changer un titre change son ancre : mettre à jour les `section` des cartes et du quiz ;
   - marqueurs : `[illisible]`, `[incertain : lecture 1 / lecture 2]`, `(en marge : …)` ;
   - encadrés : `:::a-retenir`, `:::definition[Terme]`, `:::exemple`, `:::methode`, `:::remarque`, `:::encadre[Titre]`, fermés par `:::` ;
-  - formules `$…$` et `$$…$$`, tableaux Markdown ;
+  - formules `$…$` et `$$…$$` (seule dans son paragraphe, même sur une ligne, une formule `$$…$$` est centrée), tableaux Markdown ;
   - schéma dessiné : bloc ` ```mermaid ` suivi de « Schéma redessiné d’après la photo », sinon une description en une ou deux phrases.
 - `fiche.md` : une partie par `##` ; `**Terme** : définition` pour ce qui se cache en mode révision ; `:::hors-cours … :::` à la fin, et seulement là. Un ou deux écrans de téléphone.
 - `schemas.md` : `## Titre`, un bloc ` ```mermaid `, une légende facultative. Un à trois schémas, 15 éléments au plus, étiquettes courtes. Types : `mindmap`, `timeline`, `flowchart` (un cycle s’écrit en `flowchart` qui boucle : `cycle` n’existe pas dans Mermaid). Orientation verticale pour le téléphone : `flowchart TD`, `timeline TD` (le vérificateur prévient sinon).

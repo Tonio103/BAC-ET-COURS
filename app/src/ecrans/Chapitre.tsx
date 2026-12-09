@@ -6,6 +6,7 @@ import { chargerChapitre, trouverChapitre, trouverMatiere, urlChapitre } from '.
 import { useAnnonce } from '../composants/Annonce';
 import { Chargement, EtatVide } from '../composants/Elements';
 import { EnTete } from '../composants/EnTete';
+import { MentionOrigine } from '../composants/MentionOrigine';
 import { modifierProgression } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
 import { copier } from '../outils/presse-papiers';
@@ -290,6 +291,7 @@ export function Chapitre() {
             Chapitre de démonstration : il décrit l’appli et sera supprimé quand tes vrais cours arriveront.
           </p>
         )}
+        <MentionOrigine c={c} />
         <LimiteErreur cle={c.cle}>
           <Suspense fallback={<Chargement />}>
             <ContenuOnglet c={c} m={m} onglet={onglet} />

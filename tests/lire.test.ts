@@ -166,6 +166,55 @@ describe('lireContenu', () => {
     expect(r.index.stats.chapitres).toBe(1);
   });
 
+  it('lit un chapitre sans photos qui dit d’où il vient', () => {
+    const coursSansPhotos = '## I. La Révolution de 1789\n\nLa Bastille est prise le 14 juillet 1789.\n';
+    const meta = { matiere: 'histoire-geo', niveau: 'premiere', titre: 'La Révolution française', ordre: 3, sources: [], derniereMiseAJour: '2026-12-09' };
+    const reference = { titre: 'Ressource', auteur: 'Éduscol', url: 'https://eduscol.education.fr/document/1/download', consulte: '2026-12-09' };
+
+    const ok = lireContenu(
+      depot({
+        'contenu/matieres.json': MATIERES,
+        [`${DOSSIER}/meta.json`]: { ...meta, origine: 'sources', references: [reference] },
+        [`${DOSSIER}/cours.md`]: coursSansPhotos,
+      }),
+    );
+    expect(erreurs(ok.messages)).toEqual([]);
+    expect(contient(ok.messages, 'liste des photos absente')).toBe(false);
+    const cle = 'histoire-geo/premiere-revolution-francaise';
+    const c = ok.index.chapitres[cle];
+    expect(c.origine).toBe('sources');
+    expect(c.dateCours).toBeNull();
+    expect(c.references).toEqual([reference]);
+
+    // Par défaut, un chapitre est un cours : sa date et ses photos sont attendues.
+    const cours = lireContenu(depot(chapitreValide()));
+    expect(cours.index.chapitres[cle].origine).toBe('cours');
+    expect(cours.index.chapitres[cle].references).toEqual([]);
+    const sansDate = lireContenu(depot(chapitreValide({ [`${DOSSIER}/meta.json`]: { ...META, dateCours: undefined } })));
+    expect(contient(erreurs(sansDate.messages), 'dateCours manquante')).toBe(true);
+
+    const fautes = lireContenu(
+      depot({
+        'contenu/matieres.json': MATIERES,
+        [`${DOSSIER}/meta.json`]: { ...meta, origine: 'sources', sources: [PHOTO] },
+        [`${DOSSIER}/cours.md`]: coursSansPhotos,
+        [PHOTO]: 'photo',
+      }),
+    );
+    const e = erreurs(fautes.messages);
+    expect(contient(e, 'au moins une source')).toBe(true);
+    expect(contient(e, 'origine « cours »')).toBe(true);
+
+    const adresse = lireContenu(
+      depot({
+        'contenu/matieres.json': MATIERES,
+        [`${DOSSIER}/meta.json`]: { ...meta, origine: 'fiche-claude', references: [{ titre: 'Fiche', url: 'javascript:alert(1)' }] },
+        [`${DOSSIER}/cours.md`]: coursSansPhotos,
+      }),
+    );
+    expect(contient(erreurs(adresse.messages), 'http')).toBe(true);
+  });
+
   it('vérifie les icônes Lucide et les doublons de matières', () => {
     const r = lireContenu(
       depot({ 'contenu/matieres.json': [...MATIERES, { ...MATIERES[1], icone: 'icone-qui-n-existe-pas' }] }),

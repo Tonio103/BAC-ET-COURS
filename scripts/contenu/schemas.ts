@@ -1,6 +1,6 @@
 // Schémas Zod des fichiers JSON de contenu/ (voir docs/cahier-des-charges.md, section 5).
 import { z } from 'zod';
-import { TYPES_CARTE } from '../../app/src/partage/types';
+import { ORIGINES, TYPES_CARTE } from '../../app/src/partage/types';
 
 const motCle = z
   .string()
@@ -27,13 +27,30 @@ export const schemaMatiere = z.strictObject({
 });
 export const schemaMatieres = z.array(schemaMatiere);
 
+/** Une source citée par un chapitre qui ne vient pas d'un cours (voir docs/decisions.md). */
+export const schemaReference = z.strictObject({
+  titre: z.string().trim().min(1),
+  auteur: z.string().trim().min(1).optional(),
+  /** Date de publication telle qu'elle est écrite (« septembre 2019 »). */
+  date: z.string().trim().min(1).optional(),
+  url: z
+    .string()
+    .regex(/^https?:\/\/\S+$/, 'adresse en http:// ou https://')
+    .optional(),
+  /** Date de consultation, AAAA-MM-JJ. */
+  consulte: dateIso.optional(),
+});
+
 export const schemaMeta = z.strictObject({
   matiere: motCle,
   niveau: z.enum(['premiere', 'terminale']),
   titre: z.string().trim().min(1),
   ordre: z.number().int(),
-  dateCours: dateIso,
+  /** D'où vient le chapitre : un cours en photos (par défaut), une fiche faite avec Claude, ou des sources citées. */
+  origine: z.enum(ORIGINES).default('cours'),
+  dateCours: dateIso.optional(),
   sources: z.array(z.string().min(1)),
+  references: z.array(schemaReference).default([]),
   derniereMiseAJour: dateIso,
 });
 

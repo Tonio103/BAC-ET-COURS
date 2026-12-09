@@ -89,6 +89,19 @@ describe('rendreCours', () => {
   it('ne fait pas disparaître le texte qui ressemble à une directive', () => {
     expect(rendreCours('Voir Ex:Paris et 10:30.').html).toContain('Voir Ex:Paris et 10:30.');
   });
+
+  it('rend les tableaux et les formules centrées accessibles au clavier (ils peuvent défiler)', () => {
+    const html = rendreCours('| A | B |\n| --- | --- |\n| 1 | 2 |\n\n$$\nx^2\n$$\n').html;
+    expect(html).toContain('<table tabindex="0">');
+    expect(html).toMatch(/<span class="katex-display" tabindex="0">/);
+  });
+
+  it('centre une formule $$…$$ seule dans son paragraphe, même écrite sur une ligne', () => {
+    const html = rendreCours('Avant.\n\n$$x^2$$\n\nAprès, $$y$$ reste en ligne.\n').html;
+    expect(html.match(/class="katex-display"/g)).toHaveLength(1);
+    expect(html.match(/class="katex"/g)).toHaveLength(2);
+    expect(html).toContain('Après, <span class="katex">');
+  });
 });
 
 describe('rendreFiche', () => {

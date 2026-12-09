@@ -5,8 +5,8 @@ import { chapitresDe, trouverMatiere, urlChapitre } from '../contenu';
 import { EnTete } from '../composants/EnTete';
 import { Anneau, EtatVide } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
+import { sousTitreChapitre } from '../composants/MentionOrigine';
 import { maitrise } from '../etat/calculs';
-import { formaterDate } from '../etat/jour';
 import { useProgression } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
 import { NOMS_NIVEAUX, type ChapitreIndex, type Niveau } from '../partage/types';
@@ -32,7 +32,7 @@ export function LigneChapitre({ c }: { c: ChapitreIndex }) {
         <Anneau valeur={valeur} libelle={valeur === null ? 'Pas de cartes' : `Maîtrise ${valeur} %`} />
         <span className="ligne-chapitre-textes">
           <span className="ligne-chapitre-titre">{c.titre}</span>
-          <span className="petit discret">Cours du {formaterDate(c.dateCours)}</span>
+          <span className="petit discret">{sousTitreChapitre(c)}</span>
           <span className="ligne-chapitre-icones petit discret">
             {c.onglets.fiche && <FileText size={16} aria-hidden="true" />}
             {c.onglets.schemas > 0 && <Workflow size={16} aria-hidden="true" />}

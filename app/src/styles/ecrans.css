@@ -226,6 +226,41 @@
   background: var(--fond-creux);
   color: var(--texte-discret);
 }
+.mention-origine {
+  margin-bottom: 16px;
+  padding: 12px 14px;
+  border: 1px solid var(--bordure-forte);
+  border-left: 4px solid var(--m-trait);
+  border-radius: var(--rayon-moyen);
+  background: var(--fond-creux);
+}
+.mention-origine > * + * {
+  margin-top: 6px;
+}
+.mention-origine-titre {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 650;
+}
+.mention-origine details > summary {
+  display: flex;
+  align-items: center;
+  min-height: var(--zone-tactile);
+  color: var(--m-texte);
+  font-weight: 600;
+  cursor: pointer;
+}
+.mention-origine ul {
+  padding-left: 1.2em;
+}
+.mention-origine li + li {
+  margin-top: 6px;
+}
+.mention-origine a {
+  color: var(--m-texte);
+  overflow-wrap: anywhere;
+}
 .fiche-outils {
   display: flex;
   flex-wrap: wrap;

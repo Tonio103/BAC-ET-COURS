@@ -92,8 +92,11 @@ const ECRANS: Ecran[] = [
     url: '/reviser',
     pleinePage: true,
     preparer: async (page) => {
-      await page.getByRole('button', { name: 'Choisir des chapitres de Démonstration' }).click();
-      await page.locator('.choix-chapitres input').first().check();
+      // La liste de la démonstration, pas la première de la page : les autres matières restent repliées.
+      const bouton = page.getByRole('button', { name: 'Choisir des chapitres de Démonstration' });
+      await bouton.click();
+      const liste = await bouton.getAttribute('aria-controls');
+      await page.locator(`[id="${liste}"] input`).first().check();
     },
   },
   { nom: 'session-recto', url: SESSION },

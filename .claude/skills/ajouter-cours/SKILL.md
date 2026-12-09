@@ -26,6 +26,7 @@ Règle d'or : un cours incomplet vaut mieux qu'un cours faux. Rien ne vient de t
 - Niveau : `premiere` pour l'année 2026-2027, `terminale` pour 2027-2028, sauf indication contraire.
 - Programme officiel (`programmes/<matiere>.md`, s'il existe) : seulement pour reconnaître la matière et le chapitre.
 - Chapitre existant : le chercher d'abord dans `contenu/<matiere>/`. Si les photos le complètent, c'est une mise à jour, pas un nouveau chapitre.
+- Chapitre existant qui n'est pas un cours (`origine` : `fiche-claude` ou `sources`) : demander à l'utilisateur si les photos le remplacent. Si oui, il devient un cours ordinaire (sans `origine` ni `references`, avec ses photos) : `cours.md` transcrit des photos, puis fiche, cartes, quiz et schémas refaits d'après lui, en gardant l'`id` des cartes et des questions qui restent justes.
 - Le récapitulatif de français (liste des textes et des œuvres étudiés dans l'année, pour l'oral) n'est pas un chapitre : il remplit l'espace Bac (section 9).
 - Au moindre doute (matière, niveau, chapitre, suite d'un chapitre ou non, ordre des pages) : poser la question avec ta meilleure hypothèse, avant d'écrire quoi que ce soit.
 - Nouvelle matière : proposer un nom, une couleur `#RRGGBB` distincte des autres et une icône Lucide qui existe (fichier dans `node_modules/lucide-react/dist/esm/icons/`). Attendre l'accord avant de l'ajouter à `contenu/matieres.json`.
