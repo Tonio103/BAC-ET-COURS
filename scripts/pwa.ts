@@ -57,6 +57,9 @@ export function pluginsPwa(): Plugin[] {
   const pwa = VitePWA({
     registerType: 'prompt',
     injectRegister: false,
+    // Derrière Cloudflare Access (docs/deploiement.md), le manifeste ne se charge qu'avec le cookie de
+    // session : sans crossorigin="use-credentials", l'appli ne s'installerait pas sur l'écran d'accueil.
+    useCredentials: true,
     includeAssets: ['apple-touch-icon.png'],
     manifest: {
       id: '/',
@@ -94,14 +97,29 @@ export function pluginsPwa(): Plugin[] {
       // Les plus gros modules gardés (Mermaid) font environ 700 ko.
       maximumFileSizeToCacheInBytes: 2 * 1024 * 1024,
       navigateFallback: 'index.html',
-      navigateFallbackDenylist: [/^\/sources\//],
+      // /connexion va toujours au réseau : derrière Cloudflare Access, c'est là que l'élève se reconnecte
+      // quand sa session a expiré (composants/MiseAJour.tsx).
+      navigateFallbackDenylist: [/^\/sources\//, /^\/connexion$/],
       cleanupOutdatedCaches: true,
       runtimeCaching: [
         {
           // Un module de Mermaid non gardé d'avance : gardé à son premier téléchargement.
           urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/assets/'),
           handler: 'CacheFirst',
-          options: { cacheName: 'revisions-modules', expiration: { maxEntries: 60, purgeOnQuotaError: true } },
+          options: {
+            cacheName: 'revisions-modules',
+            expiration: { maxEntries: 60, purgeOnQuotaError: true },
+            plugins: [
+              {
+                // Après une mise en ligne, un module qui n'existe plus reçoit index.html (appli d'une seule
+                // page, voir wrangler.jsonc) : ne pas garder cette page à la place du module.
+                cacheWillUpdate: async ({ response }) =>
+                  response.status === 200 && !(response.headers.get('content-type') ?? '').includes('text/html')
+                    ? response
+                    : null,
+              },
+            ],
+          },
         },
         {
           // Photos et PDF d'origine : gardés une fois affichés.

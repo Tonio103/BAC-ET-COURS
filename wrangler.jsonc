@@ -1,0 +1,13 @@
+// Déploiement sur Cloudflare Workers, sans code serveur : seulement les fichiers construits dans dist/
+// par « npm run build ». Étapes et réglages du tableau de bord : docs/deploiement.md.
+{
+  // Doit être identique au nom du projet (Worker) dans le tableau de bord de Cloudflare.
+  "name": "bac-et-cours",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": "./dist",
+    // Appli d'une seule page : une adresse qui n'est pas un fichier renvoie index.html,
+    // et le routeur de l'appli affiche le bon écran.
+    "not_found_handling": "single-page-application"
+  }
+}

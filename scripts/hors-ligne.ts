@@ -1,6 +1,8 @@
 // npm run hors-ligne : vérifie avec Playwright que l'appli construite marche sans réseau après une
 // première visite (écrans, schémas, recherche, photo déjà vue) et que le message « Nouvelle version
-// disponible » apparaît puis installe la nouvelle version. Code de sortie 1 si un point échoue.
+// disponible » apparaît puis installe la nouvelle version. Simule aussi deux cas propres à Cloudflare
+// (docs/deploiement.md) : un module disparu après une mise en ligne, qui reçoit index.html, et une
+// session Cloudflare Access expirée. Code de sortie 1 si un point échoue.
 //
 // Option : --sans-build (utilise dist/ tel quel).
 import { execSync } from 'node:child_process';
@@ -8,7 +10,7 @@ import { existsSync, readFileSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import { chromium } from 'playwright';
-import { preview } from 'vite';
+import { preview, type Plugin } from 'vite';
 
 const racine = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const options = new Set(process.argv.slice(2));
@@ -24,8 +26,36 @@ const noter = (nom: string, reussi: boolean, detail = '') => {
   console.log(`${reussi ? 'ok    ' : 'ÉCHEC '} ${nom}${detail ? ` (${detail})` : ''}`);
 };
 
+// Simulations de Cloudflare, sur le serveur local.
+const simulation = { access: false, requetes: [] as string[] };
+const PAGE_ACCESS = 'https://equipe-exemple.cloudflareaccess.com/cdn-cgi/access/login/revisions';
+const simulerCloudflare: Plugin = {
+  name: 'simuler-cloudflare',
+  configurePreviewServer(serveurLocal) {
+    serveurLocal.middlewares.use((requete, reponse, suite) => {
+      // Session Access expirée : toute requête est renvoyée vers la page de connexion d'Access.
+      if (simulation.access) {
+        simulation.requetes.push(requete.url ?? '');
+        reponse.statusCode = 302;
+        reponse.setHeader('Location', PAGE_ACCESS);
+        reponse.end();
+        return;
+      }
+      // Appli d'une seule page (wrangler.jsonc) : un fichier absent reçoit index.html.
+      if (requete.url?.startsWith('/assets/absent-')) {
+        reponse.statusCode = 200;
+        reponse.setHeader('Content-Type', 'text/html');
+        reponse.end(readFileSync(path.join(racine, 'dist', 'index.html')));
+        return;
+      }
+      suite();
+    });
+  },
+};
+
 const serveur = await preview({
   configFile: path.join(racine, 'vite.config.ts'),
+  plugins: [simulerCloudflare],
   preview: { port: 4318, strictPort: false, open: false },
   logLevel: 'silent',
 });
@@ -140,6 +170,53 @@ try {
     }));
     noter('« Recharger » installe la nouvelle version', !apres.enAttente && !apres.message, JSON.stringify(apres));
   }
+
+  // Après une mise en ligne, un module disparu reçoit index.html : il ne doit pas être gardé à sa place.
+  const moduleAbsent = await page.evaluate(async () => {
+    const reponse = await fetch('/assets/absent-essai.js');
+    const cache = await caches.open('revisions-modules');
+    return { type: reponse.headers.get('content-type'), garde: Boolean(await cache.match('/assets/absent-essai.js')) };
+  });
+  noter('module disparu : index.html n’est pas gardé à sa place', !moduleAbsent.garde, JSON.stringify(moduleAbsent));
+
+  // Session Cloudflare Access expirée : l'appli s'ouvre depuis le cache et propose de se reconnecter.
+  simulation.access = true;
+  await page.goto(`${adresse}/`, { waitUntil: 'load' });
+  const carte = page.locator('.connexion-expiree');
+  noter(
+    'session Access expirée : message « Se reconnecter »',
+    await carte
+      .waitFor({ timeout: 10_000 })
+      .then(() => true)
+      .catch(() => false),
+  );
+  if (await carte.isVisible()) {
+    // Le lien doit aller au réseau (donc à Access), pas au cache du service worker. La page de connexion
+    // elle-même n'existe pas ici : le navigateur affiche une erreur, sans importance pour le test.
+    simulation.requetes.length = 0;
+    const versAccess = page
+      .waitForRequest((r) => r.url().startsWith(PAGE_ACCESS), { timeout: 10_000 })
+      .then(() => true)
+      .catch(() => false);
+    await carte.getByRole('link', { name: 'Se reconnecter' }).click();
+    const parAccess = await versAccess;
+    noter(
+      '« Se reconnecter » passe par le réseau, donc par Access',
+      simulation.requetes.includes('/connexion') && parAccess,
+      JSON.stringify({ reseau: simulation.requetes.includes('/connexion'), pageAccess: parAccess }),
+    );
+  }
+  // Après la connexion, Access ramène à /connexion, qui renvoie à l'accueil.
+  simulation.access = false;
+  await page.goto(`${adresse}/connexion`, { waitUntil: 'load' });
+  await page.waitForURL(`${adresse}/`, { timeout: 10_000 }).catch(() => {});
+  await page.locator('h1').first().waitFor({ timeout: 10_000 }).catch(() => {});
+  const retour = await page.evaluate(() => ({
+    chemin: location.pathname,
+    message: Boolean(document.querySelector('.connexion-expiree')),
+  }));
+  noter('retour de connexion : accueil, sans message', retour.chemin === '/' && !retour.message, JSON.stringify(retour));
+
   noter('aucune erreur dans la page', erreurs.length === 0, erreurs.join(' | '));
   await contexte.close();
 } finally {

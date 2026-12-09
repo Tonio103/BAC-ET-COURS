@@ -167,6 +167,20 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 
 rehype-katex 7.0.1 rendait les formules avec sa propre copie de KaTeX (0.16.47), alors que la feuille de style de l’appli vient de KaTeX 0.19.1. Les classes de taille n’ont pas le même nom dans les deux versions (`sizing` et `katex-sizing`) : indices et exposants s’affichaient à la taille du texte. Un `overrides` dans `package.json` impose la version 0.19.1 à rehype-katex, et `tests/markdown.test.ts` vérifie que les deux versions sont identiques et que les classes produites existent dans la feuille de style.
 
+## Déploiement (section 14)
+
+Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation de Cloudflare consultée les 8 et 9 décembre 2026.
+
+- Cloudflare Workers avec fichiers statiques et Workers Builds, plutôt que Pages. La documentation de Pages conseille Workers pour tout nouveau site. Sur un Worker, Access protège en une étape l’adresse `workers.dev`, les versions d’essai et les domaines. Sur Pages, protéger l’adresse de production `*.pages.dev` demande une manipulation à part.
+- `wrangler.jsonc` minimal : nom, date de compatibilité (celle de la consultation), dossier `dist/`, `not_found_handling: "single-page-application"`. `html_handling` garde sa valeur par défaut : `/index.html` est redirigé vers `/`, et Workbox recopie les réponses redirigées qu’il met en cache d’avance (`copyRedirectedCacheableResponsesPlugin`, workbox-precaching 7.4.1).
+- Une adresse sans fichier renvoie `index.html` avec le code 200, même sous `/assets/`. Après une mise en ligne, un ancien module disparu reviendrait donc sous forme de page HTML : le cache des modules (`revisions-modules`) n’accepte que des réponses 200 qui ne sont pas du HTML. Vérifié par `npm run hors-ligne`, qui simule cette réponse.
+- `_headers` : `noindex` (cours personnels), pas de `Referer`, `nosniff`, pas d’affichage dans un cadre ; fichiers de `assets/` gardés un an (leur nom change avec leur contenu). Pas de Content-Security-Policy : Mermaid écrit ses styles dans le SVG et KaTeX dans des attributs `style`, qu’une politique stricte bloquerait.
+- `.node-version` : Node 22, celle des tests (Cloudflare prend Node 24 par défaut). L’installation avec npm 10.9.2, la version par défaut de Cloudflare, a été essayée le 9 décembre 2026 (`npm ci` dans une copie de `package.json` et `package-lock.json`) : elle passe.
+- Wrangler n’est pas dans `package.json` : son installation a été refusée pendant la session. La commande de déploiement par défaut (`npx wrangler deploy`) le télécharge, dans sa dernière version. La configuration n’a donc pas été essayée avec Wrangler.
+- Cloudflare Access (offre gratuite de Zero Trust, 0 $ jusqu’à 50 utilisateurs ; moyen de paiement demandé à l’inscription, sans facturation). Quand la session expire, Access redirige les requêtes, mais le service worker continue d’ouvrir l’appli : les mises à jour échoueraient sans rien dire. L’appli demande donc `/sw.js` sans suivre les redirections, au démarrage, toutes les heures et au retour du réseau. Une redirection ou un code 401 ou 403 affiche « Connexion expirée ». Le bouton mène à `/connexion`, que le service worker laisse passer par le réseau (donc par Access) ; l’appli renvoie ensuite à l’accueil. Testé seulement sur une simulation (`npm run hors-ligne`), qui accepte une redirection comme un code 401 ou 403, faute de savoir lequel Access renvoie à une requête de ce type.
+- Manifeste chargé avec `crossorigin="use-credentials"` (`useCredentials`) : derrière Access, il ne se charge qu’avec le cookie de session, et sans cet attribut l’appli ne s’installerait pas (MDN, « Web application manifest »).
+- La branche `main` a été créée à la demande de l’utilisateur (« Met tout sur main »). La branche par défaut du dépôt n’a pas pu être changée depuis la session (réglages refusés par le proxy) : le guide fait choisir `main` dans Cloudflare.
+
 ## Stockage dans le navigateur
 
 - Un seul objet versionné dans localStorage (clé `revisions.progression`), avec une fonction de migration. L’appli demande aussi un stockage persistant (`navigator.storage.persist()`).
@@ -184,6 +198,6 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 
 - La liste des matières de première et de terminale (nom, couleur et icône seront proposés).
 - Les dates à afficher en compte à rebours.
-- L’accord pour créer et pousser sur la branche principale (déploiement Cloudflare).
+- La mise en place sur Cloudflare, de son côté (`docs/deploiement.md`), et le choix de restreindre ou non l’accès.
 - Les PDF des programmes officiels, et les premières photos de cours.
 - Pour l’espace Bac : le récapitulatif de français (textes et œuvres) et les cours de maths.

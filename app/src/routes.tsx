@@ -1,4 +1,4 @@
-import { createBrowserRouter, isRouteErrorResponse, Link, useRouteError } from 'react-router';
+import { createBrowserRouter, isRouteErrorResponse, Link, Navigate, useRouteError } from 'react-router';
 import { Cadre } from './composants/Cadre';
 import { EtatVide } from './composants/Elements';
 import { Accueil } from './ecrans/Accueil';
@@ -54,6 +54,8 @@ export const routeur = createBrowserRouter([
       { path: '/bac', element: <Bac /> },
       { path: '/bac/francais', element: <BacFrancais /> },
       { path: '/bac/maths', element: <BacMaths /> },
+      // Retour de la page de connexion de Cloudflare Access (composants/MiseAJour.tsx).
+      { path: '/connexion', element: <Navigate to="/" replace /> },
       { path: '*', element: <Introuvable /> },
     ],
   },

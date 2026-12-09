@@ -28,9 +28,11 @@ sources/<matiere>/<niveau>-<chapitre>/p01.jpg …   photos d’origine compress�
 sources/bac/francais/p01.jpg …  photos du récapitulatif de français
 programmes/<matiere>.md         programme officiel, fourni par l’utilisateur
 app/                            l’appli (Vite, React, TypeScript)
+app/public/_headers             en-têtes HTTP servis par Cloudflare
+wrangler.jsonc                  déploiement sur Cloudflare (Workers, fichiers de dist/)
 scripts/                        vérificateur, lecture du contenu, outils
 tests/                          tests Vitest
-docs/                           cahier des charges et décisions
+docs/                           cahier des charges, décisions, guide de déploiement
 ```
 
 Noms de dossiers : minuscules, sans accents, avec des tirets ; niveau = `premiere` ou `terminale`.
@@ -73,7 +75,7 @@ Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour r
 - `npm test` : tests Vitest. `npm run typecheck` : TypeScript.
 - `npm run build` : vérificateur puis build dans `dist/` (s’arrête si le contenu a une erreur).
 - `npm run captures` : captures Playwright à 375 et 1280 px, clair et sombre, dans `captures/` (ignoré par git). Les regarder après chaque grosse étape.
-- `npm run hors-ligne` : vérifie avec Playwright que l’appli construite marche sans réseau et que le message de mise à jour fonctionne. À lancer après un changement de `scripts/pwa.ts`, de Mermaid ou des types de schémas.
+- `npm run hors-ligne` : vérifie avec Playwright que l’appli construite marche sans réseau, que le message de mise à jour fonctionne, et simule Cloudflare (module disparu, session Access expirée). À lancer après un changement de `scripts/pwa.ts`, de `MiseAJour.tsx`, de Mermaid ou des types de schémas.
 - `npm run id -- 12` : douze identifiants neufs.
 - `npm run photos -- lister` : contenu de `inbox/` (voir « Photos »).
 
@@ -98,4 +100,10 @@ En français. Pour un cours : « Cours : histoire-géo, La Révolution français
 
 ## Déploiement
 
-Cloudflare, build automatique à chaque push sur la branche principale : détails à venir (étape 10 du cahier des charges).
+Cloudflare Workers, fichiers statiques seulement, relié au dépôt : chaque push sur `main` lance `npm run build` puis `npx wrangler deploy`. Étapes du côté de l’utilisateur, accès restreint par Cloudflare Access, coût et sources : `docs/deploiement.md`.
+
+- Pousser sur `main`, c’est mettre en ligne : seulement avec l’accord de l’utilisateur.
+- `wrangler.jsonc` : `name` doit rester identique au nom du projet dans Cloudflare. `.node-version` : Node 22.
+- `app/public/_headers` : pas d’indexation ; `assets/` gardé un an (noms avec empreinte).
+- Une adresse sans fichier renvoie `index.html`, même sous `/assets/` : le service worker refuse de garder du HTML à la place d’un module.
+- Derrière Access : le manifeste se charge avec le cookie (`useCredentials`). Session expirée : carte « Connexion expirée » (`MiseAJour.tsx`) ; `/connexion` passe par le réseau, donc par Access, puis l’appli renvoie à l’accueil.
