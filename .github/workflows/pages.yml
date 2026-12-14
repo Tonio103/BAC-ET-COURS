@@ -1,0 +1,49 @@
+# Mise en ligne sur GitHub Pages à chaque push sur main (docs/deploiement.md).
+# Dans les réglages du dépôt : Settings > Pages > Source : « GitHub Actions ».
+name: Mise en ligne (GitHub Pages)
+
+on:
+  push:
+    branches: [main]
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  pages: write
+  id-token: write
+
+concurrency:
+  group: pages
+  cancel-in-progress: false
+
+jobs:
+  construire:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version-file: .node-version
+          cache: npm
+      - run: npm ci
+      # Vérificateur puis build : s'arrête si le contenu a une erreur. Sur GitHub Pages, l'appli
+      # est publiée dans le sous-dossier du dépôt (https://<compte>.github.io/<dépôt>/).
+      - run: npm run build
+        env:
+          BASE: /${{ github.event.repository.name }}/
+      # Adresse sans fichier (lien direct vers un chapitre, rechargement) : GitHub Pages sert 404.html,
+      # qui est donc une copie de l'appli.
+      - run: cp dist/index.html dist/404.html
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: dist
+
+  publier:
+    needs: construire
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.publication.outputs.page_url }}
+    steps:
+      - id: publication
+        uses: actions/deploy-pages@v4

@@ -30,6 +30,7 @@ programmes/<matiere>.md         programme officiel, fourni par l’utilisateur
 app/                            l’appli (Vite, React, TypeScript)
 app/public/_headers             en-têtes HTTP servis par Cloudflare
 wrangler.jsonc                  déploiement sur Cloudflare (Workers, fichiers de dist/)
+.github/workflows/pages.yml     mise en ligne sur GitHub Pages à chaque push sur main
 scripts/                        vérificateur, lecture du contenu, outils
 tests/                          tests Vitest
 docs/                           cahier des charges, décisions, guide de déploiement
@@ -102,9 +103,10 @@ En français. Pour un cours : « Cours : histoire-géo, La Révolution français
 
 ## Déploiement
 
-Cloudflare Workers, fichiers statiques seulement, relié au dépôt : chaque push sur `main` lance `npm run build` puis `npx wrangler deploy`. Étapes du côté de l’utilisateur, accès restreint par Cloudflare Access, coût et sources : `docs/deploiement.md`.
+GitHub Pages (depuis le 14 décembre 2026) : `.github/workflows/pages.yml` construit l’appli à chaque push sur `main`, avec `BASE=/BAC-ET-COURS/`, et publie `dist/` (plus `404.html`, copie de l’appli) à `https://tonio103.github.io/BAC-ET-COURS/`. Cloudflare Workers reste possible (build sans `BASE`, à la racine). Étapes du côté de l’utilisateur, Cloudflare Access, coût et sources : `docs/deploiement.md`.
 
 - Pousser sur `main`, c’est mettre en ligne : seulement avec l’accord de l’utilisateur.
+- Adresse de base : jamais de chemin absolu écrit en dur dans l’appli. `import.meta.env.BASE_URL` dans l’appli, `base` dans `scripts/pwa.ts` (le service worker ne doit contenir que des expressions régulières, pas de fonctions qui dépendent de `base`). Après un changement de ces fichiers, essayer aussi un build avec `BASE=/BAC-ET-COURS/`.
 - `wrangler.jsonc` : `name` doit rester identique au nom du projet dans Cloudflare. `.node-version` : Node 22.
 - `app/public/_headers` : pas d’indexation ; `assets/` gardé un an (noms avec empreinte).
 - Une adresse sans fichier renvoie `index.html`, même sous `/assets/` : le service worker refuse de garder du HTML à la place d’un module.

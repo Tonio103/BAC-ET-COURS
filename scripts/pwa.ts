@@ -45,7 +45,14 @@ export function fichiersEssentiels(bundle: Rollup.OutputBundle): Set<string> {
   return gardes;
 }
 
-export function pluginsPwa(): Plugin[] {
+/** Expression régulière qui reconnaît un texte tel quel. */
+function litteral(texte: string): string {
+  return texte.replace(/[.*+?^${}()|[\]\\]/g, '\\$&');
+}
+
+/** `base` : adresse de base de l'appli (« / », ou « /BAC-ET-COURS/ » sur GitHub Pages). */
+export function pluginsPwa(base = '/'): Plugin[] {
+  const b = litteral(base);
   let essentiels: Set<string> | null = null;
   const listeEssentiels: Plugin = {
     name: 'revisions-fichiers-essentiels',
@@ -62,23 +69,23 @@ export function pluginsPwa(): Plugin[] {
     useCredentials: true,
     includeAssets: ['apple-touch-icon.png'],
     manifest: {
-      id: '/',
+      id: base,
       name: 'Révisions',
       short_name: 'Révisions',
       description: 'Mes cours, fiches, flashcards, schémas et quiz, même hors connexion.',
       lang: 'fr',
       dir: 'ltr',
-      start_url: '/',
-      scope: '/',
+      start_url: base,
+      scope: base,
       display: 'standalone',
       background_color: '#F7F7F5',
       theme_color: '#F7F7F5',
       categories: ['education'],
       icons: [
-        { src: '/icone-192.png', sizes: '192x192', type: 'image/png' },
-        { src: '/icone-512.png', sizes: '512x512', type: 'image/png' },
-        { src: '/icone-masquable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
-        { src: '/icone.svg', sizes: 'any', type: 'image/svg+xml' },
+        { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },
+        { src: 'icone-512.png', sizes: '512x512', type: 'image/png' },
+        { src: 'icone-masquable-512.png', sizes: '512x512', type: 'image/png', purpose: 'maskable' },
+        { src: 'icone.svg', sizes: 'any', type: 'image/svg+xml' },
       ],
     },
     workbox: {
@@ -99,12 +106,13 @@ export function pluginsPwa(): Plugin[] {
       navigateFallback: 'index.html',
       // /connexion va toujours au réseau : derrière Cloudflare Access, c'est là que l'élève se reconnecte
       // quand sa session a expiré (composants/MiseAJour.tsx).
-      navigateFallbackDenylist: [/^\/sources\//, /^\/connexion$/],
+      navigateFallbackDenylist: [new RegExp(`^${b}sources/`), new RegExp(`^${b}connexion$`)],
       cleanupOutdatedCaches: true,
       runtimeCaching: [
         {
           // Un module de Mermaid non gardé d'avance : gardé à son premier téléchargement.
-          urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/assets/'),
+          // Une expression régulière plutôt qu'une fonction : la fonction serait recopiée sans `base`.
+          urlPattern: new RegExp(`^[^:]+://[^/]+${b}assets/`),
           handler: 'CacheFirst',
           options: {
             cacheName: 'revisions-modules',
@@ -123,7 +131,7 @@ export function pluginsPwa(): Plugin[] {
         },
         {
           // Photos et PDF d'origine : gardés une fois affichés.
-          urlPattern: ({ url, sameOrigin }) => sameOrigin && url.pathname.startsWith('/sources/'),
+          urlPattern: new RegExp(`^[^:]+://[^/]+${b}sources/`),
           handler: 'CacheFirst',
           options: {
             cacheName: 'revisions-photos',

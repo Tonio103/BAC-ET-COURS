@@ -59,4 +59,8 @@ export const routeur = createBrowserRouter([
       { path: '*', element: <Introuvable /> },
     ],
   },
-]);
+], {
+  // Sur GitHub Pages, l’appli vit dans un sous-dossier (voir vite.config.ts). La barre finale est gardée :
+  // l’accueil est alors « /BAC-ET-COURS/ », dans la portée du service worker, et non « /BAC-ET-COURS ».
+  basename: import.meta.env.BASE_URL,
+});

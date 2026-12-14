@@ -9,10 +9,16 @@ import { pluginsPwa } from './scripts/pwa';
 const racine = path.dirname(fileURLToPath(import.meta.url));
 const { version } = JSON.parse(readFileSync(path.join(racine, 'package.json'), 'utf8')) as { version: string };
 
+// Adresse de base de l'appli : « / » sur Cloudflare ; « /BAC-ET-COURS/ » sur GitHub Pages, où chaque
+// dépôt est publié dans un sous-dossier (variable BASE, donnée par .github/workflows/pages.yml).
+const base = process.env.BASE ?? '/';
+if (!/^\/([^/]+\/)*$/.test(base)) throw new Error(`BASE doit commencer et finir par « / » : ${base}`);
+
 export default defineConfig({
+  base,
   root: path.join(racine, 'app'),
   publicDir: path.join(racine, 'app/public'),
-  plugins: [react(), pluginContenu({ racine }), pluginsPwa()],
+  plugins: [react(), pluginContenu({ racine }), pluginsPwa(base)],
   define: {
     __VERSION__: JSON.stringify(version),
   },

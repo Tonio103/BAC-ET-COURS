@@ -5,6 +5,11 @@ import Panzoom, { type PanzoomObject } from '@panzoom/panzoom';
 import { ChevronLeft, ChevronRight, ExternalLink, FileText, RotateCcw, X } from 'lucide-react';
 import type { PhotoSource } from '../partage/types';
 
+/** Les photos sont listées depuis la racine (« /sources/… ») : sur GitHub Pages, l’appli vit dans un sous-dossier. */
+function adressePhoto(src: string): string {
+  return import.meta.env.BASE_URL + src.replace(/^\//, '');
+}
+
 interface Props {
   photos: PhotoSource[];
   index: number;
@@ -145,7 +150,7 @@ export default function Visionneuse({ photos, index, onChanger, onFermer }: Prop
             <img
               key={photo.src}
               ref={image}
-              src={photo.src}
+              src={adressePhoto(photo.src)}
               alt={`Photo d’origine ${index + 1} sur ${photos.length}`}
               draggable={false}
               onError={() => setErreur(true)}
@@ -155,7 +160,7 @@ export default function Visionneuse({ photos, index, onChanger, onFermer }: Prop
           <div className="visionneuse-pdf">
             <FileText size={48} aria-hidden="true" />
             <p>{photo.nom}</p>
-            <a className="bouton bouton-principal" href={photo.src} target="_blank" rel="noreferrer">
+            <a className="bouton bouton-principal" href={adressePhoto(photo.src)} target="_blank" rel="noreferrer">
               Ouvrir le PDF <ExternalLink size={18} aria-hidden="true" />
             </a>
           </div>

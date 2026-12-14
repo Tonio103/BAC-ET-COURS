@@ -10,7 +10,7 @@ import { useAnnonce } from './Annonce';
 const VERIFICATION_MS = 60 * 60 * 1000;
 
 /** Adresse que le service worker laisse passer au réseau (scripts/pwa.ts), donc à Cloudflare Access. */
-export const ADRESSE_CONNEXION = '/connexion';
+export const ADRESSE_CONNEXION = `${import.meta.env.BASE_URL}connexion`;
 
 /**
  * Session Cloudflare Access expirée : l'appli s'ouvre depuis le cache, mais ses mises à jour échouent
@@ -19,7 +19,7 @@ export const ADRESSE_CONNEXION = '/connexion';
  */
 export async function sessionExpiree(): Promise<boolean> {
   try {
-    const reponse = await fetch('/sw.js', { cache: 'no-store', redirect: 'manual', credentials: 'same-origin' });
+    const reponse = await fetch(`${import.meta.env.BASE_URL}sw.js`, { cache: 'no-store', redirect: 'manual', credentials: 'same-origin' });
     return reponse.type === 'opaqueredirect' || reponse.status === 401 || reponse.status === 403;
   } catch {
     // Hors connexion ou réseau indisponible : rien à signaler ici.

@@ -1,3 +1,30 @@
+# Mettre l’appli en ligne
+
+Depuis le 14 décembre 2026, l’appli est publiée sur **GitHub Pages** (choix de l’utilisateur). Le guide Cloudflare, plus bas, reste valable si un jour l’appli doit être réservée à toi.
+
+## GitHub Pages
+
+Adresse : `https://tonio103.github.io/BAC-ET-COURS/`. L’adresse `https://tonio103.github.io/` seule ne mène à rien : GitHub Pages publie chaque dépôt dans un sous-dossier à son nom.
+
+**Ce qui est prêt dans le dépôt**
+
+- `.github/workflows/pages.yml` : à chaque push sur `main`, GitHub vérifie le contenu, construit l’appli (`npm run build`) et publie `dist/`.
+- Le build reçoit `BASE=/BAC-ET-COURS/` : l’appli, son manifeste et son service worker vivent dans ce sous-dossier, et l’appli marche hors connexion comme sur Cloudflare.
+- `404.html` est une copie de l’appli : un lien direct vers un chapitre, ou un rechargement, affiche le bon écran.
+- La page demande aux moteurs de recherche de ne pas l’indexer (`<meta name="robots">`). Sur GitHub Pages, `_headers` ne sert à rien : c’est un réglage de Cloudflare.
+
+**À faire une fois, de ton côté**
+
+1. Sur GitHub, dans le dépôt : **Settings**, puis **Pages**.
+2. Sous **Build and deployment**, dans **Source**, choisis **GitHub Actions** (et non « Deploy from a branch », qui publie les fichiers bruts et donne une page 404).
+3. Dans l’onglet **Actions**, relance « Mise en ligne (GitHub Pages) » si elle a échoué avant ce réglage (**Re-run all jobs**), ou attends le prochain push sur `main`.
+
+**À savoir**
+
+- L’appli est visible par toute personne qui a l’adresse, comme le dépôt public. GitHub Pages ne permet pas de la réserver à toi sur un compte gratuit ; Cloudflare Access le permet (voir plus bas).
+- Les étapes ci-dessus et le comportement de `404.html` viennent de ce que je sais de GitHub Pages, pas d’une lecture de sa documentation : docs.github.com était inaccessible pendant la session du 14 décembre 2026. Le fonctionnement sous `/BAC-ET-COURS/` a été essayé avec un serveur qui imite GitHub Pages (sous-dossier, `404.html`), en ligne et hors connexion, pas sur GitHub lui-même.
+- Sur Cloudflare, rien ne change : sans `BASE`, l’appli est construite pour la racine du site.
+
 # Mettre l’appli en ligne sur Cloudflare
 
 L’appli est un site statique : `npm run build` produit le dossier `dist/`, et Cloudflare le sert tel quel, sans serveur à nous. Une fois le dépôt relié, chaque push sur la branche `main` reconstruit l’appli et la remet en ligne.

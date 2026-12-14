@@ -173,6 +173,11 @@ Une formule `$$…$$` seule dans son paragraphe est centrée même écrite sur u
 
 ## Déploiement (section 14)
 
+- 14 décembre 2026 : l’utilisateur a activé GitHub Pages et choisi de l’utiliser (« Oui github ») plutôt que Cloudflare. L’appli est publique, comme le dépôt.
+  - Le build prend une adresse de base (`BASE`, « / » par défaut) : Vite, routeur (`basename`, avec la barre finale pour que l’accueil reste dans la portée du service worker), manifeste (`id`, `start_url`, `scope`, icônes en chemins relatifs), service worker (expressions régulières préfixées), `sw.js`, `/connexion` et photos de la démo.
+  - `404.html`, copie d’`index.html`, sert les liens directs : GitHub Pages n’a pas de réglage « appli d’une seule page ».
+  - Versions des actions (`checkout@v4`, `setup-node@v4`, `upload-pages-artifact@v3`, `deploy-pages@v4`) : celles que je connaissais, non revérifiées (dépôts d’actions hors de la portée de la session, docs.github.com inaccessible).
+
 Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation de Cloudflare consultée les 8 et 9 décembre 2026.
 
 - Cloudflare Workers avec fichiers statiques et Workers Builds, plutôt que Pages. La documentation de Pages conseille Workers pour tout nouveau site. Sur un Worker, Access protège en une étape l’adresse `workers.dev`, les versions d’essai et les domaines. Sur Pages, protéger l’adresse de production `*.pages.dev` demande une manipulation à part.
