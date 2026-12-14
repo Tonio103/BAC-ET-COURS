@@ -1,6 +1,6 @@
 ---
 name: ajouter-cours
-description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription fidèle, fiche, schémas, flashcards, quiz, photos compressées dans sources/, vérification, commit, récapitulatif), ainsi que la liste des textes et des œuvres de français pour l'espace Bac. À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours ou son récapitulatif de français.
+description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription fidèle, fiche, schémas, flashcards, quiz, vérification, commit, récapitulatif ; les photos ne sont jamais gardées), ainsi que la liste des textes et des œuvres de français pour l'espace Bac. À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours ou son récapitulatif de français.
 ---
 
 # /ajouter-cours
@@ -31,18 +31,11 @@ Règle d'or : un cours incomplet vaut mieux qu'un cours faux. Rien ne vient de t
 - Au moindre doute (matière, niveau, chapitre, suite d'un chapitre ou non, ordre des pages) : poser la question avec ta meilleure hypothèse, avant d'écrire quoi que ce soit.
 - Nouvelle matière : proposer un nom, une couleur `#RRGGBB` distincte des autres et une icône Lucide qui existe (fichier dans `node_modules/lucide-react/dist/esm/icons/`). Attendre l'accord avant de l'ajouter à `contenu/matieres.json`.
 
-## 3. Ranger les photos
+## 3. Les photos ne sont pas gardées
+
+Le dépôt est public : les photos servent seulement à transcrire. Elles ne vont ni dans `sources/` (ignoré par git) ni dans un commit, et sont retirées d'`inbox/` à la fin (étape 7). Ne pas utiliser `npm run photos -- ranger`.
 
 Dossier d'un nouveau chapitre : `<niveau>-<chapitre>`, en minuscules, sans accents, avec des tirets, en trois à cinq mots (`premiere-revolution-francaise`).
-
-```bash
-npm run photos -- ranger sources/<matiere>/<niveau>-<chapitre> inbox/IMG_1.heic inbox/IMG_2.heic
-```
-
-- Les fichiers sont pris dans l'ordre des pages et numérotés à la suite des fichiers déjà rangés (`p01.jpg`, `p02.jpg`…).
-- Une image est redressée, réduite à 1600 px de large et convertie en JPEG qualité 80, sans métadonnées (position GPS comprise). Un HEIC devient un JPEG. Un PDF est copié tel quel.
-- La commande affiche les chemins à mettre dans `sources` de `meta.json`.
-- `inbox/` n'est vidé qu'à la fin (étape 7).
 
 ## 4. Transcrire : cours.md (cahier des charges, section 6)
 
@@ -56,9 +49,8 @@ npm run photos -- ranger sources/<matiere>/<niveau>-<chapitre> inbox/IMG_1.heic 
 - Une méthode que le cours présente comme telle va dans `:::methode`, avec son titre s'il est écrit (`:::methode[Titre]`) : l'espace Bac rassemble ces encadrés.
 - Formules en LaTeX (`$…$`, `$$…$$`), tableaux en Markdown.
 - Schéma dessiné sur la page : le redessiner en Mermaid si c'est possible, suivi de « Schéma redessiné d'après la photo ». Sinon, le décrire en une ou deux phrases.
-- Repères de photo :
-  - première ligne : `<!-- photos : p01.jpg, p02.jpg -->` ;
-  - avant le texte de chaque page : `<!-- photo : p02.jpg -->` (pour un PDF : `<!-- photo : p03.pdf -->`).
+- Repères de page : avant le texte de chaque page, `<!-- page 2 -->`. Pas de liste ni de repère de photo (`<!-- photos : … -->`, `<!-- photo : … -->`) : il n'y a pas de photo dans le dépôt.
+- Aucun nom de personne (élève, professeur) ni d'établissement : ne pas les recopier.
 - Mise à jour d'un chapitre : ajouter les nouvelles pages à leur place dans le cours, en général à la suite. Ne pas toucher au reste.
 - Relecture : reprendre chaque photo et la comparer, ligne à ligne, au texte transcrit, pour repérer les oublis et les erreurs de lecture.
 
@@ -95,7 +87,7 @@ Tout vient du cours, dans la langue du cours.
   - `matiere`, `niveau` ;
   - `titre` : le titre tel qu'il est écrit, sans « Chapitre 3 : » ;
   - `ordre` : numéro du chapitre dans le cours s'il est écrit, sinon à la suite des chapitres de la matière ;
-  - `sources` : les chemins donnés par `ranger`, dans l'ordre des pages ;
+  - `sources` : `[]` ;
   - `derniereMiseAJour` : la date du jour (`date +%F`) ;
   - `dateCours` : la date écrite en tête du cours. À défaut, la date de prise de vue de la première photo, puis la date du jour ; le dire dans le récapitulatif.
 - `npm run verifier` : corriger toutes les erreurs, jamais en inventant (un passage illisible reste `[illisible]`).
@@ -104,7 +96,7 @@ Tout vient du cours, dans la langue du cours.
 
 ## 7. Commit, puis vider inbox/
 
-- Un commit par chapitre, avec `contenu/`, `sources/` et `contenu/matieres.json` si une matière a été ajoutée. Message : « Cours : histoire-géo, La Révolution française (nouveau) » ou « (mis à jour) ».
+- Un commit par chapitre, avec `contenu/` (et `contenu/matieres.json` si une matière a été ajoutée), jamais de photo : vérifier avec `git status` qu'aucune image n'est ajoutée. Message : « Cours : histoire-géo, La Révolution française (nouveau) » ou « (mis à jour) ».
 - Jamais de push sur la branche principale sans l'accord explicite de l'utilisateur.
 - Ensuite seulement : `npm run photos -- vider <fichiers transcrits>`. Les autres restent dans `inbox/`, et on dit pourquoi.
 
@@ -112,7 +104,7 @@ Tout vient du cours, dans la langue du cours.
 
 - Chapitres créés ou mis à jour (matière, titre).
 - Cartes et questions ajoutées, modifiées, supprimées (avec la raison).
-- Passages à vérifier : chaque `[illisible]` et `[incertain : …]` avec son fichier, sa ligne, sa partie et sa photo (le vérificateur les liste).
+- Passages à vérifier : chaque `[illisible]` et `[incertain : …]` avec son fichier, sa ligne, sa partie et sa page (le vérificateur les liste).
 - Ce qui reste à confirmer : ordre des pages changé, doublons, `dateCours` qui n'est pas écrite dans le cours, fichiers laissés dans `inbox/`.
 
 ## 9. Espace Bac : récapitulatif de français, maths
@@ -121,8 +113,7 @@ Formats : `CLAUDE.md`, « contenu/bac/ ». Rien n'est inventé : ni texte, ni œ
 
 ### Récapitulatif de français : `contenu/bac/francais.json`
 
-- Il porte souvent des noms (élève, professeur, établissement) : ne pas les recopier. Avant de ranger la photo, prévenir l'utilisateur qu'elle sera publiée avec l'appli et lui demander s'il veut la garder.
-- Photos : `npm run photos -- ranger sources/bac/francais inbox/IMG_3.heic`, puis les chemins dans `sources`.
+- Il porte souvent des noms (élève, professeur, établissement) : ne pas les recopier. Sa photo n'est pas gardée : `sources` vaut `[]`.
 - `matiere` : l'`id` du français dans `contenu/matieres.json` (une nouvelle matière : section 2).
 - `textes`, dans l'ordre du document, un objet par texte :
   - `numero` : celui du document ; s'il n'y en a pas, l'ordre du document, et le dire ;

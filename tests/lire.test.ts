@@ -166,6 +166,19 @@ describe('lireContenu', () => {
     expect(r.index.stats.chapitres).toBe(1);
   });
 
+  it('accepte un cours dont les photos ne sont pas gardées', () => {
+    const r = lireContenu(
+      depot({
+        'contenu/matieres.json': MATIERES,
+        [`${DOSSIER}/meta.json`]: { ...META, sources: [] },
+        [`${DOSSIER}/cours.md`]: '<!-- page 1 -->\n\n## I. La Révolution de 1789\n\nUn mot [illisible].\n',
+      }),
+    );
+    expect(erreurs(r.messages)).toEqual([]);
+    expect(contient(r.messages, 'liste des photos absente')).toBe(false);
+    expect(r.index.chapitres['histoire-geo/premiere-revolution-francaise'].origine).toBe('cours');
+  });
+
   it('lit un chapitre sans photos qui dit d’où il vient', () => {
     const coursSansPhotos = '## I. La Révolution de 1789\n\nLa Bastille est prise le 14 juillet 1789.\n';
     const meta = { matiere: 'histoire-geo', niveau: 'premiere', titre: 'La Révolution française', ordre: 3, sources: [], derniereMiseAJour: '2026-12-09' };

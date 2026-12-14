@@ -131,6 +131,8 @@ Avertissements : passages `[illisible]` / `[incertain]` (un par passage, avec sa
 - HEIC (photos d’iPhone) : sharp ne lit pas ce format ; `heic-decode` (libheif compilé en WebAssembly) le décode, sur Windows comme sur Linux.
 - Un PDF est rangé tel quel (`p03.pdf`) ; la visionneuse propose de l’ouvrir.
 - Les photos sont rangées avant la transcription, pour que les repères `<!-- photo : … -->` aient leur nom définitif. `inbox/` n’est vidé qu’après le commit.
+- Changement du 14 décembre 2026 : l’utilisateur veut rendre le dépôt GitHub public, et ne veut pas que ses photos y soient (« Je veux pas les photos »). Les photos de cours ne sont donc plus gardées : elles servent à transcrire, puis sont retirées d’`inbox/`. `sources/` est ignoré par git, sauf les photos factices de la démo ; `sources` vaut `[]` dans `meta.json` et dans `contenu/bac/francais.json`. `cours.md` marque chaque page par `<!-- page 2 -->`, sans liste ni repère de photo. Le vérificateur n’attend plus de liste de photos d’un cours qui n’en déclare pas. La visionneuse de photos ne sert plus qu’à la démo, ce qui s’écarte du cahier des charges (sections 5 et 13).
+- Le dépôt n’a pas pu être rendu public depuis la session (réglages refusés par le proxy) : l’utilisateur le fait lui-même dans les réglages de GitHub.
 
 ## Hors connexion et mises à jour (sections 2 et 10, étape 8)
 

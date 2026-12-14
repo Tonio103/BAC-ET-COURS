@@ -369,7 +369,9 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       formules ||= r.formules;
       nbAVerifier = r.marqueurs.length;
       if (r.sommaire.length === 0) signalerCours('avertissement', 'aucun titre « ## » : pas de sommaire ni d’ancres');
-      if (!deCours) {
+      // Les photos de cours ne sont plus gardées dans le dépôt (voir docs/decisions.md) :
+      // la liste en tête n'est attendue que pour un chapitre qui déclare des photos.
+      if (!deCours || meta.sources.length === 0) {
         if (r.photosListe) signalerCours('avertissement', 'liste de photos en tête alors que le chapitre n’a pas de photos');
       } else if (!r.photosListe) {
         signalerCours('avertissement', 'liste des photos absente en tête du fichier (<!-- photos : p01.jpg, p02.jpg -->)');

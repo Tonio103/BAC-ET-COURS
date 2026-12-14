@@ -13,6 +13,7 @@ Les choix faits en cours de route sont dans `docs/decisions.md`.
 - Programme officiel (`programmes/<matiere>.md`, quand l’utilisateur l’a fourni) : il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` en citant la référence. Jamais à combler un trou de transcription ni à créer des cartes ou des questions.
 - Pas de serveur, de compte, de pub, de traqueur ni de service payant. Interface en français, sans emoji, icônes Lucide.
 - Ne jamais pousser sur la branche principale sans l’accord explicite de l’utilisateur.
+- Le dépôt est public : les photos de cours ne sont jamais versionnées (`sources/` est ignoré par git, sauf la démo). Elles servent à transcrire, puis sont retirées d’`inbox/`. Aucun nom de personne ni d’établissement dans le contenu.
 
 ## Arborescence
 
@@ -24,8 +25,7 @@ contenu/bac/francais.json       facultatif : textes et œuvres du récapitulatif
 contenu/bac/maths.json          facultatif : matière et chapitres de maths de l’espace Bac
 contenu/<matiere>/<niveau>-<chapitre>/
   meta.json  cours.md  fiche.md  schemas.md  flashcards.json  quiz.json
-sources/<matiere>/<niveau>-<chapitre>/p01.jpg …   photos d’origine compressées
-sources/bac/francais/p01.jpg …  photos du récapitulatif de français
+sources/demo/                   photos factices de la démonstration (les photos de cours ne sont jamais versionnées)
 programmes/<matiere>.md         programme officiel, fourni par l’utilisateur
 app/                            l’appli (Vite, React, TypeScript)
 app/public/_headers             en-têtes HTTP servis par Cloudflare
@@ -41,12 +41,12 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 ## Formats
 
 - `matieres.json` : `icone` est un nom Lucide en minuscules avec tirets (voir lucide.dev/icons). Pour une nouvelle matière, proposer nom, couleur et icône à l’utilisateur et attendre son accord.
-- `meta.json` : `matiere`, `niveau`, `titre`, `ordre`, `dateCours`, `sources` (chemins depuis la racine : `sources/<matiere>/<dossier>/p01.jpg`), `derniereMiseAJour`. Dates au format AAAA-MM-JJ.
+- `meta.json` : `matiere`, `niveau`, `titre`, `ordre`, `dateCours`, `sources` (`[]` : les photos ne sont pas gardées ; seule la démo en a), `derniereMiseAJour`. Dates au format AAAA-MM-JJ.
   - `origine` : `cours` par défaut (d’après les photos) ; `fiche-claude` (fiche faite avec Claude, reprise telle quelle) ; `sources` (rédigé d’après des sources citées). L’appli affiche « Pas d’après ton cours » sur ces deux derniers.
   - Hors `cours` : pas de photos (`sources` vide, pas de liste de photos dans `cours.md`), `dateCours` facultative, et `references` : `[{ "titre", "auteur", "date", "url", "consulte" }]`, seul `titre` obligatoire (`date` en texte libre, `url` en http ou https, `consulte` en AAAA-MM-JJ). Au moins une référence pour `sources`.
 - `cours.md` :
-  - première ligne (origine `cours`) : la liste des photos, `<!-- photos : p01.jpg, p02.jpg -->` ;
-  - avant le texte de chaque page : `<!-- photo : p02.jpg -->` (relie les passages mal lus à leur photo) ;
+  - avant le texte de chaque page : `<!-- page 2 -->` (repère pour la relecture, sans effet dans l’appli) ;
+  - la liste `<!-- photos : … -->` et les repères `<!-- photo : … -->` ne servent qu’à un chapitre qui a des photos dans `sources/` (la démo) ;
   - parties en `##`, sous-parties en `###`, jamais de `#` ; on garde la numérotation du cours (I, A, 1…) ;
   - l’ancre d’un titre est calculée : titre sans numérotation, sans accents, minuscules et tirets (« II. Les causes » → `les-causes`), « -2 » en cas de doublon. Changer un titre change son ancre : mettre à jour les `section` des cartes et du quiz ;
   - marqueurs : `[illisible]`, `[incertain : lecture 1 / lecture 2]`, `(en marge : …)` ;
@@ -58,7 +58,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 - `flashcards.json` : `id`, `type` (definition, date, formule, notion, personnage, oeuvre, vocabulaire, autre), `recto`, `verso`, `section` (ancre de `cours.md`), `tags` facultatifs. 10 à 40 cartes, réponse en deux lignes au plus, pas de doublon ni de réponse devinable.
 - `quiz.json` : `id`, `question`, `choix` (4), `bonneReponse` (indice à partir de 0, place variée), `explication` (une ou deux phrases, tirée du cours), `section`. 5 à 15 questions.
 - `contenu/bac/` (espace Bac ; `bac` ne peut pas être un `id` de matière). Rien n’y vient d’ailleurs que du récapitulatif et des cours, et aucune modalité d’épreuve (durée, barème, nombre de textes) n’est affichée.
-  - `francais.json` : `matiere`, `sources` (photos de `sources/bac/francais/`), `textes` et `oeuvres`.
+  - `francais.json` : `matiere`, `sources` (`[]`), `textes` et `oeuvres`.
   - Un texte : `id`, `numero`, `titre`, et s’ils sont écrits `auteur`, `oeuvre`, `objetEtude`, `parcours`, `chapitre`, `section`.
   - Une œuvre : `id`, `titre`, et s’ils sont écrits `auteur`, `objetEtude`, `parcours`, `nature`, `chapitre`, `resume`.
   - `titre`, `auteur` et `oeuvre` acceptent le Markdown en ligne (`*titre d’œuvre*`, `$…$`). `chapitre` : clé `<matiere>/<dossier>`. `section` : ancre de son `cours.md`. `resume` : ancre d’une partie `##` de sa `fiche.md`, ou `hors-cours` pour tout son bloc `:::hors-cours`.
@@ -67,8 +67,8 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 
 ## Photos
 
-`/ajouter-cours` (`.claude/skills/ajouter-cours/SKILL.md`) traite `inbox/` : regroupement par chapitre, transcription, génération, compression (1600 px de large au plus, JPEG qualité 80 environ, HEIC converti en JPEG), rangement dans `sources/`, vérification, commit. Un PDF qui contient du texte : extraire le texte au lieu de le lire comme une image.
-Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour regarder les photos, HEIC compris), `ranger <dossier> <fichiers>` (dossier `sources/<matiere>/<niveau>-<chapitre>` ou `sources/bac/francais` ; compression, numérotation à la suite, métadonnées et position GPS retirées), `vider <fichiers>`.
+`/ajouter-cours` (`.claude/skills/ajouter-cours/SKILL.md`) traite `inbox/` : regroupement par chapitre, transcription, génération, vérification, commit, puis photos retirées d’`inbox/` (elles ne sont jamais gardées). Un PDF qui contient du texte : extraire le texte au lieu de le lire comme une image.
+Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour regarder les photos, HEIC compris), `vider <fichiers>`. `ranger` (compression dans `sources/`) n’est plus utilisé : ces fichiers seraient ignorés par git.
 
 ## Commandes
 
