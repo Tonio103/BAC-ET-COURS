@@ -1,0 +1,16 @@
+{
+  "matiere": "francais",
+  "niveau": "premiere",
+  "titre": "La Boétie, analyse linéaire 3 : l’amitié du tyran",
+  "ordre": 4,
+  "origine": "fiche-claude",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Oral blanc – La Boétie, l’illusion de l’amitié du tyran",
+      "auteur": "Claude, d’après le cours de ton professeur",
+      "date": "1er décembre 2026"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-14"
+}

@@ -1,0 +1,16 @@
+{
+  "matiere": "francais",
+  "niveau": "premiere",
+  "titre": "La Boétie, analyse linéaire 1 : la harangue",
+  "ordre": 2,
+  "origine": "fiche-claude",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Fiche de révision – La Boétie, commentaire 1 (la harangue)",
+      "auteur": "Claude",
+      "date": "2 novembre 2026"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-14"
+}

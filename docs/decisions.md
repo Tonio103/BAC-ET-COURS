@@ -196,6 +196,10 @@ Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation 
   - Le nom du professeur et celui de l’établissement ont été retirés de la fiche de français.
   - Fiche, cartes, quiz et schémas viennent de ces fiches seulement. Les erreurs qu’elles relèvent elles-mêmes (dans les notes de l’élève ou dans des documents distribués) sont reprises dans le bloc hors cours.
   - Les citations de la fiche sur *Earnest* n’ont pas pu être revérifiées sur le texte de la pièce : le site du projet Gutenberg n’est pas autorisé dans l’environnement de travail.
+- Demande du 14 décembre 2026 (« les trois analyses linéaires que j’ai faites avec toi dans Claude ») : trois chapitres de français, même format (`fiche-claude`).
+  - « La harangue » et « L’habitude » : fiches de révision « commentaire 1 » et « commentaire 2 » du Google Drive de l’utilisateur (2 novembre 2026), lues en Markdown ; leur titre est retiré, les listes et les titres sont remis au format de `cours.md`.
+  - « L’amitié du tyran » : oral blanc rédigé sur claude.ai (1er décembre 2026), sans sa signature.
+  - Les points « À vérifier avec ton prof » que ces fiches relèvent restent dans `cours.md` et sont repris dans le bloc hors cours. Aucune date de publication du *Discours* n’entre dans les cartes ni dans les quiz, puisqu’elle varie selon les documents.
 - Enseignement scientifique : « La cellule vivante et la membrane plasmique » et « Fusion et fission : l’origine des éléments chimiques », rédigés d’après le programme de première (Bulletin officiel n° 25 du 22 juin 2023, parties 1.1 et 1.3) et des documents « L’essentiel sur… » d’Éduscol, cités dans leur `meta.json`. Rien n’est recopié des manuels, dont le texte est protégé.
 - Points des sources laissés de côté ou tranchés :
   - fusion deutérium-tritium : un document Éduscol donne « ΔE = -28,4 MeV ». La valeur paraît erronée et n’a pas été recoupée pendant la session : elle n’est pas reprise ;

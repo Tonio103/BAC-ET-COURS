@@ -1,0 +1,106 @@
+[
+  {
+    "id": "cgignv",
+    "question": "Quel est le premier argument de La Boétie pour expliquer la servitude volontaire ?",
+    "choix": [
+      "La force",
+      "L’habitude",
+      "La religion",
+      "La peur du tyran"
+    ],
+    "bonneReponse": 1,
+    "explication": "La force ne suffit pas : le premier argument est l’habitude.",
+    "section": "l-essentiel"
+  },
+  {
+    "id": "f50u1a",
+    "question": "Selon Aristote (*La Politique*), on devient vertueux par…",
+    "choix": [
+      "la nature, l’habitude et la raison",
+      "la loi, la peur et la religion",
+      "la force, la ruse et la fortune",
+      "l’amitié, la justice et le courage"
+    ],
+    "bonneReponse": 0,
+    "explication": "Pour Aristote, la nature, l’habitude et la raison rendent vertueux.",
+    "section": "l-essentiel"
+  },
+  {
+    "id": "kn5n5x",
+    "question": "Que faisait Mithridate, roi du Pont ?",
+    "choix": [
+      "Il interdisait le poison",
+      "Il empoisonnait ses favoris",
+      "Il s’habituait au poison pour s’immuniser",
+      "Il soignait les empoisonnés"
+    ],
+    "bonneReponse": 2,
+    "explication": "La Boétie détourne l’image : on apprend à trouver doux le venin de la servitude.",
+    "section": "biens-materiels-contre-liberte-l-7-13"
+  },
+  {
+    "id": "1a5c36",
+    "question": "Dans la métaphore horticole, que représente la greffe ?",
+    "choix": [
+      "Le tyran",
+      "La nature",
+      "Le peuple",
+      "L’éducation"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le jardinier est le maître, la greffe est l’éducation.",
+    "section": "l-education-plus-forte-que-la-nature-l-14-25"
+  },
+  {
+    "id": "ay55c7",
+    "question": "Quel procédé dans « dégénèrent, tombent et s’anéantissent » ?",
+    "choix": [
+      "Une antithèse",
+      "Un chiasme",
+      "Un rythme ternaire",
+      "Une litote"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le rythme ternaire souligne la fragilité de la nature.",
+    "section": "l-education-plus-forte-que-la-nature-l-14-25"
+  },
+  {
+    "id": "bhbzlo",
+    "question": "Quel peuple l’extrait oppose-t-il aux sujets du Grand Sultan ?",
+    "choix": [
+      "Les Romains",
+      "Les Vénitiens",
+      "Les Grecs",
+      "Les Espagnols"
+    ],
+    "bonneReponse": 1,
+    "explication": "Venise, petit peuple libre, s’oppose à l’Empire ottoman.",
+    "section": "venitiens-et-ottomans-l-26-35"
+  },
+  {
+    "id": "5k3xkl",
+    "question": "Quelle image finit l’extrait ?",
+    "choix": [
+      "Un colosse aux pieds d’argile",
+      "Un jardin abandonné",
+      "Un parc de bêtes",
+      "Un navire sans pilote"
+    ],
+    "bonneReponse": 2,
+    "explication": "« sortant d’une cité d’hommes, il est entré dans un parc de bêtes » : la déshumanisation.",
+    "section": "venitiens-et-ottomans-l-26-35"
+  },
+  {
+    "id": "m5jkrk",
+    "question": "Quelle est l’idée centrale de l’extrait ?",
+    "choix": [
+      "La servitude est une fatalité naturelle",
+      "Seule la force explique la servitude",
+      "Les peuples d’Orient sont nés pour servir",
+      "La servitude est apprise, transmise et intériorisée"
+    ],
+    "bonneReponse": 3,
+    "explication": "La servitude n’est pas une fatalité naturelle : elle est apprise, transmise et intériorisée.",
+    "section": "conclusion"
+  }
+]

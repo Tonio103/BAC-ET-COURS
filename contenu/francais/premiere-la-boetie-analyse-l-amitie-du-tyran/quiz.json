@@ -1,0 +1,106 @@
+[
+  {
+    "id": "snhy24",
+    "question": "Qui sont les « tyranneaux » ?",
+    "choix": [
+      "Les ennemis du tyran",
+      "Les favoris du tyran",
+      "Les enfants du tyran",
+      "Les peuples soumis"
+    ],
+    "bonneReponse": 1,
+    "explication": "La Boétie se tourne vers l’entourage du tyran, ses favoris, qu’il appelle les « tyranneaux ».",
+    "section": "introduction"
+  },
+  {
+    "id": "6gj5lt",
+    "question": "Sur quel auteur s’appuie la définition de l’amitié ?",
+    "choix": [
+      "Aristote",
+      "Machiavel",
+      "Cicéron",
+      "Ésope"
+    ],
+    "bonneReponse": 2,
+    "explication": "La Boétie reprend la conception de Cicéron dans le *De amicitia*.",
+    "section": "une-definition-de-l-amitie-fondee-sur-la-vertu"
+  },
+  {
+    "id": "ohtxzs",
+    "question": "Selon le texte, l’amitié ne peut exister…",
+    "choix": [
+      "qu’entre gens de bien",
+      "qu’entre égaux par la naissance",
+      "qu’entre membres d’une même famille",
+      "qu’entre le roi et ses sujets"
+    ],
+    "bonneReponse": 0,
+    "explication": "Les structures restrictives réservent l’amitié aux êtres vertueux : « qu’entre gens de bien ».",
+    "section": "une-definition-de-l-amitie-fondee-sur-la-vertu"
+  },
+  {
+    "id": "df6scz",
+    "question": "Entre les méchants, il y a…",
+    "choix": [
+      "compagnie mais pas complot",
+      "amitié et compagnie",
+      "estime mutuelle",
+      "complot mais pas compagnie"
+    ],
+    "bonneReponse": 3,
+    "explication": "Les méchants se craignent : ils sont complices, pas amis.",
+    "section": "une-definition-de-l-amitie-fondee-sur-la-vertu"
+  },
+  {
+    "id": "pakuwo",
+    "question": "Quelle image dit que l’amitié suppose l’égalité ?",
+    "choix": [
+      "Elle « ne veut jamais boiter »",
+      "Elle est « un parc de bêtes »",
+      "Elle est un colosse",
+      "Elle est une greffe"
+    ],
+    "bonneReponse": 0,
+    "explication": "Personnifiée, l’amitié « ne veut jamais boiter » et « marche toujours d’un pas égal ».",
+    "section": "le-tyran-et-ses-favoris-une-relation-fondee-sur-l-inimitie"
+  },
+  {
+    "id": "dof8me",
+    "question": "Pourquoi les voleurs restent-ils unis au partage du butin ?",
+    "choix": [
+      "Par amitié",
+      "Par crainte de s’affaiblir en se désunissant",
+      "Par respect du tyran",
+      "Par obéissance à la loi"
+    ],
+    "bonneReponse": 1,
+    "explication": "Ils se craignent et veulent « éviter d’amoindrir leur force en se désunissant ».",
+    "section": "le-tyran-et-ses-favoris-une-relation-fondee-sur-l-inimitie"
+  },
+  {
+    "id": "9up3dk",
+    "question": "Quelle fable La Boétie reprend-il ?",
+    "choix": [
+      "La Cigale et la Fourmi",
+      "Le Loup et l’Agneau",
+      "Le Corbeau et le Renard",
+      "Le Lion et le Renard"
+    ],
+    "bonneReponse": 3,
+    "explication": "Il se tourne vers Ésope et la fable du Lion et du Renard.",
+    "section": "l-eloge-du-discernement-le-modele-de-la-fable"
+  },
+  {
+    "id": "s4ki70",
+    "question": "Que remarque le Renard devant la tanière du Lion ?",
+    "choix": [
+      "Le Lion est vraiment malade",
+      "Il n’y a aucune trace",
+      "Beaucoup de traces avancent, aucune ne revient",
+      "Les bêtes sortent par une autre porte"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les antithèses « avancent » / « revient » font apparaître une incohérence que le lecteur doit comprendre.",
+    "section": "l-eloge-du-discernement-le-modele-de-la-fable"
+  }
+]

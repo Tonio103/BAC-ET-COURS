@@ -1,0 +1,119 @@
+[
+  {
+    "id": "9a24ll",
+    "question": "Où se situe ce passage dans le *Discours* ?",
+    "choix": [
+      "Dans l’exorde",
+      "Juste avant la confirmation, dans la narration et amplification",
+      "Dans la péroraison",
+      "Après la confirmation"
+    ],
+    "bonneReponse": 1,
+    "explication": "Il vient après l’exorde et l’exposition de la thèse : c’est une transition juste avant la confirmation.",
+    "section": "l-essentiel"
+  },
+  {
+    "id": "k7r4sa",
+    "question": "Quel orateur antique sert de modèle à la harangue ?",
+    "choix": [
+      "Cicéron",
+      "Aristote",
+      "Plutarque",
+      "Ésope"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le modèle de la harangue est Cicéron (*Catilinaires*, *Philippiques*).",
+    "section": "l-essentiel"
+  },
+  {
+    "id": "mhbvcp",
+    "question": "Quel procédé dans « receleurs », « complices », « traîtres » ?",
+    "choix": [
+      "Un chiasme",
+      "Une litote",
+      "Un rythme ternaire",
+      "Un oxymore"
+    ],
+    "bonneReponse": 2,
+    "explication": "Ces attributs accusateurs en rythme ternaire rendent le peuple coupable.",
+    "section": "un-double-requisitoire-l-9-25"
+  },
+  {
+    "id": "x7yuuz",
+    "question": "Que montre l’énumération « deux yeux, deux mains, un corps » ?",
+    "choix": [
+      "La force du tyran",
+      "La beauté du roi",
+      "Le nombre des soldats",
+      "Le maître est un homme ordinaire"
+    ],
+    "bonneReponse": 3,
+    "explication": "Avec les tournures restrictives, elle fait du tyran un homme ordinaire et conteste le caractère sacré du roi.",
+    "section": "un-double-requisitoire-l-9-25"
+  },
+  {
+    "id": "v718am",
+    "question": "Quelle fonction du langage dans « Soyez résolus à ne plus servir » ?",
+    "choix": [
+      "Référentielle",
+      "Performative",
+      "Phatique",
+      "Métalinguistique"
+    ],
+    "bonneReponse": 1,
+    "explication": "L’impératif et le « je » d’un orateur engagé donnent au langage une fonction performative.",
+    "section": "la-resistance-passive-l-26-28"
+  },
+  {
+    "id": "qy30hq",
+    "question": "À quoi renvoie l’image du colosse ?",
+    "choix": [
+      "À la statue aux pieds d’argile du rêve de Nabuchodonosor",
+      "Au colosse de Rhodes",
+      "À Goliath",
+      "Au cheval de Troie"
+    ],
+    "bonneReponse": 0,
+    "explication": "L’intertexte biblique est la statue aux pieds d’argile du livre de Daniel.",
+    "section": "la-resistance-passive-l-26-28"
+  },
+  {
+    "id": "5g9dhr",
+    "question": "Dans la partie IV, l’orateur se présente comme…",
+    "choix": [
+      "un juge",
+      "un soldat",
+      "un médecin",
+      "un jardinier"
+    ],
+    "bonneReponse": 2,
+    "explication": "La métaphore filée de la maladie fait du désir de servitude une maladie et de l’orateur un médecin.",
+    "section": "la-metaphore-medicale-et-l-enquete-l-29-34"
+  },
+  {
+    "id": "jbyqcx",
+    "question": "Quel auteur l’analyse rapproche-t-elle de la méthode historique de La Boétie ?",
+    "choix": [
+      "Montaigne",
+      "Érasme",
+      "Cicéron",
+      "Machiavel"
+    ],
+    "bonneReponse": 3,
+    "explication": "La Boétie reprend la méthode de Machiavel, mais au service du peuple et non du prince.",
+    "section": "la-metaphore-medicale-et-l-enquete-l-29-34"
+  },
+  {
+    "id": "0b2cya",
+    "question": "Quels sont les trois moyens de persuasion antiques ?",
+    "choix": [
+      "Exorde, narration, péroraison",
+      "Logos, pathos, ethos",
+      "Protase, climax, apodose",
+      "Thèse, antithèse, synthèse"
+    ],
+    "bonneReponse": 1,
+    "explication": "La conclusion relève le logos (enquête), le pathos (véhémence) et l’ethos (orateur moral).",
+    "section": "conclusion"
+  }
+]
