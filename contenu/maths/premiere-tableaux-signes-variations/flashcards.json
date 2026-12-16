@@ -1,0 +1,142 @@
+[
+  {
+    "id": "wghjtu",
+    "type": "notion",
+    "recto": "À quoi sert un tableau de signes ?",
+    "verso": "À savoir quand une expression est positive, négative ou nulle ; à résoudre des inéquations.",
+    "section": "le-tableau-de-signes-a-quoi-ca-sert"
+  },
+  {
+    "id": "va5g0m",
+    "type": "notion",
+    "recto": "Signe de $ax + b$ : première étape",
+    "verso": "Chercher la racine en résolvant $ax + b = 0$.",
+    "section": "pour-une-fonction-affine"
+  },
+  {
+    "id": "0cg9f4",
+    "type": "notion",
+    "recto": "Signe de $ax + b$ si $a > 0$",
+    "verso": "− puis + (de part et d’autre de la racine).",
+    "section": "pour-une-fonction-affine"
+  },
+  {
+    "id": "mirz9b",
+    "type": "notion",
+    "recto": "Signe de $ax + b$ si $a < 0$",
+    "verso": "+ puis − (de part et d’autre de la racine).",
+    "section": "pour-une-fonction-affine"
+  },
+  {
+    "id": "u83ih8",
+    "type": "formule",
+    "recto": "Discriminant de $ax^2 + bx + c$",
+    "verso": "$\\Delta = b^2 - 4ac$",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "616ei8",
+    "type": "notion",
+    "recto": "$\\Delta > 0$ et $a > 0$ : signe du trinôme",
+    "verso": "+ à l’extérieur des racines, − entre les racines.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "pvxh3w",
+    "type": "notion",
+    "recto": "$\\Delta > 0$ et $a < 0$ : signe du trinôme",
+    "verso": "− à l’extérieur des racines, + entre les racines.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "pccsxl",
+    "type": "notion",
+    "recto": "Signe du trinôme si $\\Delta = 0$",
+    "verso": "Le signe de $a$, sauf à la racine où il vaut zéro.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "vcggbt",
+    "type": "notion",
+    "recto": "Signe du trinôme si $\\Delta < 0$",
+    "verso": "Toujours le signe de $a$.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "3byhfm",
+    "type": "notion",
+    "recto": "À quoi sert un tableau de variations ?",
+    "verso": "À savoir si une fonction augmente ou diminue sur un intervalle.",
+    "section": "le-tableau-de-variations-a-quoi-ca-sert"
+  },
+  {
+    "id": "hrihcl",
+    "type": "definition",
+    "recto": "Fonction croissante",
+    "verso": "Quand $x$ augmente, $f(x)$ augmente.",
+    "section": "le-tableau-de-variations-a-quoi-ca-sert"
+  },
+  {
+    "id": "9e3stk",
+    "type": "definition",
+    "recto": "Fonction décroissante",
+    "verso": "Quand $x$ augmente, $f(x)$ diminue.",
+    "section": "le-tableau-de-variations-a-quoi-ca-sert"
+  },
+  {
+    "id": "6js47l",
+    "type": "formule",
+    "recto": "Abscisse du sommet de $f(x) = ax^2 + bx + c$",
+    "verso": "$\\alpha = \\dfrac{-b}{2a}$",
+    "section": "pour-une-fonction-du-second-degre-2"
+  },
+  {
+    "id": "fnfm7n",
+    "type": "notion",
+    "recto": "Variations de $ax^2 + bx + c$ si $a > 0$",
+    "verso": "Décroît puis croît : le sommet est un minimum.",
+    "section": "pour-une-fonction-du-second-degre-2"
+  },
+  {
+    "id": "4j2m78",
+    "type": "notion",
+    "recto": "Variations de $ax^2 + bx + c$ si $a < 0$",
+    "verso": "Croît puis décroît : le sommet est un maximum.",
+    "section": "pour-une-fonction-du-second-degre-2"
+  },
+  {
+    "id": "h71mav",
+    "type": "notion",
+    "recto": "Tableau de signes ou tableau de variations : la différence",
+    "verso": "Signes : valeurs positives ou négatives. Variations : la fonction augmente ou diminue.",
+    "section": "ne-pas-confondre-les-deux-tableaux"
+  },
+  {
+    "id": "fbu6ln",
+    "type": "notion",
+    "recto": "On demande où une fonction augmente ou diminue",
+    "verso": "Tableau de variations.",
+    "section": "les-reflexes-a-retenir"
+  },
+  {
+    "id": "15myyl",
+    "type": "notion",
+    "recto": "On demande les racines d’un trinôme",
+    "verso": "Calculer le discriminant.",
+    "section": "les-reflexes-a-retenir"
+  },
+  {
+    "id": "deo91v",
+    "type": "notion",
+    "recto": "On demande le minimum ou le maximum d’un trinôme",
+    "verso": "Calculer le sommet.",
+    "section": "les-reflexes-a-retenir"
+  },
+  {
+    "id": "lvr9vk",
+    "type": "notion",
+    "recto": "On demande de résoudre une inéquation",
+    "verso": "Tableau de signes, puis lecture de l’intervalle solution.",
+    "section": "les-reflexes-a-retenir"
+  }
+]

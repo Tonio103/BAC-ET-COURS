@@ -1,0 +1,93 @@
+[
+  {
+    "id": "bmno40",
+    "question": "Quel est le signe de $-2x + 6$ ?",
+    "choix": [
+      "− puis +, racine 3",
+      "+ puis −, racine 3",
+      "+ puis −, racine −3",
+      "toujours positif"
+    ],
+    "bonneReponse": 1,
+    "explication": "Racine : $-2x + 6 = 0$ donne $x = 3$ ; $a = -2 < 0$, donc + puis −.",
+    "section": "pour-une-fonction-affine"
+  },
+  {
+    "id": "h1eq53",
+    "question": "Pour $x^2 - 5x + 6$, que vaut $\\Delta$ ?",
+    "choix": [
+      "$-1$",
+      "$49$",
+      "$1$",
+      "$11$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$\\Delta = b^2 - 4ac = 25 - 24 = 1$.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "eq4iax",
+    "question": "$\\Delta > 0$ et $a > 0$ : entre les racines, le trinôme est…",
+    "choix": [
+      "négatif",
+      "positif",
+      "nul",
+      "du signe de $b$"
+    ],
+    "bonneReponse": 0,
+    "explication": "Si $a > 0$ : + à l’extérieur des racines et − entre les racines.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "46h7ni",
+    "question": "Si $\\Delta < 0$, le trinôme…",
+    "choix": [
+      "change de signe une fois",
+      "s’annule deux fois",
+      "est toujours négatif",
+      "garde toujours le signe de $a$"
+    ],
+    "bonneReponse": 3,
+    "explication": "Avec $\\Delta < 0$, l’expression garde toujours le signe de $a$.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "xqpavy",
+    "question": "Abscisse du sommet de $f(x) = 2x^2 - 8x + 1$",
+    "choix": [
+      "$-2$",
+      "$4$",
+      "$2$",
+      "$8$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$\\alpha = \\dfrac{-b}{2a} = \\dfrac{8}{4} = 2$.",
+    "section": "pour-une-fonction-du-second-degre-2"
+  },
+  {
+    "id": "hwq86r",
+    "question": "Pour $f(x) = -x^2 + 4x$, le sommet est…",
+    "choix": [
+      "un maximum",
+      "un minimum",
+      "une racine",
+      "ni l’un ni l’autre"
+    ],
+    "bonneReponse": 0,
+    "explication": "$a = -1 < 0$ : la fonction croît puis décroît, le sommet est un maximum.",
+    "section": "pour-une-fonction-du-second-degre-2"
+  },
+  {
+    "id": "8kc3qe",
+    "question": "On te demande de résoudre $x^2 - 4 > 0$. Quel outil ?",
+    "choix": [
+      "Le calcul du sommet",
+      "Le tableau de variations",
+      "Seulement le discriminant",
+      "Le tableau de signes, puis lecture de l’intervalle"
+    ],
+    "bonneReponse": 3,
+    "explication": "Une inéquation se résout avec un tableau de signes, puis la lecture de l’intervalle solution.",
+    "section": "les-reflexes-a-retenir"
+  }
+]

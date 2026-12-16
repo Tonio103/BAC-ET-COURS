@@ -212,6 +212,7 @@ Guide pour l’utilisateur : `docs/deploiement.md`, d’après la documentation 
   - premières images de Robertson datées de 1950 par Éduscol, sans autre source pour recouper : pas de date ;
   - « En 1939, Theodor Schwann » dans un document Éduscol, 1839 dans un autre : 1839.
 - Matières créées pour ces chapitres, confirmées par l’utilisateur le 9 décembre 2026 : Français (#1D4ED8, `book-open`), Histoire-géographie (#B45309, `landmark`), Enseignement scientifique (#0F766E, `atom`), Physique-chimie (#BE123C, `flask-conical`), Anglais LLCE (#A21CAF, `languages`).
+- Mathématiques (#15803D, `sigma`), créée le 16 décembre 2026 pour la fiche méthode « tableaux de signes et tableaux de variations » que l’utilisateur a envoyée dans la conversation (origine `fiche-claude`) : à confirmer par l’utilisateur. `contenu/bac/maths.json` ne donne que la matière : l’espace Bac prend ses chapitres de première. Les quatre encadrés `:::methode` portent un titre (`:::methode[…]`), sinon l’espace Bac les affichait tous sous le nom « Méthode ».
 - Quand les photos d’un de ces cours arriveront, le chapitre deviendra un cours ordinaire, en gardant l’identifiant des cartes et des questions qui restent justes (voir `/ajouter-cours`).
 
 ## Stockage dans le navigateur
