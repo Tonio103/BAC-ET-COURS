@@ -1,0 +1,22 @@
+{
+  "matiere": "physique-chimie",
+  "niveau": "premiere",
+  "titre": "Les erreurs classiques, les pièges et les réflexes à avoir en contrôle",
+  "ordre": 0,
+  "origine": "fiche-claude",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Rubrique demandée dans la conversation, rédigée par Claude d’après tes cours de physique-chimie",
+      "auteur": "Claude",
+      "date": "16 décembre 2026"
+    },
+    {
+      "titre": "Programme de physique-chimie, enseignement de spécialité, classe de première, voie générale (BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Physique-chimie-235878.pdf",
+      "consulte": "2026-12-16"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-16"
+}

@@ -1,0 +1,268 @@
+[
+  {
+    "id": "iolbz1",
+    "type": "notion",
+    "recto": "Différence entre $\\vec{v}$ et $v$",
+    "verso": "$\\vec{v}$ : flèche (direction, sens, longueur). $v = \\|\\vec{v}\\|$ : nombre positif en m.s⁻¹.",
+    "section": "un-vecteur-ou-sa-norme"
+  },
+  {
+    "id": "0n5o1l",
+    "type": "notion",
+    "recto": "Une coordonnée de vecteur peut-elle être négative ? Et une norme ?",
+    "verso": "Une coordonnée oui ($\\vec{P}(0\\,;-P)$) ; une norme jamais.",
+    "section": "un-vecteur-ou-sa-norme"
+  },
+  {
+    "id": "69vovi",
+    "type": "notion",
+    "recto": "A-t-on $\\|\\vec{u} + \\vec{v}\\| = \\|\\vec{u}\\| + \\|\\vec{v}\\|$ ?",
+    "verso": "Pas en général : seulement si les deux vecteurs ont même direction et même sens.",
+    "section": "un-vecteur-ou-sa-norme"
+  },
+  {
+    "id": "uika8w",
+    "type": "notion",
+    "recto": "Comment construire $\\vec{u} - \\vec{v}$ ?",
+    "verso": "Ajouter $-\\vec{v}$ : même direction et norme que $\\vec{v}$, sens opposé, reporté à la pointe de $\\vec{u}$.",
+    "section": "additionner-et-soustraire-des-vecteurs"
+  },
+  {
+    "id": "3q9nlv",
+    "type": "notion",
+    "recto": "Mouvement circulaire uniforme : $\\Delta\\vec{v}$ est-il nul ?",
+    "verso": "Non : la direction de $\\vec{v}$ change ; $\\Delta\\vec{v}$ est dirigé vers le centre.",
+    "section": "le-vecteur-variation-de-vitesse"
+  },
+  {
+    "id": "l7tbpv",
+    "type": "notion",
+    "recto": "$\\|\\Delta\\vec{v}\\|$ est-il égal à $v_{\\text{final}} - v_{\\text{initial}}$ ?",
+    "verso": "Non : il tient compte aussi du changement de direction et de sens.",
+    "section": "le-vecteur-variation-de-vitesse"
+  },
+  {
+    "id": "ktuk2y",
+    "type": "notion",
+    "recto": "Où trace-t-on $\\Delta\\vec{v}(t_2)$ sur une chronophotographie ?",
+    "verso": "Au point $M_2$ : $\\vec{v}(t_3)$ puis, à sa pointe, $-\\vec{v}(t_1)$.",
+    "section": "le-vecteur-variation-de-vitesse"
+  },
+  {
+    "id": "8c8a2k",
+    "type": "notion",
+    "recto": "Échelle 1 cm pour 0,5 m.s⁻¹ : que vaut une flèche de 3,2 cm ?",
+    "verso": "$3{,}2 \\times 0{,}5 = 1{,}6$ m.s⁻¹",
+    "section": "lire-et-utiliser-une-echelle"
+  },
+  {
+    "id": "f6t26f",
+    "type": "notion",
+    "recto": "Points également espacés sur un cercle : vecteur vitesse constant ?",
+    "verso": "Non : la valeur est constante, mais la direction change.",
+    "section": "reconnaitre-un-mouvement-sur-une-chronophotographie"
+  },
+  {
+    "id": "cxkwwc",
+    "type": "notion",
+    "recto": "Condition pour un vecteur vitesse constant",
+    "verso": "Trajectoire rectiligne et valeur de la vitesse constante.",
+    "section": "reconnaitre-un-mouvement-sur-une-chronophotographie"
+  },
+  {
+    "id": "awoe5n",
+    "type": "notion",
+    "recto": "Sur une chronophotographie, les points se rapprochent : le mouvement est…",
+    "verso": "Ralenti (intervalles de temps égaux).",
+    "section": "reconnaitre-un-mouvement-sur-une-chronophotographie"
+  },
+  {
+    "id": "zxh8ag",
+    "type": "notion",
+    "recto": "Lien entre $\\Delta\\vec{v}$ et $\\sum\\vec{F}$",
+    "verso": "Même direction et même sens ($m\\Delta\\vec{v} = \\sum\\vec{F}\\,\\Delta t$).",
+    "section": "principe-d-inertie-et-forces"
+  },
+  {
+    "id": "eig8pu",
+    "type": "notion",
+    "recto": "Mouvement rectiligne uniforme : que dire des forces ?",
+    "verso": "Elles se compensent : $\\sum\\vec{F} = \\vec{0}$.",
+    "section": "principe-d-inertie-et-forces"
+  },
+  {
+    "id": "scj7q4",
+    "type": "notion",
+    "recto": "Avec $\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$, que vaut $\\Delta t$ ?",
+    "verso": "$2\\tau$ (deux intervalles entre images) ; à vérifier avec ton professeur.",
+    "section": "principe-d-inertie-et-forces"
+  },
+  {
+    "id": "0rp9nf",
+    "type": "notion",
+    "recto": "« Force exercée par l’électron sur le proton » : d’où part la flèche ?",
+    "verso": "Du proton (celui qui subit), dirigée vers l’électron (attraction).",
+    "section": "qui-agit-sur-qui-le-point-d-application"
+  },
+  {
+    "id": "apzzdr",
+    "type": "notion",
+    "recto": "Électron et proton : quelle force est la plus grande ?",
+    "verso": "Aucune : $\\vec{F}_{e/p} = -\\vec{F}_{p/e}$, même valeur.",
+    "section": "qui-agit-sur-qui-le-point-d-application"
+  },
+  {
+    "id": "g1nzeg",
+    "type": "notion",
+    "recto": "Si la distance double, la force de Coulomb est…",
+    "verso": "Divisée par 4 (variation en $1/d^2$).",
+    "section": "attraction-ou-repulsion"
+  },
+  {
+    "id": "dowlry",
+    "type": "notion",
+    "recto": "Charge négative dans un champ $\\vec{E}$ : sens de la force",
+    "verso": "Opposé à $\\vec{E}$ ($\\vec{F} = q\\vec{E}$ avec $q < 0$).",
+    "section": "force-ou-champ"
+  },
+  {
+    "id": "7za8yu",
+    "type": "notion",
+    "recto": "Force ou champ : la différence",
+    "verso": "Le champ existe autour d’un corps ; la force s’exerce sur un second corps placé dans ce champ.",
+    "section": "force-ou-champ"
+  },
+  {
+    "id": "vsoi4j",
+    "type": "autre",
+    "recto": "Unité du champ électrique déduite de $E = F/|q|$",
+    "verso": "N.C⁻¹",
+    "section": "force-ou-champ"
+  },
+  {
+    "id": "olnt1v",
+    "type": "formule",
+    "recto": "$10^a \\times 10^b$ et $\\dfrac{10^a}{10^b}$",
+    "verso": "$10^{a+b}$ et $10^{a-b}$",
+    "section": "puissances-de-10-et-notation-scientifique"
+  },
+  {
+    "id": "nviwt6",
+    "type": "notion",
+    "recto": "Taper $6{,}63 \\times 10^{-34}$ à la calculatrice",
+    "verso": "6.63 puis la touche « ×10^x » (ou EE) puis −34.",
+    "section": "puissances-de-10-et-notation-scientifique"
+  },
+  {
+    "id": "f2olr9",
+    "type": "autre",
+    "recto": "1 nm en m ; 1 mL en L ; 1 mmol en mol",
+    "verso": "$10^{-9}$ m ; $10^{-3}$ L ; $10^{-3}$ mol",
+    "section": "conversions"
+  },
+  {
+    "id": "1tfjaf",
+    "type": "autre",
+    "recto": "Convertir des km.h⁻¹ en m.s⁻¹",
+    "verso": "Diviser par 3,6.",
+    "section": "conversions"
+  },
+  {
+    "id": "1dt97f",
+    "type": "notion",
+    "recto": "Pourquoi 1 Hz = 1 s⁻¹ ?",
+    "verso": "Une fréquence compte un nombre d’oscillations par seconde.",
+    "section": "conversions"
+  },
+  {
+    "id": "flv287",
+    "type": "formule",
+    "recto": "Isoler $V$ dans $c = n/V$",
+    "verso": "$V = \\dfrac{n}{c}$",
+    "section": "isoler-une-inconnue"
+  },
+  {
+    "id": "4ct1p1",
+    "type": "formule",
+    "recto": "Isoler $\\lambda$ dans $E = hc/\\lambda$",
+    "verso": "$\\lambda = \\dfrac{hc}{E}$",
+    "section": "isoler-une-inconnue"
+  },
+  {
+    "id": "ghouud",
+    "type": "notion",
+    "recto": "Combien de chiffres significatifs garder ?",
+    "verso": "Autant que la donnée qui en a le moins ; arrondir seulement à la fin.",
+    "section": "chiffres-significatifs-et-arrondis"
+  },
+  {
+    "id": "doh1jv",
+    "type": "formule",
+    "recto": "Concentration en quantité de matière",
+    "verso": "$c = \\dfrac{n}{V}$ ; $c$ en mol.L⁻¹, $n$ en mol, $V$ en L.",
+    "section": "la-relation-c-n-v"
+  },
+  {
+    "id": "ny92f7",
+    "type": "notion",
+    "recto": "On prélève 10 mL d’une solution : sa concentration change-t-elle ?",
+    "verso": "Non ; seule la quantité de matière prélevée est plus petite.",
+    "section": "quel-volume-quelle-quantite"
+  },
+  {
+    "id": "qr64qs",
+    "type": "notion",
+    "recto": "Titrage : quel volume pour $n$ du titrant ? et pour $n$ du titré ?",
+    "verso": "Titrant : $V_E$ (burette). Titré : volume prélevé à la pipette.",
+    "section": "quel-volume-quelle-quantite"
+  },
+  {
+    "id": "49yh15",
+    "type": "notion",
+    "recto": "Si $\\lambda$ diminue, l’énergie du photon…",
+    "verso": "Augmente ($E = hc/\\lambda$).",
+    "section": "energie-d-un-photon"
+  },
+  {
+    "id": "i9o6vj",
+    "type": "notion",
+    "recto": "Unités à utiliser dans $E = hc/\\lambda$",
+    "verso": "$E$ en J, $h$ en J.s, $c$ en m.s⁻¹, $\\lambda$ en m.",
+    "section": "energie-d-un-photon"
+  },
+  {
+    "id": "wzoj4p",
+    "type": "notion",
+    "recto": "Transition vers un niveau plus bas : émission ou absorption ?",
+    "verso": "Émission d’un photon.",
+    "section": "transitions-entre-niveaux-d-energie"
+  },
+  {
+    "id": "wp9014",
+    "type": "notion",
+    "recto": "Avant d’utiliser $h$ avec $\\Delta\\mathcal{E}$ en eV…",
+    "verso": "Convertir en joules : $\\times 1{,}60 \\times 10^{-19}$.",
+    "section": "transitions-entre-niveaux-d-energie"
+  },
+  {
+    "id": "vn6jjq",
+    "type": "formule",
+    "recto": "Puissance d’un laser (hors de tes cours)",
+    "verso": "$P = N\\,h\\,\\nu$, avec $N$ le nombre de photons émis par seconde.",
+    "section": "puissance-d-un-laser-et-nombre-de-photons"
+  },
+  {
+    "id": "nbv4dv",
+    "type": "formule",
+    "recto": "Rapport $N_4/N_1$ de deux lasers",
+    "verso": "$\\dfrac{N_4}{N_1} = \\dfrac{P_4}{P_1} \\times \\dfrac{\\nu_1}{\\nu_4}$ ; sans unité.",
+    "section": "puissance-d-un-laser-et-nombre-de-photons"
+  },
+  {
+    "id": "k08bln",
+    "type": "notion",
+    "recto": "L’oxydant est-il oxydé ou réduit ?",
+    "verso": "Réduit : il capte des électrons.",
+    "section": "oxydoreduction-les-reflexes"
+  }
+]

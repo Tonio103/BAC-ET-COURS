@@ -1,0 +1,158 @@
+[
+  {
+    "id": "h4qm3a",
+    "question": "Un mobile parcourt un cercle avec des points également espacés. Alors…",
+    "choix": [
+      "le vecteur vitesse est constant",
+      "le vecteur variation de vitesse est nul",
+      "la valeur de la vitesse est constante, mais le vecteur vitesse change",
+      "les forces se compensent"
+    ],
+    "bonneReponse": 2,
+    "explication": "La valeur est constante, mais la direction de $\\vec{v}$ change, donc $\\Delta\\vec{v} \\neq \\vec{0}$ et $\\sum\\vec{F} \\neq \\vec{0}$.",
+    "section": "reconnaitre-un-mouvement-sur-une-chronophotographie"
+  },
+  {
+    "id": "dk2k03",
+    "question": "Pour donner la valeur de la vitesse, on écrit…",
+    "choix": [
+      "$v = 5{,}0$ m.s⁻¹",
+      "$\\vec{v} = 5{,}0$ m.s⁻¹, avec la flèche",
+      "$\\|\\vec{v}\\| = -5{,}0$ m.s⁻¹, une norme négative",
+      "$v = 5{,}0$, sans unité"
+    ],
+    "bonneReponse": 0,
+    "explication": "La valeur est la norme : un nombre positif, sans flèche, avec son unité.",
+    "section": "un-vecteur-ou-sa-norme"
+  },
+  {
+    "id": "3pqivb",
+    "question": "Pour construire $\\vec{v}(t_3) - \\vec{v}(t_1)$, on reporte à la pointe de $\\vec{v}(t_3)$…",
+    "choix": [
+      "$\\vec{v}(t_1)$",
+      "$\\vec{v}(t_3)$",
+      "un vecteur nul",
+      "$-\\vec{v}(t_1)$"
+    ],
+    "bonneReponse": 3,
+    "explication": "Soustraire, c’est ajouter le vecteur opposé.",
+    "section": "le-vecteur-variation-de-vitesse"
+  },
+  {
+    "id": "vnuhms",
+    "question": "La force exercée par un électron sur un proton est appliquée…",
+    "choix": [
+      "au proton, vers l’électron",
+      "à l’électron, vers le proton",
+      "au proton, à l’opposé de l’électron",
+      "au milieu des deux"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le proton subit la force ; charges opposées, donc attraction vers l’électron.",
+    "section": "qui-agit-sur-qui-le-point-d-application"
+  },
+  {
+    "id": "x3oo26",
+    "question": "Un électron est placé dans un champ $\\vec{E}$ dirigé vers la droite. La force est dirigée…",
+    "choix": [
+      "vers la droite",
+      "vers le haut",
+      "vers la gauche",
+      "elle est nulle"
+    ],
+    "bonneReponse": 2,
+    "explication": "$\\vec{F} = -e\\,\\vec{E}$ : sens opposé au champ.",
+    "section": "force-ou-champ"
+  },
+  {
+    "id": "bj46fj",
+    "question": "$\\lambda = 500$ nm. Dans $E = hc/\\lambda$, on remplace $\\lambda$ par…",
+    "choix": [
+      "$500$",
+      "$500 \\times 10^{-9}$",
+      "$500 \\times 10^{9}$",
+      "$5{,}00 \\times 10^{-3}$"
+    ],
+    "bonneReponse": 1,
+    "explication": "1 nm = $10^{-9}$ m : $\\lambda = 500 \\times 10^{-9}$ m.",
+    "section": "conversions"
+  },
+  {
+    "id": "5wc3jr",
+    "question": "On prélève 10,0 mL d’une solution à 0,20 mol.L⁻¹. Le prélèvement contient…",
+    "choix": [
+      "$2{,}0$ mol",
+      "$0{,}20$ mol",
+      "$2{,}0 \\times 10^{-3}$ mol",
+      "$2{,}0 \\times 10^{-2}$ mol"
+    ],
+    "bonneReponse": 2,
+    "explication": "$n = c \\times V = 0{,}20 \\times 10{,}0 \\times 10^{-3} = 2{,}0 \\times 10^{-3}$ mol ; la concentration ne change pas.",
+    "section": "quel-volume-quelle-quantite"
+  },
+  {
+    "id": "y6edk5",
+    "question": "Isoler $V$ dans $c = n/V$ donne…",
+    "choix": [
+      "$V = c \\times n$",
+      "$V = n - c$",
+      "$V = \\dfrac{c}{n}$",
+      "$V = \\dfrac{n}{c}$"
+    ],
+    "bonneReponse": 3,
+    "explication": "On multiplie par $V$ puis on divise par $c$ : $V = n/c$ (en L si $n$ en mol et $c$ en mol.L⁻¹).",
+    "section": "isoler-une-inconnue"
+  },
+  {
+    "id": "yk1hpg",
+    "question": "Transition de $\\mathcal{E}_3 = -1{,}51$ eV à $\\mathcal{E}_2 = -3{,}39$ eV : $\\Delta\\mathcal{E}$ vaut…",
+    "choix": [
+      "$1{,}88$ eV",
+      "$4{,}90$ eV",
+      "$-1{,}88$ eV",
+      "$1{,}51$ eV"
+    ],
+    "bonneReponse": 0,
+    "explication": "$|-3{,}39 - (-1{,}51)| = 1{,}88$ eV ; c’est une émission.",
+    "section": "transitions-entre-niveaux-d-energie"
+  },
+  {
+    "id": "6jrbd1",
+    "question": "Un laser de puissance $P$ émet $N$ photons de fréquence $\\nu$ par seconde. Alors…",
+    "choix": [
+      "$P = N\\,\\nu$",
+      "$P = N\\,h\\,\\nu$",
+      "$P = \\dfrac{h\\,\\nu}{N}$",
+      "$P = N\\,h\\,\\lambda$"
+    ],
+    "bonneReponse": 1,
+    "explication": "Puissance = énergie par seconde = $N$ fois l’énergie $h\\nu$ d’un photon (relation hors de tes cours).",
+    "section": "puissance-d-un-laser-et-nombre-de-photons"
+  },
+  {
+    "id": "ctffn5",
+    "question": "$c_1 = 5{,}00 \\times 10^{-2}$ et $V_E = 16{,}6$ mL. Combien de chiffres significatifs au résultat ?",
+    "choix": [
+      "2",
+      "4",
+      "3",
+      "autant que la calculatrice"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les deux données ont 3 chiffres significatifs.",
+    "section": "chiffres-significatifs-et-arrondis"
+  },
+  {
+    "id": "aeu47x",
+    "question": "$\\dfrac{10^{-34} \\times 10^{8}}{10^{-9}}$ vaut…",
+    "choix": [
+      "$10^{-17}$",
+      "$10^{-35}$",
+      "$10^{-51}$",
+      "$10^{-33}$"
+    ],
+    "bonneReponse": 0,
+    "explication": "$-34 + 8 - (-9) = -17$.",
+    "section": "puissances-de-10-et-notation-scientifique"
+  }
+]
