@@ -1,0 +1,106 @@
+[
+  {
+    "id": "3uhtpl",
+    "question": "Norme de $\\vec{u}\\begin{pmatrix} 3 \\\\ 4 \\end{pmatrix}$",
+    "choix": [
+      "$7$",
+      "$5$",
+      "$25$",
+      "$1$"
+    ],
+    "bonneReponse": 1,
+    "explication": "$\\|\\vec{u}\\| = \\sqrt{3^2 + 4^2} = \\sqrt{25} = 5$.",
+    "section": "proprietes"
+  },
+  {
+    "id": "ypm3r7",
+    "question": "$A(1\\,;2)$ et $B(4\\,;-1)$ : coordonnées de $\\vec{AB}$",
+    "choix": [
+      "$(5\\,;1)$",
+      "$(-3\\,;3)$",
+      "$(3\\,;-3)$",
+      "$(4\\,;-2)$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$\\vec{AB}\\begin{pmatrix} x_B - x_A \\\\ y_B - y_A \\end{pmatrix} = \\begin{pmatrix} 3 \\\\ -3 \\end{pmatrix}$.",
+    "section": "proprietes"
+  },
+  {
+    "id": "w22vi1",
+    "question": "Coordonnées du poids dans un repère où $\\vec{j}$ est vers le haut",
+    "choix": [
+      "$\\vec{P}(0\\,;-P)$",
+      "$\\vec{P}(0\\,;P)$",
+      "$\\vec{P}(-P\\,;0)$",
+      "$\\vec{P}(P\\,;0)$"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le poids est vertical, vers le bas : $\\vec{P}(0\\,;-P)$.",
+    "section": "ii-forces-et-coordonnees"
+  },
+  {
+    "id": "psmqqt",
+    "question": "La relation approchée du cours est…",
+    "choix": [
+      "$\\Delta\\vec{v} = m \\times \\sum\\vec{F}$",
+      "$m \\times \\Delta t = \\sum\\vec{F} \\times \\Delta\\vec{v}$",
+      "$\\sum\\vec{F} = m \\times \\vec{v}$",
+      "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$"
+    ],
+    "bonneReponse": 3,
+    "explication": "Dans un référentiel galiléen : $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$.",
+    "section": "approximation"
+  },
+  {
+    "id": "x3yfca",
+    "question": "Un référentiel galiléen est un référentiel…",
+    "choix": [
+      "où le principe d’inertie peut s’appliquer",
+      "toujours lié au Soleil",
+      "où aucune force ne s’exerce",
+      "qui tourne avec la Terre"
+    ],
+    "bonneReponse": 0,
+    "explication": "C’est la définition rappelée dans le cours.",
+    "section": "approximation"
+  },
+  {
+    "id": "ewz067",
+    "question": "Sur une chronophotographie, $\\Delta\\vec{v}(t_2)$ vaut…",
+    "choix": [
+      "$\\vec{v}(t_2) - \\vec{v}(t_1)$",
+      "$\\vec{v}(t_3) + \\vec{v}(t_1)$",
+      "$\\vec{v}(t_3) - \\vec{v}(t_1)$",
+      "$\\vec{v}(t_1) - \\vec{v}(t_3)$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$, donc $\\vec{v}(t_3) - \\vec{v}(t_1)$.",
+    "section": "approximation"
+  },
+  {
+    "id": "tr1f35",
+    "question": "Si $\\sum\\vec{F} = \\vec{0}$, alors…",
+    "choix": [
+      "$\\vec{v} = \\vec{0}$",
+      "$\\Delta\\vec{v} = \\vec{0}$",
+      "la masse est nulle",
+      "le mouvement est circulaire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Si la somme des forces est nulle, la variation du vecteur vitesse est $\\vec{0}$, et inversement.",
+    "section": "approximation"
+  },
+  {
+    "id": "qvbwmj",
+    "question": "Le vecteur vitesse est…",
+    "choix": [
+      "la dérivée du vecteur position par rapport au temps",
+      "le vecteur position divisé par la masse",
+      "la somme des forces",
+      "la dérivée de la masse"
+    ],
+    "bonneReponse": 0,
+    "explication": "$\\vec{v}(t) = \\dfrac{d\\overrightarrow{OM}(t)}{dt}$.",
+    "section": "vecteur-vitesse-et-vecteur-position"
+  }
+]

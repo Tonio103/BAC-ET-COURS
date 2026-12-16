@@ -1,0 +1,177 @@
+[
+  {
+    "id": "cysnf4",
+    "type": "definition",
+    "recto": "Repère orthonormé $(O\\,;\\vec{i}\\,;\\vec{j})$",
+    "verso": "$\\vec{i}$ et $\\vec{j}$ sont perpendiculaires et de norme 1.",
+    "section": "definitions"
+  },
+  {
+    "id": "5rufo2",
+    "type": "notion",
+    "recto": "Coordonnées $u_x$ et $u_y$ d’un vecteur $\\vec{u}$",
+    "verso": "Les réels tels que $\\vec{u} = u_x\\vec{i} + u_y\\vec{j}$.",
+    "section": "definitions"
+  },
+  {
+    "id": "652ied",
+    "type": "formule",
+    "recto": "Coordonnées de $\\vec{u} + \\vec{v}$",
+    "verso": "$\\begin{pmatrix} u_x + v_x \\\\ u_y + v_y \\end{pmatrix}$",
+    "section": "proprietes"
+  },
+  {
+    "id": "wv509l",
+    "type": "formule",
+    "recto": "Coordonnées de $k\\vec{u}$",
+    "verso": "$\\begin{pmatrix} k\\,u_x \\\\ k\\,u_y \\end{pmatrix}$",
+    "section": "proprietes"
+  },
+  {
+    "id": "3xd2gx",
+    "type": "notion",
+    "recto": "Quand a-t-on $\\vec{u} = \\vec{v}$ ?",
+    "verso": "Si et seulement si $u_x = v_x$ et $u_y = v_y$.",
+    "section": "proprietes"
+  },
+  {
+    "id": "dtbvj6",
+    "type": "formule",
+    "recto": "Coordonnées du vecteur $\\vec{AB}$",
+    "verso": "$\\begin{pmatrix} x_B - x_A \\\\ y_B - y_A \\end{pmatrix}$",
+    "section": "proprietes"
+  },
+  {
+    "id": "sbcdab",
+    "type": "notion",
+    "recto": "Que signifie $A\\begin{pmatrix} x_A \\\\ y_A \\end{pmatrix}$ ?",
+    "verso": "Que $\\vec{OA}$ a pour coordonnées $\\begin{pmatrix} x_A \\\\ y_A \\end{pmatrix}$.",
+    "section": "proprietes"
+  },
+  {
+    "id": "ign8t9",
+    "type": "formule",
+    "recto": "Norme de $\\vec{u}\\begin{pmatrix} u_x \\\\ u_y \\end{pmatrix}$",
+    "verso": "$\\|\\vec{u}\\| = u = \\sqrt{u_x^2 + u_y^2}$ (Pythagore)",
+    "section": "proprietes"
+  },
+  {
+    "id": "o9kh0m",
+    "type": "notion",
+    "recto": "Les quatre caractéristiques d’une force vues en seconde",
+    "verso": "La direction, le sens, la norme (ou valeur) et le point d’origine.",
+    "section": "ii-forces-et-coordonnees"
+  },
+  {
+    "id": "ngl6g3",
+    "type": "notion",
+    "recto": "En première, comment caractérise-t-on plutôt une force ?",
+    "verso": "Par ses coordonnées dans un repère orthonormé.",
+    "section": "ii-forces-et-coordonnees"
+  },
+  {
+    "id": "4urn3d",
+    "type": "notion",
+    "recto": "Caractéristiques du poids d’un objet A de masse m",
+    "verso": "Direction verticale, sens vers le bas, valeur $P = m\\,g$, origine A.",
+    "section": "ii-forces-et-coordonnees"
+  },
+  {
+    "id": "663y4t",
+    "type": "formule",
+    "recto": "Coordonnées du poids, $\\vec{j}$ vers le haut",
+    "verso": "$\\vec{P}(0\\,;-P)$",
+    "section": "ii-forces-et-coordonnees"
+  },
+  {
+    "id": "1xcpt2",
+    "type": "formule",
+    "recto": "Relation approchée entre $\\Delta\\vec{v}$ et les forces",
+    "verso": "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$ (référentiel galiléen)",
+    "section": "approximation"
+  },
+  {
+    "id": "7hrt47",
+    "type": "notion",
+    "recto": "Les deux usages de $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$",
+    "verso": "Estimer $\\Delta\\vec{v}$ si on connaît les forces, ou $\\sum\\vec{F}$ si on connaît $\\Delta\\vec{v}$.",
+    "section": "approximation"
+  },
+  {
+    "id": "mxhreu",
+    "type": "definition",
+    "recto": "Référentiel galiléen",
+    "verso": "Un référentiel dans lequel peut s’appliquer le principe d’inertie.",
+    "section": "approximation"
+  },
+  {
+    "id": "bbn6oa",
+    "type": "notion",
+    "recto": "Trois référentiels galiléens cités par le cours",
+    "verso": "Terrestre (durées de l’ordre de la minute), géocentrique, héliocentrique.",
+    "section": "approximation"
+  },
+  {
+    "id": "v41sta",
+    "type": "notion",
+    "recto": "Si la somme des forces est nulle, que vaut $\\Delta\\vec{v}$ ?",
+    "verso": "$\\vec{0}$, et inversement.",
+    "section": "approximation"
+  },
+  {
+    "id": "usybmw",
+    "type": "formule",
+    "recto": "Variation du vecteur vitesse en $M_i$ sur une chronophotographie",
+    "verso": "$\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$",
+    "section": "approximation"
+  },
+  {
+    "id": "6xny3i",
+    "type": "formule",
+    "recto": "Variation du vecteur vitesse hors chronophotographie",
+    "verso": "$\\Delta\\vec{v}(t) = \\vec{v}(t+\\Delta t) - \\vec{v}(t)$",
+    "section": "approximation"
+  },
+  {
+    "id": "rh79j8",
+    "type": "notion",
+    "recto": "Condition de validité de $\\Delta\\vec{v}(t) = \\vec{v}(t+\\Delta t) - \\vec{v}(t)$",
+    "verso": "Deux instants rapprochés dans le temps.",
+    "section": "approximation"
+  },
+  {
+    "id": "3os9b4",
+    "type": "notion",
+    "recto": "Plus $\\Delta t$ est proche de zéro…",
+    "verso": "… plus la direction et le sens de $\\Delta\\vec{v}$ et de $\\sum\\vec{F}$ sont proches.",
+    "section": "approximation"
+  },
+  {
+    "id": "3dn2sg",
+    "type": "definition",
+    "recto": "Équations horaires du mouvement",
+    "verso": "$x(t)$ et $y(t)$, coordonnées du vecteur position $\\vec{OM}(t)$.",
+    "section": "vecteur-vitesse-et-vecteur-position"
+  },
+  {
+    "id": "a5ryyu",
+    "type": "formule",
+    "recto": "Vecteur vitesse à partir du vecteur position",
+    "verso": "$\\vec{v}(t) = \\dfrac{d\\overrightarrow{OM}(t)}{dt}$",
+    "section": "vecteur-vitesse-et-vecteur-position"
+  },
+  {
+    "id": "wd8e6n",
+    "type": "formule",
+    "recto": "Coordonnées du vecteur vitesse",
+    "verso": "$v_x(t) = \\dfrac{dx(t)}{dt}$ et $v_y(t) = \\dfrac{dy(t)}{dt}$",
+    "section": "vecteur-vitesse-et-vecteur-position"
+  },
+  {
+    "id": "t613h2",
+    "type": "definition",
+    "recto": "Équations horaires de la vitesse",
+    "verso": "$v_x(t)$ et $v_y(t)$.",
+    "section": "vecteur-vitesse-et-vecteur-position"
+  }
+]
