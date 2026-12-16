@@ -1,0 +1,132 @@
+[
+  {
+    "id": "yij6kp",
+    "question": "Un palet glisse en ligne droite, ses positions sont également espacées. D’après le principe d’inertie…",
+    "choix": [
+      "les forces qui s’exercent sur lui se compensent",
+      "aucune force ne s’exerce",
+      "une force le pousse vers l’avant",
+      "son poids est nul"
+    ],
+    "bonneReponse": 0,
+    "explication": "Mouvement rectiligne uniforme ⇒ les forces se compensent (ce qui n’oblige pas à ce qu’il n’y en ait aucune).",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "wzskf3",
+    "question": "Un satellite décrit un cercle à vitesse constante. On peut conclure que…",
+    "choix": [
+      "les forces se compensent",
+      "aucune force ne s’exerce",
+      "les forces ne se compensent pas",
+      "le satellite est immobile"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le mouvement n’est pas rectiligne : par la contraposée, les forces ne se compensent pas.",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "zmzi8v",
+    "question": "Dans $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$, $\\sum\\vec{F}$ a…",
+    "choix": [
+      "le sens de $\\vec{v}$",
+      "le sens de $\\Delta\\vec{v}$",
+      "un sens opposé à $\\Delta\\vec{v}$",
+      "toujours une direction verticale"
+    ],
+    "bonneReponse": 1,
+    "explication": "$m$ et $\\Delta t$ sont positifs : $\\sum\\vec{F}$ et $\\Delta\\vec{v}$ ont la même direction et le même sens.",
+    "section": "relation-approchee-entre-variation-de-vitesse-et-forces"
+  },
+  {
+    "id": "409wpo",
+    "question": "La Terre attire la Lune avec une force $\\vec{F}_{T/L}$. La force de la Lune sur la Terre…",
+    "choix": [
+      "est plus petite",
+      "est nulle",
+      "a le même sens",
+      "vaut $-\\vec{F}_{T/L}$"
+    ],
+    "bonneReponse": 3,
+    "explication": "Principe des actions réciproques : $\\vec{F}_{L/T} = -\\vec{F}_{T/L}$.",
+    "section": "principe-des-actions-reciproques"
+  },
+  {
+    "id": "r4bxut",
+    "question": "Une réaction de titrage doit être…",
+    "choix": [
+      "totale, rapide et unique",
+      "lente et colorée",
+      "réversible",
+      "exothermique"
+    ],
+    "bonneReponse": 0,
+    "explication": "Ce sont les trois conditions données dans ton chapitre 7.",
+    "section": "titrage-et-equivalence"
+  },
+  {
+    "id": "s0vn0x",
+    "question": "Une question commence par « Justifier ». La réponse doit contenir…",
+    "choix": [
+      "seulement un nombre",
+      "un constat, une loi nommée et une conclusion",
+      "seulement un schéma",
+      "la formule sans phrase"
+    ],
+    "bonneReponse": 1,
+    "explication": "Justifier : constat dans le document, loi, puis « donc » et la conclusion.",
+    "section": "justifier-avec-une-loi"
+  },
+  {
+    "id": "y5yohx",
+    "question": "Avant de remplacer par des nombres, on…",
+    "choix": [
+      "arrondit les données",
+      "convertit seulement le résultat",
+      "isole l’inconnue avec les lettres et vérifie l’unité",
+      "tape tout à la calculatrice"
+    ],
+    "bonneReponse": 2,
+    "explication": "Isoler avec les lettres évite les erreurs et permet de vérifier l’unité.",
+    "section": "choisir-la-bonne-formule"
+  },
+  {
+    "id": "45bc9x",
+    "question": "On trouve une énergie de photon de $3 \\times 10^{5}$ J. Il faut…",
+    "choix": [
+      "recopier le résultat",
+      "l’arrondir",
+      "changer d’unité",
+      "chercher une erreur : l’ordre de grandeur attendu est $10^{-19}$ J"
+    ],
+    "bonneReponse": 3,
+    "explication": "Un photon visible transporte environ $10^{-19}$ J : le résultat est incohérent (souvent une puissance de 10 oubliée).",
+    "section": "verifier-que-le-resultat-est-coherent"
+  },
+  {
+    "id": "185bmo",
+    "question": "Pour représenter une force de 3,0 N à l’échelle 1 cm pour 0,5 N, on trace…",
+    "choix": [
+      "6,0 cm",
+      "1,5 cm",
+      "3,0 cm",
+      "0,17 cm"
+    ],
+    "bonneReponse": 0,
+    "explication": "Longueur = valeur ÷ échelle = 3,0 ÷ 0,5 = 6,0 cm.",
+    "section": "construire-un-vecteur-sur-un-schema"
+  },
+  {
+    "id": "pa2g1j",
+    "question": "Une ligne de champ est…",
+    "choix": [
+      "perpendiculaire au champ",
+      "tangente aux vecteurs du champ et orientée comme lui",
+      "toujours une droite",
+      "orientée à l’opposé du champ"
+    ],
+    "bonneReponse": 1,
+    "explication": "Définition de ton chapitre 2.",
+    "section": "champs-gravitationnel-et-electrostatique"
+  }
+]

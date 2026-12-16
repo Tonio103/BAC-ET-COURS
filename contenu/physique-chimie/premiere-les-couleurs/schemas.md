@@ -2,15 +2,13 @@
 
 ```mermaid
 flowchart TD
-  R[Rouge] --> J[Jaune]
-  V[Vert] --> J
-  R --> M[Magenta]
-  B[Bleu] --> M
-  V --> C[Cyan]
-  B --> C
-  J --> W["Rouge + vert + bleu = blanc"]
-  M --> W
-  C --> W
+  RV["Rouge + vert"] --> J[Jaune]
+  J ~~~ RB["Rouge + bleu"]
+  RB --> M[Magenta]
+  M ~~~ VB["Vert + bleu"]
+  VB --> C[Cyan]
+  C ~~~ RVB["Rouge + vert + bleu"]
+  RVB --> W[Blanc]
 ```
 
 ## Pourquoi le citron paraît rouge sous un filtre magenta

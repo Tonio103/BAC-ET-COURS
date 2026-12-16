@@ -1,0 +1,212 @@
+[
+  {
+    "id": "13k7lh",
+    "type": "notion",
+    "recto": "Principe d’inertie (formulation usuelle)",
+    "verso": "Référentiel galiléen : forces qui se compensent ⇔ système immobile ou en mouvement rectiligne uniforme.",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "alwecw",
+    "type": "notion",
+    "recto": "Contraposée du principe d’inertie",
+    "verso": "Ni immobile ni en mouvement rectiligne uniforme ⇒ les forces ne se compensent pas.",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "w2alcl",
+    "type": "notion",
+    "recto": "Dans quel référentiel s’applique le principe d’inertie ?",
+    "verso": "Un référentiel galiléen (par exemple terrestre, pour des durées de l’ordre de la minute).",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "18lqj4",
+    "type": "formule",
+    "recto": "Relation approchée entre $\\Delta\\vec{v}$ et les forces",
+    "verso": "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$",
+    "section": "relation-approchee-entre-variation-de-vitesse-et-forces"
+  },
+  {
+    "id": "9p8u7u",
+    "type": "notion",
+    "recto": "Deux usages de la relation approchée",
+    "verso": "Estimer $\\Delta\\vec{v}$ (forces connues) ou $\\sum\\vec{F}$ ($\\Delta\\vec{v}$ connu).",
+    "section": "relation-approchee-entre-variation-de-vitesse-et-forces"
+  },
+  {
+    "id": "orka2t",
+    "type": "notion",
+    "recto": "Principe des actions réciproques",
+    "verso": "A agit sur B ⇒ B agit sur A : $\\vec{F}_{B/A} = -\\vec{F}_{A/B}$.",
+    "section": "principe-des-actions-reciproques"
+  },
+  {
+    "id": "8r0wbk",
+    "type": "notion",
+    "recto": "$\\vec{F}_{A/B}$ et $\\vec{F}_{B/A}$ : qu’ont-elles en commun ? qu’est-ce qui diffère ?",
+    "verso": "Même direction et même valeur ; sens opposés, appliquées sur des corps différents.",
+    "section": "principe-des-actions-reciproques"
+  },
+  {
+    "id": "yqqexr",
+    "type": "formule",
+    "recto": "Loi de Coulomb (force de 2 sur 1)",
+    "verso": "$\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$, $\\vec{u}$ de 1 vers 2",
+    "section": "lois-d-interaction-gravitationnelle-et-de-coulomb"
+  },
+  {
+    "id": "t172b9",
+    "type": "notion",
+    "recto": "Trois analogies gravitation et Coulomb",
+    "verso": "Variation en $1/d^2$, portée illimitée, direction de la droite reliant les centres.",
+    "section": "lois-d-interaction-gravitationnelle-et-de-coulomb"
+  },
+  {
+    "id": "n5wq6r",
+    "type": "formule",
+    "recto": "Force dans un champ gravitationnel et dans un champ électrostatique",
+    "verso": "$\\vec{F} = m\\,\\vec{\\mathcal{G}}$ et $\\vec{F} = q\\,\\vec{E}$",
+    "section": "champs-gravitationnel-et-electrostatique"
+  },
+  {
+    "id": "0zkejr",
+    "type": "definition",
+    "recto": "Lignes de champ",
+    "verso": "Courbes tangentes aux vecteurs du champ, orientées dans le même sens que le champ.",
+    "section": "champs-gravitationnel-et-electrostatique"
+  },
+  {
+    "id": "jz0p0j",
+    "type": "definition",
+    "recto": "Onde mécanique progressive (énoncé complet)",
+    "verso": "Propagation d’une perturbation mécanique dans un milieu matériel, sans transport de matière, avec transport d’énergie.",
+    "section": "onde-mecanique-progressive-et-celerite"
+  },
+  {
+    "id": "vv58a3",
+    "type": "formule",
+    "recto": "Célérité d’une onde",
+    "verso": "$v = \\dfrac{MM'}{\\tau}$",
+    "section": "onde-mecanique-progressive-et-celerite"
+  },
+  {
+    "id": "y2wq5o",
+    "type": "formule",
+    "recto": "Relation de Planck-Einstein",
+    "verso": "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$",
+    "section": "photon-et-transitions-d-energie"
+  },
+  {
+    "id": "xlf3ja",
+    "type": "notion",
+    "recto": "Que signifie « niveaux d’énergie quantifiés » ?",
+    "verso": "Leur énergie ne peut prendre que certaines valeurs.",
+    "section": "photon-et-transitions-d-energie"
+  },
+  {
+    "id": "bwsz4v",
+    "type": "notion",
+    "recto": "Les trois qualités d’une réaction de titrage",
+    "verso": "Totale, rapide, unique.",
+    "section": "titrage-et-equivalence"
+  },
+  {
+    "id": "nvlapm",
+    "type": "definition",
+    "recto": "Équivalence (énoncé par cœur)",
+    "verso": "Changement de réactif limitant : réactifs introduits dans les proportions stœchiométriques.",
+    "section": "titrage-et-equivalence"
+  },
+  {
+    "id": "6r9xjo",
+    "type": "definition",
+    "recto": "Oxydant ; réducteur",
+    "verso": "Oxydant : capable de capter des électrons. Réducteur : capable d’en céder.",
+    "section": "oxydant-et-reducteur"
+  },
+  {
+    "id": "5kdik6",
+    "type": "notion",
+    "recto": "Verbe « calculer » ou « représenter » : qu’attend-on ?",
+    "verso": "Calculer : un nombre et une unité. Représenter : un schéma à l’échelle.",
+    "section": "commencer-un-exercice"
+  },
+  {
+    "id": "729a67",
+    "type": "notion",
+    "recto": "Que faire juste après avoir lu la question ?",
+    "verso": "Lister les données avec symbole et unité, et le symbole de la grandeur cherchée.",
+    "section": "commencer-un-exercice"
+  },
+  {
+    "id": "zwxbl6",
+    "type": "notion",
+    "recto": "Bonne formule : deux vérifications",
+    "verso": "Elle relie la grandeur cherchée aux données sans autre inconnue, et ses conditions sont réunies.",
+    "section": "choisir-la-bonne-formule"
+  },
+  {
+    "id": "vf0vmc",
+    "type": "notion",
+    "recto": "Dans quel ordre : isoler ou remplacer ?",
+    "verso": "Isoler avec les lettres, vérifier l’unité, puis remplacer.",
+    "section": "choisir-la-bonne-formule"
+  },
+  {
+    "id": "gbcggp",
+    "type": "notion",
+    "recto": "Remplacer une valeur au dénominateur à la calculatrice",
+    "verso": "L’entourer de parenthèses, puissance de 10 comprise.",
+    "section": "remplacer-et-calculer"
+  },
+  {
+    "id": "gpm4bf",
+    "type": "notion",
+    "recto": "Représenter un vecteur : les quatre étapes",
+    "verso": "Point d’application, direction, sens, longueur (valeur ÷ échelle).",
+    "section": "construire-un-vecteur-sur-un-schema"
+  },
+  {
+    "id": "0zalzu",
+    "type": "notion",
+    "recto": "Les trois temps d’une justification",
+    "verso": "Constat dans le document, loi nommée, conclusion introduite par « donc ».",
+    "section": "justifier-avec-une-loi"
+  },
+  {
+    "id": "t1b5fu",
+    "type": "notion",
+    "recto": "Quatre contrôles d’un résultat",
+    "verso": "Unité, signe, ordre de grandeur, sens de variation.",
+    "section": "verifier-que-le-resultat-est-coherent"
+  },
+  {
+    "id": "17obs3",
+    "type": "autre",
+    "recto": "Ordre de grandeur de l’énergie d’un photon visible",
+    "verso": "Environ $10^{-19}$ J.",
+    "section": "verifier-que-le-resultat-est-coherent"
+  },
+  {
+    "id": "ho3cd2",
+    "type": "notion",
+    "recto": "Valeur ou norme : la question à se poser",
+    "verso": "Me demande-t-on une flèche (vecteur) ou un nombre positif (norme) ?",
+    "section": "pour-tous-les-chapitres"
+  },
+  {
+    "id": "7xbkdj",
+    "type": "notion",
+    "recto": "Titrage : quelle vérification sur $n = c \\times V$ ?",
+    "verso": "$c$ et $V$ de la même solution, $V$ en L.",
+    "section": "par-chapitre"
+  },
+  {
+    "id": "ylfla5",
+    "type": "notion",
+    "recto": "Couleurs : l’ordre du raisonnement",
+    "verso": "Ce qu’absorbe le filtre, puis ce qu’absorbe l’objet ; ce qui reste est diffusé.",
+    "section": "par-chapitre"
+  }
+]
