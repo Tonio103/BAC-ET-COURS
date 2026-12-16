@@ -1,0 +1,170 @@
+[
+  {
+    "id": "yk6f7x",
+    "type": "definition",
+    "recto": "Dosage",
+    "verso": "Déterminer la quantité de matière, la fraction ou la concentration d’une substance dans un mélange.",
+    "section": "definition"
+  },
+  {
+    "id": "carybt",
+    "type": "definition",
+    "recto": "Titrage",
+    "verso": "Doser une substance en la faisant réagir avec une solution préalablement étalonnée d’une autre substance.",
+    "section": "definition"
+  },
+  {
+    "id": "kru25i",
+    "type": "notion",
+    "recto": "Trois types de titrages fréquents",
+    "verso": "Acide/base, oxydo-réduction, complexométriques.",
+    "section": "definition"
+  },
+  {
+    "id": "lkhtye",
+    "type": "definition",
+    "recto": "Titrage direct",
+    "verso": "Titrage où une seule réaction intervient.",
+    "section": "definition"
+  },
+  {
+    "id": "3uqs1w",
+    "type": "definition",
+    "recto": "Réactif titré",
+    "verso": "L’espèce dont on détermine expérimentalement la quantité de matière.",
+    "section": "definition"
+  },
+  {
+    "id": "zz96xr",
+    "type": "definition",
+    "recto": "Réactif titrant",
+    "verso": "L’espèce introduite progressivement et en quantité de matière connue.",
+    "section": "definition"
+  },
+  {
+    "id": "nhbzhd",
+    "type": "notion",
+    "recto": "Les trois qualités d’une réaction de titrage",
+    "verso": "Totale, rapide, unique.",
+    "section": "definition"
+  },
+  {
+    "id": "key9om",
+    "type": "definition",
+    "recto": "Réaction support du titrage",
+    "verso": "La réaction (totale, rapide, unique) entre réactif titré et réactif titrant.",
+    "section": "definition"
+  },
+  {
+    "id": "gmiqtb",
+    "type": "definition",
+    "recto": "Titrage avec suivi colorimétrique",
+    "verso": "Titrage où l’on observe un changement de couleur de la solution, facilement repérable.",
+    "section": "definition"
+  },
+  {
+    "id": "yp7a3z",
+    "type": "notion",
+    "recto": "Où place-t-on la solution titrée ? la solution titrante ?",
+    "verso": "Titrée : bécher ou erlenmeyer. Titrante : burette graduée.",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "ae3l1k",
+    "type": "notion",
+    "recto": "Avec quoi prélève-t-on la solution titrée ?",
+    "verso": "Une pipette jaugée à un ou deux traits.",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "y55f8b",
+    "type": "autre",
+    "recto": "Burette utilisée le plus souvent",
+    "verso": "Burette de 25 mL graduée tous les 0,1 mL.",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "n4wgph",
+    "type": "notion",
+    "recto": "Deux sources d’incertitude d’un titrage",
+    "verso": "Le matériel (verrerie de précision) et la méthode (lecture des volumes, couleur).",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "n1lpv4",
+    "type": "notion",
+    "recto": "Avant l’équivalence, quel est le réactif limitant ?",
+    "verso": "Le réactif titrant.",
+    "section": "evolution-des-quantites-de-matiere-des-reactifs-et-des-produits"
+  },
+  {
+    "id": "luhr3m",
+    "type": "notion",
+    "recto": "Après l’équivalence, quel est le réactif limitant ?",
+    "verso": "Le réactif titré ; le titrant s’accumule.",
+    "section": "evolution-des-quantites-de-matiere-des-reactifs-et-des-produits"
+  },
+  {
+    "id": "zxjiu6",
+    "type": "notion",
+    "recto": "Que devient la quantité de réactif titré à l’équivalence ?",
+    "verso": "Elle devient nulle.",
+    "section": "evolution-des-quantites-de-matiere-des-reactifs-et-des-produits"
+  },
+  {
+    "id": "o2w338",
+    "type": "definition",
+    "recto": "Équivalence d’un titrage",
+    "verso": "L’état du système pour lequel il y a changement de réactif limitant.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "5nmbtv",
+    "type": "notion",
+    "recto": "Proportions des réactifs à l’équivalence",
+    "verso": "Proportions stœchiométriques : les deux réactifs sont totalement consommés.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "i50amq",
+    "type": "definition",
+    "recto": "Volume versé à l’équivalence",
+    "verso": "Le volume de solution titrante ajouté à l’équivalence, noté $V_E$.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "gj203l",
+    "type": "notion",
+    "recto": "Deux façons de repérer l’équivalence par la couleur",
+    "verso": "Une espèce titrée ou titrante colorée, ou un indicateur coloré ajouté.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "qq1wkq",
+    "type": "notion",
+    "recto": "Indicateur coloré acido-basique",
+    "verso": "Espèce qui change de couleur selon l’acidité, le pH de la solution.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "hb5ky9",
+    "type": "formule",
+    "recto": "Réaction support du titrage du diiode par le thiosulfate",
+    "verso": "$\\text{I}_2 + 2\\,\\text{S}_2\\text{O}_3^{2-} \\rightarrow 2\\,\\text{I}^- + \\text{S}_4\\text{O}_6^{2-}$",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "8oz824",
+    "type": "formule",
+    "recto": "Avancement à l’équivalence du titrage du diiode",
+    "verso": "$x_E = \\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "pjlrrw",
+    "type": "formule",
+    "recto": "Quantité initiale de diiode titré",
+    "verso": "$n(\\text{I}_2)_i = \\dfrac{c_1 V_E}{2}$",
+    "section": "definition-et-reperage-de-l-equivalence"
+  }
+]

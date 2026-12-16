@@ -1,0 +1,106 @@
+[
+  {
+    "id": "5y5q0c",
+    "question": "Une réaction de titrage doit être…",
+    "choix": [
+      "lente, totale, unique",
+      "totale, rapide, unique",
+      "rapide, partielle, multiple",
+      "colorée, lente, totale"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le cours exige une réaction totale, rapide et unique.",
+    "section": "definition"
+  },
+  {
+    "id": "46vm92",
+    "question": "Le réactif titrant est…",
+    "choix": [
+      "dans le bécher, en quantité inconnue",
+      "toujours coloré",
+      "introduit progressivement, en quantité connue",
+      "le produit de la réaction"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le réactif titrant est introduit progressivement et en quantité de matière connue, avec la burette.",
+    "section": "definition"
+  },
+  {
+    "id": "6qzvxm",
+    "question": "Pour prélever la solution titrée, on utilise…",
+    "choix": [
+      "une pipette jaugée",
+      "une éprouvette graduée",
+      "un bécher",
+      "la burette"
+    ],
+    "bonneReponse": 0,
+    "explication": "Pour diminuer les incertitudes, on prélève avec une pipette jaugée à un ou deux traits.",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "pg99k3",
+    "question": "Avant l’équivalence, le réactif limitant est…",
+    "choix": [
+      "le réactif titré",
+      "le produit",
+      "aucun des deux",
+      "le réactif titrant"
+    ],
+    "bonneReponse": 3,
+    "explication": "Au début du titrage, le titrant versé réagit entièrement : il est limitant.",
+    "section": "evolution-des-quantites-de-matiere-des-reactifs-et-des-produits"
+  },
+  {
+    "id": "hfivcv",
+    "question": "L’équivalence correspond…",
+    "choix": [
+      "au changement de réactif limitant",
+      "au début du titrage",
+      "à la fin de la burette",
+      "à un pH égal à 7"
+    ],
+    "bonneReponse": 0,
+    "explication": "L’équivalence est l’état du système où il y a changement de réactif limitant.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "q7x99c",
+    "question": "$\\text{I}_2 + 2\\,\\text{S}_2\\text{O}_3^{2-} \\rightarrow \\dots$ : à l’équivalence, $n(\\text{I}_2)_i$ vaut…",
+    "choix": [
+      "$2\\,c_1 V_E$",
+      "$c_1 V_E$",
+      "$\\dfrac{c_1 V_E}{2}$",
+      "$\\dfrac{c_1}{2 V_E}$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$x_E = n(\\text{I}_2)_i / 1 = n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} / 2$, donc $c_1 V_E / 2$.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "9b7773",
+    "question": "$c_1 = 5{,}00 \\times 10^{-2}$ mol.L⁻¹ et $V_E = 16{,}6$ mL : $c_1 V_E$ vaut…",
+    "choix": [
+      "$0{,}83$ mol",
+      "$8{,}3 \\times 10^{-4}$ mol",
+      "$4{,}15 \\times 10^{-4}$ mol",
+      "$8{,}3 \\times 10^{-1}$ mol"
+    ],
+    "bonneReponse": 1,
+    "explication": "$5{,}00 \\times 10^{-2} \\times 16{,}6 \\times 10^{-3} = 8{,}3 \\times 10^{-4}$ mol (V en L).",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "zqg9qe",
+    "question": "Comment repère-t-on l’équivalence dans un titrage colorimétrique ?",
+    "choix": [
+      "Avec un thermomètre",
+      "Par la masse du bécher",
+      "Au bruit de la réaction",
+      "Par un changement de couleur du milieu"
+    ],
+    "bonneReponse": 3,
+    "explication": "L’équivalence doit être accompagnée d’un changement de couleur du milieu.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  }
+]
