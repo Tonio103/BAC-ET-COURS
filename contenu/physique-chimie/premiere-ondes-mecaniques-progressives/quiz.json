@@ -1,0 +1,106 @@
+[
+  {
+    "id": "1whwjb",
+    "question": "Une onde mécanique progressive transporte…",
+    "choix": [
+      "de la matière",
+      "de l’énergie sans transport de matière",
+      "de la matière et de l’énergie",
+      "rien du tout"
+    ],
+    "bonneReponse": 1,
+    "explication": "La propagation se fait sans transport de matière mais s’accompagne d’un transport d’énergie.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "3b63ui",
+    "question": "Pourquoi n’y a-t-il pas d’onde mécanique dans le vide ?",
+    "choix": [
+      "Parce que l’onde va trop vite",
+      "Parce que le vide absorbe l’énergie",
+      "Parce que la source ne vibre pas",
+      "Parce qu’une perturbation mécanique a besoin d’un milieu matériel"
+    ],
+    "bonneReponse": 3,
+    "explication": "La perturbation se transmet de proche en proche dans un milieu matériel : dans le vide, elle ne se propage pas.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "u9ai2w",
+    "question": "Une onde est transversale si le déplacement d’un point du milieu est…",
+    "choix": [
+      "perpendiculaire à la propagation",
+      "parallèle à la propagation",
+      "nul",
+      "dans le sens opposé à la propagation"
+    ],
+    "bonneReponse": 0,
+    "explication": "Transversale : perpendiculaire ; longitudinale : parallèle.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "j21s9r",
+    "question": "Les vaguelettes circulaires à la surface de l’eau sont une onde à…",
+    "choix": [
+      "une dimension",
+      "trois dimensions",
+      "deux dimensions",
+      "zéro dimension"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le cours les donne comme exemple d’onde à deux dimensions.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "g8xokw",
+    "question": "M’ est atteint 0,02 s après M, et MM’ = 6,8 m. La célérité vaut…",
+    "choix": [
+      "$0{,}136$ m.s⁻¹",
+      "$3{,}4 \\times 10^{2}$ m.s⁻¹",
+      "$6{,}8 \\times 10^{2}$ m.s⁻¹",
+      "$2{,}9 \\times 10^{-3}$ m.s⁻¹"
+    ],
+    "bonneReponse": 1,
+    "explication": "$v = MM'/\\tau = 6{,}8 / 0{,}02 = 3{,}4 \\times 10^{2}$ m.s⁻¹.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "6ynj9g",
+    "question": "La célérité d’une onde dépend…",
+    "choix": [
+      "de la façon dont la source a créé l’onde",
+      "de la durée de la perturbation",
+      "uniquement de la distance parcourue",
+      "du milieu de propagation"
+    ],
+    "bonneReponse": 3,
+    "explication": "Elle est une propriété du milieu et ne dépend pas de la source.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "1iyq5k",
+    "question": "Dans quel milieu le son va-t-il le plus vite, d’après le tableau du cours ?",
+    "choix": [
+      "L’acier",
+      "L’air",
+      "L’eau",
+      "Il va à la même vitesse partout"
+    ],
+    "bonneReponse": 0,
+    "explication": "Acier : $5{,}6 \\times 10^{3}$ m.s⁻¹, eau : $1{,}5 \\times 10^{3}$, air : $3{,}4 \\times 10^{2}$.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "x4vaqt",
+    "question": "Pour mesurer la célérité d’une onde amortie, on prend comme référence…",
+    "choix": [
+      "le milieu de la perturbation",
+      "le sommet de la perturbation",
+      "le début ou la fin de la perturbation",
+      "la source"
+    ],
+    "bonneReponse": 2,
+    "explication": "L’onde amortie est modifiée : on repère le début ou la fin de la perturbation.",
+    "section": "iii-celerite-et-retard"
+  }
+]

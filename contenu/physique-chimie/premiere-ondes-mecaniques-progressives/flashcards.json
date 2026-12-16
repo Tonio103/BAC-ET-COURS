@@ -1,0 +1,149 @@
+[
+  {
+    "id": "n9805p",
+    "type": "definition",
+    "recto": "Perturbation mécanique",
+    "verso": "Une déformation locale et temporelle de la matière.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "dxwn2g",
+    "type": "notion",
+    "recto": "Comment se propage une perturbation mécanique ?",
+    "verso": "De proche en proche dans un milieu matériel, grâce aux propriétés élastiques du milieu.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "9yim7z",
+    "type": "definition",
+    "recto": "Onde mécanique progressive",
+    "verso": "La propagation d’une perturbation dans le milieu.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "01vc9k",
+    "type": "notion",
+    "recto": "Trois exemples d’ondes mécaniques",
+    "verso": "La houle, les ondes sonores, les ondes sismiques.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "9zx2ba",
+    "type": "notion",
+    "recto": "Une onde mécanique transporte-t-elle de la matière ?",
+    "verso": "Non : après le passage de la perturbation, le milieu revient à son état initial.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "cdeflj",
+    "type": "notion",
+    "recto": "Que transporte une onde mécanique ?",
+    "verso": "De l’énergie : les constituants du milieu transmettent leur énergie mécanique à leurs voisins.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "t9xalr",
+    "type": "notion",
+    "recto": "Y a-t-il des ondes mécaniques dans le vide ?",
+    "verso": "Non : une perturbation mécanique ne s’y propage pas.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "0tde9u",
+    "type": "notion",
+    "recto": "Une corde, la surface de l’eau, le son d’une flûte : combien de dimensions ?",
+    "verso": "Corde : 1D. Vaguelettes sur l’eau : 2D. Son de la flûte : 3D.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "dknhd7",
+    "type": "definition",
+    "recto": "Onde transversale",
+    "verso": "Le déplacement d’un point du milieu est perpendiculaire à la direction de propagation.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "b1jt2z",
+    "type": "definition",
+    "recto": "Onde longitudinale",
+    "verso": "Le déplacement d’un point du milieu est parallèle à la direction de propagation.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "yrlde1",
+    "type": "definition",
+    "recto": "Célérité d’une onde",
+    "verso": "La vitesse de propagation de l’onde.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "4ydjba",
+    "type": "notion",
+    "recto": "Pourquoi dire « célérité » plutôt que « vitesse » ?",
+    "verso": "« Vitesse » sous-entend un déplacement de matière (voiture, particule…).",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "jq78rh",
+    "type": "formule",
+    "recto": "Célérité entre M et M’ atteint avec un retard $\\tau$",
+    "verso": "$v = \\dfrac{MM'}{\\tau}$, $v$ en m.s⁻¹, MM’ en m, $\\tau$ en s",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "wxcn01",
+    "type": "notion",
+    "recto": "À quoi correspond le retard $\\tau$ ?",
+    "verso": "À la durée mise par l’onde pour parcourir la distance MM’.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "9ftdnc",
+    "type": "formule",
+    "recto": "Formule équivalente à $v = MM'/\\tau$",
+    "verso": "$v = \\dfrac{d}{\\Delta t}$ : distance parcourue sur durée du parcours.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "wfnpei",
+    "type": "notion",
+    "recto": "De quoi dépend la célérité d’une onde ?",
+    "verso": "Du milieu de propagation, pas de la façon dont la source a engendré l’onde.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "aeu3o5",
+    "type": "autre",
+    "recto": "Célérité dans l’air à température ambiante",
+    "verso": "$3{,}4 \\times 10^{2}$ m.s⁻¹",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "8uy43q",
+    "type": "autre",
+    "recto": "Célérité dans l’eau à température ambiante",
+    "verso": "$1{,}5 \\times 10^{3}$ m.s⁻¹",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "eeo86f",
+    "type": "autre",
+    "recto": "Célérité dans l’acier à température ambiante",
+    "verso": "$5{,}6 \\times 10^{3}$ m.s⁻¹",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "m46mht",
+    "type": "definition",
+    "recto": "Amortissement",
+    "verso": "Le milieu absorbe une partie de l’énergie transportée par l’onde, qui est alors modifiée.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "q0wy4g",
+    "type": "notion",
+    "recto": "Onde amortie : quelle référence pour mesurer la célérité ?",
+    "verso": "Le début ou la fin de la perturbation.",
+    "section": "iii-celerite-et-retard"
+  }
+]
