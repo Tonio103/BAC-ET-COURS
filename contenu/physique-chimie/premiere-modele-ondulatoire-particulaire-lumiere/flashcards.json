@@ -1,0 +1,184 @@
+[
+  {
+    "id": "hz8277",
+    "type": "notion",
+    "recto": "Trois exemples d’ondes électromagnétiques",
+    "verso": "La lumière, les rayons X, les ondes radio.",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "ji4nm2",
+    "type": "autre",
+    "recto": "Célérité des ondes électromagnétiques dans le vide",
+    "verso": "$c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "b8u8hk",
+    "type": "notion",
+    "recto": "Domaines des ondes électromagnétiques, des plus grandes fréquences aux plus petites",
+    "verso": "Rayons γ, X, UV, visible, IR, micro-ondes, ondes radio.",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "niq23e",
+    "type": "autre",
+    "recto": "Domaine de la lumière visible (dans le vide)",
+    "verso": "De 400 à 800 nm.",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "hwd3aa",
+    "type": "formule",
+    "recto": "Relation entre longueur d’onde et fréquence",
+    "verso": "$\\lambda = \\dfrac{c}{\\nu}$",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "8ogyjv",
+    "type": "date",
+    "recto": "Einstein postule que les échanges d’énergie lumière-matière sont quantifiés",
+    "verso": "1905",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "z7n0ym",
+    "type": "definition",
+    "recto": "Photon",
+    "verso": "Paquet d’énergie, particule de masse nulle, qui transporte l’énergie de la lumière.",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "f41krk",
+    "type": "formule",
+    "recto": "Énergie d’un photon",
+    "verso": "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$ ($E$ en J, $\\nu$ en Hz, $\\lambda$ en m)",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "ge8f7i",
+    "type": "autre",
+    "recto": "Constante de Planck",
+    "verso": "$h = 6{,}63 \\times 10^{-34}\\ \\text{J.s}$",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "0g30ob",
+    "type": "autre",
+    "recto": "Valeur de l’électronvolt",
+    "verso": "$1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "9s8uxg",
+    "type": "notion",
+    "recto": "Pourquoi utiliser l’électronvolt ?",
+    "verso": "Le joule est une unité trop grande pour les énergies du photon.",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "iysrbb",
+    "type": "definition",
+    "recto": "Dualité onde-corpuscule",
+    "verso": "La lumière est à la fois particulaire et ondulatoire (relation de Planck-Einstein).",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "hqtp8x",
+    "type": "date",
+    "recto": "Bohr introduit les niveaux d’énergie de l’atome d’hydrogène",
+    "verso": "1913",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "jeo0uc",
+    "type": "notion",
+    "recto": "Que signifie « les niveaux d’énergie sont quantifiés » ?",
+    "verso": "Leur énergie ne peut prendre que certaines valeurs.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "i34zvh",
+    "type": "definition",
+    "recto": "État fondamental",
+    "verso": "Le niveau d’énergie le plus bas : l’état stable de l’atome.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "m73nkf",
+    "type": "definition",
+    "recto": "États excités",
+    "verso": "Les autres niveaux, états moins stables de l’atome.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "ktdz64",
+    "type": "definition",
+    "recto": "Atome ionisé",
+    "verso": "État de plus haute énergie : perte d’un électron ; $\\mathcal{E}_\\infty = 0$ eV.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "xn4o8s",
+    "type": "notion",
+    "recto": "Signe des énergies des états autres que l’état ionisé",
+    "verso": "Négatif.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "6rhuz5",
+    "type": "autre",
+    "recto": "Énergie de l’état fondamental de l’atome d’hydrogène",
+    "verso": "$\\mathcal{E}_1 = -13{,}6$ eV",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "uikz3w",
+    "type": "formule",
+    "recto": "Énergie du photon émis ou absorbé lors d’une transition",
+    "verso": "$E = \\Delta\\mathcal{E} = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "sfchcz",
+    "type": "formule",
+    "recto": "Variation d’énergie de l’atome",
+    "verso": "$\\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "q3y9zn",
+    "type": "notion",
+    "recto": "Émission : comparer les niveaux, et le sens de la flèche",
+    "verso": "$\\mathcal{E}_{\\text{final}} < \\mathcal{E}_{\\text{initial}}$ ; flèche verticale vers le bas.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "qta7hk",
+    "type": "notion",
+    "recto": "Absorption : comparer les niveaux, et le sens de la flèche",
+    "verso": "$\\mathcal{E}_{\\text{final}} > \\mathcal{E}_{\\text{initial}}$ ; flèche verticale vers le haut.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "wg3klo",
+    "type": "notion",
+    "recto": "Radiation émise dans le visible : que voit-on ?",
+    "verso": "Une raie colorée dans le spectre d’émission.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "e3zk25",
+    "type": "notion",
+    "recto": "Radiation absorbée dans le visible : que voit-on ?",
+    "verso": "Une raie noire dans le spectre d’absorption.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "s7kd0p",
+    "type": "notion",
+    "recto": "Pourquoi un spectre permet-il d’identifier une entité chimique ?",
+    "verso": "Chaque entité a son propre diagramme d’énergie : ses radiations en dépendent.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  }
+]

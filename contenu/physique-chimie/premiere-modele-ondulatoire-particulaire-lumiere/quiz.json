@@ -1,0 +1,106 @@
+[
+  {
+    "id": "rnxeyi",
+    "question": "Quelle relation lie $\\lambda$ et $\\nu$ ?",
+    "choix": [
+      "$\\lambda = c \\times \\nu$",
+      "$\\lambda = \\dfrac{\\nu}{c}$",
+      "$\\lambda = \\dfrac{c}{\\nu}$",
+      "$\\lambda = h\\,\\nu$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$\\lambda = c/\\nu$, avec c la célérité des ondes électromagnétiques dans le vide.",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "w6qp0a",
+    "question": "Une radiation de 1 000 nm est…",
+    "choix": [
+      "dans l’infrarouge",
+      "dans l’ultraviolet",
+      "visible",
+      "un rayon X"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le visible va de 400 à 800 nm ; au-delà de 800 nm, c’est l’IR.",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "kcjm6s",
+    "question": "Quand $\\lambda$ augmente, l’énergie du photon…",
+    "choix": [
+      "augmente",
+      "ne change pas",
+      "double toujours",
+      "diminue"
+    ],
+    "bonneReponse": 3,
+    "explication": "$E = hc/\\lambda$ : $E$ est inversement proportionnelle à $\\lambda$.",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "q8hatu",
+    "question": "$1$ eV vaut…",
+    "choix": [
+      "$6{,}63 \\times 10^{-34}$ J",
+      "$1{,}60 \\times 10^{-19}$ J",
+      "$3{,}00 \\times 10^{8}$ J",
+      "$1{,}60 \\times 10^{19}$ J"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le cours donne $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$.",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "ow6t47",
+    "question": "L’état fondamental d’un atome est…",
+    "choix": [
+      "le niveau le plus haut",
+      "l’état ionisé",
+      "le niveau le plus bas, l’état stable",
+      "un état excité"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le niveau le plus bas correspond à l’état stable, appelé état fondamental.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "ox4jy8",
+    "question": "Hydrogène : transition de $\\mathcal{E}_3 = -1{,}51$ eV à $\\mathcal{E}_2 = -3{,}39$ eV. C’est…",
+    "choix": [
+      "une émission d’un photon de 1,88 eV",
+      "une absorption d’un photon de 1,88 eV",
+      "une émission d’un photon de 4,90 eV",
+      "une ionisation"
+    ],
+    "bonneReponse": 0,
+    "explication": "$\\mathcal{E}_{\\text{final}} < \\mathcal{E}_{\\text{initial}}$ : émission, et $|-3{,}39 - (-1{,}51)| = 1{,}88$ eV.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "lo1t9p",
+    "question": "Dans un spectre d’absorption, une radiation absorbée dans le visible donne…",
+    "choix": [
+      "une raie colorée",
+      "un fond noir",
+      "rien de visible",
+      "une raie noire"
+    ],
+    "bonneReponse": 3,
+    "explication": "Absorption dans le visible : raie noire dans le spectre d’absorption.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "bdy96v",
+    "question": "Dans $E = h\\nu$, l’énergie doit être exprimée en…",
+    "choix": [
+      "eV",
+      "J",
+      "J.s",
+      "Hz"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le cours donne E en J, avec h en J.s et ν en Hz.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  }
+]
