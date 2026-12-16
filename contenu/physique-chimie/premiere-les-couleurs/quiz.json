@@ -1,0 +1,93 @@
+[
+  {
+    "id": "f26ij6",
+    "question": "Les cellules de la rétine responsables de la vision des couleurs sont…",
+    "choix": [
+      "les bâtonnets",
+      "les cônes",
+      "les pixels",
+      "les filtres"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les cônes sont responsables de la vision des couleurs ; les bâtonnets donnent une vision en noir et blanc.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "s017sz",
+    "question": "Les cônes S sont sensibles…",
+    "choix": [
+      "au rouge",
+      "au vert",
+      "au bleu",
+      "à toutes les radiations"
+    ],
+    "bonneReponse": 2,
+    "explication": "S (short) : basses longueurs d’onde du visible, le bleu.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "9ifc7e",
+    "question": "En synthèse additive, rouge + vert donne…",
+    "choix": [
+      "jaune",
+      "magenta",
+      "cyan",
+      "blanc"
+    ],
+    "bonneReponse": 0,
+    "explication": "D’après le schéma du cours, rouge et vert donnent le jaune.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "odeya8",
+    "question": "Deux couleurs sont complémentaires si…",
+    "choix": [
+      "elles sont primaires",
+      "elles ont la même longueur d’onde",
+      "l’une absorbe l’autre",
+      "leur mélange donne un résultat sans dominante colorée"
+    ],
+    "bonneReponse": 3,
+    "explication": "Leur mélange donne un résultat sur l’échelle du noir et du blanc (gris).",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "cwgsd1",
+    "question": "Un filtre jaune éclairé en lumière blanche absorbe…",
+    "choix": [
+      "le rouge",
+      "le bleu",
+      "le vert",
+      "rien"
+    ],
+    "bonneReponse": 1,
+    "explication": "D’après le tableau du cours, le filtre jaune absorbe le bleu et on perçoit du jaune.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+  },
+  {
+    "id": "cavbeq",
+    "question": "Un citron éclairé à travers un filtre bleu paraît…",
+    "choix": [
+      "noir",
+      "jaune",
+      "bleu",
+      "rouge"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le filtre absorbe R et V, le citron absorbe B : il ne diffuse pas de lumière.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-coloree"
+  },
+  {
+    "id": "6lo9ay",
+    "question": "Un citron éclairé à travers un filtre magenta paraît rouge car…",
+    "choix": [
+      "il absorbe le rouge",
+      "le filtre absorbe le rouge",
+      "le filtre transmet du jaune",
+      "le filtre absorbe V et le citron absorbe B"
+    ],
+    "bonneReponse": 3,
+    "explication": "Seules R et B passent ; le citron absorbe B et diffuse R.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-coloree"
+  }
+]

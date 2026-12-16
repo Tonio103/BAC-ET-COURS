@@ -1,0 +1,163 @@
+[
+  {
+    "id": "3sp38g",
+    "type": "notion",
+    "recto": "De quels deux facteurs dépend la couleur d’un objet ?",
+    "verso": "Sa composition chimique propre et les propriétés de la lumière qui l’éclaire.",
+    "section": "i-la-lumiere-et-la-vision-des-couleurs"
+  },
+  {
+    "id": "rzjsum",
+    "type": "notion",
+    "recto": "Avec quoi décompose-t-on la lumière blanche ?",
+    "verso": "Un prisme ou un réseau : on obtient son spectre.",
+    "section": "la-lumiere-blanche"
+  },
+  {
+    "id": "wqigb1",
+    "type": "autre",
+    "recto": "Domaine visible d’après ce TP",
+    "verso": "De 380 nm (limite UV) à 750 nm (limite IR).",
+    "section": "la-lumiere-blanche"
+  },
+  {
+    "id": "kf12ro",
+    "type": "notion",
+    "recto": "Les deux types de cellules photosensibles de la rétine",
+    "verso": "Les cônes et les bâtonnets.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "te3qn5",
+    "type": "notion",
+    "recto": "Rôle des bâtonnets",
+    "verso": "Vision à très basse luminosité (nocturne), en noir et blanc.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "1l3pgt",
+    "type": "notion",
+    "recto": "Rôle des cônes",
+    "verso": "La vision des couleurs.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "gnv5j5",
+    "type": "vocabulaire",
+    "recto": "Cônes L, M et S : à quelle couleur chacun est-il sensible ?",
+    "verso": "L (long) : rouge. M (medium) : vert. S (short) : bleu.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "n28h95",
+    "type": "notion",
+    "recto": "Que se passe-t-il quand on regarde un objet blanc ?",
+    "verso": "Les trois types de cônes sont excités de la même manière ; le cerveau « crée » le blanc.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "61q07d",
+    "type": "notion",
+    "recto": "Quels cônes envoient un signal pour le jaune ?",
+    "verso": "Les cônes verts et rouges, avec la même intensité, pas les bleus.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "vw4ka1",
+    "type": "notion",
+    "recto": "Avec un seul type de cône, que verrait-on ?",
+    "verso": "Une seule couleur.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "9vrsjc",
+    "type": "definition",
+    "recto": "Couleurs primaires entre elles",
+    "verso": "Aucune ne peut être reproduite par un mélange des autres.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "9g2wja",
+    "type": "definition",
+    "recto": "Couleurs complémentaires",
+    "verso": "Leur mélange donne un résultat sans dominante colorée (échelle de gris).",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "idef90",
+    "type": "notion",
+    "recto": "Synthèse additive : rouge + vert",
+    "verso": "Jaune.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "l36mm5",
+    "type": "notion",
+    "recto": "Synthèse additive : rouge + bleu",
+    "verso": "Magenta.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "m3jp7k",
+    "type": "notion",
+    "recto": "Synthèse additive : vert + bleu",
+    "verso": "Cyan.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "p91dlh",
+    "type": "notion",
+    "recto": "Synthèse additive : rouge + vert + bleu",
+    "verso": "Blanc.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "wwzd0s",
+    "type": "notion",
+    "recto": "Que peut faire un objet de la lumière qu’il reçoit ?",
+    "verso": "La transmettre, la diffuser dans toutes les directions, l’absorber.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+  },
+  {
+    "id": "73p4nk",
+    "type": "notion",
+    "recto": "Lumière absorbée par un filtre rouge",
+    "verso": "Bleu + vert.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+  },
+  {
+    "id": "0evglb",
+    "type": "notion",
+    "recto": "Lumière absorbée par un filtre vert",
+    "verso": "Rouge + bleu.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+  },
+  {
+    "id": "5gv3bd",
+    "type": "notion",
+    "recto": "Lumière absorbée par un filtre jaune",
+    "verso": "Bleu.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+  },
+  {
+    "id": "9yyfxu",
+    "type": "notion",
+    "recto": "Lumière absorbée par un filtre magenta",
+    "verso": "Le vert (V).",
+    "section": "couleur-des-objets-eclaires-en-lumiere-coloree"
+  },
+  {
+    "id": "y19jp6",
+    "type": "notion",
+    "recto": "Citron éclairé à travers un filtre magenta : couleur perçue",
+    "verso": "Rouge : le filtre absorbe V, le citron absorbe B et diffuse R.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-coloree"
+  },
+  {
+    "id": "a9h7pr",
+    "type": "notion",
+    "recto": "Citron éclairé à travers un filtre bleu : couleur perçue",
+    "verso": "Noir : seul B arrive et le citron l’absorbe.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-coloree"
+  }
+]
