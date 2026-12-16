@@ -1,0 +1,106 @@
+[
+  {
+    "id": "hveq2h",
+    "question": "Dans $\\vec{F}_{2/1} = G\\,\\frac{m_1 m_2}{d^2}\\,\\vec{u}$, le vecteur $\\vec{u}$ est…",
+    "choix": [
+      "dirigé de 2 vers 1",
+      "dirigé de 1 vers 2",
+      "toujours vertical",
+      "perpendiculaire à la droite qui relie les corps"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le cours définit $\\vec{u}$ comme le vecteur unitaire dirigé de 1 vers 2.",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "y23ffp",
+    "question": "Que vaut $\\vec{F}_{1/2}$ ?",
+    "choix": [
+      "$\\vec{F}_{2/1}$",
+      "$2\\,\\vec{F}_{2/1}$",
+      "$-\\vec{F}_{2/1}$",
+      "$\\vec{0}$"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les deux forces sont opposées : $\\vec{F}_{1/2} = -\\vec{F}_{2/1}$.",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "u4ywob",
+    "question": "Deux charges de mêmes signes…",
+    "choix": [
+      "s’attirent",
+      "ne s’influencent pas",
+      "s’attirent puis se repoussent",
+      "se repoussent"
+    ],
+    "bonneReponse": 3,
+    "explication": "La force électrique est répulsive si les charges sont de mêmes signes.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "yzpsh2",
+    "question": "Quelle est la valeur de $k$ ?",
+    "choix": [
+      "$8{,}99 \\times 10^{9}\\ \\text{N.m}^2.\\text{C}^{-2}$",
+      "$6{,}67 \\times 10^{-11}\\ \\text{N.m}^2.\\text{kg}^{-2}$",
+      "$3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$",
+      "$9{,}81\\ \\text{N.kg}^{-1}$"
+    ],
+    "bonneReponse": 0,
+    "explication": "La constante électrique vaut $8{,}99 \\times 10^{9}\\ \\text{N.m}^2.\\text{C}^{-2}$ ; $G$ vaut $6{,}67 \\times 10^{-11}$.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "btwo3p",
+    "question": "Laquelle est une analogie entre les deux interactions ?",
+    "choix": [
+      "Toujours attractives",
+      "Elles concernent la masse",
+      "Elles varient en $1/d^2$",
+      "Influence à l’échelle atomique seulement"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les deux interactions varient en $1/d^2$, ont une portée illimitée et sont dirigées selon la droite reliant les centres.",
+    "section": "comparaisons-des-deux-interactions"
+  },
+  {
+    "id": "zv1u5l",
+    "question": "Le champ électrostatique $\\vec{E}_1$ s’obtient par…",
+    "choix": [
+      "$\\vec{F}_{1/2} \\times q_2$",
+      "$\\dfrac{\\vec{F}_{1/2}}{q_2}$",
+      "$\\dfrac{q_2}{\\vec{F}_{1/2}}$",
+      "$\\dfrac{\\vec{F}_{1/2}}{m_2}$"
+    ],
+    "bonneReponse": 1,
+    "explication": "$\\vec{F}_{1/2} = q_2\\,\\vec{E}_1$, donc $\\vec{E}_1 = \\vec{F}_{1/2}/q_2$.",
+    "section": "champ-electrostatique"
+  },
+  {
+    "id": "u7jf9u",
+    "question": "Qu’est-ce que le champ de pesanteur ?",
+    "choix": [
+      "Le champ électrostatique de la Terre",
+      "Le champ gravitationnel du Soleil",
+      "Une force exercée par la Lune",
+      "Le champ gravitationnel généré par la Terre, à son voisinage"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le champ de pesanteur est le nom usuel du champ gravitationnel généré par la Terre, au voisinage de celle-ci.",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "21m7ra",
+    "question": "Les lignes de champ sont…",
+    "choix": [
+      "tangentes aux vecteurs du champ",
+      "perpendiculaires aux vecteurs du champ",
+      "toujours des cercles",
+      "orientées à l’opposé du champ"
+    ],
+    "bonneReponse": 0,
+    "explication": "Ce sont les courbes tangentes aux vecteurs du champ, orientées dans le même sens que le champ.",
+    "section": "champ-gravitationnel"
+  }
+]

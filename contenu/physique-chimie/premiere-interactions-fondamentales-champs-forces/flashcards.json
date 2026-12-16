@@ -1,0 +1,177 @@
+[
+  {
+    "id": "n1md9a",
+    "type": "formule",
+    "recto": "Force gravitationnelle exercée par le corps 2 sur le corps 1",
+    "verso": "$\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "vfcnmc",
+    "type": "notion",
+    "recto": "Dans ces formules, que désigne $\\vec{u}$ ?",
+    "verso": "Le vecteur unitaire dirigé de 1 vers 2.",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "ee72ty",
+    "type": "autre",
+    "recto": "Valeur de la constante de gravitation universelle $G$",
+    "verso": "$6{,}67 \\times 10^{-11}\\ \\text{N.m}^2.\\text{kg}^{-2}$",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "v8vbga",
+    "type": "notion",
+    "recto": "Que représente $d$ dans la force gravitationnelle, et en quelle unité ?",
+    "verso": "La distance entre les centres de gravité des deux corps, en mètre (m).",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "69f4x0",
+    "type": "notion",
+    "recto": "Relation entre $\\vec{F}_{1/2}$ et $\\vec{F}_{2/1}$",
+    "verso": "$\\vec{F}_{1/2} = -\\vec{F}_{2/1}$",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "sdr8zo",
+    "type": "formule",
+    "recto": "Loi de Coulomb : force exercée par le corps 2 sur le corps 1",
+    "verso": "$\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "y2gdu2",
+    "type": "autre",
+    "recto": "Valeur de la constante électrique $k$",
+    "verso": "$8{,}99 \\times 10^{9}\\ \\text{N.m}^2.\\text{C}^{-2}$",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "ei2lud",
+    "type": "notion",
+    "recto": "Quand la force électrique est-elle attractive ?",
+    "verso": "Quand les charges des corps sont de signes opposés.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "vlxnjq",
+    "type": "notion",
+    "recto": "Quand la force électrique est-elle répulsive ?",
+    "verso": "Quand les charges des corps sont de mêmes signes.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "7t1bzd",
+    "type": "notion",
+    "recto": "Unité d’une charge électrique",
+    "verso": "Le coulomb (C).",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "70icvo",
+    "type": "notion",
+    "recto": "Répulsion : vers où est dirigée $\\vec{F}_{2/1}$, appliquée en $q_1$ ?",
+    "verso": "À l’opposé de $q_2$.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "kpgnpm",
+    "type": "notion",
+    "recto": "Attraction : vers où est dirigée $\\vec{F}_{2/1}$, appliquée en $q_1$ ?",
+    "verso": "Vers $q_2$.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "oulf2i",
+    "type": "notion",
+    "recto": "Les trois analogies des interactions gravitationnelle et électrostatique",
+    "verso": "Variation en $1/d^2$, portée illimitée, dirigées selon la droite reliant les centres des deux corps.",
+    "section": "comparaisons-des-deux-interactions"
+  },
+  {
+    "id": "mngc3m",
+    "type": "notion",
+    "recto": "L’interaction gravitationnelle est-elle attractive ou répulsive ?",
+    "verso": "Toujours attractive.",
+    "section": "comparaisons-des-deux-interactions"
+  },
+  {
+    "id": "p68nfr",
+    "type": "notion",
+    "recto": "À quelle échelle chaque interaction a-t-elle une influence ?",
+    "verso": "Gravitationnelle : astronomique. Électrostatique : atomique et humaine.",
+    "section": "comparaisons-des-deux-interactions"
+  },
+  {
+    "id": "2yeuif",
+    "type": "formule",
+    "recto": "Force subie par un corps de masse $m_2$ dans le champ gravitationnel $\\vec{\\mathcal{G}}_1$",
+    "verso": "$\\vec{F}_{1/2} = m_2\\,\\vec{\\mathcal{G}}_1$",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "u5und3",
+    "type": "formule",
+    "recto": "Champ gravitationnel $\\vec{\\mathcal{G}}_1$ à partir de la force",
+    "verso": "$\\vec{\\mathcal{G}}_1 = \\dfrac{\\vec{F}_{1/2}}{m_2}$",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "8bxee4",
+    "type": "definition",
+    "recto": "Champ de pesanteur",
+    "verso": "Le nom usuel du champ gravitationnel généré par la Terre, au voisinage de celle-ci.",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "s99xkm",
+    "type": "formule",
+    "recto": "Champ de pesanteur $\\vec{g}$",
+    "verso": "$\\vec{g} = G\\,\\dfrac{M_T}{R_T^2}\\,\\vec{u}$, avec $\\vec{u}$ vertical vers le bas.",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "x3ra05",
+    "type": "definition",
+    "recto": "Lignes de champ",
+    "verso": "Les courbes tangentes aux vecteurs du champ, orientées dans le même sens que le champ.",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "ehad6f",
+    "type": "notion",
+    "recto": "Que se passe-t-il quand on approche un objet chargé d’un corps électrisé ?",
+    "verso": "Il subit une force électrostatique, due au champ électrostatique du corps.",
+    "section": "champ-electrostatique"
+  },
+  {
+    "id": "vgr651",
+    "type": "formule",
+    "recto": "Force subie par une charge $q_2$ dans le champ électrostatique $\\vec{E}_1$",
+    "verso": "$\\vec{F}_{1/2} = q_2\\,\\vec{E}_1$",
+    "section": "champ-electrostatique"
+  },
+  {
+    "id": "ucmjsu",
+    "type": "formule",
+    "recto": "Champ électrostatique $\\vec{E}_1$ à partir de la force",
+    "verso": "$\\vec{E}_1 = \\dfrac{\\vec{F}_{1/2}}{q_2}$",
+    "section": "champ-electrostatique"
+  },
+  {
+    "id": "oh492a",
+    "type": "notion",
+    "recto": "De quoi dépend le sens des lignes de champ électrostatique ?",
+    "verso": "Du signe de la charge.",
+    "section": "champ-electrostatique"
+  },
+  {
+    "id": "b1tc2e",
+    "type": "notion",
+    "recto": "Lignes de champ autour d’une charge positive, puis négative",
+    "verso": "Positive : elles partent de la charge. Négative : elles arrivent sur la charge.",
+    "section": "champ-electrostatique"
+  }
+]
