@@ -238,3 +238,4 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 - Les PDF des programmes officiels, et les premières photos de cours.
 - Pour l’espace Bac : le récapitulatif de français (textes et œuvres) et les cours de maths.
 - 2026-12-17 : maths, « Rappels de seconde » (ordre 0) et « Formulaire de maths » (ordre 9), origine `sources`, d’après les programmes de seconde et de première spécialité de 2026 (copies de l’académie de Bordeaux, le site du ministère refusant l’accès). Les formules longues sont en listes, pas en tableaux, pour tenir sur un téléphone.
+- 2026-12-17 : physique-chimie, « Rappels de seconde » (ordre 0, d’après le programme de seconde de 2019, qui liste les notions sans les formules) et « Formulaire de physique-chimie » (ordre 10, regroupement des formules des cours transcrits, deux formules venues de la rubrique des pièges étant signalées). Les autres chapitres de la matière sont décalés d’un rang.

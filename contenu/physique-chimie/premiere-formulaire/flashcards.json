@@ -1,0 +1,212 @@
+[
+  {
+    "id": "6ursvg",
+    "type": "formule",
+    "recto": "Loi de gravitation universelle (valeur)",
+    "verso": "$F = G\\,\\dfrac{m_1 m_2}{d^2}$",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "cjbvml",
+    "type": "formule",
+    "recto": "Loi de Coulomb (expression vectorielle)",
+    "verso": "$\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "dm39mk",
+    "type": "formule",
+    "recto": "Champ gravitationnel à partir de la force",
+    "verso": "$\\vec{\\mathcal{G}}_1 = \\dfrac{\\vec{F}_{1/2}}{m_2}$",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "1mgtxk",
+    "type": "formule",
+    "recto": "Champ électrostatique à partir de la force",
+    "verso": "$\\vec{E}_1 = \\dfrac{\\vec{F}_{1/2}}{q_2}$",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "nvs496",
+    "type": "formule",
+    "recto": "Champ de pesanteur terrestre",
+    "verso": "$\\vec{g} = G\\,\\dfrac{M_T}{R_T^2}\\,\\vec{u}$, vers le bas",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "0yz4xn",
+    "type": "formule",
+    "recto": "Force subie par une charge $q$ dans un champ $\\vec{E}$",
+    "verso": "$\\vec{F} = q\\,\\vec{E}$",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "u6pdtz",
+    "type": "formule",
+    "recto": "Norme d’un vecteur $\\vec{u}(u_x\\,;u_y)$",
+    "verso": "$\\|\\vec{u}\\| = \\sqrt{u_x^2 + u_y^2}$",
+    "section": "mouvement"
+  },
+  {
+    "id": "06wrj1",
+    "type": "formule",
+    "recto": "Coordonnées du poids (axe $y$ vers le haut)",
+    "verso": "$\\vec{P}(0\\,;-P)$, avec $P = m\\,g$",
+    "section": "mouvement"
+  },
+  {
+    "id": "ilz61i",
+    "type": "formule",
+    "recto": "Vecteur vitesse à partir du vecteur position",
+    "verso": "$\\vec{v}(t) = \\dfrac{d\\,\\overrightarrow{OM}(t)}{dt}$",
+    "section": "mouvement"
+  },
+  {
+    "id": "qkdks5",
+    "type": "formule",
+    "recto": "$\\Delta\\vec{v}$ au point $M_i$ d’une chronophotographie",
+    "verso": "$\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$",
+    "section": "mouvement"
+  },
+  {
+    "id": "lq1lgl",
+    "type": "formule",
+    "recto": "Relation approchée entre forces et variation de vitesse",
+    "verso": "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$",
+    "section": "mouvement"
+  },
+  {
+    "id": "ewqrj4",
+    "type": "formule",
+    "recto": "Célérité d’une onde mécanique",
+    "verso": "$v = \\dfrac{MM'}{\\tau}$",
+    "section": "ondes-mecaniques"
+  },
+  {
+    "id": "oa9m7d",
+    "type": "formule",
+    "recto": "Retard d’une onde entre M et M’",
+    "verso": "$\\tau = \\dfrac{MM'}{v}$",
+    "section": "ondes-mecaniques"
+  },
+  {
+    "id": "63n9c3",
+    "type": "formule",
+    "recto": "Longueur d’onde dans le vide",
+    "verso": "$\\lambda = \\dfrac{c}{\\nu}$",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "szz6yg",
+    "type": "formule",
+    "recto": "Énergie d’un photon",
+    "verso": "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "2kk08e",
+    "type": "formule",
+    "recto": "Énergie d’une transition",
+    "verso": "$\\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "2xmf5n",
+    "type": "formule",
+    "recto": "Longueur d’onde du photon d’une transition",
+    "verso": "$\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}}$, avec $\\Delta\\mathcal{E}$ en J",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "s1lvhp",
+    "type": "formule",
+    "recto": "Électronvolt en joules",
+    "verso": "$1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "a8cyaw",
+    "type": "formule",
+    "recto": "Puissance d’un laser émettant $N$ photons par seconde",
+    "verso": "$P = N\\,h\\,\\nu$",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "8yfr44",
+    "type": "notion",
+    "recto": "Unité de la fréquence",
+    "verso": "Le hertz : $1\\ \\text{Hz} = 1\\ \\text{s}^{-1}$",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "69gwz2",
+    "type": "formule",
+    "recto": "Quantité finale d’un réactif",
+    "verso": "$n_f = n_i - \\text{coefficient} \\times x_f$",
+    "section": "chimie"
+  },
+  {
+    "id": "m4bbhp",
+    "type": "formule",
+    "recto": "Quantité finale d’un produit",
+    "verso": "$n_f = n_i + \\text{coefficient} \\times x_f$",
+    "section": "chimie"
+  },
+  {
+    "id": "elrv5j",
+    "type": "formule",
+    "recto": "Avancement maximal",
+    "verso": "$x_{\\max} = \\dfrac{n_i \\text{ du réactif limitant}}{\\text{son coefficient}}$",
+    "section": "chimie"
+  },
+  {
+    "id": "s4tpf5",
+    "type": "formule",
+    "recto": "Concentration en quantité de matière",
+    "verso": "$c = \\dfrac{n}{V}$, en $\\text{mol.L}^{-1}$",
+    "section": "chimie"
+  },
+  {
+    "id": "09abom",
+    "type": "formule",
+    "recto": "Équivalence d’un titrage $a\\,\\text{A} + b\\,\\text{B}$",
+    "verso": "$\\dfrac{n(\\text{A})_i}{a} = \\dfrac{n(\\text{B})_{\\text{versée}}}{b}$",
+    "section": "chimie"
+  },
+  {
+    "id": "wxnzde",
+    "type": "formule",
+    "recto": "Quantité de matière versée à l’équivalence",
+    "verso": "$n = c_1 \\times V_E$",
+    "section": "chimie"
+  },
+  {
+    "id": "omus2w",
+    "type": "notion",
+    "recto": "Constante de gravitation $G$",
+    "verso": "$6{,}67 \\times 10^{-11}\\ \\text{N.m}^2.\\text{kg}^{-2}$",
+    "section": "constantes-et-valeurs"
+  },
+  {
+    "id": "foq3qt",
+    "type": "notion",
+    "recto": "Constante électrique $k$",
+    "verso": "$8{,}99 \\times 10^{9}\\ \\text{N.m}^2.\\text{C}^{-2}$",
+    "section": "constantes-et-valeurs"
+  },
+  {
+    "id": "z8fdos",
+    "type": "notion",
+    "recto": "Constante de Planck $h$",
+    "verso": "$6{,}63 \\times 10^{-34}\\ \\text{J.s}$",
+    "section": "constantes-et-valeurs"
+  },
+  {
+    "id": "sgfduj",
+    "type": "notion",
+    "recto": "Célérité de la lumière dans le vide",
+    "verso": "$c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$",
+    "section": "constantes-et-valeurs"
+  }
+]

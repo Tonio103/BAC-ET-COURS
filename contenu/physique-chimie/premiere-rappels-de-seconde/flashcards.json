@@ -1,0 +1,261 @@
+[
+  {
+    "id": "7dpfqj",
+    "type": "formule",
+    "recto": "Masse volumique",
+    "verso": "$\\rho = \\dfrac{m}{V}$",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "gwz5u1",
+    "type": "formule",
+    "recto": "Concentration en masse d’un soluté",
+    "verso": "$c_m = \\dfrac{m_{\\text{soluté}}}{V_{\\text{solution}}}$, en $\\text{g.L}^{-1}$",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "z9zjdh",
+    "type": "formule",
+    "recto": "Relation de dilution",
+    "verso": "$c_{\\text{mère}} \\times V_{\\text{mère}} = c_{\\text{fille}} \\times V_{\\text{fille}}$",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "m21oey",
+    "type": "notion",
+    "recto": "Masse volumique ou concentration en masse ?",
+    "verso": "Masse volumique : toute la solution. Concentration en masse : le soluté seul.",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "nea65l",
+    "type": "definition",
+    "recto": "Corps pur",
+    "verso": "Matière qui ne contient qu’une seule espèce chimique.",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "anrni5",
+    "type": "notion",
+    "recto": "Masse volumique de l’eau liquide",
+    "verso": "$1{,}0\\ \\text{kg.L}^{-1}$, soit $1{,}0\\ \\text{g.mL}^{-1}$",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "gt6o8e",
+    "type": "definition",
+    "recto": "$Z$ et $A$ dans ${}^{A}_{Z}\\text{X}$",
+    "verso": "$Z$ : nombre de protons ; $A$ : nombre de protons et de neutrons.",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "4npawz",
+    "type": "formule",
+    "recto": "Nombre de neutrons d’un noyau ${}^{A}_{Z}\\text{X}$",
+    "verso": "$N = A - Z$",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "napia0",
+    "type": "notion",
+    "recto": "Ordres de grandeur : atome et noyau",
+    "verso": "Atome : $10^{-10}$ m ; noyau : $10^{-15}$ m.",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "7m1495",
+    "type": "definition",
+    "recto": "Électrons de valence",
+    "verso": "Les électrons de la dernière couche de la configuration électronique.",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "uavm49",
+    "type": "notion",
+    "recto": "Configuration électronique du sodium ($Z = 11$)",
+    "verso": "$1s^2\\,2s^2\\,2p^6\\,3s^1$",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "umw2i5",
+    "type": "notion",
+    "recto": "Pourquoi les gaz nobles sont-ils stables ?",
+    "verso": "Leur couche de valence est pleine.",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "e6pthd",
+    "type": "definition",
+    "recto": "Doublet non liant",
+    "verso": "Paire d’électrons portée par un seul atome, sans former de liaison.",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "kuusfy",
+    "type": "formule",
+    "recto": "Quantité de matière à partir du nombre d’entités",
+    "verso": "$n = \\dfrac{N}{N_A}$",
+    "section": "la-mole"
+  },
+  {
+    "id": "k82ocn",
+    "type": "notion",
+    "recto": "Constante d’Avogadro",
+    "verso": "$N_A = 6{,}022\\,140\\,76 \\times 10^{23}\\ \\text{mol}^{-1}$",
+    "section": "la-mole"
+  },
+  {
+    "id": "a7znv3",
+    "type": "formule",
+    "recto": "Nombre d’entités dans un échantillon de masse $m$",
+    "verso": "$N = \\dfrac{m_{\\text{échantillon}}}{m_{\\text{entité}}}$",
+    "section": "la-mole"
+  },
+  {
+    "id": "7cjehl",
+    "type": "notion",
+    "recto": "Fusion ou dissolution ?",
+    "verso": "Fusion : un solide devient liquide. Dissolution : un soluté se disperse dans un solvant.",
+    "section": "les-trois-types-de-transformation"
+  },
+  {
+    "id": "okbwfl",
+    "type": "formule",
+    "recto": "Énergie de changement d’état",
+    "verso": "$Q = m \\times L$ ($L$ : énergie massique, en $\\text{J.kg}^{-1}$)",
+    "section": "les-trois-types-de-transformation"
+  },
+  {
+    "id": "46ekqb",
+    "type": "definition",
+    "recto": "Transformation exothermique",
+    "verso": "Le système cède de l’énergie au milieu extérieur.",
+    "section": "les-trois-types-de-transformation"
+  },
+  {
+    "id": "vvc8hr",
+    "type": "definition",
+    "recto": "Réactif limitant",
+    "verso": "Réactif entièrement consommé, qui arrête la transformation.",
+    "section": "reaction-chimique"
+  },
+  {
+    "id": "0zk3uj",
+    "type": "definition",
+    "recto": "Espèce spectatrice",
+    "verso": "Espèce présente qui ne réagit pas ; elle n’apparaît pas dans l’équation.",
+    "section": "reaction-chimique"
+  },
+  {
+    "id": "s0a2hz",
+    "type": "definition",
+    "recto": "Isotopes",
+    "verso": "Noyaux de même $Z$ mais de $A$ différents.",
+    "section": "transformation-nucleaire"
+  },
+  {
+    "id": "1ljzni",
+    "type": "formule",
+    "recto": "Vecteur vitesse entre deux positions voisines",
+    "verso": "$\\vec{v} \\approx \\dfrac{\\overrightarrow{MM'}}{\\Delta t}$",
+    "section": "decrire-un-mouvement"
+  },
+  {
+    "id": "b8r7nm",
+    "type": "notion",
+    "recto": "Mouvement rectiligne uniforme",
+    "verso": "Vecteur vitesse constant : même direction, même sens, même valeur.",
+    "section": "decrire-un-mouvement"
+  },
+  {
+    "id": "gf66lk",
+    "type": "formule",
+    "recto": "Force d’interaction gravitationnelle",
+    "verso": "$F = G\\,\\dfrac{m_A\\,m_B}{d^2}$",
+    "section": "forces"
+  },
+  {
+    "id": "bdj173",
+    "type": "formule",
+    "recto": "Valeur du poids",
+    "verso": "$P = m \\times g$, avec $g \\approx 9{,}8\\ \\text{N.kg}^{-1}$ sur Terre",
+    "section": "forces"
+  },
+  {
+    "id": "of7q4d",
+    "type": "notion",
+    "recto": "Principe des actions réciproques",
+    "verso": "$\\vec{F}_{B/A} = -\\vec{F}_{A/B}$",
+    "section": "forces"
+  },
+  {
+    "id": "4axo3i",
+    "type": "notion",
+    "recto": "Chute libre",
+    "verso": "Le système n’est soumis qu’à son poids.",
+    "section": "principe-d-inertie"
+  },
+  {
+    "id": "1xo9vb",
+    "type": "formule",
+    "recto": "Relation entre période et fréquence",
+    "verso": "$f = \\dfrac{1}{T}$ ($T$ en s, $f$ en Hz)",
+    "section": "le-son"
+  },
+  {
+    "id": "nxnl0k",
+    "type": "notion",
+    "recto": "Domaine des sons audibles",
+    "verso": "Environ de 20 Hz à 20 kHz.",
+    "section": "le-son"
+  },
+  {
+    "id": "74ns13",
+    "type": "notion",
+    "recto": "Hauteur, timbre, intensité d’un son",
+    "verso": "Hauteur : fréquence ; timbre : forme du signal ; intensité : amplitude.",
+    "section": "le-son"
+  },
+  {
+    "id": "ldnhmn",
+    "type": "formule",
+    "recto": "Loi de la réfraction",
+    "verso": "$n_1 \\sin i_1 = n_2 \\sin i_2$",
+    "section": "la-lumiere"
+  },
+  {
+    "id": "1n37cy",
+    "type": "formule",
+    "recto": "Indice de réfraction d’un milieu",
+    "verso": "$n = \\dfrac{c}{v}$, sans unité",
+    "section": "la-lumiere"
+  },
+  {
+    "id": "i3gejf",
+    "type": "formule",
+    "recto": "Grandissement",
+    "verso": "$\\gamma = \\dfrac{\\overline{A'B'}}{\\overline{AB}} = \\dfrac{\\overline{OA'}}{\\overline{OA}}$",
+    "section": "lentille-convergente-et-oeil"
+  },
+  {
+    "id": "115chn",
+    "type": "notion",
+    "recto": "Rayon parallèle à l’axe d’une lentille convergente",
+    "verso": "Il ressort en passant par le foyer image $F'$.",
+    "section": "lentille-convergente-et-oeil"
+  },
+  {
+    "id": "s8v4nb",
+    "type": "formule",
+    "recto": "Loi d’Ohm",
+    "verso": "$U = R \\times I$",
+    "section": "electricite"
+  },
+  {
+    "id": "q3g3h8",
+    "type": "definition",
+    "recto": "Loi des mailles",
+    "verso": "Dans une maille, la somme algébrique des tensions est nulle.",
+    "section": "electricite"
+  }
+]

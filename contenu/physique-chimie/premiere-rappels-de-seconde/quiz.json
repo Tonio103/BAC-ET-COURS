@@ -1,0 +1,106 @@
+[
+  {
+    "id": "a298gm",
+    "question": "On dilue 10 fois une solution de concentration en masse $5{,}0\\ \\text{g.L}^{-1}$. Quelle est la concentration de la solution fille ?",
+    "choix": [
+      "$50\\ \\text{g.L}^{-1}$",
+      "$0{,}50\\ \\text{g.L}^{-1}$",
+      "$5{,}0\\ \\text{g.L}^{-1}$",
+      "$0{,}050\\ \\text{g.L}^{-1}$"
+    ],
+    "bonneReponse": 1,
+    "explication": "La masse de soluté se conserve : $c_{\\text{fille}} = \\dfrac{c_{\\text{mère}} \\times V_{\\text{mère}}}{V_{\\text{fille}}} = \\dfrac{5{,}0}{10}$.",
+    "section": "corps-purs-melanges-et-solutions"
+  },
+  {
+    "id": "mm4nxk",
+    "question": "Combien de neutrons contient le noyau ${}^{23}_{11}\\text{Na}$ ?",
+    "choix": [
+      "11",
+      "23",
+      "12",
+      "34"
+    ],
+    "bonneReponse": 2,
+    "explication": "$N = A - Z = 23 - 11 = 12$.",
+    "section": "atomes-ions-et-molecules"
+  },
+  {
+    "id": "ck97gy",
+    "question": "Quelle est la quantité de matière de $1{,}2 \\times 10^{24}$ molécules ?",
+    "choix": [
+      "Environ 2 mol",
+      "Environ 0,5 mol",
+      "Environ 7 mol",
+      "Environ 20 mol"
+    ],
+    "bonneReponse": 0,
+    "explication": "$n = \\dfrac{N}{N_A} = \\dfrac{1{,}2 \\times 10^{24}}{6{,}0 \\times 10^{23}} \\approx 2$ mol.",
+    "section": "la-mole"
+  },
+  {
+    "id": "ybkz7z",
+    "question": "Le sucre qui disparaît dans le café est un exemple de :",
+    "choix": [
+      "fusion",
+      "vaporisation",
+      "transformation nucléaire",
+      "dissolution"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le sucre (soluté) se disperse dans le café (solvant) : c’est une dissolution, pas une fusion.",
+    "section": "les-trois-types-de-transformation"
+  },
+  {
+    "id": "7yd93q",
+    "question": "D’après le principe d’inertie, un système dont les forces se compensent est :",
+    "choix": [
+      "forcément immobile",
+      "immobile ou en mouvement rectiligne uniforme",
+      "en mouvement circulaire uniforme",
+      "en chute libre"
+    ],
+    "bonneReponse": 1,
+    "explication": "Forces qui se compensent : immobilité ou mouvement rectiligne uniforme, dans un référentiel galiléen.",
+    "section": "principe-d-inertie"
+  },
+  {
+    "id": "w9e8ar",
+    "question": "Un son a une période de 2,0 ms. Quelle est sa fréquence ?",
+    "choix": [
+      "500 Hz",
+      "2,0 Hz",
+      "0,5 Hz",
+      "2 000 Hz"
+    ],
+    "bonneReponse": 0,
+    "explication": "$f = \\dfrac{1}{T} = \\dfrac{1}{2{,}0 \\times 10^{-3}} = 500$ Hz.",
+    "section": "le-son"
+  },
+  {
+    "id": "knh93c",
+    "question": "Un rayon passe de l’air ($n_1 = 1{,}0$) au verre ($n_2 = 1{,}5$). Que fait-il ?",
+    "choix": [
+      "Il n’est pas dévié",
+      "Il s’écarte de la normale",
+      "Il se rapproche de la normale",
+      "Il est totalement réfléchi"
+    ],
+    "bonneReponse": 2,
+    "explication": "$n_1 \\sin i_1 = n_2 \\sin i_2$ avec $n_2 > n_1$ donne $i_2 < i_1$ : le rayon se rapproche de la normale.",
+    "section": "la-lumiere"
+  },
+  {
+    "id": "nnu23j",
+    "question": "Un conducteur ohmique de $100\\ \\Omega$ est traversé par $0{,}05$ A. Quelle tension à ses bornes ?",
+    "choix": [
+      "2 000 V",
+      "0,000 5 V",
+      "5 V",
+      "50 V"
+    ],
+    "bonneReponse": 2,
+    "explication": "$U = R \\times I = 100 \\times 0{,}05 = 5$ V.",
+    "section": "electricite"
+  }
+]

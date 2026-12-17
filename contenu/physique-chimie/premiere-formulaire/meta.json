@@ -1,0 +1,27 @@
+{
+  "matiere": "physique-chimie",
+  "niveau": "premiere",
+  "titre": "Formulaire de physique-chimie",
+  "ordre": 10,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Tes cours de physique-chimie de première (chapitres 2, 3, 5, 6 et 7), transcrits dans l’appli, et la fiche de ton chapitre 4 faite avec Claude",
+      "auteur": "Toi, cours pris en classe"
+    },
+    {
+      "titre": "Programme de physique-chimie, enseignement de spécialité, classe de première, voie générale (BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Physique-chimie-235878.pdf",
+      "consulte": "2026-12-16"
+    },
+    {
+      "titre": "Programme de physique-chimie de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Programme%20de%20physique-chimie%20de%20seconde%20g%C3%A9n%C3%A9rale%20et%20technologique-253347.pdf",
+      "consulte": "2026-12-16"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-17"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "5tsf4g",
+    "question": "Si la distance entre deux corps double, la force gravitationnelle est :",
+    "choix": [
+      "divisée par 2",
+      "multipliée par 2",
+      "divisée par 4",
+      "inchangée"
+    ],
+    "bonneReponse": 2,
+    "explication": "La force varie en $\\dfrac{1}{d^2}$ : si $d$ double, $d^2$ est multiplié par 4.",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "qhk1kg",
+    "question": "Quelle relation donne le champ électrostatique ?",
+    "choix": [
+      "$\\vec{E} = q\\,\\vec{F}$",
+      "$\\vec{E} = \\dfrac{\\vec{F}}{q}$",
+      "$\\vec{E} = \\dfrac{q}{\\vec{F}}$",
+      "$\\vec{E} = m\\,\\vec{g}$"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le cours écrit $\\vec{F}_{1/2} = q_2\\,\\vec{E}_1$, donc $\\vec{E}_1 = \\dfrac{\\vec{F}_{1/2}}{q_2}$.",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "0wpuar",
+    "question": "Sur une chronophotographie, comment obtient-on $\\Delta\\vec{v}$ au point $M_2$ ?",
+    "choix": [
+      "$\\vec{v}(t_3) - \\vec{v}(t_1)$",
+      "$\\vec{v}(t_2) - \\vec{v}(t_1)$",
+      "$\\vec{v}(t_3) + \\vec{v}(t_1)$",
+      "$\\vec{v}(t_2) \\times \\Delta t$"
+    ],
+    "bonneReponse": 0,
+    "explication": "$\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$, soit $\\vec{v}(t_3) - \\vec{v}(t_1)$ en $M_2$.",
+    "section": "mouvement"
+  },
+  {
+    "id": "jy0l54",
+    "question": "Une onde parcourt 6,8 m en 20 ms. Quelle est sa célérité ?",
+    "choix": [
+      "0,34 m/s",
+      "136 m/s",
+      "3 400 m/s",
+      "340 m/s"
+    ],
+    "bonneReponse": 3,
+    "explication": "$v = \\dfrac{d}{\\Delta t} = \\dfrac{6{,}8}{20 \\times 10^{-3}} = 340\\ \\text{m.s}^{-1}$.",
+    "section": "ondes-mecaniques"
+  },
+  {
+    "id": "sna3uq",
+    "question": "Si la longueur d’onde d’un photon augmente, son énergie :",
+    "choix": [
+      "augmente",
+      "ne change pas",
+      "diminue",
+      "s’annule"
+    ],
+    "bonneReponse": 2,
+    "explication": "$E = \\dfrac{h\\,c}{\\lambda}$ : l’énergie est inversement proportionnelle à $\\lambda$.",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "r0imzz",
+    "question": "Avant d’utiliser $\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}}$ avec $\\Delta\\mathcal{E} = 1{,}89$ eV, il faut :",
+    "choix": [
+      "multiplier par $1{,}60 \\times 10^{-19}$",
+      "diviser par $1{,}60 \\times 10^{-19}$",
+      "multiplier par $h$",
+      "rien changer"
+    ],
+    "bonneReponse": 0,
+    "explication": "$h$ est en J.s : l’énergie doit être en joules, et $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J.",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "gw83jz",
+    "question": "Pour $\\text{I}_2 + 2\\,\\text{S}_2\\text{O}_3^{2-}$, avec $n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} = 8{,}0 \\times 10^{-4}$ mol à l’équivalence, $n(\\text{I}_2)_i$ vaut :",
+    "choix": [
+      "$1{,}6 \\times 10^{-3}$ mol",
+      "$4{,}0 \\times 10^{-4}$ mol",
+      "$8{,}0 \\times 10^{-4}$ mol",
+      "$2{,}0 \\times 10^{-4}$ mol"
+    ],
+    "bonneReponse": 1,
+    "explication": "$\\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2} = 4{,}0 \\times 10^{-4}$ mol.",
+    "section": "chimie"
+  },
+  {
+    "id": "m7jvjf",
+    "question": "Pour un réactif de coefficient 2, la quantité finale est :",
+    "choix": [
+      "$n_f = n_i + 2x_f$",
+      "$n_f = 2n_i - x_f$",
+      "$n_f = n_i - x_f$",
+      "$n_f = n_i - 2x_f$"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le coefficient multiplie l’avancement, jamais $n$ : $n_f = n_i - 2x_f$.",
+    "section": "chimie"
+  }
+]
