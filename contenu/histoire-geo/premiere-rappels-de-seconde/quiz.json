@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ih5csb",
+    "question": "Quelle date-clé le programme ne cite-t-il pas pour la périodisation ?",
+    "choix": [
+      "476",
+      "1789",
+      "1453",
+      "1815"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le programme cite 476, 1453 ou 1492, et 1789.",
+    "section": "introduction-la-periodisation"
+  },
+  {
+    "id": "g8x6kd",
+    "question": "À quel personnage est associée la controverse de Valladolid ?",
+    "choix": [
+      "Érasme",
+      "Bartolomé de Las Casas",
+      "Colbert",
+      "Bernard de Clairvaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le point de passage s’intitule « Bartolomé de Las Casas et la controverse de Valladolid ».",
+    "section": "xve-xvie-siecles-un-nouveau-rapport-au-monde"
+  },
+  {
+    "id": "mxd6nj",
+    "question": "En quelle année Luther ouvre-t-il le temps des réformes ?",
+    "choix": [
+      "1517",
+      "1508",
+      "1539",
+      "1492"
+    ],
+    "bonneReponse": 0,
+    "explication": "Point de passage du programme : « 1517 – Luther ouvre le temps des réformes ».",
+    "section": "xve-xvie-siecles-un-nouveau-rapport-au-monde"
+  },
+  {
+    "id": "yf5ewh",
+    "question": "Qu’est-ce que l’ordonnance de Villers-Cotterêts (1539) illustre ?",
+    "choix": [
+      "Le refus de l’arbitraire royal",
+      "La révocation de l’édit de Nantes",
+      "La construction administrative française",
+      "La politique mercantiliste"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le programme l’associe à « la construction administrative française ».",
+    "section": "l-etat-a-l-epoque-moderne-france-et-angleterre"
+  },
+  {
+    "id": "xj5eps",
+    "question": "Que désignent l’Habeas Corpus et le Bill of Rights ?",
+    "choix": [
+      "Le refus de l’arbitraire royal en Angleterre",
+      "La constitution des États-Unis",
+      "Deux traités de paix",
+      "Des lois sur la traite"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le programme : « 1679 et 1689 – L’Habeas Corpus et le Bill of Rights, le refus de l’arbitraire royal ».",
+    "section": "l-etat-a-l-epoque-moderne-france-et-angleterre"
+  },
+  {
+    "id": "e3ti7o",
+    "question": "Qui met au point une machine à vapeur en 1712 ?",
+    "choix": [
+      "Galilée",
+      "James Watt",
+      "Émilie du Châtelet",
+      "Thomas Newcomen"
+    ],
+    "bonneReponse": 3,
+    "explication": "Point de passage : « 1712 – Thomas Newcomen met au point une machine à vapeur pour pomper l’eau dans les mines ».",
+    "section": "dynamiques-et-ruptures-dans-les-societes-des-xviie-et-xviiie-siecles"
+  },
+  {
+    "id": "kqhe49",
+    "question": "Selon le programme, une transition est :",
+    "choix": [
+      "le passage d’un état stable à un autre",
+      "une phase de changements majeurs, non linéaire",
+      "un objectif fixé par l’ONU",
+      "un synonyme de croissance"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le programme la définit comme une phase de changements majeurs plutôt que le passage d’un état stable à un autre.",
+    "section": "la-notion-de-transition"
+  },
+  {
+    "id": "yk17hn",
+    "question": "Quelle région fait l’objet du quatrième thème de géographie ?",
+    "choix": [
+      "L’Arctique",
+      "L’Amazonie",
+      "L’Afrique australe",
+      "Le Japon"
+    ],
+    "bonneReponse": 2,
+    "explication": "Thème 4 : « L’Afrique australe : un espace en profonde mutation ».",
+    "section": "l-afrique-australe-un-espace-en-profonde-mutation"
+  }
+]

@@ -1,0 +1,17 @@
+{
+  "matiere": "histoire-geo",
+  "niveau": "premiere",
+  "titre": "Rappels de seconde",
+  "ordre": 0,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme d’histoire-géographie de seconde générale et technologique (annexe 1, BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale ; document publié par Éduscol",
+      "url": "https://eduscol.education.fr/document/23410/download",
+      "consulte": "2026-12-17"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-17"
+}

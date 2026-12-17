@@ -1,0 +1,17 @@
+{
+  "matiere": "francais",
+  "niveau": "premiere",
+  "titre": "Rappels de seconde",
+  "ordre": 0,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme de français de seconde générale et technologique (annexe 1, d’après le BO spécial n° 1 du 22 janvier 2019 et le JORF du 8 octobre 2020)",
+      "auteur": "Ministère de l’Éducation nationale ; document publié par Éduscol",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/04-annexe1francais2ebomodifiepdf-69834.pdf",
+      "consulte": "2026-12-17"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-17"
+}

@@ -1,0 +1,106 @@
+[
+  {
+    "id": "6e9ndx",
+    "question": "Quelle période le programme de seconde associe-t-il à la poésie ?",
+    "choix": [
+      "Du XVIIe au XXIe siècle",
+      "Du XIXe au XXIe siècle",
+      "Du Moyen Âge au XVIIIe siècle",
+      "Du XVIIIe au XXIe siècle"
+    ],
+    "bonneReponse": 2,
+    "explication": "Objet d’étude : « La poésie du Moyen Âge au XVIIIe siècle ».",
+    "section": "la-poesie-du-moyen-age-au-xviiie-siecle"
+  },
+  {
+    "id": "vuq66x",
+    "question": "Lequel de ces mouvements n’est pas cité pour la poésie de seconde ?",
+    "choix": [
+      "Le surréalisme",
+      "La Pléiade",
+      "La préciosité",
+      "L’Humanisme"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le programme cite la fin’amor, l’Humanisme, la Pléiade, la préciosité et le classicisme.",
+    "section": "la-poesie-du-moyen-age-au-xviiie-siecle"
+  },
+  {
+    "id": "5vc1aq",
+    "question": "Le corpus de théâtre de seconde comprend :",
+    "choix": [
+      "une seule pièce du XVIIe siècle",
+      "deux pièces de genre et de siècle différents",
+      "un groupement d’extraits",
+      "trois comédies"
+    ],
+    "bonneReponse": 1,
+    "explication": "Corpus : « deux pièces de genre et de siècle différents », plus une lecture cursive.",
+    "section": "le-theatre-du-xviie-au-xxie-siecle"
+  },
+  {
+    "id": "qy1jc6",
+    "question": "Dans « Le livre que je lis », « que » est :",
+    "choix": [
+      "une conjonction de subordination",
+      "une conjonction de coordination",
+      "un adverbe",
+      "un pronom relatif"
+    ],
+    "bonneReponse": 3,
+    "explication": "Il remplace « le livre », son antécédent, et il est complément d’objet de « lis ».",
+    "section": "relative-ou-conjonctive"
+  },
+  {
+    "id": "tu4pz7",
+    "question": "Dans « Je pense que tu as raison », la subordonnée est :",
+    "choix": [
+      "conjonctive",
+      "relative",
+      "juxtaposée",
+      "coordonnée"
+    ],
+    "bonneReponse": 0,
+    "explication": "« que » est une conjonction de subordination : il ne remplace aucun nom.",
+    "section": "relative-ou-conjonctive"
+  },
+  {
+    "id": "gnim9e",
+    "question": "Lequel de ces mots est une conjonction de coordination ?",
+    "choix": [
+      "parce que",
+      "car",
+      "quand",
+      "dont"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les conjonctions de coordination sont mais, ou, et, donc, or, ni, car.",
+    "section": "la-phrase-complexe"
+  },
+  {
+    "id": "c90sym",
+    "question": "Quel point de grammaire est étudié en première et non dès la seconde ?",
+    "choix": [
+      "Les relatives",
+      "Les accords",
+      "La négation",
+      "La concordance des temps"
+    ],
+    "bonneReponse": 2,
+    "explication": "La négation, l’interrogation et les subordonnées circonstancielles sont au programme de première.",
+    "section": "les-points-de-grammaire-de-seconde"
+  },
+  {
+    "id": "7s35ql",
+    "question": "Quel exercice du bac le programme de seconde ne cite-t-il pas ?",
+    "choix": [
+      "Le commentaire de texte",
+      "La dissertation",
+      "La contraction suivie d’un essai",
+      "Le résumé de film"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le programme cite le commentaire, la dissertation et la contraction de texte suivie d’un essai.",
+    "section": "les-exercices-de-l-annee"
+  }
+]
