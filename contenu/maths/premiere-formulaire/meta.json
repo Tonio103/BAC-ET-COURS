@@ -1,0 +1,23 @@
+{
+  "matiere": "maths",
+  "niveau": "premiere",
+  "titre": "Formulaire de maths",
+  "ordre": 9,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme de mathématiques de la classe de seconde générale et technologique, en vigueur à la rentrée 2026",
+      "auteur": "Bulletin officiel n° 14 du 2 avril 2026 ; copie publiée par l’académie de Bordeaux",
+      "url": "https://ent2d.ac-bordeaux.fr/disciplines/mathematiques/wp-content/uploads/sites/3/2026/06/1-Programme-denseignement-de-mathematiques-de-la-classe-de-seconde-generale-et-technologique.pdf",
+      "consulte": "2026-12-17"
+    },
+    {
+      "titre": "Programme de spécialité de mathématiques de la classe de première de la voie générale, en vigueur à la rentrée 2026",
+      "auteur": "Bulletin officiel n° 14 du 2 avril 2026 ; copie publiée par l’académie de Bordeaux",
+      "url": "https://ent2d.ac-bordeaux.fr/disciplines/mathematiques/wp-content/uploads/sites/3/2026/06/3-Programme-denseignement-de-specialite-de-mathematiques-de-la-classe-de-premiere-de-la-voie-generale.pdf",
+      "consulte": "2026-12-17"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-17"
+}

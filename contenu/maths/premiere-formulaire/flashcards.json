@@ -1,0 +1,247 @@
+[
+  {
+    "id": "1rpet1",
+    "type": "formule",
+    "recto": "Discriminant de $ax^2 + bx + c$",
+    "verso": "$\\Delta = b^2 - 4ac$",
+    "section": "second-degre"
+  },
+  {
+    "id": "z00504",
+    "type": "formule",
+    "recto": "Racines si $\\Delta > 0$",
+    "verso": "$x_1 = \\dfrac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\dfrac{-b + \\sqrt{\\Delta}}{2a}$",
+    "section": "second-degre"
+  },
+  {
+    "id": "ss9otr",
+    "type": "formule",
+    "recto": "Racine double si $\\Delta = 0$",
+    "verso": "$x_0 = \\dfrac{-b}{2a}$",
+    "section": "second-degre"
+  },
+  {
+    "id": "vgylee",
+    "type": "formule",
+    "recto": "Forme canonique",
+    "verso": "$a(x - \\alpha)^2 + \\beta$, avec $\\alpha = \\dfrac{-b}{2a}$ et $\\beta = f(\\alpha)$",
+    "section": "second-degre"
+  },
+  {
+    "id": "pp1vps",
+    "type": "formule",
+    "recto": "Somme et produit des racines",
+    "verso": "$x_1 + x_2 = -\\dfrac{b}{a}$ ; $x_1 x_2 = \\dfrac{c}{a}$",
+    "section": "second-degre"
+  },
+  {
+    "id": "64otqg",
+    "type": "formule",
+    "recto": "Terme général d’une suite arithmétique",
+    "verso": "$u_n = u_0 + nr$",
+    "section": "suites"
+  },
+  {
+    "id": "ihqiq3",
+    "type": "formule",
+    "recto": "Terme général d’une suite géométrique",
+    "verso": "$u_n = u_0\\,q^n$",
+    "section": "suites"
+  },
+  {
+    "id": "yd9wrr",
+    "type": "formule",
+    "recto": "$1 + 2 + \\dots + n$",
+    "verso": "$\\dfrac{n(n + 1)}{2}$",
+    "section": "suites"
+  },
+  {
+    "id": "nmoie7",
+    "type": "formule",
+    "recto": "$1 + q + \\dots + q^n$ ($q \\neq 1$)",
+    "verso": "$\\dfrac{1 - q^{n+1}}{1 - q}$",
+    "section": "suites"
+  },
+  {
+    "id": "gnmzcm",
+    "type": "formule",
+    "recto": "Équation de la tangente au point d’abscisse $a$",
+    "verso": "$y = f(a) + f'(a)(x - a)$",
+    "section": "tangente"
+  },
+  {
+    "id": "8zj2vv",
+    "type": "formule",
+    "recto": "Dérivée de $x^n$",
+    "verso": "$nx^{n-1}$",
+    "section": "derivees-des-fonctions-usuelles"
+  },
+  {
+    "id": "fs073f",
+    "type": "formule",
+    "recto": "Dérivée de $e^{ax}$",
+    "verso": "$a\\,e^{ax}$",
+    "section": "derivees-des-fonctions-usuelles"
+  },
+  {
+    "id": "f18ymb",
+    "type": "formule",
+    "recto": "Dérivée de $uv$",
+    "verso": "$u'v + uv'$",
+    "section": "operations"
+  },
+  {
+    "id": "2js6lz",
+    "type": "formule",
+    "recto": "Dérivée de $\\dfrac{1}{v}$",
+    "verso": "$-\\dfrac{v'}{v^2}$",
+    "section": "operations"
+  },
+  {
+    "id": "xtjokx",
+    "type": "formule",
+    "recto": "Dérivée de $\\dfrac{u}{v}$",
+    "verso": "$\\dfrac{u'v - uv'}{v^2}$",
+    "section": "operations"
+  },
+  {
+    "id": "i68vr7",
+    "type": "formule",
+    "recto": "Dérivée de $g(ax + b)$",
+    "verso": "$a\\,g'(ax + b)$",
+    "section": "operations"
+  },
+  {
+    "id": "ocurn4",
+    "type": "notion",
+    "recto": "Signe de $f'$ et variations de $f$",
+    "verso": "$f' > 0$ : $f$ croissante ; $f' < 0$ : $f$ décroissante.",
+    "section": "operations"
+  },
+  {
+    "id": "uiqtcw",
+    "type": "formule",
+    "recto": "$e^{x+y}$ ; $e^{-x}$",
+    "verso": "$e^x e^y$ ; $\\dfrac{1}{e^x}$",
+    "section": "fonction-exponentielle"
+  },
+  {
+    "id": "51uw90",
+    "type": "notion",
+    "recto": "Signe et variations de la fonction exponentielle",
+    "verso": "Toujours strictement positive, strictement croissante.",
+    "section": "fonction-exponentielle"
+  },
+  {
+    "id": "zh0swh",
+    "type": "formule",
+    "recto": "Relation entre $\\cos x$ et $\\sin x$",
+    "verso": "$\\cos^2 x + \\sin^2 x = 1$",
+    "section": "trigonometrie"
+  },
+  {
+    "id": "zyt644",
+    "type": "formule",
+    "recto": "$\\cos(-x)$ ; $\\sin(-x)$",
+    "verso": "$\\cos x$ ; $-\\sin x$",
+    "section": "trigonometrie"
+  },
+  {
+    "id": "ozyvwc",
+    "type": "formule",
+    "recto": "$\\cos \\dfrac{\\pi}{3}$ et $\\sin \\dfrac{\\pi}{3}$",
+    "verso": "$\\dfrac{1}{2}$ et $\\dfrac{\\sqrt{3}}{2}$",
+    "section": "trigonometrie"
+  },
+  {
+    "id": "p43lwx",
+    "type": "formule",
+    "recto": "$\\cos \\dfrac{\\pi}{4}$ et $\\sin \\dfrac{\\pi}{4}$",
+    "verso": "$\\dfrac{\\sqrt{2}}{2}$ tous les deux",
+    "section": "trigonometrie"
+  },
+  {
+    "id": "e3zxp6",
+    "type": "formule",
+    "recto": "Distance $AB$ dans un repère orthonormé",
+    "verso": "$\\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$",
+    "section": "dans-un-repere-orthonorme"
+  },
+  {
+    "id": "kqy3ef",
+    "type": "formule",
+    "recto": "Équation du cercle de centre $\\Omega$ et de rayon $r$",
+    "verso": "$(x - x_\\Omega)^2 + (y - y_\\Omega)^2 = r^2$",
+    "section": "dans-un-repere-orthonorme"
+  },
+  {
+    "id": "3ftkdz",
+    "type": "notion",
+    "recto": "Vecteur normal à la droite $ax + by + c = 0$",
+    "verso": "$(a\\,;b)$",
+    "section": "dans-un-repere-orthonorme"
+  },
+  {
+    "id": "delbhe",
+    "type": "formule",
+    "recto": "Produit scalaire avec les coordonnées",
+    "verso": "$\\vec{u} \\cdot \\vec{v} = xx' + yy'$",
+    "section": "produit-scalaire"
+  },
+  {
+    "id": "3q4wg1",
+    "type": "formule",
+    "recto": "Produit scalaire avec les normes et l’angle",
+    "verso": "$\\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\vec{u}, \\vec{v})$",
+    "section": "produit-scalaire"
+  },
+  {
+    "id": "u46we5",
+    "type": "formule",
+    "recto": "Formule d’Al-Kashi",
+    "verso": "$BC^2 = AB^2 + AC^2 - 2\\,AB \\times AC \\times \\cos \\widehat{A}$",
+    "section": "produit-scalaire"
+  },
+  {
+    "id": "j9h2jd",
+    "type": "notion",
+    "recto": "Critère d’orthogonalité",
+    "verso": "$\\vec{u} \\cdot \\vec{v} = 0$",
+    "section": "produit-scalaire"
+  },
+  {
+    "id": "8m16dm",
+    "type": "formule",
+    "recto": "Deux événements indépendants",
+    "verso": "$P(A \\cap B) = P(A) \\times P(B)$",
+    "section": "probabilites-et-statistiques"
+  },
+  {
+    "id": "7ntbmr",
+    "type": "formule",
+    "recto": "Formule des probabilités totales (avec $A$ et $\\bar{A}$)",
+    "verso": "$P(B) = P(A \\cap B) + P(\\bar{A} \\cap B)$",
+    "section": "probabilites-et-statistiques"
+  },
+  {
+    "id": "vc083d",
+    "type": "formule",
+    "recto": "Espérance de $X$",
+    "verso": "$E(X) = x_1 p_1 + \\dots + x_n p_n$",
+    "section": "probabilites-et-statistiques"
+  },
+  {
+    "id": "424u1w",
+    "type": "formule",
+    "recto": "Formule de König-Huygens",
+    "verso": "$V(X) = E(X^2) - E(X)^2$",
+    "section": "probabilites-et-statistiques"
+  },
+  {
+    "id": "dh654k",
+    "type": "formule",
+    "recto": "$E(aX + b)$",
+    "verso": "$a\\,E(X) + b$",
+    "section": "probabilites-et-statistiques"
+  }
+]

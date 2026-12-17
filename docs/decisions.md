@@ -237,3 +237,4 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 - La mise en place sur Cloudflare, de son côté (`docs/deploiement.md`), et le choix de restreindre ou non l’accès.
 - Les PDF des programmes officiels, et les premières photos de cours.
 - Pour l’espace Bac : le récapitulatif de français (textes et œuvres) et les cours de maths.
+- 2026-12-17 : maths, « Rappels de seconde » (ordre 0) et « Formulaire de maths » (ordre 9), origine `sources`, d’après les programmes de seconde et de première spécialité de 2026 (copies de l’académie de Bordeaux, le site du ministère refusant l’accès). Les formules longues sont en listes, pas en tableaux, pour tenir sur un téléphone.

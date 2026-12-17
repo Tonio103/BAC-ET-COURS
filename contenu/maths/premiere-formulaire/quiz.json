@@ -1,0 +1,106 @@
+[
+  {
+    "id": "m57gf9",
+    "question": "Pour $x^2 - 5x + 6 = 0$, que vaut $\\Delta$ ?",
+    "choix": [
+      "1",
+      "49",
+      "$-1$",
+      "11"
+    ],
+    "bonneReponse": 0,
+    "explication": "$\\Delta = (-5)^2 - 4 \\times 1 \\times 6 = 25 - 24 = 1$.",
+    "section": "second-degre"
+  },
+  {
+    "id": "uboaua",
+    "question": "Une suite géométrique a $u_0 = 3$ et $q = 2$. Que vaut $u_4$ ?",
+    "choix": [
+      "11",
+      "48",
+      "24",
+      "96"
+    ],
+    "bonneReponse": 1,
+    "explication": "$u_4 = 3 \\times 2^4 = 48$.",
+    "section": "suites"
+  },
+  {
+    "id": "ujhld8",
+    "question": "Quelle est la dérivée de $x \\mapsto x^2 \\times e^x$ ?",
+    "choix": [
+      "$2x\\,e^x$",
+      "$x^2 e^x$",
+      "$(2x + x^2)\\,e^x$",
+      "$2x + e^x$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$(uv)' = u'v + uv' = 2x\\,e^x + x^2 e^x$.",
+    "section": "operations"
+  },
+  {
+    "id": "fa1iz1",
+    "question": "À quoi est égal $e^{3} \\times e^{-3}$ ?",
+    "choix": [
+      "$e^{-9}$",
+      "0",
+      "$e^{9}$",
+      "1"
+    ],
+    "bonneReponse": 3,
+    "explication": "$e^{x+y} = e^x e^y$, donc $e^3 e^{-3} = e^0 = 1$.",
+    "section": "fonction-exponentielle"
+  },
+  {
+    "id": "dvibw4",
+    "question": "Que vaut $\\cos \\dfrac{\\pi}{6}$ ?",
+    "choix": [
+      "$\\dfrac{\\sqrt{3}}{2}$",
+      "$\\dfrac{1}{2}$",
+      "$\\dfrac{\\sqrt{2}}{2}$",
+      "1"
+    ],
+    "bonneReponse": 0,
+    "explication": "Valeur remarquable : $\\cos \\dfrac{\\pi}{6} = \\dfrac{\\sqrt{3}}{2}$ et $\\sin \\dfrac{\\pi}{6} = \\dfrac{1}{2}$.",
+    "section": "trigonometrie"
+  },
+  {
+    "id": "7iiun0",
+    "question": "$\\vec{u}\\,(2\\,;-1)$ et $\\vec{v}\\,(3\\,;6)$. Que vaut $\\vec{u} \\cdot \\vec{v}$ ?",
+    "choix": [
+      "12",
+      "0",
+      "$-6$",
+      "6"
+    ],
+    "bonneReponse": 1,
+    "explication": "$xx' + yy' = 6 - 6 = 0$ : les vecteurs sont orthogonaux.",
+    "section": "produit-scalaire"
+  },
+  {
+    "id": "36rbwm",
+    "question": "Quelle est l’équation du cercle de centre $(1\\,;-2)$ et de rayon 3 ?",
+    "choix": [
+      "$(x + 1)^2 + (y - 2)^2 = 9$",
+      "$(x - 1)^2 + (y + 2)^2 = 3$",
+      "$(x - 1)^2 + (y + 2)^2 = 9$",
+      "$x^2 + y^2 = 9$"
+    ],
+    "bonneReponse": 2,
+    "explication": "$(x - x_\\Omega)^2 + (y - y_\\Omega)^2 = r^2$ avec $r^2 = 9$.",
+    "section": "dans-un-repere-orthonorme"
+  },
+  {
+    "id": "7obkns",
+    "question": "$X$ vaut 0 avec la probabilité 0,5 et 10 avec la probabilité 0,5. Que vaut $E(X)$ ?",
+    "choix": [
+      "10",
+      "0",
+      "2,5",
+      "5"
+    ],
+    "bonneReponse": 3,
+    "explication": "$E(X) = 0 \\times 0{,}5 + 10 \\times 0{,}5 = 5$.",
+    "section": "probabilites-et-statistiques"
+  }
+]
