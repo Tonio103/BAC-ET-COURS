@@ -1,0 +1,177 @@
+[
+  {
+    "id": "y5xdk2",
+    "type": "notion",
+    "recto": "Organisme unicellulaire",
+    "verso": "Une seule cellule assure toutes les fonctions.",
+    "section": "des-cellules-specialisees"
+  },
+  {
+    "id": "ns6r7h",
+    "type": "notion",
+    "recto": "De quoi est formé un organe ?",
+    "verso": "De tissus, formés de cellules spécialisées.",
+    "section": "des-cellules-specialisees"
+  },
+  {
+    "id": "a5diuc",
+    "type": "definition",
+    "recto": "Matrice extracellulaire",
+    "verso": "Molécules qui entourent les cellules d’un tissu et assurent surtout leur adhérence.",
+    "section": "des-cellules-specialisees"
+  },
+  {
+    "id": "jdzo2w",
+    "type": "notion",
+    "recto": "Les échelles du vivant, de la plus petite à la plus grande",
+    "verso": "Molécule, cellule, tissu, organe, organisme.",
+    "section": "des-cellules-specialisees"
+  },
+  {
+    "id": "8smilo",
+    "type": "notion",
+    "recto": "Les cellules d’un organisme ont-elles la même information génétique ?",
+    "verso": "Oui au départ, mais une cellule spécialisée n’en exprime qu’une partie.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "5i728w",
+    "type": "vocabulaire",
+    "recto": "ADN",
+    "verso": "Acide désoxyribonucléique.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "2e3l6g",
+    "type": "notion",
+    "recto": "Les quatre nucléotides de l’ADN",
+    "verso": "Adénine, thymine, cytosine, guanine.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "moi4kn",
+    "type": "notion",
+    "recto": "Complémentarité des deux brins d’ADN",
+    "verso": "A face à T, C face à G.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "cbiclg",
+    "type": "definition",
+    "recto": "Gène",
+    "verso": "Portion d’ADN ; l’information est portée par la séquence des nucléotides.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "r6n35k",
+    "type": "definition",
+    "recto": "Métabolisme",
+    "verso": "Ensemble des transformations biochimiques d’une cellule.",
+    "section": "le-metabolisme"
+  },
+  {
+    "id": "1vt9al",
+    "type": "definition",
+    "recto": "Voie métabolique",
+    "verso": "Succession de réactions qui transforment une molécule en une autre.",
+    "section": "le-metabolisme"
+  },
+  {
+    "id": "n4gwcl",
+    "type": "definition",
+    "recto": "Cellule autotrophe",
+    "verso": "Produit sa matière organique à partir de matière minérale.",
+    "section": "le-metabolisme"
+  },
+  {
+    "id": "h94450",
+    "type": "notion",
+    "recto": "De quoi dépend le métabolisme d’une cellule ?",
+    "verso": "De ses organites et de ses macromolécules, dont les enzymes.",
+    "section": "le-metabolisme"
+  },
+  {
+    "id": "q97tqk",
+    "type": "notion",
+    "recto": "Les trois échelles de la biodiversité",
+    "verso": "Génétique, des espèces, des écosystèmes.",
+    "section": "les-echelles-de-la-biodiversite"
+  },
+  {
+    "id": "1zmec1",
+    "type": "definition",
+    "recto": "Espèce",
+    "verso": "Individus qui peuvent se reproduire entre eux, avec une descendance viable et fertile.",
+    "section": "les-echelles-de-la-biodiversite"
+  },
+  {
+    "id": "7xzfqv",
+    "type": "definition",
+    "recto": "Allèles",
+    "verso": "Versions d’un même gène, issues de mutations.",
+    "section": "les-echelles-de-la-biodiversite"
+  },
+  {
+    "id": "w1opin",
+    "type": "definition",
+    "recto": "Crise biologique",
+    "verso": "Extinctions massives suivies de diversification.",
+    "section": "la-biodiversite-change-au-cours-du-temps"
+  },
+  {
+    "id": "b7ten7",
+    "type": "notion",
+    "recto": "Causes probables de la crise Crétacé-Paléocène",
+    "verso": "Impact météoritique et crise volcanique.",
+    "section": "la-biodiversite-change-au-cours-du-temps"
+  },
+  {
+    "id": "6g2gvm",
+    "type": "notion",
+    "recto": "Nom souvent donné à la crise actuelle de la biodiversité",
+    "verso": "La « 6e crise biologique ».",
+    "section": "la-biodiversite-change-au-cours-du-temps"
+  },
+  {
+    "id": "k58m2h",
+    "type": "definition",
+    "recto": "Dérive génétique",
+    "verso": "Modification aléatoire de la fréquence des allèles, plus rapide dans une petite population.",
+    "section": "les-forces-de-l-evolution"
+  },
+  {
+    "id": "gvoj2k",
+    "type": "definition",
+    "recto": "Sélection naturelle",
+    "verso": "Selon le milieu, certains individus ont plus de descendants que d’autres.",
+    "section": "les-forces-de-l-evolution"
+  },
+  {
+    "id": "v6z29j",
+    "type": "notion",
+    "recto": "À l’origine de la spéciation",
+    "verso": "La séparation d’une population en sous-populations.",
+    "section": "les-forces-de-l-evolution"
+  },
+  {
+    "id": "do8gaw",
+    "type": "definition",
+    "recto": "Altération",
+    "verso": "Modification physique et chimique des roches.",
+    "section": "la-dynamique-des-paysages"
+  },
+  {
+    "id": "qpb2ir",
+    "type": "notion",
+    "recto": "Principal facteur d’altération et d’érosion",
+    "verso": "L’eau.",
+    "section": "la-dynamique-des-paysages"
+  },
+  {
+    "id": "j3cj1e",
+    "type": "notion",
+    "recto": "Trois roches sédimentaires détritiques",
+    "verso": "Conglomérats, grès, pélites.",
+    "section": "la-dynamique-des-paysages"
+  }
+]

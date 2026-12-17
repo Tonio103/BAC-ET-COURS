@@ -1,0 +1,106 @@
+[
+  {
+    "id": "ufg07f",
+    "question": "Une cellule spécialisée :",
+    "choix": [
+      "possède un ADN différent des autres cellules",
+      "n’exprime qu’une partie de son ADN",
+      "n’a pas d’ADN",
+      "exprime tout son ADN"
+    ],
+    "bonneReponse": 1,
+    "explication": "Toutes les cellules ont au départ la même information génétique, mais une cellule spécialisée n’en exprime qu’une partie.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "mu0bp7",
+    "question": "Sur un brin d’ADN, on lit ATCG. Que lit-on en face, sur l’autre brin ?",
+    "choix": [
+      "ATCG",
+      "GCTA",
+      "TAGC",
+      "CGAT"
+    ],
+    "bonneReponse": 2,
+    "explication": "Complémentarité : A face à T, T face à A, C face à G, G face à C.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "ayq0m7",
+    "question": "Une cellule qui produit sa matière organique par photosynthèse est :",
+    "choix": [
+      "autotrophe",
+      "hétérotrophe",
+      "unicellulaire",
+      "spécialisée"
+    ],
+    "bonneReponse": 0,
+    "explication": "Une cellule autotrophe produit sa matière organique à partir de matière minérale, par exemple par la photosynthèse.",
+    "section": "le-metabolisme"
+  },
+  {
+    "id": "3n7anl",
+    "question": "Deux individus appartiennent à la même espèce s’ils :",
+    "choix": [
+      "se ressemblent",
+      "vivent au même endroit",
+      "ont exactement le même ADN",
+      "peuvent avoir ensemble une descendance viable et fertile"
+    ],
+    "bonneReponse": 3,
+    "explication": "C’est le critère principal de la définition de l’espèce.",
+    "section": "les-echelles-de-la-biodiversite"
+  },
+  {
+    "id": "brshli",
+    "question": "D’où viennent les différents allèles d’un gène ?",
+    "choix": [
+      "De mutations",
+      "De la sélection naturelle",
+      "De la dérive génétique",
+      "De l’alimentation"
+    ],
+    "bonneReponse": 0,
+    "explication": "Les allèles d’un même gène sont issus de mutations au fil des générations.",
+    "section": "les-echelles-de-la-biodiversite"
+  },
+  {
+    "id": "9ypwwp",
+    "question": "La dérive génétique est plus rapide :",
+    "choix": [
+      "dans une grande population",
+      "dans une petite population",
+      "chez les plantes seulement",
+      "en l’absence de mutation"
+    ],
+    "bonneReponse": 1,
+    "explication": "La dérive est une variation aléatoire des fréquences d’allèles, plus rapide quand l’effectif est faible.",
+    "section": "les-forces-de-l-evolution"
+  },
+  {
+    "id": "a7iv11",
+    "question": "Qu’est-ce qu’une crise biologique ?",
+    "choix": [
+      "Une épidémie",
+      "Une mutation",
+      "Des extinctions massives suivies de diversification",
+      "La naissance d’une espèce"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le programme la définit comme une modification importante de la biodiversité : extinctions massives puis diversification.",
+    "section": "la-biodiversite-change-au-cours-du-temps"
+  },
+  {
+    "id": "4uea2e",
+    "question": "Comment se forment les roches sédimentaires détritiques ?",
+    "choix": [
+      "Par refroidissement de lave",
+      "Par fusion des roches",
+      "Par érosion seulement",
+      "Par compaction et cimentation des dépôts"
+    ],
+    "bonneReponse": 3,
+    "explication": "Les dépôts enfouis sont compactés puis cimentés.",
+    "section": "la-dynamique-des-paysages"
+  }
+]

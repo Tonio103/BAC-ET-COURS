@@ -1,0 +1,23 @@
+{
+  "matiere": "anglais-llce",
+  "niveau": "premiere",
+  "titre": "Rappels de seconde",
+  "ordre": 0,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme d’anglais pour les classes de lycée général et technologique (annexe 4 de l’arrêté du 5 mai 2025, Bulletin officiel n° 22 du 29 mai 2025)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/annexe-4-programme-d-anglais-pour-les-classes-de-lyc-e-g-n-ral-et-technologique-440361.pdf",
+      "consulte": "2026-12-17"
+    },
+    {
+      "titre": "Programme de langues vivantes de seconde générale et technologique (annexe 1, BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Programme%20de%20langues%20vivantes%20de%20seconde%20g%C3%A9n%C3%A9rale%20et%20technologique,%20enseignements%20commun%20et%20optionnel-249495.pdf",
+      "consulte": "2026-12-17"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-17"
+}

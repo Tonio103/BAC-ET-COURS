@@ -1,0 +1,17 @@
+{
+  "matiere": "enseignement-scientifique",
+  "niveau": "premiere",
+  "titre": "Rappels de seconde",
+  "ordre": 0,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme de sciences de la vie et de la Terre de seconde générale et technologique (BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Programme%20de%20sciences%20de%20la%20vie%20et%20de%20la%20Terre%20de%20seconde%20g%C3%A9n%C3%A9rale%20et%20technologique-253362.pdf",
+      "consulte": "2026-12-17"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-17"
+}

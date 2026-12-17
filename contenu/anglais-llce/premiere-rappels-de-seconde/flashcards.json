@@ -1,0 +1,177 @@
+[
+  {
+    "id": "d5p9fe",
+    "type": "notion",
+    "recto": "Combien d’axes en seconde (programme de 2025), et combien à traiter ?",
+    "verso": "Six axes ; cinq à traiter, dont obligatoirement l’axe 6.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "641y3i",
+    "type": "notion",
+    "recto": "Axe 6 de seconde (2025)",
+    "verso": "Les pays du Commonwealth : héritages, unité, diversité.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "l0g77n",
+    "type": "notion",
+    "recto": "Axe « Le passé dans le présent »",
+    "verso": "Comment le patrimoine témoigne du passé et comment un pays tire les leçons de son histoire.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "mcrqcl",
+    "type": "notion",
+    "recto": "Axe « Créer et recréer »",
+    "verso": "Comment mythes, légendes et œuvres classiques sont revisités.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "damklb",
+    "type": "notion",
+    "recto": "Axe « Défis et transitions »",
+    "verso": "Les bouleversements écologiques, démographiques et sociaux changent notre rapport à l’espace.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "6cutco",
+    "type": "notion",
+    "recto": "Un objet d’étude proposé pour l’axe « Créer et recréer »",
+    "verso": "L’évolution d’un mythe : le cowboy.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "llznk9",
+    "type": "notion",
+    "recto": "Thématique de seconde dans le programme de 2019",
+    "verso": "« L’art de vivre ensemble », en huit axes.",
+    "section": "le-programme-de-2019"
+  },
+  {
+    "id": "idu4zh",
+    "type": "notion",
+    "recto": "Niveau visé en fin de seconde en LVA (2025)",
+    "verso": "B1+ ; A2+ en LVB.",
+    "section": "les-niveaux-vises"
+  },
+  {
+    "id": "6cuyrf",
+    "type": "vocabulaire",
+    "recto": "CECRL",
+    "verso": "Cadre européen commun de référence pour les langues.",
+    "section": "les-niveaux-vises"
+  },
+  {
+    "id": "op8806",
+    "type": "notion",
+    "recto": "Temps du passé en lien avec le présent",
+    "verso": "Le *present perfect*.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "652bvj",
+    "type": "notion",
+    "recto": "Trois façons d’exprimer le futur",
+    "verso": "*will* ; *be going to* + base verbale ; présent be + -ing.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "xjsv06",
+    "type": "notion",
+    "recto": "Former le conditionnel",
+    "verso": "*would* + base verbale.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "vccu1j",
+    "type": "notion",
+    "recto": "*Ago* s’emploie avec…",
+    "verso": "Le prétérit : action datée, coupée du présent.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "3qgcg1",
+    "type": "notion",
+    "recto": "*For* ou *since* ?",
+    "verso": "*for* + durée ; *since* + point de départ.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "0l8yyc",
+    "type": "notion",
+    "recto": "Modaux de possibilité et de probabilité",
+    "verso": "*can*, *may*, *must*.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "c4bowi",
+    "type": "notion",
+    "recto": "Exprimer un regret avec *wish*",
+    "verso": "Prétérit modal pour le présent ; *past perfect* pour le passé.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "04iysf",
+    "type": "vocabulaire",
+    "recto": "Quantifieurs de seconde",
+    "verso": "*much, many, some, any, no*.",
+    "section": "le-nom-et-les-pronoms"
+  },
+  {
+    "id": "f0qu4f",
+    "type": "notion",
+    "recto": "Comparatif et superlatif de *good* et *bad*",
+    "verso": "*better / the best* ; *worse / the worst*.",
+    "section": "le-nom-et-les-pronoms"
+  },
+  {
+    "id": "1voewb",
+    "type": "vocabulaire",
+    "recto": "Pronoms réfléchis",
+    "verso": "*myself, himself, ourselves, themselves*…",
+    "section": "le-nom-et-les-pronoms"
+  },
+  {
+    "id": "heibnr",
+    "type": "notion",
+    "recto": "Relatif qui exprime l’appartenance",
+    "verso": "*whose*.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "w6859e",
+    "type": "notion",
+    "recto": "Hypothèse sur une situation imaginaire",
+    "verso": "*If I were in New York City, I would…*",
+    "section": "la-phrase"
+  },
+  {
+    "id": "0ryptk",
+    "type": "notion",
+    "recto": "Exprimer le but",
+    "verso": "*in order to* + base verbale ; *so as to* + base verbale.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "p3sbkx",
+    "type": "notion",
+    "recto": "Exprimer le moyen",
+    "verso": "*by* + V-ing.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "sce3go",
+    "type": "vocabulaire",
+    "recto": "Connecteurs d’opposition",
+    "verso": "*but, whereas, however, yet, on the one hand… on the other hand*.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "41akr2",
+    "type": "notion",
+    "recto": "Discours indirect de « Do you want to go to the cinema? »",
+    "verso": "*He asked me if I wanted to go to the cinema.*",
+    "section": "la-phrase"
+  }
+]

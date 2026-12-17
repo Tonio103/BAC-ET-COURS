@@ -1,0 +1,106 @@
+[
+  {
+    "id": "meakk8",
+    "question": "Dans le programme de 2025, quel axe est obligatoire en seconde ?",
+    "choix": [
+      "Créer et recréer",
+      "Vivre entre générations",
+      "Défis et transitions",
+      "Les pays du Commonwealth"
+    ],
+    "bonneReponse": 3,
+    "explication": "Cinq axes sur six sont traités, dont obligatoirement l’axe 6, sur le Commonwealth.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "poj88b",
+    "question": "Quel niveau le programme de 2025 vise-t-il en fin de seconde en LVA ?",
+    "choix": [
+      "A2",
+      "B1+",
+      "B2",
+      "C1"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le tableau du programme indique B1+ en LVA et A2+ en LVB.",
+    "section": "les-niveaux-vises"
+  },
+  {
+    "id": "f7rgqg",
+    "question": "Complétez : « I have lived here ___ 2018. »",
+    "choix": [
+      "for",
+      "ago",
+      "since",
+      "during"
+    ],
+    "bonneReponse": 2,
+    "explication": "*since* + point de départ, avec le *present perfect*.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "x5vttr",
+    "question": "Complétez : « I went to London two years ___. »",
+    "choix": [
+      "ago",
+      "since",
+      "for",
+      "yet"
+    ],
+    "bonneReponse": 0,
+    "explication": "*ago* accompagne le prétérit pour une action datée.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "htx38k",
+    "question": "Quelle phrase exprime une hypothèse imaginaire ?",
+    "choix": [
+      "If I travel to New Zealand, I intend to visit…",
+      "If I were in New York City, I would…",
+      "When I was ten, I lived…",
+      "I am going to New York."
+    ],
+    "bonneReponse": 1,
+    "explication": "Prétérit modal (*were*) puis *would* + base verbale.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "423bse",
+    "question": "Quel connecteur exprime l’opposition ?",
+    "choix": [
+      "moreover",
+      "consequently",
+      "whereas",
+      "so"
+    ],
+    "bonneReponse": 2,
+    "explication": "*whereas* fait partie des outils d’opposition et de contraste cités.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "tp49a7",
+    "question": "Quel pronom relatif exprime l’appartenance ?",
+    "choix": [
+      "whose",
+      "who",
+      "that",
+      "whom"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le programme cite *whose* pour exprimer l’appartenance.",
+    "section": "la-phrase"
+  },
+  {
+    "id": "60fiqj",
+    "question": "Comment exprime-t-on le but ?",
+    "choix": [
+      "by + V-ing",
+      "in order to + base verbale",
+      "although + sujet",
+      "since + date"
+    ],
+    "bonneReponse": 1,
+    "explication": "*in order to* et *so as to* + base verbale expriment le but ; *by* + V-ing exprime le moyen.",
+    "section": "la-phrase"
+  }
+]
