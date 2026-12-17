@@ -157,7 +157,7 @@
     "id": "elrv5j",
     "type": "formule",
     "recto": "Avancement maximal",
-    "verso": "$x_{\\max} = \\dfrac{n_i \\text{ du réactif limitant}}{\\text{son coefficient}}$",
+    "verso": "Supposer chaque réactif limitant ($n_f = 0$), calculer $x_{\\max}$ pour chacun ; garder le plus petit.",
     "section": "chimie"
   },
   {

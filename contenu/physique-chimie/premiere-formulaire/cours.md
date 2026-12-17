@@ -63,12 +63,12 @@ Puissance d’un laser : $P = N\,h\,\nu$, avec $N$ le nombre de photons émis pa
 
 ## V. Chimie
 
-(Chapitres « Suivi et modélisation d’un système chimique » et « Titrage avec suivi colorimétrique ».)
+(Chapitres « Suivi et modélisation de l’évolution d’un système chimique » et « Titrage avec suivi colorimétrique ».)
 
 - Quantité consommée ou formée : $n = \text{coefficient} \times x$.
 - Réactif : $n_f = n_i - \text{coefficient} \times x_f$.
 - Produit : $n_f = n_i + \text{coefficient} \times x_f$.
-- Avancement maximal : $x_{\max} = \dfrac{n_i \text{ du réactif limitant}}{\text{son coefficient}}$ (le plus petit des $x_{\max}$ possibles).
+- Avancement maximal : supposer chaque réactif limitant ($n_f = 0$), calculer $x_{\max}$ pour chacun et garder le plus petit. Exemple du cours : $x_{\max 2} = \dfrac{n(\text{S}_2\text{O}_3^{2-})_i}{2}$.
 - Quantité de matière d’une solution : $n = c \times V$ (dans ton chapitre de titrage, $n = c_1 V_E$).
 - Concentration en quantité de matière : $c = \dfrac{n}{V}$, en $\text{mol.L}^{-1}$.
 - Équivalence pour $a\,\text{A} + b\,\text{B}$ : $\dfrac{n(\text{A})_i}{a} = \dfrac{n(\text{B})_{\text{versée}}}{b}$. Exemple du cours : $\dfrac{n(\text{I}_2)_i}{1} = \dfrac{n(\text{S}_2\text{O}_3^{2-})_{\text{versée}}}{2}$.

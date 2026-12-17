@@ -1,38 +1,32 @@
-## Oxydant et réducteur
+## De deux couples à l’équation
 
 ```mermaid
-mindmap
-  root((Oxydoréduction))
-    Oxydant
-      Reçoit des électrons
-      Est réduit
-    Réducteur
-      Donne des électrons
-      Est oxydé
-    Couple Ox / Red
-      Oxydant écrit en premier
+flowchart TD
+  A["Deux couples Ox/Red"] --> B["Réactifs à gauche"]
+  B --> C["Une demi-équation par couple"]
+  C --> D["Multiplier : électrons éliminés"]
+  D --> E["Additionner : équation d’oxydoréduction"]
 ```
+
+Exemple du cours : Cu²⁺ + 2e⁻ = Cu (×3) et Al = Al³⁺ + 3e⁻ (×2).
 
 ## Écrire une demi-équation
 
 ```mermaid
 flowchart TD
-  A[Les deux espèces du couple de part et d’autre du =] --> B[Équilibrer les éléments autres que H et O]
-  B --> C[Équilibrer les O avec des H₂O]
-  C --> D[Équilibrer les H avec des H⁺]
-  D --> E[Équilibrer les charges avec des e⁻]
+  A["Espèces conjuguées de part et d’autre du ="] --> B["Éléments autres que H et O"]
+  B --> C["O avec H₂O"]
+  C --> D["H avec H⁺"]
+  D --> E["Charge avec des e⁻"]
 ```
 
-Exemple : MnO₄⁻ + 8H⁺ + 5e⁻ = Mn²⁺ + 4H₂O.
-
-## Trouver le réactif limitant
+## Trouver l’avancement maximal
 
 ```mermaid
 flowchart TD
-  A[Supposer chaque réactif limitant : quantité finale = 0] --> B[Calculer x_max pour chacun]
-  B --> C[Garder le plus petit x_max]
-  C --> D[Ce réactif est le réactif limitant]
-  D --> E{x_f = x_max ?}
-  E -->|oui| F[Transformation totale]
-  E -->|non| G[Non totale : x_f mesuré à l’état final]
+  A["Hypothèse : ce réactif est limitant"] --> B["Sa quantité finale vaut 0"]
+  B --> C["En déduire x_max pour ce réactif"]
+  C --> D["Comparer les x_max"]
+  D --> E["Le plus petit : x_max et réactif limitant"]
+  D --> F["Tous égaux : mélange stœchiométrique"]
 ```

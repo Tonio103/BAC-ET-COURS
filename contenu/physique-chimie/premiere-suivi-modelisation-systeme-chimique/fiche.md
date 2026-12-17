@@ -1,37 +1,47 @@
-## Vocabulaire
+## I Réactions d’oxydoréduction
 
-**Mole** : un nombre de particules (6,02 × 10²³), pas une masse.
+**Oxydant** : espèce chimique capable de capter un ou plusieurs électrons (ex. : $\text{Cu}^{2+}$).
 
-**Coefficient stœchiométrique** : le grand chiffre devant l’espèce ; rien devant = 1.
+**Réducteur** : espèce chimique capable de céder un ou plusieurs électrons (ex. : Cu).
 
-- Petit chiffre en bas : nombre d’atomes ; signe en haut : charge de l’ion.
-- Réactifs à gauche de la flèche (consommés), produits à droite (formés).
-- Conservation de la matière : les atomes se réarrangent.
+**Couple oxydant / réducteur** : association, notée Ox/Red, d’un oxydant et d’un réducteur conjugués, selon la demi-équation redox $\text{Ox} + n\,\text{e}^- = \text{Red}$ ($n$ : nombre d’électrons échangés).
 
-## Oxydoréduction
+- Dans une demi-équation, conservation des éléments et de la charge électrique.
 
-**Oxydoréduction** : transfert d’électrons entre deux réactifs.
+**Écrire une demi-équation** : les deux espèces conjuguées de part et d’autre du = ; éléments autres que H et O ; O avec $\text{H}_2\text{O}(\text{l})$ ; H avec $\text{H}^+(\text{aq})$ ; charge avec des $\text{e}^-$.
 
-**Oxydant** : reçoit des électrons ; il est réduit.
+- Exemple : $\text{Cr}_2\text{O}_7^{2-} + 14\text{H}^+ + 6\text{e}^- = 2\text{Cr}^{3+} + 7\text{H}_2\text{O}$. Sur la copie, une seule ligne modifiée au fur et à mesure.
 
-**Réducteur** : donne des électrons ; il est oxydé.
+**Réaction d’oxydoréduction** : des électrons sont transférés entre les réactifs ; l’oxydant d’un couple réagit avec le réducteur d’un autre couple.
 
-**Couple redox** : noté Ox / Red, oxydant en premier.
+**Équation d’oxydoréduction** : réactifs à gauche ; on combine les deux demi-équations pour que les électrons n’apparaissent pas dans le bilan.
 
-- Demi-équation : O avec H₂O, H avec H⁺, charges avec e⁻ (du côté de l’oxydant).
-- Équation : égaliser les électrons, additionner, vérifier atomes et charges.
-- Exemple : 3 Cu²⁺(aq) + 2 Al(s) → 3 Cu(s) + 2 Al³⁺(aq).
+- Exemple : (×3 et ×2) $3\,\text{Cu}^{2+} + 2\,\text{Al} \rightarrow 3\,\text{Cu} + 2\,\text{Al}^{3+}$.
 
-## Avancement
+## II Évolution d’un système chimique
 
-**Avancement x** : en mol, le nombre de fois que l’équation a été faite ; le même pour toutes les espèces.
+**Système chimique** : espèces dont les quantités de matière évoluent d’un état initial vers un état final ; cette évolution est la réaction chimique.
 
-$$n_f = n_i - \text{coefficient} \times x_f \quad \text{(réactif)}$$
+- Les réactifs diminuent, les produits augmentent, dans les proportions des nombres stœchiométriques.
 
-$$n_f = n_i + \text{coefficient} \times x_f \quad \text{(produit)}$$
+**Avancement x** : grandeur proportionnelle aux quantités de réactifs consommés et de produits formés (coefficient : nombre stœchiométrique) ; 0 à l’état initial, $x_f$ à l’état final.
 
-**Réactif limitant** : celui qui donne le x_max le plus petit ; il est épuisé.
+**Notation** : $n(X)_Y$, quantité de matière de X à l’état Y.
 
-- x_max = nᵢ du réactif limitant / son coefficient.
-- Totale : x_f = x_max ; non totale : x_f < x_max (mesure à l’état final).
-- n = m / M ; n = C × V ; n = V / V_m.
+**Relations** : réactif $n_f = n_i - \text{coef} \times x_f$ ; produit $n_f = n_i + \text{coef} \times x_f$.
+
+**Tableau d’avancement** : chaque ligne décrit la composition du système dans un état d’avancement donné ; il aide à trouver la composition à l’état final.
+
+## III Transformation totale et non totale
+
+**Avancement maximal** $x_{\max}$ : valeur maximale de $x_f$ d’une transformation totale, à l’épuisement d’un ou de plusieurs réactifs (réactif limitant).
+
+**Trouver** $x_{\max}$ : supposer chaque réactif limitant ($n_f = 0$), calculer $x_{\max}$ pour chacun ; le plus petit donne $x_{\max}$ et le réactif limitant.
+
+**Mélange stœchiométrique** : tous les réactifs sont limitants.
+
+**Transformation non totale** : $x_f < x_{\max}$.
+
+:::hors-cours
+Les énoncés des exercices 1 à 10, cités dans le cours, ne sont pas dans les photos.
+:::

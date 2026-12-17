@@ -3,143 +3,156 @@
     "id": "u0rmjs",
     "question": "Qu’est-ce qu’un oxydant ?",
     "choix": [
-      "Une espèce qui donne des électrons",
-      "Une espèce qui reçoit des électrons",
-      "Une perte d’électrons",
-      "Un atome seul et neutre"
+      "Une espèce capable de céder des électrons",
+      "Une espèce capable de capter un ou plusieurs électrons",
+      "Une espèce qui contient de l’oxygène",
+      "Une espèce qui ne réagit pas"
     ],
     "bonneReponse": 1,
-    "explication": "L’oxydant reçoit (capte) des électrons : il est réduit.",
-    "section": "oxydoreduction-les-definitions"
+    "explication": "Un oxydant est une espèce chimique capable de capter un ou plusieurs électrons.",
+    "section": "couple-oxydant-reducteur"
   },
   {
     "id": "a6utb4",
-    "question": "Dans la demi-équation Al = Al³⁺ + 3e⁻, que fait l’aluminium Al ?",
+    "question": "Dans $\\text{Al}(\\text{s}) = \\text{Al}^{3+}(\\text{aq}) + 3\\text{e}^-$, l’aluminium Al est :",
     "choix": [
-      "Il reçoit 3 électrons : c’est un oxydant",
-      "Il est réduit",
-      "Il donne 3 électrons : c’est un réducteur",
-      "Il ne change pas"
+      "un oxydant, il capte 3 électrons",
+      "un ion",
+      "un réducteur, il cède 3 électrons",
+      "une espèce spectatrice"
     ],
     "bonneReponse": 2,
-    "explication": "Les électrons sont de l’autre côté de Al : il les donne, c’est un réducteur, et il est oxydé.",
-    "section": "oxydoreduction-les-definitions"
+    "explication": "Un réducteur est une espèce chimique capable de céder un ou plusieurs électrons ; ici Al donne Al³⁺ et 3 électrons.",
+    "section": "equation-de-la-reaction-d-oxydoreduction"
   },
   {
     "id": "xvxsm7",
-    "question": "Pour équilibrer les O d’une demi-équation, on ajoute :",
+    "question": "Dans une demi-équation, on assure la conservation de l’élément O avec :",
     "choix": [
-      "des H₂O",
-      "des H⁺",
-      "des e⁻",
-      "des O₂"
+      "l’eau $\\text{H}_2\\text{O}(\\text{l})$",
+      "l’ion $\\text{H}^+(\\text{aq})$",
+      "des électrons",
+      "du dioxygène"
     ],
     "bonneReponse": 0,
-    "explication": "On équilibre les O avec des H₂O, puis les H avec des H⁺, puis les charges avec des e⁻.",
-    "section": "methode-ecrire-une-demi-equation"
+    "explication": "Méthode du cours : O avec l’eau, puis H avec l’ion hydrogène, puis la charge avec des électrons.",
+    "section": "couple-oxydant-reducteur"
+  },
+  {
+    "id": "vfs8f1",
+    "question": "Quelle est la dernière étape pour établir une demi-équation ?",
+    "choix": [
+      "Équilibrer O avec l’eau",
+      "Écrire les deux espèces conjuguées",
+      "Équilibrer H avec H⁺",
+      "Assurer la conservation de la charge avec des électrons"
+    ],
+    "bonneReponse": 3,
+    "explication": "La méthode se termine par la conservation de la charge avec des électrons e⁻.",
+    "section": "couple-oxydant-reducteur"
   },
   {
     "id": "hbqyjd",
-    "question": "Pour combiner deux demi-équations, que faut-il égaliser ?",
+    "question": "On combine deux demi-équations de façon à ce que :",
     "choix": [
-      "Les charges",
-      "Les masses",
-      "Les coefficients des réactifs",
-      "Le nombre d’électrons donnés et reçus"
+      "les électrons n’apparaissent pas dans le bilan",
+      "les deux oxydants soient à gauche",
+      "le nombre d’atomes d’oxygène soit nul",
+      "les coefficients soient tous égaux à 1"
     ],
-    "bonneReponse": 3,
-    "explication": "On multiplie les demi-équations pour avoir autant d’e⁻ donnés que reçus ; ils s’éliminent quand on additionne.",
-    "section": "methode-ecrire-l-equation-d-oxydoreduction"
+    "bonneReponse": 0,
+    "explication": "L’équation est établie en combinant les demi-équations de façon à ce que les électrons n’apparaissent pas dans le bilan.",
+    "section": "equation-de-la-reaction-d-oxydoreduction"
+  },
+  {
+    "id": "wmvjva",
+    "question": "L’oxydant d’un couple redox réagit avec :",
+    "choix": [
+      "l’oxydant d’un autre couple",
+      "le réducteur de son propre couple",
+      "le réducteur d’un autre couple redox",
+      "l’eau uniquement"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le cours : l’oxydant d’un couple redox réagit avec le réducteur d’un autre couple redox.",
+    "section": "equation-de-la-reaction-d-oxydoreduction"
+  },
+  {
+    "id": "o1uwdt",
+    "question": "À l’état initial, l’avancement vaut :",
+    "choix": [
+      "$x_f$",
+      "$x_{\\max}$",
+      "0",
+      "1"
+    ],
+    "bonneReponse": 2,
+    "explication": "À l’état initial, l’avancement est égal à 0 ; à l’état final, il est noté x_f.",
+    "section": "avancement"
   },
   {
     "id": "1ty810",
-    "question": "Pour I₂ + 2 S₂O₃²⁻ → 2 I⁻ + S₄O₆²⁻, quelle est la quantité finale de S₂O₃²⁻ ?",
+    "question": "Pour $\\text{I}_2 + 2\\,\\text{S}_2\\text{O}_3^{2-} \\rightarrow 2\\,\\text{I}^- + \\text{S}_4\\text{O}_6^{2-}$, quelle est la quantité finale de thiosulfate ?",
     "choix": [
-      "n(S₂O₃²⁻)ᵢ − x_f",
-      "n(S₂O₃²⁻)ᵢ − 2x_f",
-      "n(S₂O₃²⁻)ᵢ + 2x_f",
-      "2n(S₂O₃²⁻)ᵢ − x_f"
-    ],
-    "bonneReponse": 1,
-    "explication": "C’est un réactif de coefficient 2 : n_f = nᵢ − 2x_f. Le coefficient multiplie x, jamais n.",
-    "section": "l-avancement-x"
-  },
-  {
-    "id": "1pu7vd",
-    "question": "Au départ, 0,30 mol de I₂ et 0,50 mol de S₂O₃²⁻ (I₂ + 2 S₂O₃²⁻ → …). Quel réactif est limitant ?",
-    "choix": [
-      "I₂, car 0,30 < 0,50",
-      "I₂, avec x_max = 0,30 mol",
-      "Aucun : le mélange est stœchiométrique",
-      "S₂O₃²⁻, avec x_max = 0,25 mol"
+      "$n(\\text{S}_2\\text{O}_3^{2-})_i - x_f$",
+      "$n(\\text{S}_2\\text{O}_3^{2-})_i + 2x_f$",
+      "$2x_f$",
+      "$n(\\text{S}_2\\text{O}_3^{2-})_i - 2x_f$"
     ],
     "bonneReponse": 3,
-    "explication": "I₂ donne x = 0,30 mol et S₂O₃²⁻ donne x = 0,25 mol : le plus petit l’emporte.",
-    "section": "tableau-d-avancement-et-avancement-maximal"
+    "explication": "C’est un réactif de nombre stœchiométrique 2 : n_f = n_i − 2 × x_f.",
+    "section": "avancement"
   },
   {
-    "id": "drvl9o",
-    "question": "Fe³⁺ + 3 HO⁻ → Fe(OH)₃, avec 1,0 mmol de Fe³⁺ et 5,0 mmol de HO⁻ : que vaut x_max ?",
+    "id": "4gm1sg",
+    "question": "Dans un tableau d’avancement, chaque ligne décrit :",
     "choix": [
-      "5,0 mmol",
-      "1,7 mmol",
-      "1,0 mmol",
-      "3,0 mmol"
+      "une espèce chimique",
+      "la composition du système dans un état d’avancement donné",
+      "une demi-équation",
+      "un réactif limitant"
+    ],
+    "bonneReponse": 1,
+    "explication": "Chaque ligne décrit la composition du système dans un état d’avancement donné.",
+    "section": "tableau-d-avancement"
+  },
+  {
+    "id": "8i8bk9",
+    "question": "Si $x_{\\max 1} > x_{\\max 2}$, alors :",
+    "choix": [
+      "$x_{\\max} = x_{\\max 1}$",
+      "le mélange est stœchiométrique",
+      "$x_{\\max} = x_{\\max 2}$",
+      "la transformation est non totale"
     ],
     "bonneReponse": 2,
-    "explication": "Hypothèse Fe³⁺ : 1,0 mmol ; hypothèse HO⁻ : 5,0 / 3 ≈ 1,7 mmol. On garde le plus petit.",
-    "section": "tableau-d-avancement-et-avancement-maximal"
+    "explication": "Le réactif limitant est celui dont l’avancement maximal est le plus petit, donc x_max = x_max2.",
+    "section": "avancement-maximal"
+  },
+  {
+    "id": "0rnnc6",
+    "question": "Le mélange est dit stœchiométrique lorsque :",
+    "choix": [
+      "un seul réactif est limitant",
+      "tous les réactifs sont limitants",
+      "aucun réactif n’est consommé",
+      "les produits sont en excès"
+    ],
+    "bonneReponse": 1,
+    "explication": "Lorsque tous les réactifs sont limitants, le mélange est dit stœchiométrique.",
+    "section": "avancement-maximal"
   },
   {
     "id": "qgbp2a",
-    "question": "Une transformation est non totale quand :",
+    "question": "Une transformation est dite non totale lorsque :",
     "choix": [
-      "x_f < x_max",
-      "x_f = x_max",
-      "tous les réactifs sont limitants",
-      "x vaut 0 à l’état initial"
-    ],
-    "bonneReponse": 0,
-    "explication": "Dans ce cas, x_f se détermine avec une mesure à l’état final (masse, volume…).",
-    "section": "tableau-d-avancement-et-avancement-maximal"
-  },
-  {
-    "id": "h9d6ls",
-    "question": "Que représente l’avancement x ?",
-    "choix": [
-      "La masse de produit formée",
-      "Le nombre de fois que la « recette » de l’équation a été faite, en moles",
-      "Une quantité différente pour chaque espèce",
-      "La charge totale des réactifs"
-    ],
-    "bonneReponse": 1,
-    "explication": "x est un compteur, en moles : il vaut 0 au début et a la même valeur pour toutes les espèces.",
-    "section": "l-avancement-x"
-  },
-  {
-    "id": "buwf94",
-    "question": "Dans une équation, S₄O₆²⁻ est écrit sans rien devant. Que vaut son coefficient ?",
-    "choix": [
-      "4",
-      "6",
-      "1",
-      "2"
-    ],
-    "bonneReponse": 2,
-    "explication": "Rien devant = coefficient 1 ; 4 et 6 sont des indices, 2− est la charge.",
-    "section": "raisonnements-types-et-pieges"
-  },
-  {
-    "id": "8am0h1",
-    "question": "Comment calcule-t-on n à partir d’une solution ?",
-    "choix": [
-      "n = m / M",
-      "n = V / V_m",
-      "n = m × M",
-      "n = C × V, avec V en L"
+      "$x_f = x_{\\max}$",
+      "$x_f = 0$",
+      "$x_f > x_{\\max}$",
+      "$x_f < x_{\\max}$"
     ],
     "bonneReponse": 3,
-    "explication": "Rappel de seconde : n = C × V pour une solution, n = m / M pour une masse, n = V / V_m pour un gaz.",
-    "section": "tableau-d-avancement-et-avancement-maximal"
+    "explication": "Pour une transformation non totale, x_f est inférieur à x_max, qui aurait été atteint si elle avait été totale.",
+    "section": "transformation-non-totale"
   }
 ]
