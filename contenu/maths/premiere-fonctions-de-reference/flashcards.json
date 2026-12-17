@@ -1,0 +1,198 @@
+[
+  {
+    "id": "uol9a7",
+    "type": "definition",
+    "recto": "Fonction paire",
+    "verso": "$f(-x) = f(x)$ ; courbe symétrique par rapport à l’axe des ordonnées.",
+    "section": "fonction-paire-fonction-impaire"
+  },
+  {
+    "id": "fytdtn",
+    "type": "definition",
+    "recto": "Fonction impaire",
+    "verso": "$f(-x) = -f(x)$ ; courbe symétrique par rapport à l’origine.",
+    "section": "fonction-paire-fonction-impaire"
+  },
+  {
+    "id": "qol2ra",
+    "type": "definition",
+    "recto": "Valeur absolue de $x$",
+    "verso": "$x$ si $x \\geqslant 0$, $-x$ si $x < 0$ : la distance entre $x$ et 0.",
+    "section": "la-fonction-valeur-absolue"
+  },
+  {
+    "id": "setdet",
+    "type": "notion",
+    "recto": "Variations de la fonction valeur absolue",
+    "verso": "Décroissante sur $]-\\infty\\,;0]$, croissante sur $[0\\,;+\\infty[$.",
+    "section": "la-fonction-valeur-absolue"
+  },
+  {
+    "id": "hrnzrt",
+    "type": "notion",
+    "recto": "Distance entre deux réels $a$ et $b$",
+    "verso": "$|a - b|$",
+    "section": "la-fonction-valeur-absolue"
+  },
+  {
+    "id": "2xyo3o",
+    "type": "notion",
+    "recto": "Allure de la courbe de la fonction carré",
+    "verso": "Une parabole de sommet l’origine.",
+    "section": "la-fonction-carre"
+  },
+  {
+    "id": "fid7o4",
+    "type": "notion",
+    "recto": "Variations de la fonction carré",
+    "verso": "Décroissante sur $]-\\infty\\,;0]$, croissante sur $[0\\,;+\\infty[$.",
+    "section": "la-fonction-carre"
+  },
+  {
+    "id": "robxbb",
+    "type": "notion",
+    "recto": "Parité de la fonction carré",
+    "verso": "Paire : $(-x)^2 = x^2$.",
+    "section": "la-fonction-carre"
+  },
+  {
+    "id": "wwqd8q",
+    "type": "notion",
+    "recto": "Ensemble de définition de la fonction inverse",
+    "verso": "$\\mathbb{R}^*$ : tous les réels sauf 0.",
+    "section": "la-fonction-inverse"
+  },
+  {
+    "id": "y2jkob",
+    "type": "notion",
+    "recto": "Variations de la fonction inverse",
+    "verso": "Décroissante sur $]-\\infty\\,;0[$ et sur $]0\\,;+\\infty[$ (pas « sur $\\mathbb{R}^*$ »).",
+    "section": "la-fonction-inverse"
+  },
+  {
+    "id": "owmlzb",
+    "type": "notion",
+    "recto": "Signe de la fonction inverse",
+    "verso": "Celui de $x$ : négative pour $x < 0$, positive pour $x > 0$.",
+    "section": "la-fonction-inverse"
+  },
+  {
+    "id": "gkw5hc",
+    "type": "notion",
+    "recto": "Allure de la courbe de la fonction inverse",
+    "verso": "Une hyperbole, en deux morceaux séparés.",
+    "section": "la-fonction-inverse"
+  },
+  {
+    "id": "254cio",
+    "type": "notion",
+    "recto": "Ensemble de définition de la fonction racine carrée",
+    "verso": "$[0\\,;+\\infty[$",
+    "section": "la-fonction-racine-carree"
+  },
+  {
+    "id": "artl77",
+    "type": "notion",
+    "recto": "Variations de la fonction racine carrée",
+    "verso": "Croissante sur $[0\\,;+\\infty[$.",
+    "section": "la-fonction-racine-carree"
+  },
+  {
+    "id": "9g1vn8",
+    "type": "notion",
+    "recto": "Lien entre les courbes de $\\sqrt{x}$ et de $x^2$ sur $[0\\,;+\\infty[$",
+    "verso": "Symétriques par rapport à la droite $y = x$.",
+    "section": "la-fonction-racine-carree"
+  },
+  {
+    "id": "18or8d",
+    "type": "notion",
+    "recto": "Variations et parité de la fonction cube",
+    "verso": "Croissante sur $\\mathbb{R}$, impaire.",
+    "section": "la-fonction-cube"
+  },
+  {
+    "id": "hsqcdg",
+    "type": "notion",
+    "recto": "Signe de la fonction cube",
+    "verso": "Celui de $x$.",
+    "section": "la-fonction-cube"
+  },
+  {
+    "id": "psag9u",
+    "type": "notion",
+    "recto": "Comparer $f(a)$ et $f(b)$ quand $f$ est décroissante sur un intervalle contenant $a < b$",
+    "verso": "L’ordre est inversé : $f(a) \\geqslant f(b)$.",
+    "section": "comparer-deux-images"
+  },
+  {
+    "id": "3eyw58",
+    "type": "notion",
+    "recto": "Ordre de $x$, $x^2$, $x^3$ pour $0 \\leqslant x \\leqslant 1$",
+    "verso": "$x^3 \\leqslant x^2 \\leqslant x$",
+    "section": "position-des-courbes-de-x-x-et-x-pour-x-positif"
+  },
+  {
+    "id": "6nrvhn",
+    "type": "notion",
+    "recto": "Ordre de $x$, $x^2$, $x^3$ pour $x \\geqslant 1$",
+    "verso": "$x \\leqslant x^2 \\leqslant x^3$",
+    "section": "position-des-courbes-de-x-x-et-x-pour-x-positif"
+  },
+  {
+    "id": "ic7ol8",
+    "type": "notion",
+    "recto": "Solutions de $x^2 = k$ avec $k > 0$",
+    "verso": "$x = -\\sqrt{k}$ ou $x = \\sqrt{k}$.",
+    "section": "resoudre-des-equations-et-des-inequations"
+  },
+  {
+    "id": "vxzonp",
+    "type": "notion",
+    "recto": "Solutions de $x^2 = k$ avec $k < 0$",
+    "verso": "Aucune : un carré est positif ou nul.",
+    "section": "resoudre-des-equations-et-des-inequations"
+  },
+  {
+    "id": "52wsaz",
+    "type": "notion",
+    "recto": "Solutions de $x^2 < k$ avec $k > 0$",
+    "verso": "Les $x$ de $]-\\sqrt{k}\\,;\\sqrt{k}[$.",
+    "section": "resoudre-des-equations-et-des-inequations"
+  },
+  {
+    "id": "v0bnhy",
+    "type": "notion",
+    "recto": "Solution de $\\sqrt{x} = k$ avec $k \\geqslant 0$",
+    "verso": "$x = k^2$",
+    "section": "resoudre-des-equations-et-des-inequations"
+  },
+  {
+    "id": "afuzkv",
+    "type": "formule",
+    "recto": "Dérivée de $x^2$ ; de $x^3$",
+    "verso": "$2x$ ; $3x^2$",
+    "section": "en-premiere-leurs-derivees"
+  },
+  {
+    "id": "36mc7x",
+    "type": "formule",
+    "recto": "Dérivée de $\\dfrac{1}{x}$",
+    "verso": "$-\\dfrac{1}{x^2}$, pour $x \\neq 0$",
+    "section": "en-premiere-leurs-derivees"
+  },
+  {
+    "id": "nl7ir2",
+    "type": "formule",
+    "recto": "Dérivée de $\\sqrt{x}$",
+    "verso": "$\\dfrac{1}{2\\sqrt{x}}$, pour $x > 0$",
+    "section": "en-premiere-leurs-derivees"
+  },
+  {
+    "id": "kxrvyp",
+    "type": "notion",
+    "recto": "Deux fonctions de référence non dérivables en 0",
+    "verso": "Racine carrée et valeur absolue.",
+    "section": "en-premiere-leurs-derivees"
+  }
+]

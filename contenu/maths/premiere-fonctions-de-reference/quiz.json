@@ -1,0 +1,106 @@
+[
+  {
+    "id": "x4ohik",
+    "question": "Sur quel ensemble la fonction racine carrée est-elle définie ?",
+    "choix": [
+      "$[0\\,;+\\infty[$",
+      "$\\mathbb{R}$",
+      "$]0\\,;+\\infty[$",
+      "$\\mathbb{R}^*$"
+    ],
+    "bonneReponse": 0,
+    "explication": "On ne peut prendre la racine carrée que d’un nombre positif ou nul, 0 compris.",
+    "section": "la-fonction-racine-carree"
+  },
+  {
+    "id": "drt09l",
+    "question": "Quelle phrase sur la fonction inverse est juste ?",
+    "choix": [
+      "Elle est décroissante sur $\\mathbb{R}^*$",
+      "Elle est décroissante sur chacun des intervalles où elle est définie",
+      "Elle est croissante sur $]0\\,;+\\infty[$",
+      "Elle est paire"
+    ],
+    "bonneReponse": 1,
+    "explication": "Elle décroît sur $]-\\infty\\,;0[$ et sur $]0\\,;+\\infty[$ séparément : $-1 < 1$ mais $\\frac{1}{-1} < \\frac{1}{1}$.",
+    "section": "la-fonction-inverse"
+  },
+  {
+    "id": "2a7elc",
+    "question": "Laquelle de ces fonctions est impaire ?",
+    "choix": [
+      "Carré",
+      "Valeur absolue",
+      "Cube",
+      "Racine carrée"
+    ],
+    "bonneReponse": 2,
+    "explication": "$(-x)^3 = -x^3$ : la fonction cube est impaire.",
+    "section": "la-fonction-cube"
+  },
+  {
+    "id": "a571c2",
+    "question": "Que vaut $|-7|$ ?",
+    "choix": [
+      "$-7$",
+      "0",
+      "49",
+      "7"
+    ],
+    "bonneReponse": 3,
+    "explication": "La valeur absolue est une distance à 0 : elle est toujours positive ou nulle.",
+    "section": "la-fonction-valeur-absolue"
+  },
+  {
+    "id": "9gkas3",
+    "question": "Comparer $\\frac{1}{3}$ et $\\frac{1}{5}$ sans calculer :",
+    "choix": [
+      "$\\frac{1}{3} > \\frac{1}{5}$, car la fonction inverse est décroissante sur $]0\\,;+\\infty[$",
+      "$\\frac{1}{3} < \\frac{1}{5}$, car $3 < 5$",
+      "Ils sont égaux",
+      "On ne peut pas comparer"
+    ],
+    "bonneReponse": 0,
+    "explication": "3 et 5 sont dans $]0\\,;+\\infty[$, où la fonction inverse décroît : l’ordre est inversé.",
+    "section": "comparer-deux-images"
+  },
+  {
+    "id": "86yb3t",
+    "question": "Pour $x = 0{,}5$, quel est le plus grand nombre ?",
+    "choix": [
+      "$x^3$",
+      "$x$",
+      "$x^2$",
+      "Ils sont égaux"
+    ],
+    "bonneReponse": 1,
+    "explication": "Entre 0 et 1, $x^3 \\leqslant x^2 \\leqslant x$ : ici 0,125 < 0,25 < 0,5.",
+    "section": "position-des-courbes-de-x-x-et-x-pour-x-positif"
+  },
+  {
+    "id": "a860gp",
+    "question": "Quelles sont les solutions de $x^2 = 16$ ?",
+    "choix": [
+      "Seulement 4",
+      "Seulement 8",
+      "$-4$ et 4",
+      "Aucune"
+    ],
+    "bonneReponse": 2,
+    "explication": "$k = 16 > 0$ : deux solutions, $-\\sqrt{16} = -4$ et $\\sqrt{16} = 4$.",
+    "section": "resoudre-des-equations-et-des-inequations"
+  },
+  {
+    "id": "bu1yvg",
+    "question": "Quelle est la dérivée de la fonction inverse ?",
+    "choix": [
+      "$\\frac{1}{x^2}$",
+      "$-x^2$",
+      "$2x$",
+      "$-\\frac{1}{x^2}$"
+    ],
+    "bonneReponse": 3,
+    "explication": "Pour $x \\neq 0$, la dérivée de $\\frac{1}{x}$ est $-\\frac{1}{x^2}$.",
+    "section": "en-premiere-leurs-derivees"
+  }
+]
