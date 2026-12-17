@@ -1,0 +1,177 @@
+[
+  {
+    "id": "53nugm",
+    "type": "definition",
+    "recto": "Radioactivité",
+    "verso": "Désintégration spontanée d’un noyau instable, qui se transforme en émettant un rayonnement.",
+    "section": "des-noyaux-instables"
+  },
+  {
+    "id": "apqef3",
+    "type": "notion",
+    "recto": "Radioactivité alpha, bêta, gamma : qu’est-ce qui est émis ?",
+    "verso": "Alpha : un noyau d’hélium. Bêta : un électron. Gamma : un photon.",
+    "section": "des-noyaux-instables"
+  },
+  {
+    "id": "upjsfv",
+    "type": "notion",
+    "recto": "Peut-on prévoir l’instant où un noyau donné se désintègre ?",
+    "verso": "Non : pour un noyau, cet instant est aléatoire.",
+    "section": "un-phenomene-aleatoire-pour-un-noyau"
+  },
+  {
+    "id": "i8tdlm",
+    "type": "notion",
+    "recto": "Que veut dire « un noyau instable ne vieillit pas » ?",
+    "verso": "Sa probabilité de se désintégrer pendant une durée donnée reste la même au cours du temps.",
+    "section": "un-phenomene-aleatoire-pour-un-noyau"
+  },
+  {
+    "id": "owwcpc",
+    "type": "notion",
+    "recto": "Pourquoi l’évolution d’un échantillon est-elle prévisible ?",
+    "verso": "Il contient un nombre immense de noyaux (de l’ordre de $6 \\times 10^{23}$).",
+    "section": "une-loi-previsible-pour-un-echantillon"
+  },
+  {
+    "id": "q36x8b",
+    "type": "notion",
+    "recto": "Sur une courte durée, à quoi est proportionnel le nombre de désintégrations ?",
+    "verso": "Au nombre de noyaux présents et à la durée d’observation.",
+    "section": "une-loi-previsible-pour-un-echantillon"
+  },
+  {
+    "id": "ee9lvi",
+    "type": "definition",
+    "recto": "Demi-vie d’un noyau radioactif",
+    "verso": "Durée pour que la moitié des noyaux initialement présents dans un échantillon macroscopique se soit désintégrée.",
+    "section": "definition"
+  },
+  {
+    "id": "1u1qs4",
+    "type": "notion",
+    "recto": "La demi-vie dépend-elle de l’instant où l’on commence à compter ?",
+    "verso": "Non : les noyaux ne vieillissent pas. Elle est caractéristique du noyau.",
+    "section": "definition"
+  },
+  {
+    "id": "scyl8y",
+    "type": "notion",
+    "recto": "Demi-vie du carbone 14",
+    "verso": "5 730 ans.",
+    "section": "des-valeurs-tres-differentes"
+  },
+  {
+    "id": "y70b8b",
+    "type": "notion",
+    "recto": "Demi-vie de l’iode 131",
+    "verso": "8 jours.",
+    "section": "des-valeurs-tres-differentes"
+  },
+  {
+    "id": "q8sj0g",
+    "type": "notion",
+    "recto": "Demi-vie de l’uranium 238",
+    "verso": "$4{,}5 \\times 10^{9}$ ans.",
+    "section": "des-valeurs-tres-differentes"
+  },
+  {
+    "id": "tnfaor",
+    "type": "formule",
+    "recto": "Noyaux restants au bout de $n$ demi-vies",
+    "verso": "$\\dfrac{N_0}{2^n}$",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "qya77t",
+    "type": "notion",
+    "recto": "Quelle suite forment les nombres de noyaux restants, demi-vie après demi-vie ?",
+    "verso": "Une suite géométrique de raison $\\dfrac{1}{2}$.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "rhgi2l",
+    "type": "notion",
+    "recto": "Proportion de noyaux restants après 3 demi-vies",
+    "verso": "$\\dfrac{1}{8}$, soit 0,125.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "gft9e7",
+    "type": "formule",
+    "recto": "Nombre de demi-vies écoulées",
+    "verso": "$n = \\dfrac{\\text{durée}}{\\text{demi-vie}}$, les deux dans la même unité.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "12xehw",
+    "type": "notion",
+    "recto": "Lire une demi-vie sur une courbe : quelle ordonnée chercher ?",
+    "verso": "$\\dfrac{N_0}{2}$ : on rejoint la courbe, puis on lit la date sur l’axe horizontal.",
+    "section": "lire-une-demi-vie-sur-un-graphique"
+  },
+  {
+    "id": "dy4tb8",
+    "type": "notion",
+    "recto": "Comment vérifier une demi-vie lue sur un graphique ?",
+    "verso": "Passer de $\\dfrac{N_0}{2}$ à $\\dfrac{N_0}{4}$ doit prendre la même durée.",
+    "section": "lire-une-demi-vie-sur-un-graphique"
+  },
+  {
+    "id": "gs0dra",
+    "type": "notion",
+    "recto": "Pourquoi le carbone 14 d’un être vivant diminue-t-il après sa mort ?",
+    "verso": "Son carbone n’est plus renouvelé : le carbone 14 se désintègre sans être remplacé.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "o4j97h",
+    "type": "notion",
+    "recto": "Proportion de carbone 14 dans ce qui est en contact avec l’atmosphère",
+    "verso": "Environ $1{,}3 \\times 10^{-12}$ noyau de carbone 14 pour 1 noyau de carbone 12.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "ejemxc",
+    "type": "notion",
+    "recto": "Limite de la datation au carbone 14",
+    "verso": "Environ 30 000 ans : au-delà, il en reste trop peu pour le compter.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "entsyp",
+    "type": "notion",
+    "recto": "Âge de la Terre et comment on l’a déterminé",
+    "verso": "$4{,}57 \\times 10^{9}$ ans, grâce aux noyaux radioactifs des minéraux.",
+    "section": "l-age-de-la-terre"
+  },
+  {
+    "id": "lm48iq",
+    "type": "notion",
+    "recto": "Deux usages médicaux des noyaux radioactifs",
+    "verso": "Établir des diagnostics et soigner.",
+    "section": "usages-et-precautions"
+  },
+  {
+    "id": "jexc5a",
+    "type": "date",
+    "recto": "Découverte de la radioactivité par Becquerel",
+    "verso": "1896, avec des sels d’uranium.",
+    "section": "reperes-historiques"
+  },
+  {
+    "id": "tksgws",
+    "type": "date",
+    "recto": "Le mot « radioactivité » est proposé par Pierre et Marie Curie",
+    "verso": "1898.",
+    "section": "reperes-historiques"
+  },
+  {
+    "id": "dxbcn1",
+    "type": "date",
+    "recto": "Radioactivité artificielle (Irène Curie et Frédéric Joliot)",
+    "verso": "1934.",
+    "section": "reperes-historiques"
+  }
+]

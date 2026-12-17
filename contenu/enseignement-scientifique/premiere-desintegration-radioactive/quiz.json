@@ -1,0 +1,106 @@
+[
+  {
+    "id": "hj9d4n",
+    "question": "Que peut-on dire de l’instant où un noyau radioactif donné se désintègre ?",
+    "choix": [
+      "Il est aléatoire",
+      "Il est égal à la demi-vie",
+      "Il dépend de l’âge du noyau",
+      "Il est le même pour tous les noyaux"
+    ],
+    "bonneReponse": 0,
+    "explication": "Pour un noyau individuel, l’instant de désintégration est aléatoire : seul un grand nombre de noyaux a une évolution prévisible.",
+    "section": "un-phenomene-aleatoire-pour-un-noyau"
+  },
+  {
+    "id": "1ot719",
+    "question": "Quelle est la définition de la demi-vie ?",
+    "choix": [
+      "La moitié de la durée de vie d’un noyau",
+      "La durée pour que la moitié des noyaux initialement présents se soit désintégrée",
+      "La durée pour que tous les noyaux se désintègrent",
+      "L’âge moyen des noyaux d’un échantillon"
+    ],
+    "bonneReponse": 1,
+    "explication": "La demi-vie est la durée nécessaire pour que la moitié des noyaux initialement présents dans un échantillon macroscopique se soit désintégrée.",
+    "section": "definition"
+  },
+  {
+    "id": "41jb4d",
+    "question": "Un échantillon contient 12 000 noyaux. Combien en reste-t-il après 2 demi-vies ?",
+    "choix": [
+      "6 000",
+      "4 000",
+      "3 000",
+      "0"
+    ],
+    "bonneReponse": 2,
+    "explication": "Après 2 demi-vies, on divise par $2^2 = 4$ : 12 000 / 4 = 3 000.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "qwtifp",
+    "question": "L’iode 131 a une demi-vie de 8 jours. Combien de demi-vies se sont écoulées en 32 jours ?",
+    "choix": [
+      "2",
+      "8",
+      "32",
+      "4"
+    ],
+    "bonneReponse": 3,
+    "explication": "$n = 32 / 8 = 4$ demi-vies.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "nscnt2",
+    "question": "Sur la courbe du nombre de noyaux restants, quelle valeur lit-on sur l’axe vertical pour trouver la demi-vie ?",
+    "choix": [
+      "$\\dfrac{N_0}{2}$",
+      "$N_0$",
+      "$2 N_0$",
+      "0"
+    ],
+    "bonneReponse": 0,
+    "explication": "On repère la moitié du nombre initial, on rejoint la courbe, puis on lit la date sur l’axe horizontal.",
+    "section": "lire-une-demi-vie-sur-un-graphique"
+  },
+  {
+    "id": "3scve8",
+    "question": "Un bois ancien contient 4 fois moins de carbone 14 qu’un bois actuel. Quel est son âge ?",
+    "choix": [
+      "5 730 ans",
+      "11 460 ans",
+      "22 920 ans",
+      "1 432 ans"
+    ],
+    "bonneReponse": 1,
+    "explication": "$4 = 2^2$ : 2 demi-vies de 5 730 ans, soit 11 460 ans.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "aeyqgm",
+    "question": "Pourquoi ne peut-on plus dater au carbone 14 au-delà d’environ 30 000 ans ?",
+    "choix": [
+      "Le carbone 12 a disparu",
+      "La demi-vie change avec le temps",
+      "Il reste trop peu de carbone 14 pour le compter",
+      "Les os ne contiennent pas de carbone"
+    ],
+    "bonneReponse": 2,
+    "explication": "Au-delà d’environ 30 000 ans, la plupart des noyaux de carbone 14 se sont désintégrés.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "1cbxkh",
+    "question": "Qui a découvert la radioactivité, en 1896 ?",
+    "choix": [
+      "Marie Curie",
+      "Frédéric Joliot",
+      "Irène Curie",
+      "Henri Becquerel"
+    ],
+    "bonneReponse": 3,
+    "explication": "Henri Becquerel l’a découverte en 1896 en travaillant sur des sels d’uranium.",
+    "section": "reperes-historiques"
+  }
+]

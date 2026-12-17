@@ -32,5 +32,5 @@
 - Soleil : fusion de l’hydrogène en hélium, décrite par Hans Bethe (prix Nobel 1967).
 
 :::hors-cours
-Tout ce chapitre vient de sources, pas de ton cours : deux ressources officielles d’Éduscol et le programme (liste en haut de la page). La partie 1.1 du programme traite aussi la radioactivité et la demi-vie, qui ne sont pas dans ce chapitre.
+Tout ce chapitre vient de sources, pas de ton cours : deux ressources officielles d’Éduscol et le programme (liste en haut de la page). La partie 1.1 du programme traite aussi la radioactivité et la demi-vie : elles sont dans le chapitre « La désintégration radioactive et la demi-vie ».
 :::

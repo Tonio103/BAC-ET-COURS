@@ -1,0 +1,31 @@
+{
+  "matiere": "enseignement-scientifique",
+  "niveau": "premiere",
+  "titre": "La désintégration radioactive et la demi-vie",
+  "ordre": 3,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Les mathématiques de l’enseignement scientifique : la désintégration radioactive",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "juin 2019",
+      "url": "https://eduscol.education.fr/document/25345/download",
+      "consulte": "2026-12-16"
+    },
+    {
+      "titre": "L’essentiel sur l’énergie nucléaire",
+      "auteur": "Ministère de l’Éducation nationale, Éduscol",
+      "date": "janvier 2021",
+      "url": "https://eduscol.education.fr/document/5168/download",
+      "consulte": "2026-12-16"
+    },
+    {
+      "titre": "Programme d’enseignement scientifique de première générale, parties 1.1 et 3.2",
+      "auteur": "Bulletin officiel n° 25 du 22 juin 2023",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Annexe%20%E2%80%93%20Programme%20d%E2%80%99enseignement%20scientifique%20de%20%20premi%C3%A8re%20g%C3%A9n%C3%A9rale-365055.pdf",
+      "consulte": "2026-12-16"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-16"
+}
