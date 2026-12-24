@@ -1,0 +1,44 @@
+{
+  "matiere": "francais",
+  "sources": [],
+  "textes": [
+    {
+      "id": "k9r4oo",
+      "numero": 1,
+      "titre": "La harangue",
+      "auteur": "La Boétie",
+      "oeuvre": "*Discours de la servitude volontaire*",
+      "chapitre": "francais/premiere-la-boetie-analyse-la-harangue",
+      "section": "l-essentiel"
+    },
+    {
+      "id": "vs66cy",
+      "numero": 2,
+      "titre": "L’habitude, première cause de la servitude volontaire",
+      "auteur": "La Boétie",
+      "oeuvre": "*Discours de la servitude volontaire*",
+      "chapitre": "francais/premiere-la-boetie-analyse-l-habitude",
+      "section": "l-essentiel"
+    },
+    {
+      "id": "rc53dm",
+      "numero": 3,
+      "titre": "L’amitié du tyran",
+      "auteur": "La Boétie",
+      "oeuvre": "*Discours de la servitude volontaire*",
+      "chapitre": "francais/premiere-la-boetie-analyse-l-amitie-du-tyran",
+      "section": "introduction"
+    }
+  ],
+  "oeuvres": [
+    {
+      "id": "xvyhpi",
+      "titre": "*Discours de la servitude volontaire*",
+      "auteur": "La Boétie",
+      "parcours": "« Défendre » et « entretenir » la liberté",
+      "nature": "Essai",
+      "chapitre": "francais/premiere-la-boetie-discours-servitude-volontaire",
+      "resume": "le-discours-en-bref"
+    }
+  ]
+}
