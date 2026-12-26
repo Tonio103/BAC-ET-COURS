@@ -52,13 +52,13 @@
 ## Conclusion
 
 - Scène agonistique : deux réponses à l’imperfection humaine, la fuite (Camille) ou l’acceptation lucide des passions (Perdican). Faux dénouement.
-- Les deux dernières phrases viennent d’une lettre de Musset à George Sand.
+- Les deux dernières phrases sont reprises telles quelles d’une lettre de la correspondance de Musset et George Sand (voir plus bas).
 - Parole essentielle du sentiment contre parole des « leçons ».
 
 :::hors-cours
 - Le cours écrit « captato benevolentiae » ; l’orthographe habituelle est « captatio benevolentiae », comme dans tes fiches sur La Boétie.
 - « Alphonse de La Martine » (page 13) s’écrit d’habitude « Lamartine ».
 - « Mémoire d’outre-Tombe » (page 20) : le titre de Chateaubriand s’écrit d’habitude *Mémoires d’outre-tombe*.
-- Le cours pose lui-même la question « date ? » pour la lettre à George Sand : aucune date n’a été ajoutée.
+- La lettre (le cours demande « date ? ») : elle date du 12 mai 1834, et c’est George Sand qui l’a écrite à Musset, alors que le cours dit l’inverse. Elle y écrit : « J’ai souffert souvent, je me suis trompé quelquefois, mais j’ai aimé ; c’est moi qui ai vécu, et non pas un être factice, créé par mon orgueil et mon ennui ». Musset a placé ces phrases dans la bouche de Perdican ; la pièce a paru le 1er juillet 1834 dans la *Revue des Deux Mondes*. Source : George Sand, *Lettres à Alfred de Musset et à Sainte-Beuve*, éd. S. Rocheblave, Calmann Lévy, 1897, introduction, p. XXVII ([page lue sur Wikisource](https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/43), le 26 décembre 2026). À confirmer avec ton prof.
 - Plusieurs passages sont à vérifier sur ton classeur : trois espaces laissés vides (pages 6, 19 et 24) et quelques mots difficiles à lire, signalés dans l’onglet Cours.
 :::

@@ -134,12 +134,12 @@
     "question": "D’où viennent les deux dernières phrases de la tirade ?",
     "choix": [
       "D’un poème de *Les Nuits*",
-      "D’une lettre de Musset à George Sand",
+      "D’une lettre de la correspondance de Musset et George Sand",
       "De *La Confession d’un enfant du siècle*",
       "D’une pièce de Hugo"
     ],
     "bonneReponse": 1,
-    "explication": "Musset les reprend telles quelles d’une lettre qu’il adresse à George Sand.",
+    "explication": "Musset reprend telles quelles ces phrases d’une lettre de sa correspondance avec George Sand ; qui l’a écrite est précisé en bas de la fiche.",
     "section": "conclusion"
   }
 ]
