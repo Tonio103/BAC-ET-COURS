@@ -10,7 +10,14 @@
       "titre": "Oral blanc – La Boétie, l’illusion de l’amitié du tyran",
       "auteur": "Claude, d’après le cours de ton professeur",
       "date": "1er décembre 2026"
+    },
+    {
+      "titre": "Discours de la servitude volontaire, texte établi par Paul Bonnefon (Bossard)",
+      "auteur": "Étienne de La Boétie",
+      "date": "1922",
+      "url": "https://fr.wikisource.org/wiki/Discours_de_la_servitude_volontaire/%C3%89dition_1922/Discours",
+      "consulte": "2026-12-26"
     }
   ],
-  "derniereMiseAJour": "2026-12-14"
+  "derniereMiseAJour": "2026-12-26"
 }
