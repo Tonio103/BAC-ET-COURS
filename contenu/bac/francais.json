@@ -3,8 +3,17 @@
   "sources": [],
   "textes": [
     {
-      "id": "k9r4oo",
+      "id": "35yi0m",
       "numero": 1,
+      "titre": "Acte II, scène 5",
+      "auteur": "Alfred de Musset",
+      "oeuvre": "*On ne badine pas avec l’amour*",
+      "chapitre": "francais/premiere-musset-analyse-on-ne-badine-pas-avec-l-amour",
+      "section": "introduction"
+    },
+    {
+      "id": "k9r4oo",
+      "numero": 2,
       "titre": "La harangue",
       "auteur": "La Boétie",
       "oeuvre": "*Discours de la servitude volontaire*",
@@ -13,7 +22,7 @@
     },
     {
       "id": "vs66cy",
-      "numero": 2,
+      "numero": 3,
       "titre": "L’habitude, première cause de la servitude volontaire",
       "auteur": "La Boétie",
       "oeuvre": "*Discours de la servitude volontaire*",
@@ -22,7 +31,7 @@
     },
     {
       "id": "rc53dm",
-      "numero": 3,
+      "numero": 4,
       "titre": "L’amitié du tyran",
       "auteur": "La Boétie",
       "oeuvre": "*Discours de la servitude volontaire*",

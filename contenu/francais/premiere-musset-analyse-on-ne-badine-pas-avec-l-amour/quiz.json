@@ -1,0 +1,145 @@
+[
+  {
+    "id": "psilwt",
+    "question": "En quelle année Musset écrit-il *On ne badine pas avec l’amour* ?",
+    "choix": [
+      "1830",
+      "1834",
+      "1836",
+      "1857"
+    ],
+    "bonneReponse": 1,
+    "explication": "Le cours : il l’écrit à 24 ans, en 1834.",
+    "section": "introduction"
+  },
+  {
+    "id": "ot6ppp",
+    "question": "Pourquoi la réplique de Camille (l. 1) a-t-elle une fonction dramaturgique ?",
+    "choix": [
+      "Elle fait avancer l’action",
+      "Elle annonce le dénouement",
+      "Elle renseigne sur le ton de la réplique précédente de Perdican",
+      "Elle résume la scène"
+    ],
+    "bonneReponse": 2,
+    "explication": "C’est une indication de mise en scène sur la tonalité de la réplique précédente : une didascalie interne.",
+    "section": "cmt-perdican-oppose-a-travers-une-captato-benevolentiae-une-critique-vehemente-satire-de-l-education-des-jeunes-filles-au-couvent-l-1-8"
+  },
+  {
+    "id": "y7e60y",
+    "question": "Selon Perdican, quel mensonge est « pis encore » ?",
+    "choix": [
+      "Le mensonge de l’amour divin",
+      "Le mensonge des hommes",
+      "Le mensonge des livres",
+      "Le mensonge de l’enfance"
+    ],
+    "bonneReponse": 0,
+    "explication": "Il établit une hiérarchie : le mensonge de l’amour divin est pire que celui de l’amour des hommes.",
+    "section": "cmt-perdican-oppose-a-travers-une-captato-benevolentiae-une-critique-vehemente-satire-de-l-education-des-jeunes-filles-au-couvent-l-1-8"
+  },
+  {
+    "id": "a7wnly",
+    "question": "Quel temps exprime le sursaut de Camille (« ton cœur a battu ») ?",
+    "choix": [
+      "L’imparfait",
+      "Le présent",
+      "Le passé simple",
+      "Le passé composé"
+    ],
+    "bonneReponse": 3,
+    "explication": "Le passé composé marque un passé proche dont on mesure les effets dans le présent.",
+    "section": "2eme-mvmt-l-8-12-rhetorique-sentiment"
+  },
+  {
+    "id": "07vtts",
+    "question": "Que représente le « masque de plâtre » (l. 10) ?",
+    "choix": [
+      "La vieillesse de la tante",
+      "L’hypocrisie apprise au couvent",
+      "La colère de Perdican",
+      "La beauté de Camille"
+    ],
+    "bonneReponse": 1,
+    "explication": "Métaphore de l’hypocrisie : un mode inauthentique d’être au monde, factice et mortifère.",
+    "section": "2eme-mvmt-l-8-12-rhetorique-sentiment"
+  },
+  {
+    "id": "9vv6je",
+    "question": "Quel procédé dans « ces femmes ont bien parlé » ?",
+    "choix": [
+      "Le chiasme",
+      "L’anaphore",
+      "L’hyperbole",
+      "L’antiphrase"
+    ],
+    "bonneReponse": 3,
+    "explication": "L’éloge des religieuses est ironique : il dit le contraire de la critique faite avant.",
+    "section": "discours-volontiers-ironique-et-parodique-dans-lequel-p-dresse-un-tableau-sombre-terrible-de-l-ame-humaine-tout-en-mettant-en-scene-sa-rupture-avec-c"
+  },
+  {
+    "id": "yg6s1p",
+    "question": "Combien d’adjectifs péjoratifs Perdican attribue-t-il aux femmes ?",
+    "choix": [
+      "3",
+      "5",
+      "7",
+      "9"
+    ],
+    "bonneReponse": 1,
+    "explication": "9 pour les hommes, 5 pour les femmes : une double énumération, un discours misanthrope.",
+    "section": "discours-volontiers-ironique-et-parodique-dans-lequel-p-dresse-un-tableau-sombre-terrible-de-l-ame-humaine-tout-en-mettant-en-scene-sa-rupture-avec-c"
+  },
+  {
+    "id": "rowht3",
+    "question": "Quelle tournure met en valeur « l’union de deux de ces êtres » ?",
+    "choix": [
+      "Une question rhétorique",
+      "Une négation lexicale",
+      "Deux présentatifs, « il y a » et « c’est »",
+      "Une prétérition"
+    ],
+    "bonneReponse": 2,
+    "explication": "Une construction emphatique avec deux présentatifs (l. 22).",
+    "section": "eloge-de-l-amour-c-seule-experience-susceptible-de-donner-du-sens-a-notre-existence-ds-un-monde-imparfait"
+  },
+  {
+    "id": "u80vos",
+    "question": "Pourquoi Perdican dit-il « mon orgueil et mon ennui » ?",
+    "choix": [
+      "Pour critiquer Camille sans dire « ton »",
+      "Pour avouer ses propres fautes",
+      "Pour parler du baron",
+      "Pour citer les religieuses"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le personnage fictif prend en charge l’orgueil et l’ennui : Perdican contourne l’attaque directe.",
+    "section": "eloge-de-l-amour-c-seule-experience-susceptible-de-donner-du-sens-a-notre-existence-ds-un-monde-imparfait"
+  },
+  {
+    "id": "cmaunz",
+    "question": "Quelle réponse à l’imperfection humaine Perdican défend-il ?",
+    "choix": [
+      "La fuite au couvent",
+      "La maîtrise libertine des passions",
+      "L’acceptation lucide des passions",
+      "La foi en un amour parfait"
+    ],
+    "bonneReponse": 2,
+    "explication": "Pour Perdican, accepter les passions et leurs imperfections donne un sens à l’existence.",
+    "section": "conclusion"
+  },
+  {
+    "id": "kqzo2s",
+    "question": "D’où viennent les deux dernières phrases de la tirade ?",
+    "choix": [
+      "D’un poème de *Les Nuits*",
+      "D’une lettre de Musset à George Sand",
+      "De *La Confession d’un enfant du siècle*",
+      "D’une pièce de Hugo"
+    ],
+    "bonneReponse": 1,
+    "explication": "Musset les reprend telles quelles d’une lettre qu’il adresse à George Sand.",
+    "section": "conclusion"
+  }
+]
