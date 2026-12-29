@@ -47,7 +47,7 @@ $\vec{F}_{2/1} = -k\,\dfrac{q_1 q_2}{d^2}\,\vec{u}$ et la force de 2 vers 1 vaut
 
 Exercice 2
 
-(en marge : $e$ = charge proton ; $-e$ = charge électron ; $v$ son dans l’air $= 3{,}4 \times 10^2\ \text{m.s}^{-1}$ ; vitesse lum. [incertain : dans le vide / vide air] $= 3{,}00 \times 10^8\ \text{m.s}^{-1}$ ; $\rho$ eau $= 1{,}0\ \text{kg.L}^{-1}$ ; ions : chlorure = Cl⁻, sodium = Na⁺, hydrogène = H⁺, hydroxyde = HO⁻, fluorure = F⁻, potassium = K⁺)
+(en marge : $e$ = charge proton ; $-e$ = charge électron ; $v$ son dans l’air $= 3{,}4 \times 10^2\ \text{m.s}^{-1}$ ; vitesse lum. vide et air $= 3{,}00 \times 10^8\ \text{m.s}^{-1}$ ; $\rho$ eau $= 1{,}0\ \text{kg.L}^{-1}$ ; ions : chlorure = Cl⁻, sodium = Na⁺, hydrogène = H⁺, hydroxyde = HO⁻, fluorure = F⁻, potassium = K⁺)
 
 <!-- page 2 -->
 
@@ -125,4 +125,6 @@ Exercice 6
 
 Exercice 7
 
-(en marge : $\vec{F}_e = -e \times \vec{E}$ ; $F_e = |-e| \times E =$ [incertain : 3,2 × 10³ / 3,2 × 10⁻³] N ; [illisible])
+(en marge : $\vec{F}_e = -e \times \vec{E}$ ; $F_e = |-e| \times E = 3{,}2 \times 10^{3}$ N ; $\vec{F}_{c/e} = -k$ (au-dessus : $-e \times q$) [illisible])
+
+<!-- La fin de cette note de marge sort du cadre de la photo. -->

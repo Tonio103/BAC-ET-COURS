@@ -26,5 +26,5 @@
 :::hors-cours
 - Le générateur électrostatique s’écrit « Van de Graaff » ; le cours écrit « Van de Graff ».
 - Le cours écrit « la force de 2 vers 1 vaut : $\vec{F}_{1/2} = -\vec{F}_{2/1}$ » : $\vec{F}_{1/2}$ est la force exercée par le corps 1 sur le corps 2.
-- Les annotations en marge (dont le calcul de $F_e$, dont l’exposant est incertain) ne sont pas reprises dans les cartes.
+- Les annotations en marge ne sont pas reprises dans les cartes. Ta note de la page 3 donne $F_e = 3{,}2 \times 10^{3}$ N : c’est bien ce qui est écrit, mais sans l’énoncé de l’exercice je ne peux pas vérifier ce résultat. Vérifie l’exposant avec ta correction.
 :::
