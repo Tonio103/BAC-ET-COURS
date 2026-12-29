@@ -24,7 +24,7 @@ export interface Reglages {
   taille: TailleTexte;
   nouvellesParJour: number;
   melangerMatieres: boolean;
-  /** Mots importants surlignés au stabilo dans les cours (`==mot==`). */
+  /** Mots importants surlignés au stabilo dans les cours et les fiches (`==mot==`). */
   stabilo: boolean;
   niveau: FiltreNiveau;
   dates: DatePerso[];

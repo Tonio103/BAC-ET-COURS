@@ -181,6 +181,16 @@ Un complément.
     expect(r.parties[1].html).not.toContain('complément');
   });
 
+  it('garde une définition à cacher quand elle contient un mot surligné', () => {
+    const f = rendreFiche('## Notions\n\n**Harangue** : ==discours solennel== devant une assemblée.\n\n- Une ==gradation== finale.\n');
+    expect(f.definitions).toBe(1);
+    expect(f.parties[0].html).toContain(
+      '<span class="definition-texte"><mark class="stabilo">discours solennel</mark> devant une assemblée.</span>',
+    );
+    expect(f.parties[0].html).toContain('<mark class="stabilo">gradation</mark>');
+    expect(f.messages).toEqual([]);
+  });
+
   it('prévient si le bloc hors cours n’est pas à la fin', () => {
     const m = rendreFiche(':::hors-cours\nA.\n:::\n\n## Partie\n\nB.\n').messages;
     expect(m.some((x) => x.message.includes('à la fin'))).toBe(true);

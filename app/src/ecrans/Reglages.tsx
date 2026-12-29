@@ -123,7 +123,7 @@ function Apparence({ reglages }: { reglages: ReglagesType }) {
           aide={`${id}-aide-stabilo`}
         />
         <p className="petit discret" id={`${id}-aide-stabilo`}>
-          Dans les cours, les mots à retenir sont surlignés <mark className="stabilo stabilo-exemple">en vert</mark>, comme au stabilo.
+          Dans les cours et les fiches, les mots à retenir sont surlignés <mark className="stabilo stabilo-exemple">en vert</mark>, comme au stabilo.
           Ils ont été choisis par Claude, pas par ton professeur.
         </p>
       </div>

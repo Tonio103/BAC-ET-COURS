@@ -1,4 +1,5 @@
 // Onglet Fiche : parties en blocs, « Cacher les définitions », bloc hors cours bien distinct, impression A4.
+import { Highlighter } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useSearchParams } from 'react-router';
 import { Interrupteur } from '../../composants/Elements';
@@ -19,6 +20,7 @@ export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: 
   const zone = useRef<HTMLDivElement>(null);
   const [params, setParams] = useSearchParams();
   const aDesDefinitions = fiche.parties.some((p) => p.html.includes('class="definition"'));
+  const aDuStabilo = [fiche.intro ?? '', ...fiche.parties.map((p) => p.html)].some((html) => html.includes('class="stabilo"'));
   const location = useLocation();
   const motsCherches = params.get('surligner');
 
@@ -94,6 +96,12 @@ export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: 
             </button>
           )}
         </div>
+      )}
+      {aDuStabilo && (
+        <p className="petit discret cours-stabilo fiche-stabilo">
+          <Highlighter size={16} aria-hidden="true" />
+          Mots importants surlignés par Claude, pas par ton prof
+        </p>
       )}
       <div
         ref={zone}

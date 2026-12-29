@@ -62,7 +62,8 @@ Tout vient du cours, dans la langue du cours.
 - `fiche.md` :
   - un ou deux écrans de téléphone, une partie `##` par partie du cours ;
   - à savoir par cœur : `**Terme** : définition` (définitions, dates, formules, notions, erreurs classiques si le cours en signale) ;
-  - un complément ou une erreur probable du cours : seulement dans `:::hors-cours … :::`, à la fin. On y cite la référence du programme quand il sert.
+  - un complément ou une erreur probable du cours : seulement dans `:::hors-cours … :::`, à la fin. On y cite la référence du programme quand il sert ;
+  - stabilo : quelques `==mots clés==` dans les définitions et les listes, comme dans le cours ; jamais sur le terme en gras (il doit rester `**Terme** :` pour se cacher en révision) ni dans `:::hors-cours`.
 - `schemas.md` :
   - un à trois schémas : `mindmap`, `timeline` ou `flowchart` (un cycle : `flowchart` qui boucle) ;
   - 15 éléments au plus, étiquettes courtes, orientation verticale (`flowchart TD`, `timeline TD`).
