@@ -1,0 +1,83 @@
+{
+  "matiere": "physique-chimie",
+  "niveau": "premiere",
+  "titre": "Chap 1 : Composition du système initial (quantité de matière, masse molaire)",
+  "ordre": 3,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme de physique-chimie de première générale, enseignement de spécialité (BO spécial n° 1 du 22 janvier 2019), partie « Constitution et transformations de la matière », 1, A) « Détermination de la composition du système initial à l’aide de grandeurs physiques »",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse",
+      "date": "janvier 2019",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Programme%20de%20physique-chimie%20de%20premi%C3%A8re%20g%C3%A9n%C3%A9rale-251859.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Glossaire d’accompagnement des programmes de chimie (seconde, première, terminale)",
+      "auteur": "Éduscol, ministère de l’Éducation nationale et de la Jeunesse",
+      "date": "août 2019",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegt2-1-tphychiglossaire-programmes-chimie1172334pdf-82434.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Dénombrer les entités dans un échantillon de matière",
+      "auteur": "Éduscol, ministère de l’Éducation nationale et de la Jeunesse",
+      "date": "août 2019",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegt2-1phychidenombrer-entites-echantillon-matiere1161318pdf-82443.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Découvrir et réviser la spécialité physique-chimie de première : étude de la constitution de la matière",
+      "auteur": "Éduscol, ministère de l’Éducation nationale et de la Jeunesse",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/0605-lyc-physique-chimie-constitution-de-la-matiere1291113pdf-89400.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Combien de bonbons gélifiés bleus peut-on manger par jour ? Tester la loi de Beer-Lambert (première, spécialité)",
+      "auteur": "Éduscol, ministère de l’Éducation nationale et de la Jeunesse",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/griesp1rebeerlambertbleupatente1207591pdf-76461.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Activité expérimentale avec un smartphone : à travers la matière (tester la loi de Beer-Lambert)",
+      "auteur": "Éduscol, ministère de l’Éducation nationale, de la Jeunesse et des Sports",
+      "date": "juillet 2020",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra20lyceegtphychiactivite-smartphone-travers-matiere1323592pdf-82491.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Tester la loi de Beer-Lambert à la maison par traitement numérique de photographies",
+      "auteur": "Éduscol, ministère de l’Éducation nationale et de la Jeunesse",
+      "date": "août 2022",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra22lyceeg1phychigriespbeer-lambert-photographiepdf-95313.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Stœchiométrie et bilan de matière (ressource « Programmer en physique-chimie »)",
+      "auteur": "Éduscol, ministère de l’Éducation nationale et de la Jeunesse",
+      "date": "décembre 2018",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra18lyceephchstoechiometrie-bilan-matiere1044117pdf-76518.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Baccalauréat général, épreuve de spécialité physique-chimie, session 2024, jour 1, sujet 24-PYCJ1PO1 (volume molaire, loi de Beer-Lambert, couleurs complémentaires)",
+      "auteur": "Ministère de l’Éducation nationale, publié sur Éduscol",
+      "date": "2024",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/24-pycj1po1v1pdf-106518.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Baccalauréat général, épreuve de spécialité physique-chimie, session 2024, jour 1, sujet 24-PYCJ1JA1 (volume molaire du dichlore)",
+      "auteur": "Ministère de l’Éducation nationale, publié sur Éduscol",
+      "date": "2024",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/24-pycj1ja1v1pdf-106725.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Ton TP « Les couleurs », transcrit dans l’appli (couleurs complémentaires, lumière absorbée et perçue)",
+      "auteur": "Toi, cours pris en classe"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-29"
+}

@@ -1,0 +1,170 @@
+[
+  {
+    "id": "pv97lz",
+    "type": "definition",
+    "recto": "Quantité de matière d’une espèce chimique",
+    "verso": "Grandeur, en moles (mol), qui sert à dénombrer les entités de cette espèce dans un échantillon.",
+    "section": "la-mole-et-la-constante-d-avogadro"
+  },
+  {
+    "id": "wmfjyo",
+    "type": "definition",
+    "recto": "Une mole",
+    "verso": "Un ensemble d’exactement $6{,}022\\,140\\,76 \\times 10^{23}$ entités.",
+    "section": "la-mole-et-la-constante-d-avogadro"
+  },
+  {
+    "id": "03f4ni",
+    "type": "notion",
+    "recto": "Nombre d’Avogadro ou constante d’Avogadro : lequel a une unité ?",
+    "verso": "La constante $N_A$, en $\\text{mol}^{-1}$ ; le nombre $6{,}022\\,140\\,76 \\times 10^{23}$ n’a pas d’unité.",
+    "section": "la-mole-et-la-constante-d-avogadro"
+  },
+  {
+    "id": "i4wb20",
+    "type": "formule",
+    "recto": "Nombre d’entités $N$ contenues dans $n$ moles",
+    "verso": "$N = n \\times N_A$",
+    "section": "la-mole-et-la-constante-d-avogadro"
+  },
+  {
+    "id": "vfhglc",
+    "type": "definition",
+    "recto": "Masse molaire $M$ d’une espèce",
+    "verso": "La masse d’une mole de ses entités, en $\\text{g.mol}^{-1}$.",
+    "section": "masse-molaire"
+  },
+  {
+    "id": "0ly2im",
+    "type": "formule",
+    "recto": "Relation entre masse molaire, masse d’une entité et constante d’Avogadro",
+    "verso": "$M = m_{\\text{entité}} \\times N_A$",
+    "section": "masse-molaire"
+  },
+  {
+    "id": "85y1yc",
+    "type": "notion",
+    "recto": "Où lire la masse molaire atomique d’un élément ?",
+    "verso": "Dans le tableau périodique (ex. : $M(\\text{O}) = 16{,}0\\ \\text{g.mol}^{-1}$).",
+    "section": "masse-molaire"
+  },
+  {
+    "id": "eelp4q",
+    "type": "definition",
+    "recto": "Masse molaire moléculaire",
+    "verso": "La somme des masses molaires atomiques de tous les atomes de la formule.",
+    "section": "masse-molaire"
+  },
+  {
+    "id": "6cwgw2",
+    "type": "formule",
+    "recto": "Masse molaire de l’eau $\\text{H}_2\\text{O}$ à partir des masses molaires atomiques",
+    "verso": "$M(\\text{H}_2\\text{O}) = 2 \\times M(\\text{H}) + 1 \\times M(\\text{O})$, soit $18{,}0\\ \\text{g.mol}^{-1}$.",
+    "section": "masse-molaire"
+  },
+  {
+    "id": "y6sznd",
+    "type": "formule",
+    "recto": "Quantité de matière d’un échantillon de corps pur de masse $m$",
+    "verso": "$n = \\dfrac{m}{M}$ ($n$ en mol, $m$ en g, $M$ en $\\text{g.mol}^{-1}$)",
+    "section": "de-la-masse-a-la-quantite-de-matiere"
+  },
+  {
+    "id": "3ljfex",
+    "type": "notion",
+    "recto": "Quantité de matière d’un liquide pur dont on connaît le volume $V$",
+    "verso": "D’abord sa masse $m = \\rho \\times V$, puis $n = \\dfrac{m}{M}$.",
+    "section": "de-la-masse-a-la-quantite-de-matiere"
+  },
+  {
+    "id": "u2dcv6",
+    "type": "notion",
+    "recto": "Quantité de matière d’une espèce dans un mélange solide ou liquide",
+    "verso": "Sa masse d’après la composition en masse du mélange, puis $n = \\dfrac{m}{M}$.",
+    "section": "de-la-masse-a-la-quantite-de-matiere"
+  },
+  {
+    "id": "aad9af",
+    "type": "definition",
+    "recto": "Volume molaire $V_m$ d’un gaz",
+    "verso": "Son volume divisé par sa quantité de matière : le volume d’une mole de ce gaz, en $\\text{L.mol}^{-1}$.",
+    "section": "gaz-le-volume-molaire"
+  },
+  {
+    "id": "v53xrg",
+    "type": "formule",
+    "recto": "Quantité de matière d’un gaz de volume $V$",
+    "verso": "$n = \\dfrac{V}{V_m}$",
+    "section": "gaz-le-volume-molaire"
+  },
+  {
+    "id": "tg5shs",
+    "type": "notion",
+    "recto": "De quoi dépend la valeur du volume molaire d’un gaz ?",
+    "verso": "De la température et de la pression ; sa valeur est donnée par l’énoncé.",
+    "section": "gaz-le-volume-molaire"
+  },
+  {
+    "id": "vxugbb",
+    "type": "definition",
+    "recto": "Concentration en quantité de matière",
+    "verso": "Quantité de matière d’une espèce dissoute par litre de solution, en $\\text{mol.L}^{-1}$.",
+    "section": "concentration-en-quantite-de-matiere"
+  },
+  {
+    "id": "28hh5n",
+    "type": "formule",
+    "recto": "Quantité de matière de soluté dans un volume $V$ de solution de concentration $c$",
+    "verso": "$n = c \\times V$ ($V$ : volume de la solution, en L)",
+    "section": "concentration-en-quantite-de-matiere"
+  },
+  {
+    "id": "wgl34r",
+    "type": "formule",
+    "recto": "Lien entre concentration en masse $c_m$ et concentration en quantité de matière $c$",
+    "verso": "$c_m = c \\times M$",
+    "section": "concentration-en-masse-et-masse-molaire"
+  },
+  {
+    "id": "5txg91",
+    "type": "definition",
+    "recto": "Spectre d’absorption d’une solution",
+    "verso": "La courbe de l’absorbance $A$ en fonction de la longueur d’onde $\\lambda$.",
+    "section": "absorbance-et-spectre-d-absorption"
+  },
+  {
+    "id": "xbn17d",
+    "type": "notion",
+    "recto": "Unité de l’absorbance $A$",
+    "verso": "Aucune : elle est calculée à partir d’un rapport de deux intensités lumineuses.",
+    "section": "absorbance-et-spectre-d-absorption"
+  },
+  {
+    "id": "fdfc00",
+    "type": "notion",
+    "recto": "Couleur d’une solution dont l’espèce absorbe surtout une couleur",
+    "verso": "La couleur complémentaire de la couleur absorbée, diamétralement opposée sur le cercle chromatique.",
+    "section": "couleur-d-une-espece-en-solution"
+  },
+  {
+    "id": "skc2ll",
+    "type": "formule",
+    "recto": "Loi de Beer-Lambert",
+    "verso": "$A = k \\times c$, ou $A = \\varepsilon \\times \\ell \\times c$",
+    "section": "loi-de-beer-lambert"
+  },
+  {
+    "id": "hx4ldc",
+    "type": "notion",
+    "recto": "Conditions de validité de la loi de Beer-Lambert",
+    "verso": "Une solution peu concentrée (diluée) et une lumière monochromatique.",
+    "section": "loi-de-beer-lambert"
+  },
+  {
+    "id": "3t8win",
+    "type": "notion",
+    "recto": "Longueur d’onde de travail pour un dosage par mesures d’absorbance",
+    "verso": "Celle du maximum d’absorption : la mesure est plus sensible.",
+    "section": "dosage-par-etalonnage"
+  }
+]

@@ -1,0 +1,132 @@
+[
+  {
+    "id": "xw52yk",
+    "question": "Avec $M(\\text{H}) = 1{,}0\\ \\text{g.mol}^{-1}$ et $M(\\text{O}) = 16{,}0\\ \\text{g.mol}^{-1}$, que vaut la masse molaire du peroxyde d’hydrogène $\\text{H}_2\\text{O}_2$ ?",
+    "choix": [
+      "$17{,}0\\ \\text{g.mol}^{-1}$",
+      "$18{,}0\\ \\text{g.mol}^{-1}$",
+      "$34{,}0\\ \\text{g.mol}^{-1}$",
+      "$33{,}0\\ \\text{g.mol}^{-1}$"
+    ],
+    "bonneReponse": 2,
+    "explication": "On additionne les masses molaires atomiques de tous les atomes : $2 \\times 1{,}0 + 2 \\times 16{,}0 = 34{,}0\\ \\text{g.mol}^{-1}$.",
+    "section": "masse-molaire"
+  },
+  {
+    "id": "2yv7s7",
+    "question": "Quelle quantité de matière contient une goutte d’eau de 0,050 g, avec $M(\\text{H}_2\\text{O}) = 18{,}0\\ \\text{g.mol}^{-1}$ ?",
+    "choix": [
+      "$2{,}8 \\times 10^{-3}$ mol",
+      "0,90 mol",
+      "$3{,}6 \\times 10^{2}$ mol",
+      "$2{,}8 \\times 10^{-2}$ mol"
+    ],
+    "bonneReponse": 0,
+    "explication": "$n = \\dfrac{m}{M} = \\dfrac{0{,}050}{18{,}0} = 2{,}8 \\times 10^{-3}$ mol.",
+    "section": "de-la-masse-a-la-quantite-de-matiere"
+  },
+  {
+    "id": "fij56b",
+    "question": "Quel volume occupent 0,40 mol de dichlore gazeux, si $V_m = 24\\ \\text{L.mol}^{-1}$ ?",
+    "choix": [
+      "60 L",
+      "0,017 L",
+      "24 L",
+      "9,6 L"
+    ],
+    "bonneReponse": 3,
+    "explication": "$V = n \\times V_m = 0{,}40 \\times 24 = 9{,}6$ L.",
+    "section": "gaz-le-volume-molaire"
+  },
+  {
+    "id": "qxfb31",
+    "question": "Une dose de 5 mL d’une solution à $0{,}2\\ \\text{mol.L}^{-1}$ contient…",
+    "choix": [
+      "1 mol",
+      "$1 \\times 10^{-3}$ mol",
+      "$4 \\times 10^{-2}$ mol",
+      "25 mol"
+    ],
+    "bonneReponse": 1,
+    "explication": "$n = c \\times V$, avec $V$ en litres : $0{,}2 \\times 5 \\times 10^{-3} = 1 \\times 10^{-3}$ mol.",
+    "section": "concentration-en-quantite-de-matiere"
+  },
+  {
+    "id": "eqh253",
+    "question": "Le sérum physiologique contient $9\\ \\text{g.L}^{-1}$ de chlorure de sodium ($M = 58\\ \\text{g.mol}^{-1}$). Sa concentration en quantité de matière vaut environ…",
+    "choix": [
+      "$5 \\times 10^{2}\\ \\text{mol.L}^{-1}$",
+      "$6\\ \\text{mol.L}^{-1}$",
+      "$0{,}2\\ \\text{mol.L}^{-1}$",
+      "$9\\ \\text{mol.L}^{-1}$"
+    ],
+    "bonneReponse": 2,
+    "explication": "Un litre contient 9 g de NaCl, soit $n = \\dfrac{9}{58} \\approx 0{,}2$ mol : $c \\approx 0{,}2\\ \\text{mol.L}^{-1}$.",
+    "section": "concentration-en-masse-et-masse-molaire"
+  },
+  {
+    "id": "bfp4u2",
+    "question": "Quelle est l’unité de la constante d’Avogadro $N_A$ ?",
+    "choix": [
+      "Elle n’en a pas",
+      "mol",
+      "$\\text{g.mol}^{-1}$",
+      "$\\text{mol}^{-1}$"
+    ],
+    "bonneReponse": 3,
+    "explication": "$N_A = 6{,}022\\,140\\,76 \\times 10^{23}\\ \\text{mol}^{-1}$ ; c’est le nombre d’Avogadro qui n’a pas d’unité.",
+    "section": "la-mole-et-la-constante-d-avogadro"
+  },
+  {
+    "id": "w2ezr3",
+    "question": "Une solution absorbe le vert et le bleu, dont le mélange donne le cyan. De quelle couleur est-elle ?",
+    "choix": [
+      "Rouge",
+      "Cyan",
+      "Vert",
+      "Bleu"
+    ],
+    "bonneReponse": 0,
+    "explication": "La solution a la couleur complémentaire de la couleur absorbée : le rouge est la couleur complémentaire du cyan.",
+    "section": "couleur-d-une-espece-en-solution"
+  },
+  {
+    "id": "wc91ea",
+    "question": "Solution peu concentrée, même cuve, même longueur d’onde : si la concentration de l’espèce colorée double, l’absorbance…",
+    "choix": [
+      "est divisée par deux",
+      "double",
+      "ne change pas",
+      "est multipliée par quatre"
+    ],
+    "bonneReponse": 1,
+    "explication": "D’après la loi de Beer-Lambert, $A = k \\times c$ : l’absorbance est proportionnelle à la concentration.",
+    "section": "loi-de-beer-lambert"
+  },
+  {
+    "id": "2wngv1",
+    "question": "Dans quel cas la loi de Beer-Lambert n’est-elle plus un bon modèle ?",
+    "choix": [
+      "Pour une solution diluée",
+      "Pour une lumière monochromatique",
+      "Pour une solution très concentrée",
+      "Pour une cuve de 1 cm"
+    ],
+    "bonneReponse": 2,
+    "explication": "C’est un bon modèle pour les solutions diluées, mais pas pour des concentrations élevées : les entités sont trop proches les unes des autres.",
+    "section": "loi-de-beer-lambert"
+  },
+  {
+    "id": "mns2jp",
+    "question": "Pour un dosage par étalonnage avec un spectrophotomètre, on règle l’appareil sur…",
+    "choix": [
+      "la plus petite longueur d’onde du visible",
+      "une longueur d’onde où la solution n’absorbe pas",
+      "n’importe quelle longueur d’onde",
+      "la longueur d’onde du maximum d’absorption"
+    ],
+    "bonneReponse": 3,
+    "explication": "Au maximum d’absorption, la mesure est plus sensible.",
+    "section": "dosage-par-etalonnage"
+  }
+]
