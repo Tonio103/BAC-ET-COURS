@@ -20,13 +20,13 @@ Cette œuvre hybride se situe à mi-chemin entre le genre du ==« proverbe »== 
 
 dispute au sublime. Le drame romantique initié en France par V.H et sa pièce *==Hernani==*, 1830 se caractérise par une dimension lyrique & poétique propice à la trad d’un rapport désenchanté au monde et possède une portée politique & sociable forte.
 
-*On ne badine pas avec l’amour* met en scène 2 perso principaux Camille et Perdican, cousins et amis d’enfances. Ils se retrouvent au chateau du baron après 10 ans de séparation. Pdt ce tps, ils ont reçu une éducat° très diff. Camille élevée au couvent parmi les religieuses qui lui ont appris la dévot° et la méfiance envers les mensonges de l’amour & des hommes. Perdican a été quant à lui étudiant à l’université où il a mené une vie libre et volage → ==libertinage== (= individu qui affirme sa liberté, son esprit critique vis à vis des normes religieuses, morales & sociales de son tps)
+*On ne badine pas avec l’amour* met en scène 2 perso principaux Camille et Perdican, cousins et amis d’enfances. Ils se retrouvent au chateau du baron après 10 ans de séparation. Pdt ce tps, ils ont reçu une éducat° très diff. Camille élevée au couvent parmi les religieuses [incertain : quil / qui lui] ont appris la dévot° et la méfiance envers les mensonges de l’amour & des hommes. Perdican a été quant à lui étudiant à l’université où il a mené une vie libre et volage → ==libertinage== (= individu qui affirme sa liberté, son esprit critique vis à vis des normes religieuses, morales & sociales de son tps)
 
 Le baron a pr projet de les marier tt 2.
 
 Mais tt ne se passe pas exactement comme prévu.
 
-A la scène 5, acte II, Camille et Perdican se retrouvent à la fontaine de leur enfance. Camille annonce à Perdican qu’elle refuse l’♡ terrestre par peur de la souffrance & qu’elle a pris la décision de prendre le voile (==« Je veux aimer mais je ne veux pas souffrir »==). Léger et ironique, Perdican laisse soudain éclater son dépit et son indignat° de ce passage qui clos acte II. ==Moment charnière de la pièce== puisque les 2 amants se confrontent à l’impossibilité de s’aimer. Il s’agit d’une scène de conflit, une dispute dont l’issue est ==une rupture entre les 2 amants== ce qui en fait un moment dramatique fort.
+A la scène 5, acte II, Camille et Perdican se retrouvent à la fontaine de leur enfance. Camille annonce à Perdican qu’elle refuse l’♡ terrestre par peur de la souffrance & qu’elle a pris la décision de prendre le voile (==« Je veux aimer mais je ne veux pas souffrir »==). Léger et ironique, Perdican laisse soudain éclater son dépis et son indignat° de ce passage qui clos acte II. ==Moment charnière de la pièce== puisque les 2 amants se confrontent à l’impossibilité de s’aimer. Il s’agit d’une scène de conflit, une dispute dont l’issue est ==une rupture entre les 2 amants== ce qui en fait un moment dramatique fort.
 
 <!-- page 5 -->
 
@@ -71,7 +71,7 @@ amis d’enfances ≠ à travers un jeu [incertain : miroir / mineur]
 
 (en marge : colère ≠ mesure)
 
-→ accusation de colère = joue jeu important dans dialogue pcq expression de ce sentiment = révélateur [illisible]
+→ accusation de colère = joue jeu important dans dialogue pcq expression de ce sentiment = révélateur
 
 → ==colère dévoile tjrs perte de maîtrise de soi== & révélerait des sentiments. Les signes de la colère révèlent que l’autre est atteint = sensible
 
@@ -117,7 +117,7 @@ comparaison (« ĉ un mensonge ») + V « représenter » → conceptions des no
 
 nonnes = victimes d’ignorance
 
-==P = révélateur de vérité cachée par religieuses==
+==P = révéleur de vérité cachée par religieuses==
 
 avec hiérarchie mensonges d’♡ des ♂ > mensonges ♡ Dieu → avec tournure impersonnelle « il y a pis encore » → condamnation
 
@@ -137,7 +137,7 @@ comparaison annonce réplique suivante ?
 
 • ==chiasme== « amour », « mensonge » → jeunes filles enfermées par les nonnes pr vivre ds illusion
 
-×× 3ème phrase ? gradat° entre 2 et 3 [incertain : ≠ / est] voc non longueur
+×× 3ème phrase ? gradat° entre 2 et 3 est voc non longueur
 
 voc du mensonges → voc du crime
 
@@ -275,7 +275,7 @@ Il s’agit de renvoyer C au temps de l’enfance, de l’avant puberté
 
 Après « mais », P révèle ce qui est derrière le masque
 
-réalité = sentiments de C intacts ==« ton cœur a battu »== métaphore des battements du cœur, + C reste attachée au passé & souvenirs d’enfance (« tu es revenue t’asseoir sur l’herbe où nous voilà »)
+réalité = sentiments de C intacts ==« ton cœur a battu »== métaphore des battements du cœur, + C reste attachée au passé & souvenirs d’enfance (« tu es [incertain : revenues d’asseoir / revenue t’asseoir] sur l’herbe où nous voilà »)
 
 ↳ CCL avec présentatif « voilà » → retour sur les lieux du passé ĉ preuve de l’inefficacité & mensonge de éducation ✝
 
@@ -323,11 +323,11 @@ ironie se mêle à l’expression du sentiment, de l’intimité (dire indirecte
 
 • ressemble à un éloge des ✝ (religieuses) (« ces femmes ont bien parlé ; elle t’ont mise dans le vrai chemin »)
 
-↳ « bien » : adv ; ↳ « le vrai chemin » : la foi
+↳ « bien » : adv ; ↳ « le vrai chemin » : la foie
 
 → sonne toutefois ĉ de l’==antiphrase== puisque ts ce que dit les religieuses est faux
 
-éloge des religieuses ≠ critique précédemment faite
+éloge des religieuses = critique précédmᵗ faite
 
 <!-- page 14 -->
 
@@ -335,7 +335,7 @@ ironie fonction de faire sortir C. des certitudes apprises au couvent.
 
 ==éloge ironique → révéler l’erreur==
 
-• phrase ==fonctionnement paratactique== (fonctionne par juxtaposit° d’éléments) et efface tte trace d’articulat° logique entre les éléments. (ex : « il pourra m’en coûter le bonheur de ma vie » ∅ conséquence du « vrai chemin » alors que c’est le cas.)
+• phrase ==fonctionnemᵗ paratactique== (fonctionne par juxtaposit° d’éléments) et efface tte trace d’articulat° logique entre les éléments. (ex : « il pourra m’en coûter le bonheur de ma vie » ∅ conséquence du « vrai chemin » alors que c’est le cas.)
 
 → dans le style, tous les mots logiques qui pourraient mettre un lien sont enlevés.
 
@@ -359,9 +359,9 @@ P assume pas dimension lyrique de la décla, préfère glisser derrière affirma
 
 phrase s’achève après « mais » avec injonct° « dis-leur »
 
-→ pointe rhétorique, chute dans laquelle P met en scène une réplique fictive qu’il adresse aux religieuses au discours indirect, ==« le ciel n’est pas pour elles »==
+→ pointe rhétorique, chute dans laquelle P met en scène une réplique fictive qu’il adresse aux religieuses au discours indirect (au-dessous : libre), ==« le ciel n’est pas pour elles »==
 
-↳ implicite : religieuses prennent C (au-dessus : libre) mais perdent le ciel
+↳ implicite : religieuses prennent C mais perdent le ciel
 
 ↳ paradoxale : ciel = paradis, union éternel avec Dieu et que religieuses devouent existence à ceux-ci
 
@@ -381,9 +381,9 @@ considérant vie terrestre liée à la vie religieuse
 
 virulence de ses propos en s’adressant aux nonnes
 
-l. 15. réponse de Camille vient à travers une phrase ? rappeler la solidarité entre elle et les ✝ + pas dupe de l’artifice rhétorique → alors que P cherche à séparer C des nonnes, cette 1ère rappelle leur proximité pour montrer que c’est à elle que le discours est adressé
+l. 15. réponse de Camille vient à travers une phrase ? rappeler la solidarité entre elle et les ✝ + pas dupe de l’artifice rhétorique → alors que P cherche à séparer C des nonnes, cette 1ère rappelle leur proximité pour montrer que c’est à elle que le discours [incertain : est / et] adressée
 
-Elle répond au défis « Eh bien ! » en mettant à P le défis de poursuivre son discours, d’aller + loin dans la rupture
+Elle répond au défis « Eh bien ! » en mettent à P le défis de poursuivre son discours, d’aller + loin dans la rupture
 
 **B/** réplique de P : relève le défis & confirme la rupture avec interjection ==« Adieu » = aurevoir définitif==
 
@@ -397,7 +397,7 @@ reprend son discours critique sur l’humanité que produisent les nonnes
 
 l. 17 « hideux » → ==adj hyperbolique== désigne déformat° extrême dans le sens de la laideur de l’humanité
 
-« hideux » → sub. rel → ==métaphore de l’empoisonnement==
+« hideux » → sub. rel → ==métaphore de l’empoisonnemᵗ==
 
 <!-- page 16 -->
 
@@ -405,13 +405,13 @@ l. 17 « hideux » → ==adj hyperbolique== désigne déformat° extrême dans l
 
 démonstratif péjoratif « ces » → mépris envers récits des ✝
 
-• P reprend mise en scène précédente, celle d’un dialogue entre C [illisible] & les nonnes lorsque C. retournera au couvent
+• P reprend mise en scène précédente, celle d’un dialogue entre C & les nonnes lorsque C. retournera au couvent
 
 Dans cette mise en scène, il fait de C son émissaire (P ne croit pas à la rupture) → invente une scène où C pourrait être la voix de P au couvent
 
 ⇒ scène de rupture fantasmée entre C. & le couvent qu’il met en scène dans son discours (jtm de manière très indirecte)
 
-• Il se livre ensuite à une ==parodie du discours des ✝== pr montrer que leurs discours sur l’humanité est caricaturale → ==structure concessive== avec tournant « mais » (l. 21) 2ème mvt de concession
+• Il se livre ensuite à une ==parodie du discours des ✝== pr montrer que leurs discours sur humanité est caricaturale → ==structure concessive== avec tournant « mais » (l. 21) 2ème mvt de concession
 
 1er mvt concession
 
@@ -431,11 +431,13 @@ exagérat° caricaturale dans la noirceur présente dans la multiplicat° d’ad
 
 ⇒ aucune nuance / qualité pr contrebalancer ce portrait uniquement à charge de l’humanité
 
-Ce qui est critiqué dans double énumération : manque de courage, impossibilité d’aimer fidèlemᵗ, importance de l’♡ propre ds nos décisions & actes, faiblesse dvt puissance du désir, usage perverti du langage à des fins de séduct° ou tromperie. → ==langage tjrs proche du mensonge==
+Ce qui est critiqué dans double énumération : manque de courage, impossibilité d’aimer fidèlemᵗ, importance de l’♡ propre ds nos décisions & actes, faiblesse dvt puissance du désir, usage perverti du langage à des fins de séduct° ou tromperie. ⇒ ==langage tjrs proche du mensonge==
 
-⇒ vision très pessimiste de l’H = ==discours des Jansénistes== (courant religieux rigoriste) XVIIe s Racine *Britannicus*
+⇒ vision très pessimiste de l’H = ==discours des Jansénistes== (courant religieux rigoriste) XVII s Racine *Britannicus*
 
 On remarque une absence d’humour / de distance ds une telle vision
+
+<!-- Ce paragraphe est écrit à l’encre rouge dans le cours. -->
 
 ⇒ Musset (au-dessus : Perdican) conclut cette diatribe contre l’H telle qu’on la retrouve dans les récits hideux des ✝ par une esthétique du tableau = images hyperboliques → dégoût + horreur
 
@@ -447,7 +449,7 @@ image hyperbolique avec négat° lexicale « sans fond » + métaphore « montag
 
 renvoyant le monde lui-m̂ à un tas d’immondices (caca) souillure + boue → occupent tt l’espace de l’image
 
-• P développe ==image grotesque== (alliant le comique & l’horreur) = ==« phoques »== + superlatif « le + informe », les V « ramper », « se tordre » → forme lourde et visqueuse sans grâce ĉ matière en-[incertain : dessous / deçà] de la créat° ou provenant direct des enfers
+• P développe ==image grotesque== (alliant le comique & l’horreur) = ==« phoques »== + superlatif « le + informe », les V « ramper », « se tordre » → forme lourde et visqueuse sans grâce ĉ matière en-[incertain : dessat / deçà] de la créat° ou provenant direct des enfers
 
 <!-- page 18 -->
 
@@ -571,9 +573,11 @@ C. pas encore au couvent
 
 P. peut encore espérer que l’image qu’il a dressé du couvent et des ✝ aura une incidence sur l’opinion de C.
 
+<!-- Ce passage est écrit à l’encre rouge dans le cours. -->
+
 Le 3ème acte peut alors commencer
 
-→ acte des retournement de situation
+→ acte des retournemᵗ de situation
 
 ## CONCLUSION
 
@@ -581,7 +585,7 @@ Scène d’affrontemᵗ C/P → ==scène agonistique== entre 2 persos → ==ne r
 
 Si on peut encore être dans le jeu au dbt de la scène, on est à la fin ni dans un jeu de séduction, ni dans la légèreté
 
-→ propos empreint de gravité & est progressivemt gagné par amertume traduite par ironie & colère
+→ propos empreint de gravité & est progressivemᵗ gagné par amertume traduite par ironie & colère
 
 met en scène des enjeux existentiels (gravité)
 
@@ -591,11 +595,11 @@ met en scène des enjeux existentiels (gravité)
 
 de la nature humaine : ==la fuite ou l’acceptat°==
 
-Pour P, ==l’acceptat° lucide des passions== et de ses imperfect°s → mettre sens à l’existence loin des calculs de la raison & la foi → créer d’autres illusions et malheurs
+Pour P, ==l’acceptat° lucide des passions== et de ses imperfect°s → mettre sens à l’existence loin des calculs de la raison & la foie → créer d’autres illusions et malheurs
 
-Pour C, ==tendre vers un idéal== que seule la foi et l’♡ de Dieu peuvent garantir (Dieu est parfait par définition donc ♡ parfait) un amour parfait fait de constance, de fidélité et de paix.
+Pour C, ==tendre vers un idéal== que seule la foie et l’♡ de Dieu peuvent garantir (Dieu est parfait par définition donc ♡ parfait) un amour parfait fait de constance, de fidélité et de paix.
 
-⇒ 2 persos engagés ds quête d’authenticité & vérité qui les condamne à la rupture → ==faux dénouement==
+⇒ 2 persos engagés ds quête d’authenticité & vérité qui les condamne à la rupture → ==faux dénouement== <!-- « faux dénouement » est écrit à l’encre rouge dans le cours. -->
 
 scène à la tonalité polémique & lyrique concentrant motifs attachés à la vision de l’♡ chez Musset + ==vision désenchantée de l’humanité== = auteur romantique.
 
@@ -609,6 +613,8 @@ Les 2 dernières phrases du texte, Musset les reprend telles quelles d’une let
 
 date ?
 
+<!-- Les trois lignes qui suivent sont écrites à l’encre rouge dans le cours. -->
+
 ⇒ expérience perso + pt de départ de condit° universelle
 
 ==art prend sa source de le moi et son expression==
@@ -619,13 +625,13 @@ date ?
 
 Enfin ce passage propose réflexion sur parole & enjeux
 
-P. évoque ==parole essentielle qui est celle du sentimᵗ== = dimension lyrique, elle ne ment jamais & nous met en relat° avec notre être profond → vivre indépendammᵗ des convent° sociales
+P. évoque ==parole essentielle qui est celle du sentimᵗ== = dimension lyrique, elle ne ment jamais & nous met en relat° avec notre être profond → vir indépendamᵗ des convent° [incertain : sociale / sociales]
 
 cette parole essentielle ≠ ==parole contrainte / inessentielle== celle des « leçons » qui nous éloigne des sentiments sensibilité, expériences perso pour construire des « masques de plâtre » → P. critique ici, discours idéalistes & théoriques qui refusent de voir les H tels qu’ils sont au nom d’idées générales & abstraites sans traduct° concrète ds nos existences.
 
 Dans ce langage appris, P. oppose ==langage des actes & langage corps== → devient + vrai qd ne parle pas
 
-Dans cette scène le lecteur peut voir parole piégée par les … de l’amour-propre & de l’orgueil → échanges témoignent de rapport de pouvoir ds dialogue s’agit de remporter sur l’autre en faisant feu de tt bois, en personnalisant ♡-propre pour persuader l’adversaire
+Dans cette scène le lecteur peut voir parole piégée par les … de l’amour-propre & de l’orgueil → échanges témoignent de rapport de pouvoir ds dialogue s’agit de remporter sur l’autre en faisant feu de tt bois, [incertain : ou / en] personnaliser ♡-propre pour persuader l’adversaire
 
 lecteur / spectateur voir parole échappe aux intentions de ceux qui l’emploie
 
@@ -637,7 +643,7 @@ Pour le moment, les sentiments de C. apparaissent pas, elle se confond avec le r
 
 ## Texte n°1 : Alfred de MUSSET, *On ne badine pas avec l’amour*, II, 5, 1834.
 
-<!-- Feuille imprimée du texte, glissée dans le classeur avant la page 3 ; numéros de lignes du document. En haut à gauche, à la main : ♀ ♂ ♡ †. -->
+<!-- Feuille imprimée du texte, glissée dans le classeur avant la page 3 ; numéros de lignes du document. En haut à gauche, à la main et à l’encre rouge : ♀ ♂ ♡ †. -->
 
 **CAMILLE.**
 
@@ -655,7 +661,7 @@ Sais-tu ce que c’est que des nonnes, malheureuse fille ? Elles qui te représe
 
 **PERDICAN.**
 
-Adieu, Camille, retourne à ton couvent, et lorsqu’on te fera de ces récits hideux qui t’ont empoisonnée, réponds ce que je vais te dire : Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux et lâches, méprisables et sensuels ; toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées ; le monde n’est qu’==un égout sans fond== où les phoques les plus informes rampent et se tordent sur des montagnes de fange ; mais il y a au monde ==une chose sainte et sublime==, c’est l’union de deux de ces êtres si imparfaits et si affreux. On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière, et on se dit : J’ai souffert souvent, je me suis trompé quelquefois ; ==mais j’ai aimé==. C’est moi qui ai vécu, et non pas ==un être factice créé par mon orgueil et mon ennui==. *(Il sort.)*
+Adieu, Camille, retourne à ton couvent, et lorsqu’on te fera de ces récits hideux qui t’ont empoisonnée, réponds ce que je vais te dire : Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux et lâches, méprisables et sensuels ; toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées ; le monde n’est qu’==un égoût sans fond== où les phoques les plus informes rampent et se tordent sur des montagnes de fange ; mais il y a au monde ==une chose sainte et sublime==, c’est l’union de deux de ces êtres si imparfaits et si affreux. On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière, et on se dit : J’ai souffert souvent, je me suis trompé quelquefois ; ==mais j’ai aimé==. C’est moi qui ai vécu, et non pas ==un être factice créé par mon orgueil et mon ennui==. *(Il sort.)*
 
 (en marge : énumérat°, accumulat°)
 
