@@ -1,0 +1,132 @@
+[
+  {
+    "id": "hvtr2f",
+    "question": "Quel événement du 20 juin 1789 marque l’entrée dans une logique proprement révolutionnaire ?",
+    "choix": [
+      "La fête de la Fédération",
+      "Le serment du Jeu de Paume",
+      "La fuite à Varennes",
+      "La journée du 10 août"
+    ],
+    "bonneReponse": 1,
+    "explication": "Au serment du Jeu de Paume, les députés du tiers état se proclament représentants de la Nation et décident d’élaborer une constitution.",
+    "section": "le-serment-du-jeu-de-paume-20-juin-1789"
+  },
+  {
+    "id": "mujdjp",
+    "question": "Quelle réforme de la Constituante coupe en deux la principale communauté religieuse du pays ?",
+    "choix": [
+      "La naissance des départements",
+      "L’adoption du système métrique",
+      "La loi Daunou",
+      "La Constitution civile du clergé"
+    ],
+    "bonneReponse": 3,
+    "explication": "Elle veut intégrer l’Église de France dans le nouvel ordre, mais elle est condamnée par le pape.",
+    "section": "la-constitution-civile-du-clerge"
+  },
+  {
+    "id": "2b7sv1",
+    "question": "Quand la France entre-t-elle en guerre ?",
+    "choix": [
+      "Le 20 avril 1792",
+      "Le 21 septembre 1792",
+      "Le 14 juillet 1790",
+      "Le 21 janvier 1793"
+    ],
+    "bonneReponse": 0,
+    "explication": "Le 20 avril 1792, la France déclare la guerre au « roi de Bohème et de Hongrie » François II.",
+    "section": "la-guerre-et-la-republique"
+  },
+  {
+    "id": "wmz9u0",
+    "question": "Au nom de quel principe la Convention estime-t-elle avoir le droit de juger Louis XVI ?",
+    "choix": [
+      "La légitimité dynastique",
+      "La souveraineté nationale",
+      "L’équilibre des puissances",
+      "La Constitution de 1791"
+    ],
+    "bonneReponse": 1,
+    "explication": "La Convention juge le roi au nom de la souveraineté nationale ; c’est le roi qui s’en tient à la Constitution de 1791.",
+    "section": "proces-et-mort-de-louis-xvi-decembre-1792-janvier-1793"
+  },
+  {
+    "id": "cvfl7q",
+    "question": "Quel groupe se réunit dans le salon de Madame Roland ?",
+    "choix": [
+      "Les Montagnards",
+      "Les sans-culottes",
+      "Les Girondins",
+      "Les membres de la Commune de Paris"
+    ],
+    "bonneReponse": 2,
+    "explication": "Le salon devient le lieu de rendez-vous des Girondins, dont Manon Roland est l’inspiratrice politique.",
+    "section": "madame-roland-une-femme-en-revolution"
+  },
+  {
+    "id": "0vy3sv",
+    "question": "Quand Madame Roland est-elle guillotinée ?",
+    "choix": [
+      "Le 21 janvier 1793",
+      "Le 2 juin 1793",
+      "Le 4 février 1794",
+      "Le 8 novembre 1793"
+    ],
+    "bonneReponse": 3,
+    "explication": "Arrêtée après la proscription des Girondins, elle est jugée par le Tribunal révolutionnaire et guillotinée le 8 novembre 1793.",
+    "section": "madame-roland-une-femme-en-revolution"
+  },
+  {
+    "id": "n1k65u",
+    "question": "Quand l’esclavage est-il aboli dans les colonies françaises ?",
+    "choix": [
+      "Le 16 pluviôse an II (4 février 1794)",
+      "Le 20 juin 1789",
+      "Le 21 septembre 1792",
+      "Le 3 décembre 1792"
+    ],
+    "bonneReponse": 0,
+    "explication": "C’est l’un des projets démocratiques formulés pendant la Terreur.",
+    "section": "vendee-levee-en-masse-et-terreur"
+  },
+  {
+    "id": "ygp77k",
+    "question": "D’après l’historien Jean-Clément Martin, qu’est-ce qui sert de déclencheur aux guerres de Vendée ?",
+    "choix": [
+      "L’exécution du roi",
+      "La « levée en masse » de 1793",
+      "La fête de la Fédération",
+      "La proscription des Girondins"
+    ],
+    "bonneReponse": 1,
+    "explication": "Les origines sont très diverses (communes rurales, religion, économie), mais la « levée en masse » de 1793 sert de déclencheur.",
+    "section": "vendee-levee-en-masse-et-terreur"
+  },
+  {
+    "id": "we2rw2",
+    "question": "Où la France contribue-t-elle à créer des « Républiques sœurs » ?",
+    "choix": [
+      "En Espagne et au Portugal",
+      "En Prusse et en Autriche",
+      "En Hollande, en Suisse ou en Italie",
+      "En Russie et en Pologne"
+    ],
+    "bonneReponse": 2,
+    "explication": "Les Républiques sœurs (1795-1799) sont créées en Hollande, en Suisse ou en Italie.",
+    "section": "la-convention-thermidorienne-et-le-directoire"
+  },
+  {
+    "id": "pvv1oi",
+    "question": "À partir de 1799, quelle solution Napoléon Bonaparte donne-t-il à la stabilisation de l’ordre politique ?",
+    "choix": [
+      "Une monarchie constitutionnelle",
+      "Une république démocratique",
+      "Une solution autoritaire",
+      "Un retour à l’Ancien Régime"
+    ],
+    "bonneReponse": 2,
+    "explication": "Il confisque le pouvoir constituant et exécutif et restreint les libertés, tout en gardant certains acquis de 1789.",
+    "section": "le-coup-d-etat-du-18-brumaire"
+  }
+]

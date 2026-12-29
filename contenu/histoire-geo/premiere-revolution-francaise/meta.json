@@ -1,0 +1,31 @@
+{
+  "matiere": "histoire-geo",
+  "niveau": "premiere",
+  "titre": "La Révolution française (1789-1799)",
+  "ordre": 1,
+  "origine": "sources",
+  "sources": [],
+  "references": [
+    {
+      "titre": "Programme d’histoire-géographie de première générale (annexe 2, BO spécial n° 1 du 22 janvier 2019), thème 1 « L’Europe face aux révolutions »",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse ; document publié par Éduscol",
+      "date": "22 janvier 2019",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Thème 1 : L’Europe face aux révolutions (11-13 heures), ressource d’accompagnement du programme d’histoire de première générale",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse, Éduscol",
+      "date": "septembre 2019",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegcom1histtheme1europerevolution1169455pdf-83031.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Thème 1 – L’Europe face aux révolutions, 1789-1848, ressource d’histoire de première Abibac",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse, Éduscol",
+      "date": "septembre 2022",
+      "consulte": "2026-12-29"
+    }
+  ],
+  "derniereMiseAJour": "2026-12-29"
+}

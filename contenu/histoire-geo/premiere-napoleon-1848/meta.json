@@ -2,7 +2,7 @@
   "matiere": "histoire-geo",
   "niveau": "premiere",
   "titre": "De Napoléon à 1848",
-  "ordre": 1,
+  "ordre": 2,
   "origine": "fiche-claude",
   "sources": [],
   "references": [
@@ -10,7 +10,27 @@
       "titre": "Fiche de révision : de Napoléon à 1848",
       "auteur": "Claude",
       "date": "9 décembre 2026"
+    },
+    {
+      "titre": "Programme d’histoire-géographie de première générale (annexe 2, BO spécial n° 1 du 22 janvier 2019), thème 1 « L’Europe face aux révolutions » (compléments en fin de fiche)",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse ; document publié par Éduscol",
+      "date": "22 janvier 2019",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Thème 1 : L’Europe face aux révolutions (11-13 heures), ressource d’accompagnement du programme d’histoire de première générale (compléments en fin de fiche)",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse, Éduscol",
+      "date": "septembre 2019",
+      "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegcom1histtheme1europerevolution1169455pdf-83031.pdf",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Thème 1 – L’Europe face aux révolutions, 1789-1848, ressource d’histoire de première Abibac (compléments en fin de fiche)",
+      "auteur": "Ministère de l’Éducation nationale et de la Jeunesse, Éduscol",
+      "date": "septembre 2022",
+      "consulte": "2026-12-29"
     }
   ],
-  "derniereMiseAJour": "2026-12-09"
+  "derniereMiseAJour": "2026-12-29"
 }
