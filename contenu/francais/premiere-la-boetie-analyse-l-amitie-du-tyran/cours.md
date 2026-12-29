@@ -20,7 +20,7 @@ Nous suivrons les trois paragraphes du texte. Le premier définit l'amitié et l
 
 ## I. Une définition de l'amitié fondée sur la vertu
 
-Le passage s'ouvre sur une phrase courte et catégorique, au présent de vérité générale : « Le tyran n'est jamais aimé et n'aime jamais ». La double négation et la répétition de « jamais » rendent l'affirmation absolue. La structure en miroir, voix passive puis voix active, enferme le tyran dans une solitude totale. On ne sait ni par qui il n'est pas aimé, ni qui il n'aime pas : il n'a d'ami ni en public ni en privé. ==Tyrannie et amitié semblent s'exclure==.
+Le passage s'ouvre sur une phrase courte et catégorique, au présent de vérité générale : « Le tyran n'est jamais aimé et n'aime jamais ». Les deux négations et la répétition de « jamais » rendent l'affirmation absolue. La structure en miroir, voix passive puis voix active, enferme le tyran dans une solitude totale. On ne sait ni par qui il n'est pas aimé, ni qui il n'aime pas : il n'a d'ami ni en public ni en privé. ==Tyrannie et amitié semblent s'exclure==.
 
 La Boétie justifie cette affirmation par une définition de l'amitié. Deux attributs la caractérisent : ==« un nom sacré, une chose simple »==. Ils ont l'air de s'opposer. « Sacré » lui donne une valeur morale supérieure, presque divine, alors que « simple » insiste sur son caractère naturel. L'amitié n'a besoin ni de richesse ni de pouvoir.
 

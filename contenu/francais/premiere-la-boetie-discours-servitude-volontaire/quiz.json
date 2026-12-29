@@ -9,7 +9,7 @@
       "1776"
     ],
     "bonneReponse": 1,
-    "explication": "Le *Discours* date de 1548 ; *Le Prince* de Machiavel est de 1513.",
+    "explication": "Le *Discours* est écrit en 1548 et publié plus tard ; *Le Prince* de Machiavel est de 1513.",
     "section": "le-parcours-en-un-coup-d-oeil"
   },
   {
@@ -94,13 +94,13 @@
     "id": "ub8s1l",
     "question": "Que montre l’apologue des deux chiens de Lycurgue ?",
     "choix": [
-      "Que l’éducation forme soit « une cité d’hommes », soit « un parc de bêtes »",
+      "Que l’éducation compte plus que la naissance",
       "Que les animaux préfèrent mourir plutôt que d’être pris",
       "Que le tyran n’est qu’un « hommeau »",
       "Que la religion trompe le peuple"
     ],
     "bonneReponse": 0,
-    "explication": "Le chien élevé en cuisine court à l’écuelle, celui élevé à la chasse court après le lièvre.",
+    "explication": "Le chien élevé en cuisine court à l’écuelle, celui élevé à la chasse court après le lièvre : c’est l’éducation qui fait la différence.",
     "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
   },
   {

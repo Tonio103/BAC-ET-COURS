@@ -30,7 +30,7 @@
 - Concession « certes » : l’orateur tempère les espoirs suscités.
 - Métaphore filée de la maladie : l’orateur est un médecin, qui cherche les racines du mal.
 - « Cherchons donc » : une démarche rationnelle, qui associe le lecteur.
-- Fin sur « obstinée », écho à « obstinés » (l. 1) : effet de boucle.
+- Fin sur « obstinée », écho à « obstinées » (l. 1) : effet de boucle.
 
 ## Conclusion
 

@@ -17,14 +17,14 @@
     "id": "kpwwf6",
     "type": "oeuvre",
     "recto": "Qui a initié le drame romantique en France, avec quelle pièce ?",
-    "verso": "V. Hugo, avec *Hernani* (1830).",
+    "verso": "Victor Hugo, avec *Hernani* (1830).",
     "section": "introduction"
   },
   {
     "id": "vjp0m3",
     "type": "definition",
-    "recto": "Le libertinage",
-    "verso": "L’individu affirme sa liberté et son esprit critique face aux normes religieuses, morales et sociales de son temps.",
+    "recto": "Le libertin (le cours écrit « libertinage »)",
+    "verso": "Individu qui affirme sa liberté et son esprit critique face aux normes religieuses, morales et sociales de son temps.",
     "section": "introduction"
   },
   {
@@ -100,7 +100,7 @@
   {
     "id": "xu1kay",
     "type": "notion",
-    "recto": "Par quels moyens Perdican fait-il sa captato benevolentiae ?",
+    "recto": "Par quels moyens Perdican fait-il sa captatio benevolentiae ?",
     "verso": "Le pronom « tu », des images polémiques, la multiplication des questions rhétoriques.",
     "section": "cmt-perdican-oppose-a-travers-une-captato-benevolentiae-une-critique-vehemente-satire-de-l-education-des-jeunes-filles-au-couvent-l-1-8"
   },
@@ -143,7 +143,7 @@
     "id": "w1gc0y",
     "type": "personnage",
     "recto": "De qui les romantiques sont-ils les héritiers, selon le cours ?",
-    "verso": "De J.J Rousseau : la nature est fondamentalement bonne, le mal vient de la socialisation.",
+    "verso": "De Jean-Jacques Rousseau : la nature est fondamentalement bonne, le mal vient de la socialisation.",
     "section": "2eme-mvmt-l-8-12-rhetorique-sentiment"
   },
   {
@@ -213,7 +213,7 @@
     "id": "5r6p08",
     "type": "oeuvre",
     "recto": "Quelle œuvre rappelle la scène au bord de la tombe ?",
-    "verso": "*Mémoire d’outre-Tombe* de Chateaubriand : le bilan d’une vie.",
+    "verso": "*Mémoires d’outre-tombe* de Chateaubriand : le bilan d’une vie.",
     "section": "eloge-de-l-amour-c-seule-experience-susceptible-de-donner-du-sens-a-notre-existence-ds-un-monde-imparfait"
   },
   {

@@ -28,7 +28,7 @@ Le programme cite le discours **==épidictique==**, **==judiciaire==** et **==d�
 ### D. Le théâtre du XVIIe au XXIe siècle
 
 - Objectif : enrichir la culture théâtrale, situer les pièces dans le contexte de leur création et de leur réception, et dans l’histoire du genre.
-- ==Le théâtre est un art du spectacle== : on tient compte de la représentation et de la mise en scène (direction d’acteurs, costumes, décors, lumière, son…).
+- ==Le théâtre est un art du spectacle== : on tient compte de la représentation et de la mise en scène (direction d’acteurs, costumes, accessoires, décors, lumière, son…).
 - Corpus : ==deux pièces de genre et de siècle différents==, et la lecture cursive d’au moins une pièce d’une autre période.
 
 ## II. La langue

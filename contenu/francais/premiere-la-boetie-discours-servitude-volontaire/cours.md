@@ -1,6 +1,6 @@
 ## 0. Le parcours en un coup d'œil
 
-Le *Discours* (==1548==) est un **essai** (= texte d'idées) où La Boétie se demande **comment les hommes perdent le goût de la liberté et acceptent de se soumettre à un tyran**.
+Le *Discours* (==1548==, date d'écriture ; publié après la mort de La Boétie) est un **essai** (= texte d'idées) où La Boétie se demande **comment les hommes perdent le goût de la liberté et acceptent de se soumettre à un tyran**.
 
 **Parcours : « Défendre » et « entretenir » la liberté**
 
@@ -28,7 +28,7 @@ Note : les numéros de page sont ceux des fiches du professeur ; il n'est **pas 
 - **Ruine et pillage** par les taxes : les peuples dépouillés de leurs biens, familles et vies (p.48).
 - **Censure** (interdit aux savants ==« de faire, de parler et quasi de penser »==), **surveillance**, **persécutions**.
 - **Assassinats** de ses proches : ==Néron fit tuer sa mère et son épouse== (p.80) ; « le tyran n'est jamais aimé et n'aime jamais » (p.81).
-- **Débauche** : pendant que le peuple s'enfonce dans la misère, le tyran cède à « les sales et vils plaisirs » (p.49).
+- **Débauche** : pendant que le peuple s'enfonce dans la misère, le tyran cède aux « sales et vils plaisirs » (p.49).
 
 **b) La passivité et la crédulité du peuple** (« Quel monstre de vice est-ce là ? »)
 
@@ -118,7 +118,7 @@ Dès le début : « je voudrais seulement comprendre comment il est possible que
 
 - Sous la domination, l'habitude fait oublier la liberté. Mais il reste toujours au fond de l'homme « quelque chose » qui lui rappelle qu'il est né libre et que les coutumes doivent être **examinées d'un œil critique**.
 - Ce « quelque chose », c'est **==la raison==** : les hommes sont « doués de raison », ils ont « un germe de raison » (p.50). Un homme qui n'aurait connu ni liberté ni servitude choisirait la liberté.
-- Ceux qui ont « l'entendement net et l'esprit clairvoyant » (p.62) sentent que la soumission n'est pas naturelle : comme **Ulysse**, qui n'oublie jamais sa terre natale après vingt ans (p.62).
+- Ceux qui ont « l'entendement net et l'esprit clairvoyant » (p.62) sentent que la soumission n'est pas naturelle : comme **Ulysse**, qui, même après vingt ans, n'oublie pas sa terre natale (p.62).
 - Conclusion : on ne doit se soumettre qu'à **==une seule chose, la raison==**, qui seule émancipe quand on lui obéit.
 
 ### II. Il propose des solutions pour se défaire de la tyrannie et vivre libre
@@ -126,13 +126,13 @@ Dès le début : « je voudrais seulement comprendre comment il est possible que
 **a) 1re solution : la résistance passive**
 
 - Le tyran n'est qu'un « hommeau » (freluquet, p.44), un « grand colosse » aux pieds d'argile (p.50) : il ne tire son pouvoir que de la soumission.
-- Les hommes seront libres **dès qu'ils le voudront** : il suffit de la désirer, « il n'est besoin que d'une simple volonté » (p.47) ; ==« soyez résolus à ne plus servir, et vous voilà libres »== (p.50).
+- Les hommes seront libres **dès qu'ils le voudront** : il suffit de désirer la liberté, « il n'est besoin que d'une simple volonté » (p.47) ; ==« soyez résolus à ne plus servir, et vous voilà libres »== (p.50).
 - **==Limite==** reconnue : ce conseil sert peu, puisque tout l'essai montre que les hommes, justement, *ne veulent pas* être libres.
 
 **b) Solution principale : l'éducation**
 
 - Il faut traiter le mal à la racine : seule une **bonne éducation** entretient la volonté d'être libre. ==« Le naturel se perd – si bon soit-il – s'il n'est entretenu par l'éducation »== (p.57).
-- Exemples : **Venise**, peuple « éduqué et façonné dès le berceau » (p.58) à défendre sa liberté, opposé au peuple de l'**Empire ottoman** ; l'**apologue** (= récit dont on tire une morale) des **==deux chiens de Lycurgue==** : l'un élevé en cuisine court à l'écuelle, l'autre élevé à la chasse court après le lièvre → on forme soit « une cité d'hommes », soit « un parc de bêtes » (p.58).
+- Exemples : **Venise**, peuple « éduqué et façonné dès le berceau » (p.58) à défendre sa liberté, opposé au peuple de l'**Empire ottoman** : on passe d'« une cité d'hommes » à « un parc de bêtes » (p.58) ; l'**apologue** (= récit dont on tire une morale) des **==deux chiens de Lycurgue==** : l'un élevé en cuisine court à l'écuelle, l'autre élevé à la chasse court après le lièvre → c'est l'éducation qui fait la différence.
 - Pas de programme précis, mais **==trois modèles éducatifs==** :
   1. **==L'éducation humaniste==** (lecture et étude) contre l'abêtissement : « les livres et l'enseignement » donnent « sens et faculté de se ressaisir et de haïr la tyrannie » (p.62).
      - L'**Histoire** surtout : Xénophon, Plutarque (*Vies parallèles*), Hérodote, Tacite. Elle apprend à **comparer époques et cultures**, à questionner les coutumes, et rappelle les **grands défenseurs de la liberté** : Brutus et Cassius (p.64), Caton d'Utique, révolté enfant par le tyran Sylla (p.60).
@@ -191,7 +191,7 @@ Il combat la tyrannie **sur le plan des idées**, donne à son propos une **==po
 
 **2) Il s'adresse au peuple pour éveiller son esprit critique : un texte démystificateur**
 
-- Contrepied du **Prince de Machiavel** (écrit en 1513, dédié à Laurent de Médicis), qui apprend au prince à conserver le pouvoir, y compris par des moyens tyranniques maquillés. La Boétie, lui, **exhibe les mécanismes de la domination**. Thèse originale : **==la puissance du tyran repose exclusivement sur le consentement populaire==**.
+- Contrepied du *Prince* de **Machiavel** (écrit en 1513, dédié à Laurent de Médicis), qui apprend au prince à conserver le pouvoir, y compris par des moyens tyranniques maquillés. La Boétie, lui, **exhibe les mécanismes de la domination**. Thèse originale : **==la puissance du tyran repose exclusivement sur le consentement populaire==**.
 - **a) Il dévoile les mensonges du tyran** :
   - la « sacralisation » est une tromperie : le tyran n'a « que deux yeux, deux mains, un corps », comme le moindre des hommes ;
   - il n'a de pouvoir que celui que le peuple lui donne : il suffirait de ne plus obéir ;
@@ -205,7 +205,7 @@ Il combat la tyrannie **sur le plan des idées**, donne à son propos une **==po
 
 **3) Une souveraineté fondée sur le peuple : vers une nouvelle lecture monarchique ?**
 
-- La Boétie ne remettrait pas en cause la monarchie, mais suggère que **==le roi a des devoirs envers le peuple==** : c'est le peuple qui lui confie le pouvoir, et en échange le roi doit garantir la liberté.
+- La Boétie ne remettrait pas en cause la monarchie, mais suggérerait que **==le roi a des devoirs envers le peuple==** : c'est le peuple qui lui confie le pouvoir, et en échange le roi doit garantir la liberté.
 - S'il abuse, le peuple a le **droit et même le devoir** de lui retirer son soutien → l'idée d'un **==pacte==** de droits et de devoirs.
 - Subversif pour l'époque : le roi tiendrait son pouvoir **==du peuple et non de Dieu==** ; la **==désobéissance civile==** devient une possibilité.
 
@@ -248,7 +248,7 @@ Une quinzaine de citations courtes, classées par usage, suffisent pour presque 
 - « soyez résolus à ne plus servir, et vous voilà libres »
 - « Je ne veux pas que vous le poussiez ou que vous l'ébranliez, mais seulement que vous ne le souteniez plus »
 - « Le naturel se perd – si bon soit-il – s'il n'est entretenu par l'éducation »
-- « une cité d'hommes » / « un parc de bêtes » (les deux chiens)
+- « une cité d'hommes » / « un parc de bêtes » (Venise et l'Empire ottoman)
 
 **La portée politique**
 

@@ -4,9 +4,9 @@
 
 **Proverbe** : genre théâtral fondé sur une intrigue sentimentale légère, dont le titre prend la forme d’un proverbe ou d’une maxime. La pièce est une œuvre hybride, entre proverbe et drame romantique.
 
-**Drame romantique** : initié en France par V. Hugo (*Hernani*, 1830) ; dimension lyrique et poétique, rapport désenchanté au monde, portée politique et sociale forte.
+**Drame romantique** : initié en France par Victor Hugo (*Hernani*, 1830) ; dimension lyrique et poétique, rapport désenchanté au monde, portée politique et sociale forte.
 
-**Libertinage** : l’individu affirme sa liberté et son esprit critique face aux normes religieuses, morales et sociales de son temps.
+**Libertin** : individu qui affirme sa liberté et son esprit critique face aux normes religieuses, morales et sociales de son temps (le cours écrit « libertinage »).
 
 - Camille, élevée au couvent, refuse l’amour terrestre par peur de la souffrance et veut prendre le voile. Perdican laisse éclater son dépit : la scène clôt l’acte II et finit en rupture.
 
@@ -23,7 +23,7 @@
 - « il y a pis encore » : le mensonge de l’amour divin est pire que celui de l’amour des hommes.
 - « faire la leçon » : un endoctrinement ; la « vieille tante » s’oppose à la « vierge ».
 
-**Captato benevolentiae** (orthographe du cours) : pronom « tu », images polémiques, questions rhétoriques ; Perdican se pose en juge clairvoyant (« j’avais prévu »).
+**Captatio benevolentiae** (le cours écrit « captato ») : pronom « tu », images polémiques, questions rhétoriques ; Perdican se pose en juge clairvoyant (« j’avais prévu »).
 
 ## II. Rhétorique du sentiment (l. 8-12)
 
@@ -60,5 +60,11 @@
 - « Alphonse de La Martine » (page 13) s’écrit d’habitude « Lamartine ».
 - « Mémoire d’outre-Tombe » (page 20) : le titre de Chateaubriand s’écrit d’habitude *Mémoires d’outre-tombe*.
 - La lettre (le cours demande « date ? ») : elle date du 12 mai 1834, et c’est George Sand qui l’a écrite à Musset, alors que le cours dit l’inverse. Elle y écrit : « J’ai souffert souvent, je me suis trompé quelquefois, mais j’ai aimé ; c’est moi qui ai vécu, et non pas un être factice, créé par mon orgueil et mon ennui ». Musset a placé ces phrases dans la bouche de Perdican ; la pièce a paru le 1er juillet 1834 dans la *Revue des Deux Mondes*. Source : George Sand, *Lettres à Alfred de Musset et à Sainte-Beuve*, éd. S. Rocheblave, Calmann Lévy, 1897, introduction, p. XXVII ([page lue sur Wikisource](https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/43), le 26 décembre 2026). À confirmer avec ton prof.
+- **Fautes de tes notes à ne pas recopier.** Ton cours n’est pas modifié : il reste tel que tu l’as écrit.
+  - La problématique (page 5) : dans une question indirecte, le sujet ne s’inverse pas. Écris « Nous verrons comment Perdican […] dénonce l’endoctrinement religieux subi par Camille », et non « dénonce-t-il […] subit ».
+  - Orthographe : « synthaxique » → « syntaxique » (page 10), « athéiste » → « athée » (page 7), « sociable » → « sociale » (page 4), « malêtre » → « mal-être » (page 21), « distortions » → « distorsions » (page 11), « ammener » → « amener » (pages 7 et 24), « aurevoir » → « au revoir » (page 15), « le défis » → « le défi » (page 15), « passioné » → « passionné » (pages 3 et 5), « amis d’enfances » → « amis d’enfance » (pages 4 et 6).
+  - « libertinage (= individu qui…) » (page 4) : l’individu, c’est le libertin ; le libertinage est son attitude.
+  - Accords et conjugaison : « qui clos l’acte II » → « clôt » (page 4) ; « genre théâtral fondée » → « fondé » (page 3) ; « endoctrinement morale » → « moral » (page 9) ; « des moeurs écoeurants » → « écœurantes », car « mœurs » est féminin (page 18) ; « leurs discours […] est caricaturale » → « leur discours […] est caricatural » (page 16) ; « les souffrances […] que créent l’expérience amoureuse » → « que crée » (page 19) ; « l’image qu’il a dressé » → « dressée » (page 22) ; « le rôle qu’elle s’est choisie » → « choisi » (page 24).
+  - Deux citations mal recopiées, d’après la feuille du texte : « elle t’ont mise » → « elles t’ont mise » (page 13), « sur le bord du tombeau » → « sur le bord de sa tombe » (page 20).
 - Plusieurs passages sont à vérifier sur ton classeur : trois espaces laissés vides (pages 6, 19 et 24) et quelques mots difficiles à lire, signalés dans l’onglet Cours.
 :::

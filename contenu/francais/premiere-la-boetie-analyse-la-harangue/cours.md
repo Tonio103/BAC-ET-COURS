@@ -17,7 +17,7 @@ La Boétie, *Discours de la servitude volontaire*
 ## I. Un appel au réveil des consciences (l. 1-8)
 
 - **Apostrophe** et **périphrases** péjoratives (« pauvres et misérables peuples insensés », « nations obstinées en votre mal ») : une ==captatio benevolentiae== **paradoxale**, qui capte l'attention sans chercher à plaire.
-- Adjectifs de compassion (« pauvres », « misérables ») et de **moraliste** (« insensés », « obstinés », « aveugles » désignent des vices). Antithèse **bien / mal**.
+- Adjectifs de compassion (« pauvres », « misérables ») et de **moraliste** (« insensés », « obstinées », « aveugles » désignent des vices). Antithèse **bien / mal**.
 - **Ethos** : un orateur honnête et bienveillant, qui dit une vérité déplaisante pour ouvrir les yeux du peuple.
 - « **laissez** » et anaphore de « vous » : la passivité du peuple.
 - **Gradation** de la dépossession : revenu, champs, maisons, « meubles anciens de vos pères », puis « vos biens, vos familles et vos vies ». Verbes violents (piller, voler, dépouiller) : ==la force sans le droit==. **Ironie** : « on dirait que » le bonheur est de vivre « en location ».
@@ -50,7 +50,7 @@ La Boétie, *Discours de la servitude volontaire*
 - « **Cherchons donc** » : modalité injonctive et « donc » (conséquence). Démarche **rationnelle** (==logos plutôt que pathos==) et prudente (« si nous pouvons »), qui associe le lecteur.
 - Subordonnée consécutive « volonté […] naturel » : **paradoxe** d'une « volonté de servir ». Idée nouvelle : l'**amour de la liberté est naturel**, et ==la tyrannie le fait oublier==.
 - L'Histoire donne du recul pour sortir des illusions : c'est la méthode de **Machiavel** (*Discours sur la première décade de Tite-Live*), mais au service du peuple et non du prince.
-- Fin sur « **obstinée** », écho à « obstinés » (l. 1) : effet de **boucle**. Il faut ==faire voir au lecteur ce qu'il ne voit pas== : un art du **dévoilement**.
+- Fin sur « **obstinée** », écho à « obstinées » (l. 1) : effet de **boucle**. Il faut ==faire voir au lecteur ce qu'il ne voit pas== : un art du **dévoilement**.
 
 ## Conclusion
 
