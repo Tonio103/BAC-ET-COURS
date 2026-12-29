@@ -5,5 +5,41 @@
   "ordre": 5,
   "dateCours": "2026-12-26",
   "sources": [],
-  "derniereMiseAJour": "2026-12-26"
+  "derniereMiseAJour": "2026-12-29",
+  "references": [
+    {
+      "titre": "Notice sur Alfred de Musset, dans Œuvres posthumes (Œuvres complètes, t. X)",
+      "auteur": "Paul de Musset",
+      "date": "1888",
+      "url": "https://fr.wikisource.org/wiki/%C5%92uvres_posthumes_(Musset)/Notice_sur_Alfred_de_Musset",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Biographie d’Alfred de Musset, sa vie et ses œuvres (Charpentier), deuxième partie",
+      "auteur": "Paul de Musset",
+      "date": "1888",
+      "url": "https://fr.wikisource.org/wiki/Biographie_de_Alfred_de_Musset/3",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Correspondance de George Sand et d’Alfred de Musset, éd. Félix Decori (E. Deman), Paris : 1833",
+      "date": "1904",
+      "url": "https://fr.wikisource.org/wiki/Correspondance_de_George_Sand_et_d%E2%80%99Alfred_de_Musset/1",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Lettres à Alfred de Musset et à Sainte-Beuve, introduction de S. Rocheblave (Calmann Lévy)",
+      "auteur": "George Sand",
+      "date": "1897",
+      "url": "https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/29",
+      "consulte": "2026-12-29"
+    },
+    {
+      "titre": "La Confession d’un enfant du siècle (F. Bonnaire), troisième partie",
+      "auteur": "Alfred de Musset",
+      "date": "1836",
+      "url": "https://fr.wikisource.org/wiki/La_Confession_d%E2%80%99un_enfant_du_si%C3%A8cle_(1836)/Troisi%C3%A8me_partie",
+      "consulte": "2026-12-29"
+    }
+  ]
 }
