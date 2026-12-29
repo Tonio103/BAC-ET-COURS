@@ -128,6 +128,24 @@ mark.a-verifier {
   box-shadow: 0 0 0 2px var(--attention);
 }
 
+/* Mots importants surlignés au stabilo (`==mot==`), en vert : le jaune est réservé aux passages mal lus. */
+mark.stabilo {
+  padding: 0 0.12em;
+  border-radius: 3px;
+  background: var(--stabilo);
+  color: var(--sur-stabilo);
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+}
+[data-stabilo='non'] mark.stabilo:not(.stabilo-exemple) {
+  padding: 0;
+  background: none;
+  color: inherit;
+}
+[data-stabilo='non'] .cours-stabilo {
+  display: none;
+}
+
 /* Définitions cachées (mode révision de la fiche) */
 .definitions-cachees .definition:not(.revelee) {
   display: inline-flex;

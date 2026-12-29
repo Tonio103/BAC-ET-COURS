@@ -53,6 +53,7 @@ Dossier d'un nouveau chapitre : `<niveau>-<chapitre>`, en minuscules, sans accen
 - Aucun nom de personne (élève, professeur) ni d'établissement : ne pas les recopier.
 - Mise à jour d'un chapitre : ajouter les nouvelles pages à leur place dans le cours, en général à la suite. Ne pas toucher au reste.
 - Relecture : reprendre chaque photo et la comparer, ligne à ligne, au texte transcrit, pour repérer les oublis et les erreurs de lecture.
+- Stabilo, après la relecture : entourer de `==…==` les mots importants (notions, termes définis, procédés, noms, dates, formules clés), peu par paragraphe, jamais dans un titre ni autour d'un marqueur. Ne rien changer d'autre : le texte sans les `==` doit rester identique à la transcription relue.
 
 ## 5. Fiche, schémas, flashcards, quiz (section 7)
 

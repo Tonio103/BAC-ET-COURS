@@ -46,7 +46,7 @@ function Pastille({ nombre, etiquette }: { nombre: number; etiquette: string }) 
 
 export function Cadre() {
   const progression = useProgression();
-  useAppliquerApparence(progression.reglages.theme, progression.reglages.taille);
+  useAppliquerApparence(progression.reglages.theme, progression.reglages.taille, progression.reglages.stabilo);
   const { total } = useCartesDuJour();
   const location = useLocation();
   const enLigne = useEnLigne();

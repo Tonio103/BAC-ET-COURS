@@ -90,6 +90,7 @@ function dateEtHeure(d: Date): string {
 // --- Apparence ---
 
 function Apparence({ reglages }: { reglages: ReglagesType }) {
+  const id = useId();
   return (
     <section className="bloc reglages-bloc" aria-labelledby="titre-apparence">
       <h2 id="titre-apparence" className="bloc-titre">
@@ -112,6 +113,19 @@ function Apparence({ reglages }: { reglages: ReglagesType }) {
           <p className="apercu-texte-etiquette">Aperçu</p>
           <p>Les cours, les fiches et les cartes s’affichent à cette taille.</p>
         </div>
+      </div>
+      <div className="reglage">
+        <Interrupteur
+          className="interrupteur-ligne"
+          libelle="Surligner les mots importants"
+          actif={reglages.stabilo}
+          onChange={(stabilo) => modifierReglages({ stabilo })}
+          aide={`${id}-aide-stabilo`}
+        />
+        <p className="petit discret" id={`${id}-aide-stabilo`}>
+          Dans les cours, les mots à retenir sont surlignés <mark className="stabilo stabilo-exemple">en vert</mark>, comme au stabilo.
+          Ils ont été choisis par Claude, pas par ton professeur.
+        </p>
       </div>
     </section>
   );

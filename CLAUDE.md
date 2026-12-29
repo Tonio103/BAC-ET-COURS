@@ -51,6 +51,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
   - parties en `##`, sous-parties en `###`, jamais de `#` ; on garde la numérotation du cours (I, A, 1…) ;
   - l’ancre d’un titre est calculée : titre sans numérotation, sans accents, minuscules et tirets (« II. Les causes » → `les-causes`), « -2 » en cas de doublon. Changer un titre change son ancre : mettre à jour les `section` des cartes et du quiz ;
   - marqueurs : `[illisible]`, `[incertain : lecture 1 / lecture 2]`, `(en marge : …)` ;
+  - stabilo : `==mot important==` (vert dans l’appli, désactivable dans Réglages, « surlignés par Claude, pas par ton prof »). On n’ajoute que les `==`, jamais un mot changé : le texte sans les `==` reste identique. Dans un même texte (`**==mot==**`, pas `==**mot**==`), jamais dans un titre ni autour d’un marqueur. Peu de mots, comme au stabilo : notions, termes définis, procédés, noms, dates et formules clés du cours ;
   - encadrés : `:::a-retenir`, `:::definition[Terme]`, `:::exemple`, `:::methode`, `:::remarque`, `:::encadre[Titre]`, fermés par `:::` ;
   - formules `$…$` et `$$…$$` (seule dans son paragraphe, même sur une ligne, une formule `$$…$$` est centrée), tableaux Markdown ;
   - schéma dessiné : bloc ` ```mermaid ` suivi de « Schéma redessiné d’après la photo », sinon une description en une ou deux phrases.

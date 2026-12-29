@@ -11,8 +11,11 @@ function themeSysteme(): 'clair' | 'sombre' {
   }
 }
 
-/** Applique le thème et la taille du texte à <html>, et suit le thème du téléphone si demandé. */
-export function useAppliquerApparence(choix: ChoixTheme, taille: TailleTexte): 'clair' | 'sombre' {
+/**
+ * Applique le thème, la taille du texte et le surlignage des mots importants à <html>,
+ * et suit le thème du téléphone si demandé.
+ */
+export function useAppliquerApparence(choix: ChoixTheme, taille: TailleTexte, stabilo = true): 'clair' | 'sombre' {
   const [systeme, setSysteme] = useState(themeSysteme);
   useEffect(() => {
     const requete = window.matchMedia(REQUETE_SOMBRE);
@@ -25,12 +28,13 @@ export function useAppliquerApparence(choix: ChoixTheme, taille: TailleTexte): '
     const racine = document.documentElement;
     racine.dataset.theme = theme;
     racine.dataset.taille = taille;
+    racine.dataset.stabilo = stabilo ? 'oui' : 'non';
     const fond = getComputedStyle(racine).getPropertyValue('--fond-page').trim();
     for (const meta of document.querySelectorAll<HTMLMetaElement>('meta[name="theme-color"]')) {
       meta.content = fond || meta.content;
       meta.removeAttribute('media');
     }
-  }, [theme, taille]);
+  }, [theme, taille, stabilo]);
   return theme;
 }
 

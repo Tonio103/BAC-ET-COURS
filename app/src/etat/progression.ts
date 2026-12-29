@@ -24,6 +24,8 @@ export interface Reglages {
   taille: TailleTexte;
   nouvellesParJour: number;
   melangerMatieres: boolean;
+  /** Mots importants surlignés au stabilo dans les cours (`==mot==`). */
+  stabilo: boolean;
   niveau: FiltreNiveau;
   dates: DatePerso[];
 }
@@ -65,6 +67,7 @@ export const REGLAGES_PAR_DEFAUT: Reglages = {
   taille: 'moyen',
   nouvellesParJour: 20,
   melangerMatieres: true,
+  stabilo: true,
   niveau: 'tout',
   dates: [],
 };
@@ -138,6 +141,7 @@ export function migrer(brut: unknown): Progression {
         ? (r.nouvellesParJour as number)
         : vide.reglages.nouvellesParJour,
     melangerMatieres: typeof r.melangerMatieres === 'boolean' ? r.melangerMatieres : vide.reglages.melangerMatieres,
+    stabilo: typeof r.stabilo === 'boolean' ? r.stabilo : vide.reglages.stabilo,
     niveau: parmi(r.niveau, ['premiere', 'terminale', 'tout'], vide.reglages.niveau),
     dates: Array.isArray(r.dates)
       ? r.dates.filter(

@@ -104,6 +104,42 @@ describe('rendreCours', () => {
   });
 });
 
+describe('surlignage au stabilo', () => {
+  it('rend ==mot== en <mark class="stabilo"> sans changer le texte', () => {
+    const r = rendreCours('## I. Partie\n\nLa ==captatio benevolentiae== ouvre le discours, **==l’ironie==** aussi.\n');
+    expect(r.html).toContain('<mark class="stabilo">captatio benevolentiae</mark>');
+    expect(r.html).toContain('<strong><mark class="stabilo">l’ironie</mark></strong>');
+    expect(r.html).not.toContain('==');
+    expect(r.passages.map((p) => p.texte).join(' ')).toContain('La captatio benevolentiae ouvre le discours');
+    expect(r.messages).toEqual([]);
+  });
+
+  it('laisse un marqueur à vérifier fonctionner dans un mot surligné', () => {
+    const r = rendreCours('Le ==jeu [incertain : miroir / mineur]== des répliques.\n');
+    expect(r.marqueurs).toHaveLength(1);
+    expect(r.html).toContain('class="stabilo"');
+  });
+
+  it('prévient pour un « == » mal fermé ou dans un titre', () => {
+    const m1 = rendreCours('Un ==mot mal fermé.\n').messages;
+    expect(m1.some((x) => x.message.includes('mal fermé'))).toBe(true);
+    const m2 = rendreCours('## Les ==causes==\n\nTexte.\n');
+    expect(m2.messages.some((x) => x.message.includes('dans un titre'))).toBe(true);
+    expect(m2.sommaire[0].ancre).toBe('les-causes');
+  });
+
+  it('accepte un « = » seul dans le passage surligné', () => {
+    const html = rendreCours('⇒ ==enfance = paradis perdu== et ==P = révélateur==.\n').html;
+    expect(html).toContain('<mark class="stabilo">enfance = paradis perdu</mark>');
+    expect(html).toContain('<mark class="stabilo">P = révélateur</mark>');
+  });
+
+  it('ne touche ni aux formules ni au code', () => {
+    const html = rendreCours('Si $a == b$ alors `x == y`.\n').html;
+    expect(html).not.toContain('class="stabilo"');
+  });
+});
+
 describe('rendreFiche', () => {
   const FICHE = `Intro courte.
 

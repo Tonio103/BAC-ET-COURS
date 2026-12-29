@@ -143,9 +143,60 @@ function centrerFormulesSeules(arbre: Root, source: string) {
   });
 }
 
+/**
+ * Mots surlignés au « stabilo » : `==mot important==`, à l'intérieur d'un même texte
+ * (on peut écrire `**==mot==**`, pas `==**mot**==`). Rendu en <mark class="stabilo">.
+ * Le texte du cours ne change pas : seuls les `==` sont ajoutés.
+ */
+export const REGEX_STABILO = /==(?=\S)((?:[^=\n]|=(?!=))*?[^\s=])==/g;
+
+function surlignerStabilo(arbre: Root) {
+  findAndReplace(arbre, [
+    [
+      REGEX_STABILO,
+      (_tout: string, mots: string) =>
+        // Un nœud « emphasis » renommé en <mark>, comme pour les marqueurs (voir rendreCours).
+        ({
+          type: 'emphasis',
+          data: { hName: 'mark', hProperties: { className: ['stabilo'] } },
+          children: [{ type: 'text', value: mots }],
+        }) as PhrasingContent,
+    ],
+  ]);
+}
+
+const estStabilo = (n: Nodes) => {
+  if (n.type !== 'emphasis' || n.data?.hName !== 'mark') return false;
+  const classes = n.data.hProperties?.className;
+  return Array.isArray(classes) && classes.includes('stabilo');
+};
+
+/** `==` resté seul (surlignage mal fermé ou coupé par une mise en forme) et surlignage dans un titre. */
+function verifierStabilo(arbre: Root, messages: Message[]) {
+  visit(arbre, 'text', (t: Text) => {
+    if (t.value.includes('==')) {
+      messages.push({
+        niveau: 'avertissement',
+        message: `surlignage « == » mal fermé ou coupé par une mise en forme : ${t.value.trim().slice(0, 50)}`,
+        ligne: t.position?.start.line,
+      });
+    }
+  });
+  visit(arbre, 'heading', (h: Heading) => {
+    let dedans = false;
+    visit(h, (n) => {
+      if (estStabilo(n as Nodes)) dedans = true;
+    });
+    if (dedans) {
+      messages.push({ niveau: 'avertissement', message: 'pas de surlignage « == » dans un titre', ligne: h.position?.start.line });
+    }
+  });
+}
+
 function analyser(source: string): Root {
   const arbre = analyseur.parse(source);
   centrerFormulesSeules(arbre, source);
+  surlignerStabilo(arbre);
   return arbre;
 }
 
@@ -382,6 +433,7 @@ function extraitAutour(match: RegExpMatchObject, marqueur: string): string {
 export function rendreCours(source: string): ResultatCours {
   const messages: Message[] = [];
   const arbre = analyser(source);
+  verifierStabilo(arbre, messages);
   traiterDirectives(arbre, source, 'cours', messages);
 
   const attribuer = creerAttributeurAncres();
@@ -578,6 +630,7 @@ export interface ResultatFiche {
 export function rendreFiche(source: string): ResultatFiche {
   const messages: Message[] = [];
   const arbre = analyser(source);
+  verifierStabilo(arbre, messages);
   traiterDirectives(arbre, source, 'fiche', messages);
   traiterHtml(arbre, messages);
   const definitions = marquerDefinitions(arbre);

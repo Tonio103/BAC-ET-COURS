@@ -323,7 +323,8 @@
   align-items: center;
   gap: 8px 16px;
 }
-.cours-a-verifier {
+.cours-a-verifier,
+.cours-stabilo {
   display: inline-flex;
   align-items: center;
   gap: 6px;
