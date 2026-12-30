@@ -1,6 +1,6 @@
 ---
 name: ajouter-cours
-description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription fidèle, fiche, schémas, flashcards, quiz, vérification, commit, récapitulatif ; les photos ne sont jamais gardées), ainsi que la liste des textes et des œuvres de français pour l'espace Bac. À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours ou son récapitulatif de français.
+description: Traite les photos et PDF de cours déposés dans inbox/ (regroupement par chapitre, transcription mise au propre, fiche, schémas, flashcards, quiz, vérification, commit, récapitulatif ; les photos ne sont jamais gardées), ainsi que la liste des textes et des œuvres de français pour l'espace Bac. À lancer quand l'utilisateur tape /ajouter-cours ou demande d'ajouter ses photos de cours ou son récapitulatif de français.
 ---
 
 # /ajouter-cours
@@ -37,9 +37,19 @@ Le dépôt est public : les photos servent seulement à transcrire. Elles ne von
 
 Dossier d'un nouveau chapitre : `<niveau>-<chapitre>`, en minuscules, sans accents, avec des tirets, en trois à cinq mots (`premiere-revolution-francaise`).
 
-## 4. Transcrire : cours.md (cahier des charges, section 6)
+## 4. Transcrire puis mettre au propre : cours.md (cahier des charges, section 6)
 
-- Recopier fidèlement, dans l'ordre des pages, sans reformuler. Ne jamais corriger le fond, même une erreur probable : elle va dans le bloc `:::hors-cours` de la fiche. Corriger une faute d'orthographe évidente, rien d'autre.
+Deux temps : d'abord une transcription exacte (brouillon de travail, hors du dépôt), relue sur les photos ; puis la mise au propre, qui devient `cours.md`. L'utilisateur veut un cours organisé de la manière la plus claire et précise possible, pas une copie de ses notes (30 décembre 2026).
+
+- Le fond ne change pas : chaque information du cours est gardée, rien n'est ajouté (aucune date, aucun chiffre, aucune définition, aucun exemple, aucune explication). Une erreur probable de fond reste telle quelle et va dans le bloc `:::hors-cours` de la fiche.
+- La forme est mise au propre :
+  - orthographe, accords, ponctuation et syntaxe corrigés ; un mot manifestement faux dont le sens est sûr est remplacé (« le diode » pour « le diiode ») ;
+  - abréviations et symboles développés (« P » pour Perdican, « mᵗ » pour « ment », « ⇒ » pour « donc ») ;
+  - notes télégraphiques rédigées en phrases complètes, sans idée nouvelle ;
+  - titres clairs avec la numérotation du cours, listes, tableaux, encadrés ; une note en marge est intégrée à sa place, en remarque si besoin ;
+  - l'ordre du cours est gardé ; regrouper seulement ce que le cours répète ou disperse.
+- Les citations et les textes imprimés (extrait d'œuvre, document distribué) sont recopiés à l'identique, sans rien corriger.
+- Dans la fiche, `:::hors-cours` peut lister les fautes des notes manuscrites (« Fautes de tes notes à ne pas recopier ») : la mise au propre les corrige, la liste aide à ne pas les refaire.
 - Marqueurs :
   - un mot ou un passage illisible devient `[illisible]` ;
   - entre deux lectures possibles : `[incertain : lecture 1 / lecture 2]` ;
@@ -52,8 +62,8 @@ Dossier d'un nouveau chapitre : `<niveau>-<chapitre>`, en minuscules, sans accen
 - Repères de page : avant le texte de chaque page, `<!-- page 2 -->`. Pas de liste ni de repère de photo (`<!-- photos : … -->`, `<!-- photo : … -->`) : il n'y a pas de photo dans le dépôt.
 - Aucun nom de personne (élève, professeur) ni d'établissement : ne pas les recopier.
 - Mise à jour d'un chapitre : ajouter les nouvelles pages à leur place dans le cours, en général à la suite. Ne pas toucher au reste.
-- Relecture : reprendre chaque photo et la comparer, ligne à ligne, au texte transcrit, pour repérer les oublis et les erreurs de lecture.
-- Stabilo, après la relecture : entourer de `==…==` les mots importants (notions, termes définis, procédés, noms, dates, formules clés), peu par paragraphe, jamais dans un titre ni autour d'un marqueur. Ne rien changer d'autre : le texte sans les `==` doit rester identique à la transcription relue.
+- Relecture : reprendre chaque photo et la comparer, ligne à ligne, à la transcription exacte, pour repérer les oublis et les erreurs de lecture ; puis vérifier que la mise au propre garde chaque information de la transcription, et rien de plus.
+- Stabilo, après la relecture : entourer de `==…==` les mots importants (notions, termes définis, procédés, noms, dates, formules clés), peu par paragraphe, jamais dans un titre ni autour d'un marqueur. Ne rien changer d'autre : le texte sans les `==` doit rester identique à la mise au propre.
 
 ## 5. Fiche, schémas, flashcards, quiz (section 7)
 

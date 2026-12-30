@@ -168,6 +168,7 @@ Légende courte si besoin.
 C’est la partie la plus importante. Je préfère un cours incomplet à un cours faux.
 
 - Recopie fidèlement, dans l’ordre des pages. Ne reformule pas et ne corrige pas le fond, même si tu penses que j’ai fait une erreur.
+- Changé le 30 décembre 2026 : je ne veux pas une copie exacte de mes notes, mais un cours organisé de la manière la plus claire et précise possible. Le fond reste celui du cours (rien d’ajouté, rien de retiré, une erreur probable signalée à part) ; la forme est mise au propre (orthographe, abréviations, phrases complètes, titres, listes, tableaux).
 - Un mot ou un passage illisible devient `[illisible]`. Si tu hésites entre deux lectures, écris `[incertain : lecture 1 / lecture 2]`.
 - Garde la structure du cours : titres, numérotation (I, II, A, B…), encadrés « À retenir » ou « Définition ».
 - Ce qui est rayé n’est pas recopié. Une annotation dans la marge est notée entre parenthèses : `(en marge : ...)`.

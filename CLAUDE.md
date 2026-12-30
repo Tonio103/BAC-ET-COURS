@@ -7,7 +7,7 @@ Les choix faits en cours de route sont dans `docs/decisions.md`.
 ## Règles absolues
 
 - Un cours incomplet vaut mieux qu’un cours faux. Ne jamais inventer : aucune date, aucun chiffre, aucune définition, aucun exemple absent du cours.
-- Transcription fidèle, dans l’ordre des pages, sans reformuler ni corriger (cahier des charges, section 6).
+- Cours d’après photos : on transcrit, puis on met au propre (cahier des charges, section 6, changée le 30 décembre 2026). Le fond ne change pas : rien d’ajouté, rien de retiré, et une erreur probable de fond reste telle quelle, signalée dans `:::hors-cours`. La forme est rendue la plus claire et précise possible : orthographe, accords et syntaxe corrigés, abréviations et symboles développés, notes télégraphiques rédigées en phrases, titres, listes, tableaux et encadrés. Les citations et les textes imprimés (extrait d’œuvre, document) sont recopiés à l’identique.
 - Fiches, flashcards, schémas et quiz viennent uniquement du cours (section 7). Un complément, ou une erreur probable du cours, va dans le bloc `:::hors-cours` à la fin de la fiche, jamais ailleurs.
 - On écrit dans la langue du cours (un cours d’anglais reste en anglais).
 - Programme officiel (`programmes/<matiere>.md`, quand l’utilisateur l’a fourni) : il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` en citant la référence. Jamais à combler un trou de transcription ni à créer des cartes ou des questions.
@@ -46,7 +46,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
   - `origine` : `cours` par défaut (d’après les photos) ; `fiche-claude` (fiche faite avec Claude, reprise telle quelle) ; `sources` (rédigé d’après des sources citées). L’appli affiche « Pas d’après ton cours » sur ces deux derniers.
   - Hors `cours` : pas de photos (`sources` vide, pas de liste de photos dans `cours.md`), `dateCours` facultative, et `references` : `[{ "titre", "auteur", "date", "url", "consulte" }]`, seul `titre` obligatoire (`date` en texte libre, `url` en http ou https, `consulte` en AAAA-MM-JJ). Au moins une référence pour `sources`.
 - `cours.md` :
-  - avant le texte de chaque page : `<!-- page 2 -->` (repère pour la relecture, sans effet dans l’appli) ;
+  - avant le texte de chaque page : `<!-- page 2 -->` (repère pour la relecture, sans effet dans l’appli), tant que la mise au propre suit l’ordre des pages ;
   - la liste `<!-- photos : … -->` et les repères `<!-- photo : … -->` ne servent qu’à un chapitre qui a des photos dans `sources/` (la démo) ;
   - parties en `##`, sous-parties en `###`, jamais de `#` ; on garde la numérotation du cours (I, A, 1…) ;
   - l’ancre d’un titre est calculée : titre sans numérotation, sans accents, minuscules et tirets (« II. Les causes » → `les-causes`), « -2 » en cas de doublon. Changer un titre change son ancre : mettre à jour les `section` des cartes et du quiz ;
