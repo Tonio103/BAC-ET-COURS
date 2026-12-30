@@ -255,3 +255,19 @@ describe('formules : HTML du build et feuille de style de l’appli', () => {
     for (const c of tailles) expect(css, `.${c}`).toContain(`.${c}.`);
   });
 });
+
+describe('accessibilité du HTML produit', () => {
+  it('remplace une case de liste de tâches par un carré et un libellé caché', () => {
+    const html = rendreCours('## Partie\n\n- [ ] Relire\n- [x] Apprendre\n').html;
+    expect(html).not.toContain('<input');
+    expect(html).toMatch(/visuellement-cache">À faire\s:/);
+    expect(html).toMatch(/visuellement-cache">Fait\s:/);
+    expect(html).toContain('case-liste-cochee');
+  });
+  it('change une cellule d’en-tête vide en cellule ordinaire', () => {
+    const html = rendreCours('## Partie\n\n| x | | 0 |\n|---|---|---|\n| a | b | c |\n').html;
+    expect(html).toContain('<th>x</th>');
+    expect(html).toContain('<td></td>');
+    expect(html).not.toMatch(/<th>\s*<\/th>/);
+  });
+});

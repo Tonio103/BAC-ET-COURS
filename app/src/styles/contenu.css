@@ -21,6 +21,27 @@
 .contenu-html :is(ul, ol) {
   padding-left: 1.4em;
 }
+/* Liste de tâches (« - [ ] ») : un carré dessiné à la place de la puce. */
+.contenu-html .contains-task-list {
+  padding-left: 0;
+  list-style: none;
+}
+.contenu-html .task-list-item {
+  position: relative;
+  padding-left: 1.7em;
+}
+.case-liste {
+  position: absolute;
+  top: 0.3em;
+  left: 0;
+  width: 0.95em;
+  height: 0.95em;
+  border: 2px solid var(--texte-discret);
+  border-radius: 3px;
+}
+.case-liste-cochee {
+  background: var(--texte-discret);
+}
 .contenu-html li + li {
   margin-top: 0.3em;
 }

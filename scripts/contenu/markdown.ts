@@ -83,6 +83,41 @@ function rehypeSchemasMermaid() {
   };
 }
 
+/**
+ * Accessibilité du HTML produit par GFM :
+ * - une case de liste de tâches (« - [ ] ») devient un carré dessiné, avec « À faire : » ou
+ *   « Fait : » pour les lecteurs d'écran, au lieu d'une case à cocher désactivée sans libellé ;
+ * - une cellule d'en-tête vide (tableau de signes ou de variations) devient une cellule ordinaire.
+ */
+function rehypeAccessibilite() {
+  return (arbre: RacineHtml) => {
+    visit(arbre, 'element', (el: Element, i, parent) => {
+      if (el.tagName === 'input' && el.properties.type === 'checkbox' && parent && i !== undefined) {
+        const cochee = Boolean(el.properties.checked);
+        const remplacement: ElementContent[] = [
+          {
+            type: 'element',
+            tagName: 'span',
+            properties: { className: cochee ? ['case-liste', 'case-liste-cochee'] : ['case-liste'], ariaHidden: 'true' },
+            children: [],
+          },
+          {
+            type: 'element',
+            tagName: 'span',
+            properties: { className: ['visuellement-cache'] },
+            children: [{ type: 'text', value: cochee ? 'Fait : ' : 'À faire : ' }],
+          },
+        ];
+        parent.children.splice(i, 1, ...remplacement);
+        return [SKIP, i + remplacement.length];
+      }
+      if (el.tagName === 'th' && el.children.every((n) => n.type === 'text' && !n.value.trim())) {
+        el.tagName = 'td';
+      }
+    });
+  };
+}
+
 /** Balises dont le texte est laissé tel quel (code, formules). */
 const BALISES_BRUTES = new Set(['code', 'pre', 'kbd', 'samp', 'script', 'style']);
 
@@ -118,6 +153,7 @@ const versHtml = unified()
   .use(remarkRehype)
   .use(rehypeKatex)
   .use(rehypeBlocsDefilables)
+  .use(rehypeAccessibilite)
   .use(rehypeSchemasMermaid)
   .use(rehypeEspacesInsecables)
   .use(rehypeStringify)
