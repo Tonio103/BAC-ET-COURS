@@ -139,7 +139,7 @@
       "autant que la calculatrice"
     ],
     "bonneReponse": 2,
-    "explication": "Le résultat garde autant de chiffres significatifs que la donnée qui en a le moins : ici 3, d’où $n = 4{,}15 \\times 10^{-4}$ mol.",
+    "explication": "Le résultat garde autant de chiffres significatifs que la donnée qui en a le moins : ici 3, d’où $n(\\text{I}_2)_i = 4{,}15 \\times 10^{-4}$ mol.",
     "section": "chiffres-significatifs-et-arrondis"
   },
   {

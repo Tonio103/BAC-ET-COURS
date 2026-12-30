@@ -234,7 +234,7 @@ Le programme officiel demande d’écrire le résultat « avec un nombre adapté
 
 **2. Règle usuelle.** Le résultat garde ==autant de chiffres significatifs que la donnée qui en a le moins==. ==Les zéros à gauche ne comptent pas== (0,050 a 2 chiffres significatifs) ; ==les zéros à droite comptent== (3,00 en a 3).
 
-**4. Exemple.** $c_1 = 5{,}00 \times 10^{-2}$ mol.L⁻¹ (3 chiffres) et $V_E = 16{,}6$ mL (3 chiffres) : $n = 4{,}15 \times 10^{-4}$ mol (3 chiffres), comme dans ton chapitre 7.
+**4. Exemple.** $c_1 = 5{,}00 \times 10^{-2}$ mol.L⁻¹ (3 chiffres) et $V_E = 16{,}6$ mL (3 chiffres) : $n(\text{I}_2)_i = \dfrac{c_1 V_E}{2} = 4{,}15 \times 10^{-4}$ mol (3 chiffres), comme dans ton chapitre 7.
 
 **6. Erreurs à éviter.** Recopier les 10 chiffres de la calculatrice ; ==arrondir trop tôt== dans un calcul en plusieurs étapes.
 
