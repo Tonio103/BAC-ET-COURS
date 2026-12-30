@@ -321,6 +321,13 @@
 .controle-choix-autre {
   color: var(--texte-discret);
 }
+/* Corrigé : l'étiquette passe sous la réponse quand la ligne est trop étroite (téléphone). */
+.controle-choix-lu {
+  flex-wrap: wrap;
+}
+.controle-choix-lu .controle-choix-texte {
+  flex: 1 1 12rem;
+}
 .controle-etiquette {
   display: inline-flex;
   flex: none;
