@@ -45,5 +45,4 @@
 :::hors-cours
 - Les énoncés des exercices 1 à 10, cités dans le cours, ne sont pas dans les photos.
 - Le cours dit que l’évolution d’un système chimique « est appelée réaction chimique », alors que ses prérequis parlent de la « modélisation d’une transformation par une réaction chimique ». D’ordinaire, cette évolution s’appelle transformation chimique, et la réaction chimique en est le modèle : à vérifier avec ton professeur.
-- Le polycopié écrit « le diode » pour « le diiode » (deux fois) : le cours affiché ici est corrigé.
 :::

@@ -35,7 +35,7 @@
 - Avec la fable du Renard, La Boétie apprend à son lecteur à lire les signes du réel.
 
 :::hors-cours
-Ce chapitre reprend un oral blanc rédigé avec Claude d’après le cours de ton professeur, pas ton cours lui-même. La phrase sur Montaigne à la fin ne vient pas du cours, comme le texte le signale. Les deux autres analyses relèvent que la date de publication du *Discours* varie selon tes documents (1574, 1576 ou 1577) : à vérifier avec ton professeur.
+Ce chapitre reprend un oral blanc rédigé d’après le cours de ton professeur. La phrase sur Montaigne à la fin ne vient pas du cours, comme le texte le signale. Les deux autres analyses relèvent que la date de publication du *Discours* varie selon tes documents (1574, 1576 ou 1577) : à vérifier avec ton professeur.
 
 **Contexte** : c’est le *Discours* qui a fait naître l’amitié entre La Boétie et Montaigne. Dans ses *Essais* (livre I, chapitre XXVIII), dix-huit ans après la mort de son ami, Montaigne écrit de cette « pièce » qu’« elle a servi de moyen à notre première accointance car elle me fut montrée avant que je l’eusse vu, et me donna la première connaissance de son nom, acheminant ainsi cette amitié que nous avons nourrie, tant que Dieu a voulu, entre nous, si entière et si parfaite, que certainement il ne s’en lit guère de pareille ». Source : Paul Bonnefon, introduction de La Boétie, *Discours de la servitude volontaire*, Bossard, 1922, p. 14-15, [lue sur Wikisource](https://fr.wikisource.org/wiki/Discours_de_la_servitude_volontaire/%C3%89dition_1922/Introduction) le 29 décembre 2026.
 

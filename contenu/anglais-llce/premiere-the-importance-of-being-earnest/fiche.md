@@ -31,7 +31,7 @@
 - Shaw et Archer y voient une farce brillante mais gratuite ; les documents de cours, une satire de l’hypocrisie victorienne.
 
 :::hors-cours
-Ce chapitre reprend une fiche faite avec Claude, pas ton cours. Elle relève des erreurs dans des documents distribués : c’est Jack le frère aîné ; « I spoke horticulturally » est de Miss Prism ; les émeutes datent du 8 février 1886 ; « I love you because your name is Ernest » n’est pas dans la pièce. Le détail est dans la partie « Attention aux erreurs dans les documents ». La lettre où Shaw juge la pièce *heartless* n’y est connue que par des sources secondaires.
+La fiche relève des erreurs dans des documents distribués : c’est Jack le frère aîné ; « I spoke horticulturally » est de Miss Prism ; les émeutes datent du 8 février 1886 ; « I love you because your name is Ernest » n’est pas dans la pièce. Le détail est dans la partie « Attention aux erreurs dans les documents ». La lettre où Shaw juge la pièce *heartless* n’y est connue que par des sources secondaires.
 
 **Citations vérifiées** le 29 décembre 2026 dans l’édition [Project Gutenberg n° 844](https://www.gutenberg.org/ebooks/844) : toutes celles de la pièce sont exactes, mot pour mot, et attribuées au bon personnage et au bon acte. « I love you because your name is Ernest » n’y figure pas.
 

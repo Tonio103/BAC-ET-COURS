@@ -86,5 +86,33 @@
     ],
     "corrige": "La Charte de 1814 est un texte accordé par le roi Louis XVIII : ce n’est pas une constitution votée par un parlement. Comme un retour à la situation d’avant 1789 est impossible, elle est un compromis avec 1789. Sous la Restauration, il y a deux chambres : les pairs, nommés par le roi, et les députés, élus au suffrage censitaire, où seuls votent ceux qui paient assez d’impôt, soit environ 100 000 électeurs.",
     "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "0uqfzb",
+    "type": "explication",
+    "consigne": "Explique ce que la Charte de 1830 change par rapport à celle de 1814. Donne au moins trois changements.",
+    "attendus": [
+      "Elle n’est plus « accordée » par le roi : les Chambres l’amendent, Louis-Philippe l’accepte",
+      "Le catholicisme n’est plus religion de l’État, mais celle de la majorité des Français",
+      "La censure ne pourra jamais être rétablie",
+      "Le roi ne peut plus suspendre les lois par ordonnance, et les Chambres peuvent proposer des lois",
+      "La France reprend le drapeau tricolore"
+    ],
+    "corrige": "En 1814, Louis XVIII **accorde** la Charte à ses sujets. En 1830, elle est **amendée par les deux Chambres** (7 août) et acceptée par Louis-Philippe (9 août). Le catholicisme n’est plus « la religion de l’État » mais celle « professée par la majorité des Français ». La presse est plus libre : **« La censure ne pourra jamais être rétablie »** (art. 7). Le roi ne peut plus, par ses ordonnances, **suspendre les lois** (art. 13), et la proposition des lois appartient désormais **au roi et aux deux Chambres** (art. 15). Enfin, **« La France reprend ses couleurs »** : la cocarde tricolore (art. 67).",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "j19oqp",
+    "type": "restitution",
+    "consigne": "Présente la révolution de 1848 en France et en Europe.",
+    "attendus": [
+      "Février 1848 : révolution en France, plus radicale que celle de 1830, qui fonde la IIe République",
+      "Suffrage universel masculin et abolition de l’esclavage",
+      "Tournant conservateur après les journées de juin 1848",
+      "Le mouvement gagne l’Italie, l’empire d’Autriche et les États allemands (Parlement de Francfort)",
+      "Fin politique de Metternich : c’est le « printemps des peuples »"
+    ],
+    "corrige": "En **février 1848**, une révolution, bien plus radicale que celle de 1830, renverse la monarchie de Juillet et fonde la **IIe République**. Elle établit le **suffrage universel masculin** et **abolit l’esclavage**, puis prend un tournant conservateur face aux revendications sociales des **journées de juin 1848**. Le mouvement gagne l’Italie, l’empire d’Autriche et les États allemands, dont la Prusse : à **Francfort**, le premier Parlement allemand librement élu se réunit à partir du 18 mai 1848, mais les princes y mettent fin. Ce **« printemps des peuples »** signe la fin politique de Metternich.",
+    "section": "de-1830-a-1848-en-europe"
   }
 ]

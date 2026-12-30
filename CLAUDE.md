@@ -8,7 +8,9 @@ Les choix faits en cours de route sont dans `docs/decisions.md`.
 
 - Un cours incomplet vaut mieux qu’un cours faux. Ne jamais inventer : aucune date, aucun chiffre, aucune définition, aucun exemple absent du cours.
 - Cours d’après photos : on transcrit, puis on met au propre (cahier des charges, section 6, changée le 30 décembre 2026). Le fond ne change pas : rien d’ajouté, rien de retiré, et une erreur probable de fond reste telle quelle, signalée dans `:::hors-cours`. La forme est rendue la plus claire et précise possible : orthographe, accords et syntaxe corrigés, abréviations et symboles développés, notes télégraphiques rédigées en phrases, titres, listes, tableaux et encadrés. Les citations et les textes imprimés (extrait d’œuvre, document) sont recopiés à l’identique.
+- Fautes d’orthographe des notes : corrigées directement, sans liste de fautes. Passage illisible ou incompris : agrandir la photo, chercher (texte de l’œuvre cité, source fiable en ligne) et trancher ; `[illisible]` ou `[incertain : …]` seulement si rien ne permet de trancher.
 - Fiches, flashcards, schémas et quiz viennent uniquement du cours (section 7). Un complément, ou une erreur probable du cours, va dans le bloc `:::hors-cours` à la fin de la fiche, jamais ailleurs.
+- Exception (demande du 30 décembre 2026) : en histoire, des compléments absents du cours peuvent y entrer, dans un encadré `:::encadre[Pour aller plus loin : …]` (ou une sous-partie) qui nomme ses sources, toutes citées dans `references`. Ils viennent du programme, d’Éduscol ou de sources primaires réellement consultées ; fiche, cartes et quiz peuvent alors s’en servir.
 - On écrit dans la langue du cours (un cours d’anglais reste en anglais).
 - Programme officiel (`programmes/<matiere>.md`, quand l’utilisateur l’a fourni) : il sert à reconnaître la matière et le chapitre, et à signaler un écart dans `:::hors-cours` en citant la référence. Jamais à combler un trou de transcription ni à créer des cartes ou des questions.
 - Pas de serveur, de compte, de pub, de traqueur ni de service payant. Interface en français, sans emoji, icônes Lucide.
@@ -43,7 +45,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 
 - `matieres.json` : `icone` est un nom Lucide en minuscules avec tirets (voir lucide.dev/icons). Pour une nouvelle matière, proposer nom, couleur et icône à l’utilisateur et attendre son accord.
 - `meta.json` : `matiere`, `niveau`, `titre`, `ordre`, `dateCours`, `sources` (`[]` : les photos ne sont pas gardées ; seule la démo en a), `derniereMiseAJour`. Dates au format AAAA-MM-JJ.
-  - `origine` : `cours` par défaut (d’après les photos) ; `fiche-claude` (fiche faite avec Claude, reprise telle quelle) ; `sources` (rédigé d’après des sources citées). L’appli affiche « Pas d’après ton cours » sur ces deux derniers.
+  - `origine` : `cours` par défaut (d’après les photos) ; `fiche-claude` (fiche faite avec Claude, reprise telle quelle) ; `sources` (rédigé d’après des sources citées). L’appli n’affiche aucun avertissement sur l’origine (décision du 30 décembre 2026) : la page matière dit « Fiche de révision » pour `fiche-claude`, et les références sont dans une liste « Sources » repliée en bas du chapitre.
   - Hors `cours` : pas de photos (`sources` vide, pas de liste de photos dans `cours.md`), `dateCours` facultative, et `references` : `[{ "titre", "auteur", "date", "url", "consulte" }]`, seul `titre` obligatoire (`date` en texte libre, `url` en http ou https, `consulte` en AAAA-MM-JJ). Au moins une référence pour `sources`.
 - `cours.md` :
   - avant le texte de chaque page : `<!-- page 2 -->` (repère pour la relecture, sans effet dans l’appli), tant que la mise au propre suit l’ordre des pages ;
@@ -51,7 +53,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
   - parties en `##`, sous-parties en `###`, jamais de `#` ; on garde la numérotation du cours (I, A, 1…) ;
   - l’ancre d’un titre est calculée : titre sans numérotation, sans accents, minuscules et tirets (« II. Les causes » → `les-causes`), « -2 » en cas de doublon. Changer un titre change son ancre : mettre à jour les `section` des cartes et du quiz ;
   - marqueurs : `[illisible]`, `[incertain : lecture 1 / lecture 2]`, `(en marge : …)` ;
-  - stabilo : `==mot important==` (vert dans l’appli, désactivable dans Réglages, « surlignés par Claude, pas par ton prof »). On n’ajoute que les `==`, jamais un mot changé : le texte sans les `==` reste identique. Dans un même texte (`**==mot==**`, pas `==**mot**==`), jamais dans un titre ni autour d’un marqueur. Peu de mots, comme au stabilo : notions, termes définis, procédés, noms, dates et formules clés du cours ;
+  - stabilo : `==mot important==` (vert dans l’appli, désactivable dans Réglages). On n’ajoute que les `==`, jamais un mot changé : le texte sans les `==` reste identique. Dans un même texte (`**==mot==**`, pas `==**mot**==`), jamais dans un titre ni autour d’un marqueur. Peu de mots, comme au stabilo : notions, termes définis, procédés, noms, dates et formules clés du cours ;
   - encadrés : `:::a-retenir`, `:::definition[Terme]`, `:::exemple`, `:::methode`, `:::remarque`, `:::encadre[Titre]`, fermés par `:::` ;
   - formules `$…$` et `$$…$$` (seule dans son paragraphe, même sur une ligne, une formule `$$…$$` est centrée), tableaux Markdown ;
   - schéma dessiné : bloc ` ```mermaid ` suivi de « Schéma redessiné d’après la photo », sinon une description en une ou deux phrases.

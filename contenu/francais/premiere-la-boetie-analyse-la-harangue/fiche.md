@@ -41,7 +41,7 @@
 **Ethos** : ==un orateur moral et bienveillant==, double du lecteur.
 
 :::hors-cours
-Ce chapitre reprend une analyse faite avec Claude, pas ton cours. Elle relève elle-même des points à vérifier avec ton professeur : les numéros de lignes des parties II et III, « deux bras » dans tes notes pour « deux mains » dans le texte, le rêve de Daniel (seuls les pieds sont mêlés d’argile) et la date de publication du *Discours* (1574, 1576 ou 1577 selon tes documents).
+Cette analyse relève elle-même des points à vérifier avec ton professeur : les numéros de lignes des parties II et III, « deux bras » dans tes notes pour « deux mains » dans le texte, le rêve de Daniel (seuls les pieds sont mêlés d’argile) et la date de publication du *Discours* (1574, 1576 ou 1577 selon tes documents).
 
 **Contexte** : pour Paul Bonnefon, La Boétie, « dans la fougue de son zèle et de son caractère », « pousse sans effort un cri d’indignation éloquente » (introduction, p. 26) ; à propos du *Discours*, il écrit aussi : « Tout y est antique en effet, l’inspiration comme la forme » (p. 22). Dans une note, il précise que La Boétie connaît par Cicéron, « et par ses traités philosophiques », l’idée que la liberté fait partie des droits naturels de l’humanité (note sur la p. 57, p. 206) : c’est le Cicéron que ton analyse donne pour modèle de la harangue. Source : Paul Bonnefon, introduction et notes de La Boétie, *Discours de la servitude volontaire*, Bossard, 1922, lues sur Wikisource le 29 décembre 2026 ([introduction](https://fr.wikisource.org/wiki/Discours_de_la_servitude_volontaire/%C3%89dition_1922/Introduction), [notes à la fin du texte](https://fr.wikisource.org/wiki/Discours_de_la_servitude_volontaire/%C3%89dition_1922/Discours)).
 

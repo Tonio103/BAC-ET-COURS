@@ -2,7 +2,7 @@
 
 Certaines propriétés de la lumière, observées dès le 17ᵉ siècle, ne s’expliquent qu’en considérant que la lumière suit un ==modèle ondulatoire== (Huygens, Young…).
 
-Voir : https://www.youtube.com/watch?v=zPolTp0ddRg [incertain : l minuscule / I majuscule, cinquième caractère de l’identifiant]
+Voir la vidéo : [youtube.com/watch?v=zPolTp0ddRg](https://www.youtube.com/watch?v=zPolTp0ddRg) (si ce lien ne marche pas, le 5ᵉ caractère est peut-être un I majuscule : [youtube.com/watch?v=zPoITp0ddRg](https://www.youtube.com/watch?v=zPoITp0ddRg)).
 
 ## I. Modèle ondulatoire de la lumière
 

@@ -32,7 +32,7 @@
 - **Loi des nœuds, loi des mailles** : intensités entrantes = sortantes ; somme des tensions d’une maille nulle.
 
 :::hors-cours
-Ce chapitre ne vient pas de ton cours de seconde : il est rédigé d’après le programme officiel de physique-chimie de seconde (BO spécial n° 1 du 22 janvier 2019), qui liste les notions sans donner les formules. Les formules sont les relations habituelles qui correspondent à ces notions ; vérifie les notations avec tes cours ou ton manuel.
+Ce chapitre est rédigé d’après le programme officiel de physique-chimie de seconde (BO spécial n° 1 du 22 janvier 2019), qui liste les notions sans donner les formules. Les formules sont les relations habituelles qui correspondent à ces notions ; vérifie les notations avec tes cours ou ton manuel.
 
 Les valeurs numériques (vitesse du son, $g$, composition de l’air, tailles de l’atome et du noyau, domaine audible) sont des valeurs usuelles : dans un exercice, utilise toujours celles de l’énoncé.
 

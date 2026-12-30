@@ -29,7 +29,7 @@
 - Subversif : ==toute monarchie peut dégénérer en tyrannie== ; le pouvoir du tyran repose sur le ==consentement populaire== ; le roi tiendrait son pouvoir du peuple.
 
 :::hors-cours
-Ce chapitre reprend une fiche faite avec Claude d’après les fiches de synthèse de ton professeur. Les pistes de plan des sujets type sont des suggestions : elles ne sont pas dans le cours. Certaines citations n’ont pas la même page d’une fiche à l’autre : à vérifier dans ton édition.
+Cette fiche est faite d’après les fiches de synthèse de ton professeur. Les pistes de plan des sujets type sont des suggestions : elles ne sont pas dans le cours. Certaines citations n’ont pas la même page d’une fiche à l’autre : à vérifier dans ton édition.
 
 **Corrigé à la relecture** : la fiche disait que l’apologue des deux chiens de Lycurgue oppose « une cité d’hommes » à « un parc de bêtes ». Dans le texte établi par Paul Bonnefon (1922, lu sur Wikisource), cette phrase termine la comparaison entre les Vénitiens et les sujets du Grand Seigneur, juste avant les deux chiens ; ton analyse de l’habitude la place aussi là. La citation est maintenant rattachée à Venise.
 

@@ -21,7 +21,7 @@
 - **Dosage par étalonnage** : ==gamme étalon==, droite $A = f(c)$ au maximum d’absorption, puis ==report de point==.
 
 :::hors-cours
-Ce chapitre ne vient pas de ton cours : tu n’as pas envoyé les photos du chap 1. Il est rédigé d’après le programme de première (BO spécial n° 1 du 22 janvier 2019, partie « Constitution et transformations de la matière », 1, A), des ressources d’Éduscol (glossaire des programmes de chimie, « Dénombrer les entités », « Découvrir et réviser la spécialité », activités sur la loi de Beer-Lambert) et deux sujets du bac 2024 pour les valeurs du volume molaire. Ton cours et ton professeur priment : notations, valeurs et méthodes peuvent y être différentes.
+Tu n’as pas encore envoyé les photos du chap 1 : ce chapitre est rédigé d’après le programme de première (BO spécial n° 1 du 22 janvier 2019, partie « Constitution et transformations de la matière », 1, A), des ressources d’Éduscol (glossaire des programmes de chimie, « Dénombrer les entités », « Découvrir et réviser la spécialité », activités sur la loi de Beer-Lambert) et deux sujets du bac 2024 pour les valeurs du volume molaire. Ton cours et ton professeur priment : notations, valeurs et méthodes peuvent y être différentes.
 
 Que ton chap 1 suive cette partie du programme est une déduction (ton chap 4 le cite en pré-requis sous le nom « Chap 1 A1 »), pas une certitude : si ton cours n’a pas la partie sur l’absorbance, elle vient seulement du programme.
 

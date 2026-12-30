@@ -30,5 +30,5 @@
 - **$c$** : $3{,}00 \times 10^{8}\ \text{m.s}^{-1}$ ; **$h$** : $6{,}63 \times 10^{-34}\ \text{J.s}$.
 
 :::hors-cours
-Ce formulaire est un regroupement fait par Claude. Les formules de première viennent de tes cours, sauf deux : $P = N\,h\,\nu$ (puissance d’un laser) et $c = \dfrac{n}{V}$, qui ne sont écrites dans aucun de tes cours mais viennent de ta rubrique « Les erreurs classiques, les pièges et les réflexes » ; ton chapitre de titrage utilise $n = c_1 V_E$. Les formules de seconde viennent du chapitre « Rappels de seconde », rédigé d’après le programme officiel. Les unités des champs ($\text{N.C}^{-1}$, $\text{N.kg}^{-1}$) sont déduites des relations, pas recopiées de ton cours.
+Les formules de première viennent de tes cours, sauf deux : $P = N\,h\,\nu$ (puissance d’un laser) et $c = \dfrac{n}{V}$, qui ne sont écrites dans aucun de tes cours mais viennent de ta rubrique « Les erreurs classiques, les pièges et les réflexes » ; ton chapitre de titrage utilise $n = c_1 V_E$. Les formules de seconde viennent du chapitre « Rappels de seconde », rédigé d’après le programme officiel. Les unités des champs ($\text{N.C}^{-1}$, $\text{N.kg}^{-1}$) sont déduites des relations, pas recopiées de ton cours.
 :::

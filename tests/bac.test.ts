@@ -64,7 +64,7 @@ describe('espace Bac : lecture de contenu/bac/', () => {
     expect(oeuvres[0].resume).toMatchObject({ horsCours: false, ancre: 'resume-de-l-oeuvre' });
     expect(oeuvres[0].resume?.html).toContain('résumé de remplissage');
     expect(oeuvres[1].resume).toMatchObject({ horsCours: true, ancre: null });
-    expect(oeuvres[1].resume?.html).toContain('Hors cours, à vérifier');
+    expect(oeuvres[1].resume?.html).toContain('Compléments et points à vérifier');
     expect(oeuvres[2]).toMatchObject({ resume: null, chapitre: null, nature: null });
   });
 

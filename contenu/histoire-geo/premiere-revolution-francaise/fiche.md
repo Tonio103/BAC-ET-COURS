@@ -45,7 +45,7 @@
 - Elle montre la place des femmes dans la Révolution, et leur ==exclusion==.
 
 :::hors-cours
-Ce chapitre ne vient pas de ton cours : il est rédigé d’après le programme d’histoire de première (BO spécial n° 1 du 22 janvier 2019) et deux ressources d’Éduscol, la ressource d’accompagnement du thème 1 (septembre 2019) et la ressource Abibac sur le même thème (septembre 2022). Ton professeur a pu choisir d’autres exemples ou d’autres dates.
+Ce chapitre est rédigé d’après le programme d’histoire de première (BO spécial n° 1 du 22 janvier 2019) et deux ressources d’Éduscol, la ressource d’accompagnement du thème 1 (septembre 2019) et la ressource Abibac sur le même thème (septembre 2022). Ton professeur a pu choisir d’autres exemples ou d’autres dates.
 
 Ces sources ne disent pas ce qui a été décidé pendant la nuit du 4 août, ni la date de la Déclaration des Droits de l’Homme et du Citoyen, ni les dates de début et de fin de la Terreur : vois ton cours ou ton manuel.
 

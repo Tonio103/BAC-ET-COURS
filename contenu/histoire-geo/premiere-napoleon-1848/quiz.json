@@ -128,5 +128,44 @@
     "bonneReponse": 1,
     "explication": "C’est le bilan de la séance 9 : droites bonapartiste, légitimiste et orléaniste.",
     "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "vint69",
+    "question": "Que dit l’article 7 de la Charte de 1830 sur la presse ?",
+    "choix": [
+      "La presse doit être autorisée par le roi",
+      "Les journaux sont limités à quatre à Paris",
+      "La censure ne pourra jamais être rétablie",
+      "Seuls les électeurs peuvent publier"
+    ],
+    "bonneReponse": 2,
+    "explication": "La Charte de 1830 affirme : « La censure ne pourra jamais être rétablie » (art. 7). Celle de 1814 prévoyait des lois pour « réprimer les abus » de la presse.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "345i79",
+    "question": "En 1830, quelle insurrection nationale réussit, contrairement aux autres ?",
+    "choix": [
+      "Celle de la Belgique",
+      "Celle de la Pologne",
+      "Celle de la Saxe",
+      "Celle des États italiens"
+    ],
+    "bonneReponse": 0,
+    "explication": "La Belgique obtient son indépendance en 1830 ; ailleurs (Pologne, Italie, Saxe), les insurrections sont réprimées.",
+    "section": "de-1830-a-1848-en-europe"
+  },
+  {
+    "id": "t5dkwn",
+    "question": "Où se réunit en 1848 le premier Parlement allemand librement élu ?",
+    "choix": [
+      "À Berlin",
+      "À Vienne",
+      "À Leipzig",
+      "À Francfort"
+    ],
+    "bonneReponse": 3,
+    "explication": "Il se réunit à Francfort à partir du 18 mai 1848 pour créer un premier État national allemand ; les princes y mettent fin.",
+    "section": "de-1830-a-1848-en-europe"
   }
 ]

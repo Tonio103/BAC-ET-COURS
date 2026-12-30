@@ -68,7 +68,7 @@ Le schéma, complété à la main, montre trois disques qui se chevauchent : un 
 :::encadre[Exercice 1]
 Lorsqu’on observe au microscope une portion d’image affichée sur un écran de smartphone, on peut voir les pixels qui la constituent. La partie encadrée correspond à un pixel. Chaque pixel est constitué de ==trois sous-pixels rouge, vert et bleu==, dont l’intensité lumineuse peut varier.
 
-1) Quels pixels sont allumés lorsque la lumière produit par l’écran est jaune ? Justifier.
+1) Quels pixels sont allumés lorsque la lumière produite par l’écran est jaune ? Justifier.
 2) Quels pixels émettent la lumière la plus intense lorsqu’une lumière orange est produite par l’écran ? Justifier.
 :::
 

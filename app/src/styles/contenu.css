@@ -178,9 +178,6 @@ mark.stabilo {
   background: none;
   color: inherit;
 }
-[data-stabilo='non'] .cours-stabilo {
-  display: none;
-}
 
 /* Définitions cachées (mode révision de la fiche) */
 .definitions-cachees .definition:not(.revelee) {

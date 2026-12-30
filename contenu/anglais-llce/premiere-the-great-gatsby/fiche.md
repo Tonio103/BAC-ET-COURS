@@ -28,7 +28,7 @@
 - Style : lyrical prose, synaesthesia, irony, hyperbole.
 
 :::hors-cours
-Ce chapitre reprend une fiche faite avec Claude, pas ton cours. La fiche signale elle-même ses limites : les citations des ch. 5 à 9 sont recoupées dans des guides, à vérifier dans ton édition ; les attendus du commentaire sont à voir avec ton professeur.
+La fiche signale elle-même ses limites : les citations des ch. 5 à 9 sont recoupées dans des guides, à vérifier dans ton édition ; les attendus du commentaire sont à voir avec ton professeur.
 
 **Citations vérifiées** le 29 décembre 2026, chapitres 1 à 9, dans l’édition [Project Gutenberg n° 64317](https://www.gutenberg.org/ebooks/64317) : les citations du roman et leurs chapitres sont justes, à quatre écarts près.
 

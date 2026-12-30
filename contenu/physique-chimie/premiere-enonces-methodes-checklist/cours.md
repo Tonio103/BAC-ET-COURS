@@ -1,4 +1,4 @@
-Cette partie a été rédigée par Claude à ta demande, à partir de tes cours de physique-chimie de première. « Par cœur » signale ce qu’il faut savoir restituer mot pour mot ; « à comprendre » ce qu’il faut savoir expliquer avec tes mots. Quand un énoncé ne vient pas de tes cours, c’est écrit : en cas de différence, ==c’est la formulation de ton professeur qui compte==.
+Cette partie est faite à partir de tes cours de physique-chimie de première. « Par cœur » signale ce qu’il faut savoir restituer mot pour mot ; « à comprendre » ce qu’il faut savoir expliquer avec tes mots. Quand un énoncé ne vient pas de tes cours, c’est écrit : en cas de différence, ==c’est la formulation de ton professeur qui compte==.
 
 ## 1. Les énoncés à apprendre par cœur
 
@@ -92,7 +92,7 @@ Par cœur : une réaction de titrage doit être ==totale, rapide et unique==. L�
 
 ### Oxydant et réducteur
 
-Dans la fiche de ton chapitre 4 (faite avec Claude).
+Dans ton chapitre 4.
 
 :::a-retenir
 Par cœur : un oxydant est une espèce capable de ==capter un ou plusieurs électrons== ; un réducteur, une espèce capable d’==en céder==. ==L’oxydant est réduit, le réducteur est oxydé==.

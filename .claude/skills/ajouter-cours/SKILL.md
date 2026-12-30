@@ -49,8 +49,8 @@ Deux temps : d'abord une transcription exacte (brouillon de travail, hors du dé
   - titres clairs avec la numérotation du cours, listes, tableaux, encadrés ; une note en marge est intégrée à sa place, en remarque si besoin ;
   - l'ordre du cours est gardé ; regrouper seulement ce que le cours répète ou disperse.
 - Les citations et les textes imprimés (extrait d'œuvre, document distribué) sont recopiés à l'identique, sans rien corriger.
-- Dans la fiche, `:::hors-cours` peut lister les fautes des notes manuscrites (« Fautes de tes notes à ne pas recopier ») : la mise au propre les corrige, la liste aide à ne pas les refaire.
-- Marqueurs :
+- Les fautes des notes manuscrites sont corrigées directement, sans liste de fautes dans la fiche (demande du 30 décembre 2026).
+- Marqueurs, seulement en dernier recours : d'abord agrandir la photo, chercher la citation ou le terme (texte de l'œuvre, source fiable en ligne) et trancher si une lecture est sûre.
   - un mot ou un passage illisible devient `[illisible]` ;
   - entre deux lectures possibles : `[incertain : lecture 1 / lecture 2]` ;
   - ce qui est rayé n'est pas recopié ;

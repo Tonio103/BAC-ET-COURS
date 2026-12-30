@@ -170,6 +170,7 @@ C’est la partie la plus importante. Je préfère un cours incomplet à un cour
 - Recopie fidèlement, dans l’ordre des pages. Ne reformule pas et ne corrige pas le fond, même si tu penses que j’ai fait une erreur.
 - Changé le 30 décembre 2026 : je ne veux pas une copie exacte de mes notes, mais un cours organisé de la manière la plus claire et précise possible. Le fond reste celui du cours (rien d’ajouté, rien de retiré, une erreur probable signalée à part) ; la forme est mise au propre (orthographe, abréviations, phrases complètes, titres, listes, tableaux).
 - Un mot ou un passage illisible devient `[illisible]`. Si tu hésites entre deux lectures, écris `[incertain : lecture 1 / lecture 2]`.
+- Changé le 30 décembre 2026 : les fautes d’orthographe sont corrigées directement, sans liste. Ce qui est illisible ou incompris, cherche-le (sur la photo, sur internet) et essaie de trouver avant de laisser un marqueur. En histoire, tu peux ajouter dans le cours des choses qui n’y sont pas, avec leurs sources. Pas besoin de dire dans l’appli que les fiches sont faites par Claude.
 - Garde la structure du cours : titres, numérotation (I, II, A, B…), encadrés « À retenir » ou « Définition ».
 - Ce qui est rayé n’est pas recopié. Une annotation dans la marge est notée entre parenthèses : `(en marge : ...)`.
 - Les formules sont en LaTeX : `$...$` dans le texte, `$$...$$` en bloc. Les tableaux sont en Markdown.
@@ -258,7 +259,7 @@ Si un élément n’a pas encore été généré (pas de quiz, par exemple), l�
 
 - La fiche est affichée partie par partie, dans des blocs légèrement séparés.
 - En haut, un interrupteur « Cacher les définitions ». Activé, il remplace le texte qui suit chaque `**Terme** :` par une barre grise « Toucher pour voir ». Un toucher révèle une définition, et un bouton « Tout révéler » les affiche toutes.
-- Le bloc hors cours a un aspect bien distinct (bordure en pointillés, étiquette « Hors cours, à vérifier »). Il ne doit jamais pouvoir être confondu avec le cours.
+- Le bloc hors cours a un aspect bien distinct (bordure en pointillés, étiquette « Compléments et points à vérifier » depuis le 30 décembre 2026). Il ne doit jamais pouvoir être confondu avec le cours.
 - La fiche s’imprime proprement : format A4, en noir et blanc, sans la navigation.
 
 ### Onglet Cours

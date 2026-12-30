@@ -257,5 +257,26 @@
     "recto": "Musulman, islamique, islamiste",
     "verso": "Qui pratique l’islam / où l’islam domine / projet politique.",
     "section": "notions-cles"
+  },
+  {
+    "id": "u4li47",
+    "type": "notion",
+    "recto": "Charte de 1830 : trois changements par rapport à 1814",
+    "verso": "Censure interdite à jamais ; lois proposées aussi par les Chambres ; drapeau tricolore.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "6xomk5",
+    "type": "date",
+    "recto": "Février 1848 : ce que fait la IIe République",
+    "verso": "Suffrage universel masculin et abolition de l’esclavage.",
+    "section": "de-1830-a-1848-en-europe"
+  },
+  {
+    "id": "y64l7m",
+    "type": "notion",
+    "recto": "Printemps des peuples",
+    "verso": "Vague révolutionnaire de 1848 en Europe ; elle met fin à la carrière politique de Metternich.",
+    "section": "de-1830-a-1848-en-europe"
   }
 ]

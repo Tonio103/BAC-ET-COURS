@@ -349,12 +349,12 @@ function traiterDirectives(arbre: Root, source: string, contexte: 'cours' | 'fic
         }
         directive.data = {
           hName: 'aside',
-          hProperties: { className: ['hors-cours'], 'aria-label': 'Hors cours, à vérifier' },
+          hProperties: { className: ['hors-cours'], 'aria-label': 'Compléments et points à vérifier' },
         };
         directive.children.unshift({
           type: 'paragraph',
           data: { hName: 'p', hProperties: { className: ['hors-cours-titre'] } },
-          children: [{ type: 'text', value: 'Hors cours, à vérifier' }],
+          children: [{ type: 'text', value: 'Compléments et points à vérifier' }],
         });
         return;
       }

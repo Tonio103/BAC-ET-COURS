@@ -36,5 +36,4 @@
 
 :::hors-cours
 - Les niveaux d’énergie sont donnés en eV, alors que $h = 6{,}63 \times 10^{-34}$ J.s : convertir $\Delta\mathcal{E}$ en joules ($\times 1{,}60 \times 10^{-19}$) avant de calculer $\nu$ ou $\lambda$.
-- Orthographe : le polycopié (corrigé dans le cours affiché) écrit « elles dépendant » (« dépendent »), « caractéristique » (« caractéristiques »), « niveaux d’énergie possible » (« possibles ») et « est notée $\mathcal{E}_\infty$ est égale » (il manque « et »).
 :::

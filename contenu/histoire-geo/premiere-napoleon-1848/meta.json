@@ -8,29 +8,42 @@
   "references": [
     {
       "titre": "Fiche de révision : de Napoléon à 1848",
-      "auteur": "Claude",
       "date": "9 décembre 2026"
     },
     {
-      "titre": "Programme d’histoire-géographie de première générale (annexe 2, BO spécial n° 1 du 22 janvier 2019), thème 1 « L’Europe face aux révolutions » (compléments en fin de fiche)",
+      "titre": "Programme d’histoire-géographie de première générale (annexe 2, BO spécial n° 1 du 22 janvier 2019), thème 1 « L’Europe face aux révolutions »",
       "auteur": "Ministère de l’Éducation nationale et de la Jeunesse ; document publié par Éduscol",
       "date": "22 janvier 2019",
       "url": "https://eduscol.education.gouv.fr/sites/default/files/document/spe577annexe21062939pdf-83010.pdf",
       "consulte": "2026-12-29"
     },
     {
-      "titre": "Thème 1 : L’Europe face aux révolutions (11-13 heures), ressource d’accompagnement du programme d’histoire de première générale (compléments en fin de fiche)",
+      "titre": "Thème 1 : L’Europe face aux révolutions (11-13 heures), ressource d’accompagnement du programme d’histoire de première générale",
       "auteur": "Ministère de l’Éducation nationale et de la Jeunesse, Éduscol",
       "date": "septembre 2019",
       "url": "https://eduscol.education.gouv.fr/sites/default/files/document/ra19lyceegcom1histtheme1europerevolution1169455pdf-83031.pdf",
       "consulte": "2026-12-29"
     },
     {
-      "titre": "Thème 1 – L’Europe face aux révolutions, 1789-1848, ressource d’histoire de première Abibac (compléments en fin de fiche)",
+      "titre": "Thème 1 – L’Europe face aux révolutions, 1789-1848, ressource d’histoire de première Abibac",
       "auteur": "Ministère de l’Éducation nationale et de la Jeunesse, Éduscol",
       "date": "septembre 2022",
       "consulte": "2026-12-29"
+    },
+    {
+      "titre": "Charte constitutionnelle du 4 juin 1814, dans Les constitutions et les principales lois politiques de la France depuis 1789, p. 389-396",
+      "auteur": "Librairie générale de droit et de jurisprudence",
+      "date": "1908",
+      "url": "https://fr.wikisource.org/wiki/Charte_constitutionnelle_du_4_juin_1814",
+      "consulte": "2026-12-30"
+    },
+    {
+      "titre": "Charte constitutionnelle du 14 août 1830, dans Les constitutions et les principales lois politiques de la France depuis 1789, p. 419-424",
+      "auteur": "Librairie générale de droit et de jurisprudence",
+      "date": "1908",
+      "url": "https://fr.wikisource.org/wiki/Charte_constitutionnelle_du_14_ao%C3%BBt_1830",
+      "consulte": "2026-12-30"
     }
   ],
-  "derniereMiseAJour": "2026-12-29"
+  "derniereMiseAJour": "2026-12-30"
 }

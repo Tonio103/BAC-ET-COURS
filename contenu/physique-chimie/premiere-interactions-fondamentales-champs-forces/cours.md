@@ -173,7 +173,7 @@ Exercices 6 et 7.
 :::remarque[Note en marge (sans énoncé)]
 - $\vec{F}_e = -e \times \vec{E}$ ;
 - $F_e = |-e| \times E = 3{,}2 \times 10^{3}$ N ;
-- $\vec{F}_{c/e} = -k$, avec $-e \times q$ écrit au-dessus, puis [illisible].
+- $\vec{F}_{c/e} = -k\,\dfrac{(-e) \times q}{d^2}\,\vec{u}$ (la photo s’arrête après le numérateur $-e \times q$ : la fin est complétée d’après la loi de Coulomb du cours, $\vec{F}_{2/1} = -k\,\frac{q_1 q_2}{d^2}\,\vec{u}$).
 :::
 
 <!-- La fin de cette note de marge sort du cadre de la photo. -->

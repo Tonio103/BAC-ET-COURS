@@ -81,10 +81,9 @@ Attention à ne pas confondre :
 <!-- page 6 -->
 
 - À travers les mots « colère » et « peur », Camille reproche à Perdican son agressivité ; le vouvoiement marque la distance entre les deux personnages. Le conflit entre les deux protagonistes est déjà entamé : la tension est palpable et va crescendo dans l’extrait.
-- La réplique fait écho à … similaire, avec l’adverbe « aussi » : cf. « tu es en colère en vérité ».
-  <!-- Espace laissé vide dans le cours après « fait écho à ». -->
+- Avec l’adverbe « aussi », la réplique fait écho à une réplique similaire de Perdican, plus haut dans la scène : « Tu es en colère, en vérité ».
   - promesse de fidélité au Christ, fidèle et constant ;
-  - les amis d’enfance s’opposent à travers un jeu [incertain : miroir / mineur].
+  - les amis d’enfance s’opposent à travers un ==jeu de miroir==.
 - La colère s’oppose à la mesure. L’accusation de colère joue un rôle important dans le dialogue, parce que l’expression de ce sentiment est révélatrice :
   - la ==colère dévoile toujours une perte de maîtrise de soi== et révélerait des sentiments ; les signes de la colère révèlent que l’autre est atteint, c’est-à-dire sensible ;
   - la ==carapace sociale est donc percée== : l’autre s’y dévoilerait dans sa nudité.
@@ -92,15 +91,15 @@ Attention à ne pas confondre :
 
 ### B. La réplique de Perdican : la dénonciation de l’influence
 
-Perdican reprend la \* des nonnes (l. 4) sur une jeune fille innocente.
+Perdican revient sur l’==influence des nonnes== (l. 4) sur une jeune fille innocente.
 
 :::definition[Nonnes]
-Religieuses qui vivent dans un couvent. Elles dédient tout à Dieu (==trois vœux : pauvreté, chasteté, obéissance==) pour se détacher des plaisirs de la vie terrestre et affirmer le primat de la vie spirituelle, céleste (après [illisible]). C’est une manière d’affirmer que l’amour de Dieu est supérieur à la vie terrestre.
+Religieuses qui vivent dans un couvent. Elles dédient tout à Dieu (==trois vœux : pauvreté, chasteté, obéissance==) pour se détacher des plaisirs de la vie terrestre et affirmer le primat de la vie spirituelle, céleste (après la mort). C’est une manière d’affirmer que l’amour de Dieu est supérieur à la vie terrestre.
 :::
 
 Perdican s’emporte, comme Camille l’avait prévu :
 
-- x° phrases interrogatives ; anaphore du verbe « savoir » ;
+- multiplication des phrases interrogatives ; anaphore du verbe « savoir » ;
   <!-- page 7 -->
 - multiplication, répétition, ==rythme ternaire== : ces procédés traduisent le caractère véhément du réquisitoire ; avec l’allongement progressif des phrases, ils créent une ==gradation==.
 
@@ -202,13 +201,13 @@ Perdican commence à déplacer le sacré de Dieu vers les hommes. Il montre donc
 - Le couvent a appris l’hypocrisie : c’est la ==métaphore du masque de plâtre== (l. 10 ; cf. *Lorenzaccio*, III, 3). Le masque est un ==mode inauthentique d’être au monde== : apparences trompeuses, faux-semblants, conventions sociales.
   - « masque » : l’apparence comique du visage ;
   - « plâtre » : le ==caractère factice et mortifère du visage== (blancheur, fixité des traits, fragilité : le plâtre s’effrite).
-- Le refus de la confrontation à la tendresse fraternelle montre que l’éducation du couvent est contraire aux valeurs de la vie et de l’[incertain : ♡ / H]. Perdican l’invite donc à retrouver une forme de sincérité.
+- Le refus de la confrontation à la tendresse fraternelle montre que l’éducation du couvent est contraire aux valeurs de la vie et de l’amour. Perdican l’invite donc à retrouver une forme de sincérité.
 
 <!-- page 12 -->
 
 **Le cœur intact.** Après « mais », Perdican révèle ce qui est derrière le masque : en réalité, les sentiments de Camille sont intacts.
 
-- ==« ton cœur a battu »== : c’est la métaphore des battements du cœur. De plus, Camille reste attachée au passé et aux souvenirs d’enfance (« tu es [incertain : revenues d’asseoir / revenue t’asseoir] sur l’herbe où nous voilà »).
+- ==« ton cœur a battu »== : c’est la métaphore des battements du cœur. De plus, Camille reste attachée au passé et aux souvenirs d’enfance (« tu es revenue t’asseoir sur l’herbe où nous voilà »).
 - Le complément circonstanciel de lieu, avec le présentatif « voilà », présente le retour sur les lieux du passé comme une preuve de l’inefficacité et du mensonge de l’éducation religieuse.
 - La personnification du cœur montre donc la ==sincérité des sentiments==. La relative « qui ne sait pas lire » renvoie au temps de l’enfance.
 - Perdican explique qu’un savoir précède l’intelligence et ce que l’on apprend dans les livres : celui des émotions et des sentiments. Il exprime aussi l’inquiétude que les livres remplacent l’expérience, les choses vécues.
@@ -272,7 +271,7 @@ La phrase s’achève, après « mais », sur l’injonction « dis-leur ». C�
 - Perdican dit qu’en apprenant le dégoût des hommes, de la nature, de la vie matérielle, les religieuses pourraient pécher contre la création divine et aller en enfer : elles détournent les âmes de jeunes filles innocentes.
 - Perdican n’adresse plus ses arguments explicitement à Camille : c’est une stratégie différente, il s’adresse à la source des erreurs de Camille, pour ne pas froisser l’amour-propre et l’orgueil de Camille. Ses propos sont virulents lorsqu’il s’adresse aux nonnes.
 
-Ligne 15, la réponse de Camille prend la forme d’une phrase interrogative. Elle rappelle la solidarité entre elle et les religieuses, et montre qu’elle n’est pas dupe de l’artifice rhétorique : alors que Perdican cherche à séparer Camille des nonnes, celle-ci rappelle leur proximité, pour montrer que c’est à elle que le discours [incertain : est / et] adressé.
+Ligne 15, la réponse de Camille prend la forme d’une phrase interrogative. Elle rappelle la solidarité entre elle et les religieuses, et montre qu’elle n’est pas dupe de l’artifice rhétorique : alors que Perdican cherche à séparer Camille des nonnes, celle-ci rappelle leur proximité, pour montrer que c’est à elle que le discours est adressé.
 
 Elle répond au défi du « Eh bien ! » en mettant Perdican au défi de poursuivre son discours, d’aller plus loin dans la rupture.
 
@@ -320,7 +319,7 @@ Musset (Perdican) conclut donc cette diatribe contre l’homme, telle qu’on la
 
 - L’image du dégoût (l. 20) : l’imaginaire de l’immondice, repris par le nom ==« fange »== (boue épaisse et collante, qui représente traditionnellement la souillure morale) ; c’est une image de la culpabilité.
 - Une image hyperbolique, avec la négation lexicale « sans fond » et la métaphore « montagnes », qui marquent une quantité importante : la hauteur avec « montagnes », la profondeur avec « sans fond ». Elle renvoie le monde lui-même à un tas d’immondices (caca) : la souillure et la boue occupent tout l’espace de l’image.
-- Perdican développe une ==image grotesque== (alliant le comique et l’horreur) : ==« phoques »==, le superlatif « les plus informes », les verbes « ramper », « se tordre » donnent une forme lourde et visqueuse, sans grâce, comme une matière en [incertain : dessat / deçà] de la création, ou provenant directement des enfers.
+- Perdican développe une ==image grotesque== (alliant le comique et l’horreur) : ==« phoques »==, le superlatif « les plus informes », les verbes « ramper », « se tordre » donnent une forme lourde et visqueuse, sans grâce, comme une matière en deçà de la création, ou provenant directement des enfers.
 
 <!-- page 18 -->
 
@@ -357,7 +356,7 @@ Perdican lance un appel à la modestie et au courage, en utilisant une rhétoriq
 - un discours général, avec le présent, le pronom personnel « on » et l’adverbe de fréquence « souvent » ;
 - « mais » prépare un retournement bref et efficace.
 
-Perdican met donc en balance, d’un côté, les souffrances morales que crée l’expérience amoureuse, avec un système ternaire, et de l’autre la simplicité du … « on aime » : deux syllabes, qui semblent peser plus lourd que l’expérience de la tromperie, de la blessure, du malheur. Dans la brièveté, il recherche un effet percutant.
+Perdican met donc en balance, d’un côté, les souffrances morales que crée l’expérience amoureuse, avec un système ternaire, et de l’autre la simplicité de « on aime » : deux syllabes, qui semblent peser plus lourd que l’expérience de la tromperie, de la blessure, du malheur. Dans la brièveté, il recherche un effet percutant.
 
 La chute : l’==existence, le bonheur passe par l’acceptation des souffrances de la passion==.
 
@@ -457,7 +456,7 @@ Enfin, ce passage propose une réflexion sur la parole et ses enjeux.
 
 Perdican critique ici les discours idéalistes et théoriques qui refusent de voir les hommes tels qu’ils sont, au nom d’idées générales et abstraites, sans traduction concrète dans nos existences. À ce langage appris, Perdican oppose le ==langage des actes et le langage du corps== : on devient plus vrai quand on ne parle pas.
 
-Dans cette scène, le lecteur peut voir la parole piégée par les … de l’amour-propre et de l’orgueil : les échanges témoignent d’un rapport de pouvoir dans le dialogue. Il s’agit de l’emporter sur l’autre en faisant feu de tout bois, [incertain : ou / en] personnaliser l’amour-propre pour persuader l’adversaire.
+Dans cette scène, le lecteur peut voir la parole piégée par l’amour-propre et l’orgueil : les échanges témoignent d’un rapport de pouvoir dans le dialogue. Il s’agit de l’emporter sur l’autre en faisant feu de tout bois, ou de personnaliser l’amour-propre pour persuader l’adversaire.
 
 Le lecteur, le spectateur peut voir que la parole échappe aux intentions de ceux qui l’emploient : la diatribe contre l’éducation religieuse, la colère et le désarroi qui transparaissent dans le discours de Perdican ==révèlent en creux l’amour qu’il éprouve pour Camille==. C’est la douleur de perdre Camille qui l’amène à une telle violence contre celle qu’il considère comme la cause de ses malheurs et de leurs malheurs.
 

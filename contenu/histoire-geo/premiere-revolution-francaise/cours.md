@@ -1,4 +1,4 @@
-Ce chapitre ne vient pas de ton cours. Il est rédigé d’après le programme officiel d’histoire de première et deux ressources d’Éduscol, citées dans les références. Il va de 1789 au coup d’État du 18 brumaire ; la suite est dans le chapitre « De Napoléon à 1848 ».
+Ce chapitre est rédigé d’après le programme officiel d’histoire de première et deux ressources d’Éduscol, citées dans les références. Il va de 1789 au coup d’État du 18 brumaire ; la suite est dans le chapitre « De Napoléon à 1848 ».
 
 ## I. Ce que demande le programme
 

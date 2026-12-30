@@ -177,7 +177,7 @@ export interface TexteBac {
 
 export interface ResumeOeuvre {
   html: string;
-  /** Vrai si le résumé est le bloc « Hors cours, à vérifier » de la fiche. */
+  /** Vrai si le résumé est le bloc « Compléments et points à vérifier » (:::hors-cours) de la fiche. */
   horsCours: boolean;
   /** Ancre de la partie de la fiche (null pour le bloc hors cours). */
   ancre: string | null;

@@ -3,7 +3,7 @@
 import { lazy, Suspense, useEffect, useLayoutEffect, useRef, useState } from 'react';
 import { createPortal } from 'react-dom';
 import { useLocation } from 'react-router';
-import { Highlighter, Images, TriangleExclamationPoint } from 'lucide-react';
+import { Images, TriangleExclamationPoint } from 'lucide-react';
 import { index } from '../../contenu';
 import { Feuille } from '../../composants/Feuille';
 import { BoutonSommaire, RepriseLecture, useSuiviLecture } from '../../composants/Lecture';
@@ -134,12 +134,6 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
             <p className="petit discret cours-a-verifier">
               <TriangleExclamationPoint size={16} aria-hidden="true" />
               {pluriel(chapitre.aVerifier, 'passage')} surligné{chapitre.aVerifier > 1 ? 's' : ''} à vérifier
-            </p>
-          )}
-          {cours.html.includes('class="stabilo"') && (
-            <p className="petit discret cours-stabilo">
-              <Highlighter size={16} aria-hidden="true" />
-              Mots importants surlignés par Claude, pas par ton prof
             </p>
           )}
         </div>

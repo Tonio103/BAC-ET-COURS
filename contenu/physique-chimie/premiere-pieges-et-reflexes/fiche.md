@@ -34,6 +34,6 @@
 **Laser** : $P = N\,h\,\nu$, $N$ en photons par seconde (hors de tes cours).
 
 :::hors-cours
-- Rubrique rédigée par Claude d’après tes cours ; $c = n/V$ et $P = N h \nu$ ne sont pas écrits dans les cours envoyés.
+- $c = n/V$ et $P = N h \nu$ ne sont pas écrits dans les cours envoyés.
 - La formule de la valeur de la vitesse sur une chronophotographie dépend du professeur : $M_iM_{i+1}/\tau$ ou $M_{i-1}M_{i+1}/(2\tau)$.
 :::

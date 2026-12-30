@@ -297,12 +297,12 @@ export function Chapitre() {
             Chapitre de démonstration : il décrit l’appli et sera supprimé quand tes vrais cours arriveront.
           </p>
         )}
-        <MentionOrigine c={c} />
         <LimiteErreur cle={c.cle}>
           <Suspense fallback={<Chargement />}>
             <ContenuOnglet c={c} m={m} onglet={onglet} />
           </Suspense>
         </LimiteErreur>
+        <MentionOrigine c={c} />
       </div>
       {photo !== null && c.photos.length > 0 && (
         <Suspense fallback={null}>

@@ -1,4 +1,4 @@
-Cette rubrique a été rédigée par Claude à ta demande, à partir de tes cours de physique-chimie de première. Pour chaque notion : 1. en clair, 2. définition exacte, 3. formules et unités, 4. exemple, 5. dans un exercice, 6. erreurs à éviter, 7. réflexe en contrôle. Quand une notion n’est pas dans tes cours, c’est écrit. En cas de différence avec ton professeur, c’est son cours qui compte.
+Cette rubrique est faite à partir de tes cours de physique-chimie de première. Pour chaque notion : 1. en clair, 2. définition exacte, 3. formules et unités, 4. exemple, 5. dans un exercice, 6. erreurs à éviter, 7. réflexe en contrôle. Quand une notion n’est pas dans tes cours, c’est écrit. En cas de différence avec ton professeur, c’est son cours qui compte.
 
 ## A. Vecteurs et normes
 
@@ -345,7 +345,7 @@ La relation $P = N\,h\,\nu$ ne figure dans aucun de tes cours ni, mot pour mot, 
 
 ## G. Oxydoréduction : les réflexes
 
-Dans tes cours : fiche du chapitre 4 (faite avec Claude).
+Dans tes cours : chapitre 4.
 
 **1. En clair.** Une oxydoréduction est ==un échange d’électrons== : ==le réducteur les donne, l’oxydant les reçoit==.
 

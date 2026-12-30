@@ -31,7 +31,6 @@ $v$ en m.s⁻¹, MM’ en m, $\tau$ en s ; équivalent à $v = \dfrac{d}{\Delta 
 - Onde amortie : on prend comme référence le début ou la fin de la perturbation.
 
 :::hors-cours
-- Tes notes manuscrites écrivent « il n’y pas d’onde mécanique dans le vide » : il manque « a » (« il n’y a pas »), corrigé dans le cours affiché.
 - Tes notes manuscrites écrivent $1{,}5.10^{3}$ et $5{,}6.10^{3}$ : le point signifie « × » ; le cours affiché écrit $1{,}5 \times 10^{3}$ et $5{,}6 \times 10^{3}$.
 - Le cours définit la perturbation mécanique comme une déformation « locale et temporelle » de la matière : les définitions habituelles disent « temporaire » (elle ne dure qu’un temps), qui est peut-être le mot voulu : vérifie avec ton professeur.
 :::

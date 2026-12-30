@@ -177,7 +177,7 @@ Un complément.
 
   it('met le bloc hors cours à part, bien étiqueté', () => {
     expect(r.horsCours).toContain('<aside class="hors-cours"');
-    expect(r.horsCours).toContain('Hors cours, à vérifier');
+    expect(r.horsCours).toContain('Compléments et points à vérifier');
     expect(r.parties[1].html).not.toContain('complément');
   });
 
