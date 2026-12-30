@@ -261,5 +261,5 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 
 - L’utilisateur : « quand je t’ai donné les photos c pas pour que tu recopies exactement le cours c’est pour que aussi tu l’organise de la manière la plus claire et précise possible ». La section 6 du cahier des charges, CLAUDE.md et `/ajouter-cours` sont changés en conséquence.
 - Le fond ne change pas : rien d’ajouté ni de retiré, une erreur probable reste telle quelle et va dans `:::hors-cours`. La forme est mise au propre : orthographe et syntaxe, abréviations développées, phrases complètes, titres, listes, tableaux, encadrés. Citations et textes imprimés à l’identique.
-- Les marqueurs `[illisible]` et `[incertain : …]` restent : la mise au propre ne tranche pas une lecture douteuse.
+- Les marqueurs `[illisible]` et `[incertain : …]` restent : la mise au propre ne tranche pas une lecture douteuse. Exception : un marqueur qui ne portait que sur l’orthographe ou l’accord est levé par la correction (Musset : « qui lui ont appris », « les *Nuits* », « conventions sociales »).
 - Les huit chapitres d’origine `cours` (Musset ; physique-chimie chap 2 à 7 et TP couleurs) sont repris de cette façon. Leur transcription exacte reste dans l’historique git : commit `cc1115f`.
