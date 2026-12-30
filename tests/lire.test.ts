@@ -84,7 +84,7 @@ describe('lireContenu', () => {
     expect(c).toMatchObject({
       niveau: 'premiere',
       titre: 'La Révolution française',
-      onglets: { fiche: false, cours: true, schemas: 0, cartes: 10, quiz: 5 },
+      onglets: { fiche: false, cours: true, schemas: 0, cartes: 10, quiz: 5, controle: 0 },
       aVerifier: 1,
       demo: false,
     });
@@ -124,6 +124,49 @@ describe('lireContenu', () => {
     );
     expect(r.details['histoire-geo/premiere-revolution-francaise'].cartes.map((c) => c.id)).toEqual(['abc123']);
     expect(contient(erreurs(r.messages), 'carte n° 2 (def456)')).toBe(true);
+  });
+
+  it('lit les questions rédigées d’un mini-contrôle', () => {
+    const q = (id: string, extra: object = {}) => ({
+      id,
+      type: 'restitution',
+      consigne: `Quand la Bastille est-elle prise ? (${id})`,
+      attendus: ['Le 14 juillet 1789'],
+      corrige: 'La Bastille est prise le **14 juillet 1789**.',
+      section: 'la-revolution-de-1789',
+      ...extra,
+    });
+    const cle = 'histoire-geo/premiere-revolution-francaise';
+    const ok = lireContenu(
+      depot(chapitreValide({ [`${DOSSIER}/controle.json`]: [q('ctl001'), q('ctl002'), q('ctl003'), q('ctl004', { type: 'application' })] })),
+    );
+    expect(erreurs(ok.messages)).toEqual([]);
+    expect(contient(ok.messages, 'fichier inattendu')).toBe(false);
+    expect(ok.index.chapitres[cle].onglets.controle).toBe(4);
+    expect(ok.details[cle].controle[0]).toMatchObject({ id: 'ctl001', type: 'restitution', section: 'la-revolution-de-1789' });
+    expect(ok.details[cle].controle[0].corrige).toContain('<strong>14 juillet 1789</strong>');
+
+    const fautes = lireContenu(
+      depot(
+        chapitreValide({
+          [`${DOSSIER}/flashcards.json`]: [carte('ctl001')],
+          [`${DOSSIER}/controle.json`]: [
+            q('ctl001'),
+            q('ctl002', { attendus: ['Un point', 'Un point'] }),
+            q('ctl003', { section: 'partie-inconnue' }),
+            q('ctl004', { attendus: [] }),
+            q('ctl005', { type: 'dissertation' }),
+          ],
+        }),
+      ),
+    );
+    const e = erreurs(fautes.messages);
+    expect(contient(e, 'identifiant « ctl001 » déjà utilisé')).toBe(true);
+    expect(contient(e, 'deux attendus identiques')).toBe(true);
+    expect(contient(e, 'la section « partie-inconnue »')).toBe(true);
+    expect(contient(e, 'au moins un attendu')).toBe(true);
+    expect(e.some((m) => m.message.includes('ctl005'))).toBe(true);
+    expect(contient(fautes.messages, 'questions de contrôle : on en attend entre 4 et 12')).toBe(true);
   });
 
   it('signale un JSON mal formé', () => {

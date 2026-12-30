@@ -1,6 +1,6 @@
 // Schémas Zod des fichiers JSON de contenu/ (voir docs/cahier-des-charges.md, section 5).
 import { z } from 'zod';
-import { ORIGINES, TYPES_CARTE } from '../../app/src/partage/types';
+import { ORIGINES, TYPES_CARTE, TYPES_CONTROLE } from '../../app/src/partage/types';
 
 const motCle = z
   .string()
@@ -74,6 +74,17 @@ export const schemaQuestion = z.strictObject({
 });
 export const schemaQuiz = z.array(schemaQuestion);
 
+/** Une question rédigée de mini-contrôle : chaque attendu vaut un point, que l'élève coche en se corrigeant. */
+export const schemaQuestionControle = z.strictObject({
+  id: identifiant,
+  type: z.enum(TYPES_CONTROLE),
+  consigne: z.string().trim().min(1),
+  attendus: z.array(z.string().trim().min(1)).min(1, 'au moins un attendu').max(5, 'cinq attendus au plus'),
+  corrige: z.string().trim().min(1),
+  section: motCle,
+});
+export const schemaControle = z.array(schemaQuestionControle);
+
 export const schemaDates = z.array(
   z.strictObject({
     nom: z.string().trim().min(1),
@@ -130,6 +141,7 @@ export type Matiere = z.infer<typeof schemaMatiere>;
 export type Meta = z.infer<typeof schemaMeta>;
 export type Carte = z.infer<typeof schemaCarte>;
 export type Question = z.infer<typeof schemaQuestion>;
+export type QuestionControle = z.infer<typeof schemaQuestionControle>;
 
 /** Message d'erreur Zod lisible, une ligne par problème. */
 export function messagesZod(erreur: z.ZodError): string[] {

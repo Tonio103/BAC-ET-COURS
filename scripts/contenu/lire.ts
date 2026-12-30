@@ -22,6 +22,7 @@ import type {
   OeuvreBac,
   PassageAVerifier,
   PhotoSource,
+  QuestionControleDetail,
   QuestionDetail,
   SchemaDetail,
   TexteBac,
@@ -45,6 +46,7 @@ import {
   schemaMeta,
   schemaOeuvreBac,
   schemaQuestion,
+  schemaQuestionControle,
   schemaTexteBac,
   type Matiere,
   type Meta,
@@ -76,7 +78,7 @@ export interface ResultatLecture {
   bac: DetailBac;
 }
 
-export const FICHIERS_CHAPITRE = ['meta.json', 'cours.md', 'fiche.md', 'schemas.md', 'flashcards.json', 'quiz.json'];
+export const FICHIERS_CHAPITRE = ['meta.json', 'cours.md', 'fiche.md', 'schemas.md', 'flashcards.json', 'quiz.json', 'controle.json'];
 const REGEX_DOSSIER_CHAPITRE = /^(premiere|terminale)-[a-z0-9]+(?:-[a-z0-9]+)*$/;
 const EXTENSIONS_IMAGE = new Set(['.jpg', '.jpeg', '.png', '.webp']);
 const IGNORES = new Set(['.gitkeep', '.DS_Store', 'Thumbs.db']);
@@ -90,6 +92,8 @@ export const RESUME_HORS_COURS = 'hors-cours';
 export const LIMITES = {
   cartes: { min: 10, max: 40 },
   questions: { min: 5, max: 15 },
+  /** Questions rédigées de mini-contrôle (controle.json, facultatif). */
+  controle: { min: 4, max: 12 },
   schemas: { min: 1, max: 3 },
   elementsParSchema: 15,
   /** Deux lignes de téléphone, à peu près. */
@@ -503,7 +507,47 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       }
     }
 
-    details[cle] = { cle, cours, fiche, schemas, cartes, quiz, formules };
+    // controle.json (facultatif) : questions rédigées des mini-contrôles
+    const controle: QuestionControleDetail[] = [];
+    if (existsSync(chemin('controle.json'))) {
+      const signalerControle = pour(fichier('controle.json'));
+      const lues = lireListeJson(chemin('controle.json'), schemaQuestionControle, 'question', signalerControle);
+      const consignes = new Map<string, string>();
+      for (const q of lues) {
+        noterIdentifiant(q.id, fichier('controle.json'), signalerControle);
+        verifierSection(q.section, signalerControle, `question ${q.id}`);
+        const consigne = rendreEnLigne(q.consigne);
+        const corrige = rendreEnLigne(q.corrige);
+        const attendus = q.attendus.map((a) => rendreEnLigne(a));
+        for (const r of [consigne, corrige, ...attendus]) {
+          for (const m of r.messages) signalerControle(m.niveau, `question ${q.id} : ${m.message}`);
+          formules ||= r.formules;
+        }
+        if (new Set(attendus.map((a) => normaliser(a.texte))).size < attendus.length) {
+          signalerControle('erreur', `question ${q.id} : deux attendus identiques`);
+        }
+        const cleConsigne = normaliser(consigne.texte);
+        const doublon = consignes.get(cleConsigne);
+        if (doublon) signalerControle('avertissement', `question ${q.id} : même consigne que la question ${doublon}`);
+        consignes.set(cleConsigne, q.id);
+        controle.push({
+          id: q.id,
+          type: q.type,
+          consigne: consigne.html,
+          attendus: attendus.map((a) => a.html),
+          corrige: corrige.html,
+          section: q.section,
+        });
+      }
+      if (lues.length < LIMITES.controle.min || lues.length > LIMITES.controle.max) {
+        signalerControle(
+          'avertissement',
+          `${lues.length} questions de contrôle : on en attend entre ${LIMITES.controle.min} et ${LIMITES.controle.max}`,
+        );
+      }
+    }
+
+    details[cle] = { cle, cours, fiche, schemas, cartes, quiz, controle, formules };
     recherche.push({ id: `c:${cle}`, type: 'chapitre', cle, titre: meta.titre, texte: '', ancre: null });
     const ajouterPassages = (type: 'cours' | 'fiche', passages: PassageTexte[]) =>
       passages.forEach((p, n) =>
@@ -539,6 +583,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
         schemas: schemas.length,
         cartes: cartes.length,
         quiz: quiz.length,
+        controle: controle.length,
       },
       aVerifier: nbAVerifier,
       cartes: cartes.map((c) => ({ id: c.id, type: c.type })),

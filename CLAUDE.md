@@ -24,7 +24,7 @@ contenu/dates.json              facultatif : dates du compte à rebours [{ "nom"
 contenu/bac/francais.json       facultatif : textes et œuvres du récapitulatif de français (espace Bac)
 contenu/bac/maths.json          facultatif : matière et chapitres de maths de l’espace Bac
 contenu/<matiere>/<niveau>-<chapitre>/
-  meta.json  cours.md  fiche.md  schemas.md  flashcards.json  quiz.json
+  meta.json  cours.md  fiche.md  schemas.md  flashcards.json  quiz.json  controle.json (facultatif)
 sources/demo/                   photos factices de la démonstration (les photos de cours ne sont jamais versionnées)
 programmes/<matiere>.md         programme officiel, fourni par l’utilisateur
 app/                            l’appli (Vite, React, TypeScript)
@@ -59,6 +59,7 @@ Exemple : `contenu/histoire-geo/premiere-revolution-francaise/`.
 - `schemas.md` : `## Titre`, un bloc ` ```mermaid `, une légende facultative. Un à trois schémas, 15 éléments au plus, étiquettes courtes. Types : `mindmap`, `timeline`, `flowchart` (un cycle s’écrit en `flowchart` qui boucle : `cycle` n’existe pas dans Mermaid). Orientation verticale pour le téléphone : `flowchart TD`, `timeline TD` (le vérificateur prévient sinon).
 - `flashcards.json` : `id`, `type` (definition, date, formule, notion, personnage, oeuvre, vocabulaire, autre), `recto`, `verso`, `section` (ancre de `cours.md`), `tags` facultatifs. 10 à 40 cartes, réponse en deux lignes au plus, pas de doublon ni de réponse devinable.
 - `quiz.json` : `id`, `question`, `choix` (4), `bonneReponse` (indice à partir de 0, place variée), `explication` (une ou deux phrases, tirée du cours), `section`. 5 à 15 questions.
+- `controle.json` (facultatif, questions rédigées des mini-contrôles) : `id`, `type` (restitution, explication, application, analyse), `consigne`, `attendus` (1 à 5 éléments de réponse attendus, un point chacun : l'élève coche ceux que sa réponse contient), `corrige` (réponse rédigée, Markdown et formules permis), `section`. 4 à 12 questions. Tout vient du cours, comme le quiz : une application reprend les données d'un exemple ou d'un exercice du cours, jamais un chiffre inventé ; une analyse porte sur une citation du cours.
 - `contenu/bac/` (espace Bac ; `bac` ne peut pas être un `id` de matière). Rien n’y vient d’ailleurs que du récapitulatif et des cours, et aucune modalité d’épreuve (durée, barème, nombre de textes) n’est affichée.
   - `francais.json` : `matiere`, `sources` (`[]`), `textes` et `oeuvres`.
   - Un texte : `id`, `numero`, `titre`, et s’ils sont écrits `auteur`, `oeuvre`, `objetEtude`, `parcours`, `chapitre`, `section`.

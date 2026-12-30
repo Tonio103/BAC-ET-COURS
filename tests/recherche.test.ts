@@ -127,7 +127,7 @@ describe('dernières recherches et adresses', () => {
     const c = {
       matiere: 'histoire-geo',
       dossier: 'premiere-revolution',
-      onglets: { fiche: true, cours: true, schemas: 0, cartes: 1, quiz: 0 },
+      onglets: { fiche: true, cours: true, schemas: 0, cartes: 1, quiz: 0, controle: 0 },
     };
     expect(lienResultat(documents[0], c, ['revolution'])).toBe('/m/histoire-geo/premiere-revolution/fiche');
     expect(lienResultat(documents[1], c, ['etats', 'generaux'])).toBe(

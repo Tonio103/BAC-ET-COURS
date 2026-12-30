@@ -26,6 +26,17 @@ export const NOMS_TYPES_CARTE: Record<TypeCarte, string> = {
   autre: 'Autre',
 };
 
+/** Types de questions rédigées des mini-contrôles. */
+export const TYPES_CONTROLE = ['restitution', 'explication', 'application', 'analyse'] as const;
+export type TypeControle = (typeof TYPES_CONTROLE)[number];
+
+export const NOMS_TYPES_CONTROLE: Record<TypeControle, string> = {
+  restitution: 'Question de cours',
+  explication: 'Expliquer',
+  application: 'Application',
+  analyse: 'Analyse',
+};
+
 export const NOMS_NIVEAUX: Record<Niveau, string> = { premiere: 'Première', terminale: 'Terminale' };
 
 export interface MatiereIndex {
@@ -80,6 +91,8 @@ export interface ChapitreIndex {
     schemas: number;
     cartes: number;
     quiz: number;
+    /** Nombre de questions rédigées de mini-contrôle. */
+    controle: number;
   };
   /** Nombre de passages [illisible] ou [incertain] dans cours.md. */
   aVerifier: number;
@@ -249,6 +262,17 @@ export interface CarteDetail {
   tags: string[];
 }
 
+/** Une question rédigée de mini-contrôle (contenu/<matiere>/<chapitre>/controle.json), rendue en HTML au build. */
+export interface QuestionControleDetail {
+  id: string;
+  type: TypeControle;
+  consigne: string;
+  /** Un point par attendu : l'élève coche ceux que sa réponse contient. */
+  attendus: string[];
+  corrige: string;
+  section: string;
+}
+
 export interface QuestionDetail {
   id: string;
   question: string;
@@ -265,6 +289,8 @@ export interface ChapitreDetail {
   schemas: SchemaDetail[];
   cartes: CarteDetail[];
   quiz: QuestionDetail[];
+  /** Questions rédigées du mini-contrôle (vide si le chapitre n'a pas de controle.json). */
+  controle: QuestionControleDetail[];
   /** Vrai si le chapitre contient des formules (pour charger la feuille de style KaTeX). */
   formules: boolean;
 }
