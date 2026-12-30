@@ -2,642 +2,466 @@
 
 ## Introduction
 
-Explication linéaire 1
+*Explication linéaire 1*
 
-A. Musset (1810-1857) ==poète et dramaturge romantique== fr
+### L’auteur et l’œuvre
 
-Il a écrit à 24 ans *On ne badine pas avec l’amour*, ==1834==
+Alfred de Musset (1810-1857) est un ==poète et dramaturge romantique== français. Il a écrit *On ne badine pas avec l’amour* à 24 ans, en ==1834==.
 
-→ cette œuvre s’inscrit dans une série de texte, des poèmes tels que [incertain : les Nuits / des Nuits], pièces de théâtre *Lorenzaccio* écrites pdt la relat° tumultueuse et passionée avec ==George Sand== entre 1833-1835.
+Cette œuvre s’inscrit dans une série de textes, des poèmes tels que les *Nuits* et des pièces de théâtre comme *Lorenzaccio*, écrits pendant la relation tumultueuse et passionnée de Musset avec ==George Sand==, entre 1833 et 1835.
 
-C’est à l’occasion d’Italie et d’une rupture entre les 2 amants que Musset commence son œuvre.
+C’est à l’occasion du voyage en Italie et d’une rupture entre les deux amants que Musset commence son œuvre.
 
-C’est une ==pièce de théâtre en prose==, au ton à la fois grave & léger qui présente une forme assez libre caractéristique de ce désir des auteurs romantiques de ==s’affranchir des règles du classicisme==.
+### Une œuvre hybride, entre proverbe et drame romantique
 
-Cette œuvre hybride se situe à mi-chemin entre le genre du ==« proverbe »== (= genre théâtral fondée sur une intrigue sentimentale légère où le titre prend la forme d’un proverbe ou d’une maxime) et du ==drame romantique==, au ton + sérieux, m̂ si le grotesque le
+C’est une ==pièce de théâtre en prose==, au ton à la fois grave et léger. Elle présente une forme assez libre, caractéristique du désir des auteurs romantiques de ==s’affranchir des règles du classicisme==.
+
+Cette œuvre hybride se situe à mi-chemin entre deux genres :
+
+- le genre du ==« proverbe »== ;
+- le ==drame romantique==, au ton plus sérieux, même si le grotesque le dispute au sublime.
+
+:::definition[Proverbe]
+Genre théâtral fondé sur une intrigue sentimentale légère, dont le titre prend la forme d’un proverbe ou d’une maxime.
+:::
 
 <!-- page 4 -->
 
-dispute au sublime. Le drame romantique initié en France par V.H et sa pièce *==Hernani==*, 1830 se caractérise par une dimension lyrique & poétique propice à la trad d’un rapport désenchanté au monde et possède une portée politique & sociable forte.
+:::definition[Drame romantique]
+Initié en France par Victor Hugo avec sa pièce *==Hernani==* (1830), le drame romantique se caractérise par une dimension lyrique et poétique, propice à la traduction d’un rapport désenchanté au monde. Il possède une portée politique et sociale forte.
+:::
 
-*On ne badine pas avec l’amour* met en scène 2 perso principaux Camille et Perdican, cousins et amis d’enfances. Ils se retrouvent au chateau du baron après 10 ans de séparation. Pdt ce tps, ils ont reçu une éducat° très diff. Camille élevée au couvent parmi les religieuses [incertain : quil / qui lui] ont appris la dévot° et la méfiance envers les mensonges de l’amour & des hommes. Perdican a été quant à lui étudiant à l’université où il a mené une vie libre et volage → ==libertinage== (= individu qui affirme sa liberté, son esprit critique vis à vis des normes religieuses, morales & sociales de son tps)
+### Les personnages et l’intrigue
 
-Le baron a pr projet de les marier tt 2.
+*On ne badine pas avec l’amour* met en scène deux personnages principaux, Camille et Perdican, cousins et amis d’enfance. Ils se retrouvent au château du baron après 10 ans de séparation. Pendant ce temps, ils ont reçu une éducation très différente :
 
-Mais tt ne se passe pas exactement comme prévu.
+- Camille a été élevée au couvent, parmi les religieuses, qui lui ont appris la dévotion et la méfiance envers les mensonges de l’amour et des hommes ;
+- Perdican, quant à lui, a été étudiant à l’université, où il a mené une vie libre et volage : c’est le ==libertinage==.
 
-A la scène 5, acte II, Camille et Perdican se retrouvent à la fontaine de leur enfance. Camille annonce à Perdican qu’elle refuse l’♡ terrestre par peur de la souffrance & qu’elle a pris la décision de prendre le voile (==« Je veux aimer mais je ne veux pas souffrir »==). Léger et ironique, Perdican laisse soudain éclater son dépis et son indignat° de ce passage qui clos acte II. ==Moment charnière de la pièce== puisque les 2 amants se confrontent à l’impossibilité de s’aimer. Il s’agit d’une scène de conflit, une dispute dont l’issue est ==une rupture entre les 2 amants== ce qui en fait un moment dramatique fort.
+:::definition[Libertin]
+Individu qui affirme sa liberté, son esprit critique vis-à-vis des normes religieuses, morales et sociales de son temps.
+:::
+
+Le baron a pour projet de les marier tous les deux. Mais tout ne se passe pas exactement comme prévu.
+
+### L’extrait : acte II, scène 5
+
+À la scène 5 de l’acte II, Camille et Perdican se retrouvent à la fontaine de leur enfance. Camille annonce à Perdican qu’elle refuse l’amour terrestre par peur de la souffrance et qu’elle a pris la décision de prendre le voile (==« Je veux aimer mais je ne veux pas souffrir »==). Perdican, léger et ironique, laisse soudain éclater son dépit et son indignation dans ce passage, qui clôt l’acte II.
+
+C’est un ==moment charnière de la pièce==, puisque les deux amants se confrontent à l’impossibilité de s’aimer. Il s’agit d’une scène de conflit, une dispute dont l’issue est ==une rupture entre les deux amants==, ce qui en fait un moment dramatique fort.
 
 <!-- page 5 -->
 
-Pb : Nous verrons cmt Perdican à travers un discours passioné et politique ==dénonce-t-il l’endoctrinement religieux subit par Camille== et l’invite à envisager l’amour et l’existence de manière courageuse, authentique et sincère.
+### Problématique
 
-I- Cmt Perdican oppose à travers une captato benevolentiae une critique véhémente / satire de l’éducation des jeunes filles au couvent (l. 1-8)
+Nous verrons comment Perdican, à travers un discours passionné et politique, ==dénonce l’endoctrinement religieux subi par Camille== et l’invite à envisager l’amour et l’existence de manière courageuse, authentique et sincère.
 
-II- Cmt il en appelle aux souvenirs de l’enfance et de la tendresse passée en utilisant une forme de lyrisme pathétique (l. 8-12)
+### Plan
 
-III- Cmt à travers un discours ironique et parodique mais qui s’inscrit dans un raisonnement concessif Perdican dresse un tableau sombre et terrible de l’âme humaine et met en scène une rupture avec Camille (l. 12-21)
+- **I.** Comment Perdican oppose, à travers une ==captatio benevolentiae==, une critique véhémente, une satire, de l’éducation des jeunes filles au couvent (l. 1-8).
+- **II.** Comment il en appelle aux souvenirs de l’enfance et de la tendresse passée, en utilisant une forme de ==lyrisme pathétique== (l. 8-12).
+- **III.** Comment, à travers un discours ironique et parodique, mais qui s’inscrit dans un raisonnement concessif, Perdican dresse un tableau sombre et terrible de l’âme humaine et met en scène une rupture avec Camille (l. 12-21).
+- **IV.** Enfin, comment Perdican se livre à un ==éloge de l’amour==, comme seule expérience susceptible de donner du sens à notre existence dans un monde imparfait (l. 21-26).
 
-IV- Enfin, cmt Perdican se livre à un éloge de l’♡, comme seule expérience susceptible de donner du sens à notre existence dans un monde imparfait. (l. 21-26)
+## I. Premier mouvement : la satire de l’éducation au couvent (l. 1-8)
 
-## I- Cmt Perdican oppose à travers une captato benevolentiae une critique véhémente / satire de l’éducation des jeunes filles au couvent (l. 1-8)
+<!-- Le cours écrit seulement « I- » à cet endroit : l’intitulé vient du plan de la page 5. -->
 
-<!-- Le cours écrit seulement « I- » à cet endroit : l’intitulé est repris tel quel du plan de la page 5. -->
+### A. La réplique de Camille
 
-**A)** Le passage s’ouvre par réplique Camille → tension dramatique + fonction dramaturgique qui rappelle que texte théâtre fait pr être joué = indicat° de mise en scène sur tonalité de réplique précédente de Perdican
-
-→ ==didascalie interne==
+Le passage s’ouvre par une réplique de Camille, qui crée une tension dramatique et a aussi une fonction dramaturgique : elle rappelle que le texte de théâtre est fait pour être joué. C’est une indication de mise en scène sur la tonalité de la réplique précédente de Perdican : une ==didascalie interne==.
 
 :::remarque
-⚠ fonction dramatique ≠ fonction dramaturgique
+Attention à ne pas confondre :
 
-- fonction dramatique : ↳ ==conduite de l’action== ; ↳ tension dramatique
-- fonction dramaturgique : ↳ ==information sur la mise en scène==
+- la **fonction dramatique** : la ==conduite de l’action==, la tension dramatique ;
+- la **fonction dramaturgique** : l’==information sur la mise en scène==.
 :::
 
 <!-- page 6 -->
 
-• A travers « colère » et « peur », Camille reproche agressivité Perdican + vouvoiement = distance entre les 2 persos. Le conflit entre 2 protagonistes déjà entamée → tension palpable crescendo dans l’extrait
+- À travers les mots « colère » et « peur », Camille reproche à Perdican son agressivité ; le vouvoiement marque la distance entre les deux personnages. Le conflit entre les deux protagonistes est déjà entamé : la tension est palpable et va crescendo dans l’extrait.
+- La réplique fait écho à … similaire, avec l’adverbe « aussi » : cf. « tu es en colère en vérité ».
+  <!-- Espace laissé vide dans le cours après « fait écho à ». -->
+  - promesse de fidélité au Christ, fidèle et constant ;
+  - les amis d’enfance s’opposent à travers un jeu [incertain : miroir / mineur].
+- La colère s’oppose à la mesure. L’accusation de colère joue un rôle important dans le dialogue, parce que l’expression de ce sentiment est révélatrice :
+  - la ==colère dévoile toujours une perte de maîtrise de soi== et révélerait des sentiments ; les signes de la colère révèlent que l’autre est atteint, c’est-à-dire sensible ;
+  - la ==carapace sociale est donc percée== : l’autre s’y dévoilerait dans sa nudité.
+- Renvoyer l’accusation à Perdican, c’est retrouver l’égalité dans l’échange. C’est un signe d’orgueil, comme si l’échange était un rapport de pouvoir et que Camille cherchait à reprendre l’avantage.
 
-• réplique fait écho à … similaire avec adv « aussi »
+### B. La réplique de Perdican : la dénonciation de l’influence
 
-<!-- Espace laissé vide dans le cours après « fait écho à ». -->
+Perdican reprend la \* des nonnes (l. 4) sur une jeune fille innocente.
 
-↳ cf « tu es en colère en vérité »
+:::definition[Nonnes]
+Religieuses qui vivent dans un couvent. Elles dédient tout à Dieu (==trois vœux : pauvreté, chasteté, obéissance==) pour se détacher des plaisirs de la vie terrestre et affirmer le primat de la vie spirituelle, céleste (après [illisible]). C’est une manière d’affirmer que l’amour de Dieu est supérieur à la vie terrestre.
+:::
 
-promesse de fidélité au christ fidèle & constant
+Perdican s’emporte, comme Camille l’avait prévu :
 
-amis d’enfances ≠ à travers un jeu [incertain : miroir / mineur]
+- x° phrases interrogatives ; anaphore du verbe « savoir » ;
+  <!-- page 7 -->
+- multiplication, répétition, ==rythme ternaire== : ces procédés traduisent le caractère véhément du réquisitoire ; avec l’allongement progressif des phrases, ils créent une ==gradation==.
 
-(en marge : colère ≠ mesure)
+**Première phrase interrogative.** Perdican critique l’ignorance de Camille par une question rhétorique. Il présente Camille comme naïve, vulnérable, avec l’apostrophe ==« malheureuse fille »==, qui exprime le mépris et la pitié.
 
-→ accusation de colère = joue jeu important dans dialogue pcq expression de ce sentiment = révélateur
+Alors que Camille utilisait « vous », Perdican passe au ==« tu »== : il veut briser la distance de la civilité, amener Camille à sortir des postures sociales, la toucher dans son intimité.
 
-→ ==colère dévoile tjrs perte de maîtrise de soi== & révélerait des sentiments. Les signes de la colère révèlent que l’autre est atteint = sensible
+**Deuxième phrase interrogative : le portrait des nonnes.**
 
-⇒ ==carapace sociale percée== : l’autre s’y dévoilerait dans sa nudité
-
-• renvoyer l’accusation à Perdican = retrouver égalité dans l’échange → signe d’orgueil ĉ si l’échange = rapport de pouvoir et que Camille cherchait à reprendre avantage
-
-**B/ réplique de Perdican** + dénonciation de l’influence
-
-P reprend la * des nonnes (l. 4) sur une jeune fille innocente
-
-nonnes = religieuses dans couvent → dédient ∀ pour Dieu (==3 voeux : pauvreté, chasteté, obéissance==) → détacher des plaisirs de la vie terrestre pr affirmer le primat de la vie spirituelle / céleste (après [illisible])
-
-→ manière d’affirmer amour de Dieu > vie terrestre
-
-• P s’emporte ĉ prévue par C
-
-↳ x° phrases ? anaphore V « savoir »
-
-↳ multiplication
-
-<!-- page 7 -->
-
-(R) (au-dessus : répétit°), ==rythme ternaire== → caractère véhément du réquisitoire + allongement progressive des phrases → ==gradation==
-
-• critique ignorance de Cam avec q° rhétorique.
-
-P présente Cam = naïve / vulnérable avec apostrophe ==« malheureuse fille »== → mépris + pitié
-
-• Si Cam utilisait « vous », P → ==« tu »==
-
-↳ briser distance civilité ammener Cam à sortir postures sociales, toucher Cam de l’intimité
-
-×× Dans 2ème phrase interro → portrait des nonnes
-
-« nonnes » → « elles » + prop. sub. rel (l. 5)
-
-==ces femmes = manipulatrices==
-
-comparaison (« ĉ un mensonge ») + V « représenter » → conceptions des nonnes ĉ vue de l’esprit avec laquelle énonciateur prend ses distances
-
-→ plonger Cam dans l’erreur (but)
-
-nonnes = victimes d’ignorance
-
-==P = révéleur de vérité cachée par religieuses==
-
-avec hiérarchie mensonges d’♡ des ♂ > mensonges ♡ Dieu → avec tournure impersonnelle « il y a pis encore » → condamnation
-
-P renverse valeurs admises avec usage polémique « mensonges » → (Dieu censé être vérité) ==caractère oxymorique==.
-
-mépris envers institut°s religieuses + provoc de libre penseur (libertins). Ridiculise ce que Cam révère (♡) + sens de comparaison défavorable ∅ explicitée
-
-→ ammène spectateur à dmd athéiste ?
-
-Ainsi amour divin = mensonge + grand que ♡ des ♂ si Dieu existe ∅
-
-comparaison annonce réplique suivante ?
+- « nonnes » est repris par « elles » et par une proposition subordonnée relative (l. 5) : ==ces femmes sont des manipulatrices==.
+- La comparaison (« comme un mensonge ») et le verbe « représenter » font des conceptions des nonnes une vue de l’esprit, avec laquelle l’énonciateur prend ses distances. Leur but : plonger Camille dans l’erreur.
+- Les nonnes sont victimes de l’ignorance.
+- ==Perdican est le révélateur d’une vérité cachée par les religieuses==.
+- Il établit une hiérarchie, mensonges de l’amour des hommes > mensonges de l’amour de Dieu, avec la tournure impersonnelle « il y a pis encore » : c’est une condamnation.
+- Perdican renverse les valeurs admises par l’usage polémique de « mensonges » (Dieu est censé être la vérité), d’où son ==caractère oxymorique==.
+- C’est du mépris envers les institutions religieuses, et une provocation de libre penseur (les libertins). Perdican ridiculise ce que Camille révère (l’amour), et le sens de la comparaison défavorable n’est pas explicité. Cela amène le spectateur à dmd athée ?
+- Ainsi, l’amour divin est un mensonge plus grand que l’amour des hommes, si Dieu n’existe pas.
+- Cette comparaison annonce-t-elle la réplique suivante ?
 
 <!-- page 8 -->
 
-==amour divin mensonge pcq parfait== → étranger à H et sa nature. Vouloir se confronter ♡ divin = voué à l’échec → illusion orgueilleuse vouée au malheur + manquer (nous) notre humanité
+==L’amour divin est un mensonge parce qu’il est parfait== : il est étranger à l’homme et à sa nature. Vouloir se confronter à l’amour divin est voué à l’échec : c’est une illusion orgueilleuse, vouée au malheur, qui nous fait manquer notre humanité.
 
-• ==chiasme== « amour », « mensonge » → jeunes filles enfermées par les nonnes pr vivre ds illusion
+Le ==chiasme== « amour », « mensonge » montre que les jeunes filles sont enfermées par les nonnes pour vivre dans l’illusion.
 
-×× 3ème phrase ? gradat° entre 2 et 3 est voc non longueur
+**Troisième phrase interrogative.** La gradation entre la deuxième et la troisième phrase est dans le vocabulaire, non dans la longueur : on passe du vocabulaire du mensonge au vocabulaire du crime.
 
-voc du mensonges → voc du crime
+- L’éducation des religieuses est une éducation contre la vie : ==elle tue==.
+- C’est un crime pernicieux (qui détourne) et insinuant (avec douceur et adresse : « chuchoter », qui marque la proximité physique). Les religieuses utilisent la proximité des jeunes filles pour montrer leur faux savoir.
+- « Chuchoter » est une métaphore du doute, du péché, de la pensée sombre dans le religieux (exemple : le Diable [illisible]).
+- Perdican oppose la vierge à la femme pour montrer que l’innocence de l’enfance s’oppose à la femme qui a vécu, à l’expérience, qui mène à la désillusion.
+- Perdican reprend une image religieuse : la ==Vierge, c’est la pureté morale== ; la femme est souillée par le péché ; la sexualité est la perte de l’innocence.
+- Perdican montre que les fausses conceptions des femmes, les souffrances des choses vécues poussent les jeunes filles à la peur et à la claustration (l’enfermement) : cette parole corrompt le cœur et l’esprit des jeunes filles, en les rendant aveugles et obstinées.
 
-éducat° des religieuse = éducat° contre la vie → ==elle tue==
-
-→ le crime pernicieux (qui détourne) et insinuant (avec douceur & adresse « chuchoter »)
-
-↳ proximité physique
-
-religieuses utilisent proximité des jeunes ♀ pour montrer leur faux savoir
-
-chuchoter → métaphore du doute / péché / pensée sombre dans religieux ex : Diable [illisible]
-
-P : vierge ≠ femme pour que innocence enfance ≠ ♀ qui a vécue, expérience → désillusion
-
-P reprend image religieuse, ==Vierge = pureté morale==
-
-♀ = être souillée par péché
-
-↳ sexualité = perte d’innocence
-
-P → montre ♀ fausses conceptions / souffrances choses vécues poussent jeunes ♀ à la peur & claustration (enfermement)
-
-→ parole corrompre le ♡ & esprit jeunes ♀ en les rendant aveugles et obstinées
-
-l. 7. P lance 2 exclamat° → désir de persuader Cam + de l’émotion & sentiment révolte qui l’étreignent
-
-↳ introduite adv « comme » → intensité
+**Les deux exclamations.** Ligne 7, Perdican lance deux exclamations, introduites par l’adverbe « comme », qui marque l’intensité : elles traduisent son désir de persuader Camille, ainsi que l’émotion et le sentiment de révolte qui l’étreignent.
 
 <!-- page 9 -->
 
-1ère ! → interject° « Ah » → révolte / colère
+Première exclamation : l’interjection « Ah » exprime la révolte, la colère.
 
-l. 6 ==« faire la leçon »== → Cam être naïf mineure qui ne parle ∅ avec ses propres mots mais reproduit un discours appris au couvent
+- ==« faire la leçon »== (l. 6) : Camille est un être naïf, mineur, qui ne parle pas avec ses propres mots mais reproduit un discours appris au couvent. C’est un ==endoctrinement moral==, et une réprimande.
+- Une « leçon » est un discours formalisé, une vérité toute faite qu’il faut apprendre pour bien se conduire, sans questionner la vérité. Le couvent et son enseignement sont donc accusés de corrompre la nature de la jeune fille.
 
-↳ ==endoctrinement morale== + réprimande
+Seconde exclamation : l’ironie et l’amertume.
 
-« leçon » → discours formalisé / vérité tte faite qu’il faut apprendre pr bien se conduire sans questionner la vérité → couvent & son enseignement accusé de corruption de la nature de jeune ♀
-
-2nde ! → ironie & amertume
-
-→ « vieille tante » personnifie l’austérité
-
-↳ ≠ « vierge » (l. 6)
-
-⇒ ==corruption de la jeunesse par la vieillesse==
-
-l’image du tableau nous permet de voir la tante figée dans le tps à la ligne grave (portraits bourgeois de l’époque) ≠ joie & mouvement de la vie
-
-→ peut aussi traduire croyance dans images factices
-
-tableau = vision idéale du réel
-
-⇒ ==soumission aux images = signe aveuglement & obstinat° de Cam==
+- La « vieille tante » personnifie l’austérité, par opposition à la « vierge » (l. 6) : c’est donc la ==corruption de la jeunesse par la vieillesse==.
+- L’image du tableau nous permet de voir la tante figée dans le temps, à la ligne grave (portraits bourgeois de l’époque), à l’opposé de la joie et du mouvement de la vie.
+- Cette image peut aussi traduire la croyance dans des images factices : le tableau est une vision idéale du réel. La ==soumission aux images est donc le signe de l’aveuglement et de l’obstination de Camille==.
 
 :::a-retenir
-P utilise ==captato benevolentiae== :
+Perdican utilise une ==captatio benevolentiae== :
 
-- pronom « tu », images polémiques, multiplicat° de q° rhétoriques. ==fonct° didactique== (révéler qqchose à C) + ==fonct° critique== (distance avec ce qu’elle croit vraie
+- le pronom « tu », des images polémiques, la multiplication des questions rhétoriques ;
+- une ==fonction didactique== (révéler quelque chose à Camille) et une ==fonction critique== (la distance avec ce qu’elle croit vrai).
 
-P se met en scène position de > : il juge / condamne
-
-→ se met en scène ĉ celui qui connait le monde & fait preuve de clairvoyance (« j’avais prévu »)
+Perdican se met en scène en position de supériorité : il juge, il condamne. Il se présente comme celui qui connaît le monde et fait preuve de clairvoyance (« j’avais prévu »).
 :::
 
 <!-- Ce passage est écrit à l’encre rouge dans le cours. -->
 
 <!-- page 10 -->
 
-## II- 2ème mvmt (l. 8-12) → rhétorique sentiment
+## II. Deuxième mouvement : une rhétorique du sentiment (l. 8-12)
 
-A travers rappels enfance + amitié passée, P veut ==faire tomber masque éducat° & fausses concept°s==
+À travers les rappels de l’enfance et de l’amitié passée, Perdican veut ==faire tomber le masque de l’éducation== et des fausses conceptions.
 
-• P abandonne momentanément sujet des ✝ pr accuser C elle-m̂ & la confronter aux sentiments du passé
+- Perdican abandonne momentanément le sujet des religieuses pour accuser Camille elle-même et la confronter aux sentiments du passé.
+- Il multiplie les reproches dans une longue phrase (l. 8-12) : c’est une énumération marquée par des points-virgules, comme pour donner à la phrase du mouvement et de la vivacité, et ponctuée par l’==anaphore de « tu »==, qui lui donne un caractère rythmique.
 
-→ multiplicat° de reproches dans longue phrase (l. 8-12) énumérat° marquée par des ; ĉ pr donne à la phrase du mvt & vivacité
+La conjonction de coordination « mais » marque une opposition :
 
-→ ponctuée par ==anaphore « tu »== → caractère rythmique
+| Temps | Ce qu’il exprime | Verbes |
+|---|---|---|
+| ==Imparfait== | l’attitude et les intentions de Camille | « voulais », « ne voulais », « reniais », « refusait » |
+| ==Passé composé==, un passé proche dont on peut mesurer les effets dans le présent | le sursaut qui a conduit Camille sur le lieu de l’enfance | « a battu », « a oublié », « es revenue » |
 
-opposition conj. coord « mais »
+Chez Musset, la vérité du sentiment et les valeurs de l’enfance, trahies par l’éducation, s’opposent aux mensonges : elles apparaissent comme le moyen de retrouver l’être véritable (==idée romantique==).
 
-↳ attitude et intentions de C exprimés à l’imparfait (« voulais », « ne voulais », « reniais », « refusait »)
+Rôle de la négation, syntaxique ou lexicale, dans la description de Camille :
 
-≠ sursaut conduit C sur lieu de l’enfance au ==passé composé== = passé proche dont on peut mesurer les effets dans le présent (« a battu », « a oublié », « es revenue »)
+- le système corrélatif « ni … ni » et le discordantiel « ne », pour inverser le sens du verbe voir ;
+- la préposition « sans », avec le groupe infinitif « me serrer la main » ;
+- la négation syntaxique « renier » : ==désavouer un engagement passé== (premier sens, religieux). L’attitude de Camille apparaît comme un sacrilège.
 
-• Musset ; ≠ mensonges, éducat° trahi vérité du sentiment & valeurs de l’enfance ĉ moyen de retrouver être véritable ==(idée romantique)==
-
-rôle de la négation synthaxique ou lexicale dans descript° de Cam
-
-→ système corrélatif « ni … ni » + discordantiel « ne » pour inverser le sens du verbe voir
-
-→ prépositions « sans » avec groupe infinitif « me serrer la main »
-
-→ négations synthaxique « renier » = ==désavouer engagement passé== (1er sens religieux) → attitude C ĉ sacrilège
-
-P commence à déplacer le sacrés de Dieu aux Ĥ
-
-⇒ P montre que ==éducat° couvent a appris le refus de la vie==
-
-⇒ il lui apprend l’infidélité au passé
+Perdican commence à déplacer le sacré de Dieu vers les hommes. Il montre donc que l’==éducation du couvent a appris le refus de la vie== : il lui apprend l’infidélité au passé.
 
 <!-- page 11 -->
 
-• décor bucolique / naturel (« bois », « petite fontaine ») + démonstratifs → P désigne les éléments du bout des doigts comme des témoins (acteur peut lier parole au geste) → ==didascalie interne==
+**Les lieux de l’enfance.**
 
-lieux = ==caisse de résonance entre passé & présent== des persos pr en révéler distortions (différences)
+- Le décor est bucolique, naturel (« bois », « petite fontaine »). Avec les démonstratifs, Perdican désigne ces éléments du bout des doigts, comme des témoins (l’acteur peut lier la parole au geste) : c’est une ==didascalie interne==.
+- Les lieux sont une ==caisse de résonance entre le passé et le présent== des personnages, pour en révéler les distorsions (les différences). Ils montrent la réalité concrète et matérielle du monde, par la nature et le mouvement de l’eau de la fontaine.
+- Le refus de qualifier la nature est pathétique. Perdican fait usage des adjectifs (« pauvre », « petite », « qui nous regarde tout en larmes ») : selon lui, les lieux prennent en charge les sentiments qui ont déserté Camille et renvoient la dureté et l’inhumanité de son attitude. Il veut donc éveiller la pitié de Camille.
 
-→ réalité concrète & matérielle du monde par nature + mouvement de l’eau de fontaine
+**L’enfance et le masque.**
 
-refus de qualifier nature = pathétique
-
-usage adj (« pauvres », « petites », « qui regarde tt en larmes »). Selon P, lieux prennent en charge sentiments qui ont désertés C & renvoient dureté & inhumanité de son attitude ⇒ éveiller pitié de C
-
-• GN « les jours de ton enfance » en COD de « renier » associe passé, innocence et bonheur.
-
-GN « un baiser de frère » renvoie tendresse profonde intime mais dégagée de H désir & connotations sexuelles
-
-Il s’agit de renvoyer C au temps de l’enfance, de l’avant puberté
-
-→ couvent a appris hypocrisie avec ==métaphore du masque de plâtre== (l. 10) (III, 3 *Lorenzaccio*)
-
-↳ ==mode inauthentique d’être au monde==, apparences trompeuses faux semblants, conventions sociale
-
-« masques » → apparence comique du visage
-
-« plâtre » → ==caractère factice & mortifère du visage==
-
-↳ blancheur, fixité des traits fragilité, s’effrite
-
-(en marge : le refus de) la confrontat° à la tendresse fraternelle → éducat° couvent contraire aux valeurs de la vie & de l’[incertain : ♡ / H]
-
-⇒ (au-dessous : l’invite à) retrouver une forme de sincérité
+- Le groupe nominal « les jours de ton enfance », complément d’objet direct de « renier », associe passé, innocence et bonheur.
+- Le groupe nominal « un baiser de frère » renvoie à une tendresse profonde, intime, mais dégagée du désir de l’homme et des connotations sexuelles. Il s’agit de renvoyer Camille au temps de l’enfance, d’avant la puberté.
+- Le couvent a appris l’hypocrisie : c’est la ==métaphore du masque de plâtre== (l. 10 ; cf. *Lorenzaccio*, III, 3). Le masque est un ==mode inauthentique d’être au monde== : apparences trompeuses, faux-semblants, conventions sociales.
+  - « masque » : l’apparence comique du visage ;
+  - « plâtre » : le ==caractère factice et mortifère du visage== (blancheur, fixité des traits, fragilité : le plâtre s’effrite).
+- Le refus de la confrontation à la tendresse fraternelle montre que l’éducation du couvent est contraire aux valeurs de la vie et de l’[incertain : ♡ / H]. Perdican l’invite donc à retrouver une forme de sincérité.
 
 <!-- page 12 -->
 
-Après « mais », P révèle ce qui est derrière le masque
+**Le cœur intact.** Après « mais », Perdican révèle ce qui est derrière le masque : en réalité, les sentiments de Camille sont intacts.
 
-réalité = sentiments de C intacts ==« ton cœur a battu »== métaphore des battements du cœur, + C reste attachée au passé & souvenirs d’enfance (« tu es [incertain : revenues d’asseoir / revenue t’asseoir] sur l’herbe où nous voilà »)
+- ==« ton cœur a battu »== : c’est la métaphore des battements du cœur. De plus, Camille reste attachée au passé et aux souvenirs d’enfance (« tu es [incertain : revenues d’asseoir / revenue t’asseoir] sur l’herbe où nous voilà »).
+- Le complément circonstanciel de lieu, avec le présentatif « voilà », présente le retour sur les lieux du passé comme une preuve de l’inefficacité et du mensonge de l’éducation religieuse.
+- La personnification du cœur montre donc la ==sincérité des sentiments==. La relative « qui ne sait pas lire » renvoie au temps de l’enfance.
+- Perdican explique qu’un savoir précède l’intelligence et ce que l’on apprend dans les livres : celui des émotions et des sentiments. Il exprime aussi l’inquiétude que les livres remplacent l’expérience, les choses vécues.
+- Selon Perdican, ==c’est dans ses actions que se révèle la véritable Camille==, et non par la parole, non par le langage. Ainsi, la présence de Camille dans ces lieux peut contredire tout ce qu’elle a dit dans la scène.
 
-↳ CCL avec présentatif « voilà » → retour sur les lieux du passé ĉ preuve de l’inefficacité & mensonge de éducation ✝
+Dans *==La Nuit de mai==* : « La bouche garde le silence / pour écouter parler le cœur ». Le langage, piégé par les conventions sociales, empêcherait l’expression authentique des sentiments : la ==langue de la bouche== est bavardage, elle s’oppose à la ==langue du cœur==.
 
-• personnification du ♡ ⇒ ==sincérité des sentiments==
-
-relative « qui ne sait pas lire » → aux tps de l’enfance
-
-→ P explique savoir précède intelligence & ce que l’on apprend dans les livres : celui des émotions & sentiments + inquiétude que livres remplacent (au-dessous : expérience) choses vécues
-
-→ Selon P, ==dans ses actions se révèle véritable C & non par la parole==, non langage
-
-Ainsi que présence de C dans ces lieux peut contredire tout ce qu’elle a dit dans la scène
-
-*==La nuit de Mai==* « La bouche garde le silence / pour écouter parler le cœur » → langage piégé par conventions sociale empêcherait expression authentique des sentiments
-
-==langue de la bouche = bavardage ≠ langue du cœur==
-
-vision de l’enfance, éducat°, passage à âge adulte représentative de la vision romantique de l’individu, H + proche de sa véritable nature dans l’enfance avt que la société l’ait modifiée par les conventions. discours de vérité système philosophique… ==Romantiques = héritiers de J.J Rousseau== pcq considère nature fondamentalement bonne
-
-→ si un H devient mauvais faut trouver l’origine / cause du mal dans la socialisation & dans l’intégrat° d’un modèle social
+**Une vision romantique.** Cette vision de l’enfance, de l’éducation et du passage à l’âge adulte est représentative de la vision romantique de l’individu : l’homme est plus proche de sa véritable nature dans l’enfance, avant que la société ne l’ait modifié par les conventions. Discours de vérité, système philosophique… Les ==romantiques sont les héritiers de Jean-Jacques Rousseau==, parce que la nature est considérée comme fondamentalement bonne : si un homme devient mauvais, il faut trouver l’origine, la cause du mal dans la socialisation et dans l’intégration d’un modèle social.
 
 <!-- page 13 -->
 
-*Alphonse de La Martine*, *==Le Lac==*
+Alphonse de Lamartine, *==Le Lac==*.
 
-grandir / vieillir = s’éloigner de cette source de l’existence
+Grandir, vieillir, c’est s’éloigner de cette source de l’existence. Selon les romantiques, c’est la désillusion, le désenchantement, la dégradation. Le sentiment prend sa source dans la nature : c’est le moyen de se ressourcer à cette origine. L’==enfance est un paradis perdu==.
 
-Selon romantiques, désillusion, désenchantement, dégradat°
+Musset reprend cette idée romantique : les lieux sont les souvenirs de ce que nous y avons vécu, comme si nous y abandonnions quelque chose de nous-mêmes ; quand nous revenons sur les lieux du passé, nous ne sommes pas présents, mais nous confrontons cet être du présent à l’être du passé. Cela permet de confronter la permanence de la nature à l’inconstance et à la finitude de nos existences. C’est donc une ==méditation sur le temps et sur le sens de l’existence==.
 
-le sentiment prend sa source dans la nature = le moyen de se ressourcer à cette origine
+## III. Troisième mouvement : ironie, parodie et rupture (l. 12-21)
 
-==enfance = paradis perdu==
+Perdican tient un discours volontiers ironique et parodique, dans lequel il dresse un tableau sombre et terrible de l’âme humaine, tout en mettant en scène sa rupture avec Camille.
 
-Musset reprend idée romantique, lieux = souvenirs de ce que nous y avons vécu ĉ si nous abandonnions qqchose de nous-m̂ & que qd revient sur lieux du passé ∅ être présent mais confrontons cet être du présent à l’être du passé. permet de confronter permanence de la nature à l’inconstance & la finitude de nos existences.
+### A. L’éloge ironique des religieuses et la réponse de Camille
 
-⇒ ==méditat° sur le tps + sens de l’existence==
+Perdican conduit sa réplique par une adresse ironique à Camille. L’ironie se mêle à l’expression du sentiment, de l’intimité : il dit indirectement à Camille qu’il l’aime. ==L’ironie est un moyen par lequel on révèle une vérité==.
 
-## III- discours volontiers ironique et parodique dans lequel P dresse un tableau sombre & terrible de l’âme humaine tout en mettant en scène sa rupture avec C.
+« Eh bien ! » marque l’emportement du jeune homme et le défi.
 
-P conduit sa réplique par 1 adresse ironique à C.
+La phrase ressemble à un éloge des religieuses (« ces femmes ont bien parlé ; elles t’ont mise dans le vrai chemin ») :
 
-ironie se mêle à l’expression du sentiment, de l’intimité (dire indirectement à C qu’il l’aime). ==ironie → moyen par lequel on révèle une vérité==.
+- « bien » : adverbe ;
+- « le vrai chemin » : la foi.
 
-« Eh bien ! » → emportement du jeune ♂ + défis
-
-• ressemble à un éloge des ✝ (religieuses) (« ces femmes ont bien parlé ; elle t’ont mise dans le vrai chemin »)
-
-↳ « bien » : adv ; ↳ « le vrai chemin » : la foie
-
-→ sonne toutefois ĉ de l’==antiphrase== puisque ts ce que dit les religieuses est faux
-
-éloge des religieuses = critique précédmᵗ faite
+Elle sonne toutefois comme une ==antiphrase==, puisque tout ce que disent les religieuses est faux : l’éloge des religieuses, c’est la critique faite précédemment.
 
 <!-- page 14 -->
 
-ironie fonction de faire sortir C. des certitudes apprises au couvent.
+L’ironie a pour fonction de faire sortir Camille des certitudes apprises au couvent : l’==éloge ironique== sert à ==révéler l’erreur==.
 
-==éloge ironique → révéler l’erreur==
+:::definition[Phrase paratactique]
+Phrase qui fonctionne par juxtaposition d’éléments et efface toute trace d’articulation logique entre les éléments.
+:::
 
-• phrase ==fonctionnemᵗ paratactique== (fonctionne par juxtaposit° d’éléments) et efface tte trace d’articulat° logique entre les éléments. (ex : « il pourra m’en coûter le bonheur de ma vie » ∅ conséquence du « vrai chemin » alors que c’est le cas.)
+La phrase a un ==fonctionnement paratactique==. Exemple : « il pourra m’en coûter le bonheur de ma vie » n’est pas présenté comme la conséquence du « vrai chemin », alors que c’est le cas. Dans le style, tous les mots logiques qui pourraient créer un lien sont enlevés. Cela traduit :
 
-→ dans le style, tous les mots logiques qui pourraient mettre un lien sont enlevés.
+- le trouble de celui qui parle ;
+- l’autonomie de chaque élément de la phrase par rapport au reste (c’est une déclaration d’amour discrète de Perdican).
 
-↳ trouble de celui qui parle
+« m’en coûter le bonheur de ma vie », c’est ==perdre Camille== : il dit « je t’aime » à Camille sans le lui dire. Au moment de perdre l’amour, il dit qu’il existe : c’est une ==déclaration entourée de pudeur et d’orgueil==. Perdican n’assume pas la dimension lyrique de la déclaration, il préfère la glisser derrière des affirmations polémiques.
 
-↳ autonomie de chaque élément de la phrase par rapport au reste (décla d’♡ discrète de P)
+C’est un aveu désespéré et tragique : plus de bonheur dans la vie, même si « pouvoir » atténue l’issue tragique (tout n’est pas joué, c’est probable).
 
-==« m’en coûter le bonheur de ma vie » = perdre C==
+La phrase s’achève, après « mais », sur l’injonction « dis-leur ». C’est une pointe rhétorique, une chute dans laquelle Perdican met en scène une réplique fictive qu’il adresse aux religieuses au discours indirect libre : ==« le ciel n’est pas pour elles »==. Cette réplique est :
 
-↳ Camille → jtm sans lui dire
-
-Au moment de perdre l’♡, il dit qu’il existe
-
-→ ==décla entourée de pudeur et d’orgueil==
-
-P assume pas dimension lyrique de la décla, préfère glisser derrière affirmat°s polémiques
-
-→ aveu désespéré & tragique : plus de bonheur dans la vie m̂ si « pouvoir » atténue issue tragique
-
-↳ tt n’est pas joué, c’est probable
-
-phrase s’achève après « mais » avec injonct° « dis-leur »
-
-→ pointe rhétorique, chute dans laquelle P met en scène une réplique fictive qu’il adresse aux religieuses au discours indirect (au-dessous : libre), ==« le ciel n’est pas pour elles »==
-
-↳ implicite : religieuses prennent C mais perdent le ciel
-
-↳ paradoxale : ciel = paradis, union éternel avec Dieu et que religieuses devouent existence à ceux-ci
+- implicite : les religieuses prennent Camille, mais perdent le ciel ;
+- paradoxale : le ciel, c’est le paradis, l’union éternelle avec Dieu, et les religieuses dévouent leur existence à ceux-ci.
 
 <!-- page 15 -->
 
-« le ciel n’est pas pour elles »
+« le ciel n’est pas pour elles » : c’est une ==conception de la religion comme négation de la vie terrestre==, la vie terrestre étant considérée comme liée à la vie religieuse.
 
-↳ ==concept° religion ĉ négat° la vie terrestre==
+- Perdican dit qu’en apprenant le dégoût des hommes, de la nature, de la vie matérielle, les religieuses pourraient pécher contre la création divine et aller en enfer : elles détournent les âmes de jeunes filles innocentes.
+- Perdican n’adresse plus ses arguments explicitement à Camille : c’est une stratégie différente, il s’adresse à la source des erreurs de Camille, pour ne pas froisser l’amour-propre et l’orgueil de Camille. Ses propos sont virulents lorsqu’il s’adresse aux nonnes.
 
-considérant vie terrestre liée à la vie religieuse
+Ligne 15, la réponse de Camille prend la forme d’une phrase interrogative. Elle rappelle la solidarité entre elle et les religieuses, et montre qu’elle n’est pas dupe de l’artifice rhétorique : alors que Perdican cherche à séparer Camille des nonnes, celle-ci rappelle leur proximité, pour montrer que c’est à elle que le discours [incertain : est / et] adressé.
 
-• P dit qu’en apprenant le dégoût des H, de la nature, de la vie matérielle, les ✝ pourraient pécher contre la création divine → en enfer, détourner âmes de jeunes ♀ innocentes
+Elle répond au défi du « Eh bien ! » en mettant Perdican au défi de poursuivre son discours, d’aller plus loin dans la rupture.
 
-• P n’adresse plus ses arg. explicitement à C., stratégie diff, il s’adresse à la source des erreurs de C.
+### B. Perdican relève le défi et confirme la rupture
 
-→ ne pas froisser amour-propre & orgueil de C.
+Perdican relève le défi et confirme la rupture avec l’interjection ==« Adieu »==, un au revoir définitif.
 
-virulence de ses propos en s’adressant aux nonnes
+- « retourne à ton couvent » : le possessif fait de Camille une religieuse.
+- Perdican prend en compte la remarque de Camille et s’en sert pour une nouvelle provocation : il reprend son discours critique sur l’humanité que produisent les nonnes.
+- Ligne 17, « hideux » est un ==adjectif hyperbolique== : il désigne une déformation extrême, dans le sens de la laideur, de l’humanité.
+- « hideux », puis la subordonnée relative : c’est la ==métaphore de l’empoisonnement==.
+  <!-- page 16 -->
+  Cette métaphore fait écho aux mensonges et aux crimes précédents (l’impression de gradation continue).
+- Le démonstratif péjoratif « ces » marque le mépris envers les récits des religieuses.
 
-l. 15. réponse de Camille vient à travers une phrase ? rappeler la solidarité entre elle et les ✝ + pas dupe de l’artifice rhétorique → alors que P cherche à séparer C des nonnes, cette 1ère rappelle leur proximité pour montrer que c’est à elle que le discours [incertain : est / et] adressée
+Perdican reprend la mise en scène précédente, celle d’un dialogue entre Camille et les nonnes, lorsque Camille retournera au couvent. Dans cette mise en scène, il fait de Camille son émissaire (Perdican ne croit pas à la rupture) : il invente une scène où Camille pourrait être la voix de Perdican au couvent. C’est donc une scène de rupture fantasmée entre Camille et le couvent, qu’il met en scène dans son discours : il lui dit « je t’aime » de manière très indirecte.
 
-Elle répond au défis « Eh bien ! » en mettent à P le défis de poursuivre son discours, d’aller + loin dans la rupture
+Il se livre ensuite à une ==parodie du discours des religieuses==, pour montrer que leur discours sur l’humanité est caricatural. C’est une ==structure concessive== : le tournant du « mais » (l. 21) ouvre le deuxième mouvement de la concession.
 
-**B/** réplique de P : relève le défis & confirme la rupture avec interjection ==« Adieu » = aurevoir définitif==
+**Premier mouvement de la concession.** Une image pessimiste de la nature humaine, avec ses vices, qui met en miroir les hommes et les femmes (double énumération) :
 
-« retourne à ton couvent »
+- la généralisation donne à la phrase un caractère de maxime ;
+- l’anaphore du déterminant « tous » et le déterminant général « le monde » créent une gradation, qui semble toucher le monde entier ;
+- l’exagération caricaturale dans la noirceur est présente dans la multiplication des adjectifs péjoratifs, 9 pour les hommes, 5 pour les femmes. Perdican semble ainsi reprendre à son compte les accusations que le couvent fait à l’égard des hommes (les femmes victimes des mensonges des hommes), mais il va chercher 5 adjectifs pour qualifier les femmes, pour contrebalancer la misandrie des couvents : c’est un portrait misogyne des femmes.
 
-↳ possessif → C = religieuse
-
-P prend en compte remarque de C & s’en sert pr une nlle provocat°
-
-reprend son discours critique sur l’humanité que produisent les nonnes
-
-l. 17 « hideux » → ==adj hyperbolique== désigne déformat° extrême dans le sens de la laideur de l’humanité
-
-« hideux » → sub. rel → ==métaphore de l’empoisonnemᵗ==
-
-<!-- page 16 -->
-
-écho aux mensonges & aux crimes précédents (continue impression de gradat°)
-
-démonstratif péjoratif « ces » → mépris envers récits des ✝
-
-• P reprend mise en scène précédente, celle d’un dialogue entre C & les nonnes lorsque C. retournera au couvent
-
-Dans cette mise en scène, il fait de C son émissaire (P ne croit pas à la rupture) → invente une scène où C pourrait être la voix de P au couvent
-
-⇒ scène de rupture fantasmée entre C. & le couvent qu’il met en scène dans son discours (jtm de manière très indirecte)
-
-• Il se livre ensuite à une ==parodie du discours des ✝== pr montrer que leurs discours sur humanité est caricaturale → ==structure concessive== avec tournant « mais » (l. 21) 2ème mvt de concession
-
-1er mvt concession
-
-image pessimiste de nature H avec vices mais met en miroir ♂ et ♀
-
-→ caractère de maxime à la phrase généralisat°
-
-anaphore dét « tous » + dét général « le monde » → gradation semble toucher le monde entier
-
-exagérat° caricaturale dans la noirceur présente dans la multiplicat° d’adj péjoratifs 9 pour les ♂, 5 pour les ♀ → semble ainsi reprendre à son compte les accusat°s que le couvent fait à l’égard des ♂ (♀ victimes du mensonges des ♂) mais va chercher 5 adjs pour qualifier les ♀ pour contre balancer la misandrie des couvents, portrait misogyne des ♀
-
-→ ==discours misanthrope== (♀ + ♂)
-
-(double énumération)
+C’est donc un ==discours misanthrope== (femmes et hommes).
 
 <!-- page 17 -->
 
-⇒ aucune nuance / qualité pr contrebalancer ce portrait uniquement à charge de l’humanité
+Il n’y a donc aucune nuance, aucune qualité pour contrebalancer ce portrait uniquement à charge de l’humanité. Ce qui est critiqué dans la double énumération :
 
-Ce qui est critiqué dans double énumération : manque de courage, impossibilité d’aimer fidèlemᵗ, importance de l’♡ propre ds nos décisions & actes, faiblesse dvt puissance du désir, usage perverti du langage à des fins de séduct° ou tromperie. ⇒ ==langage tjrs proche du mensonge==
+- le manque de courage ;
+- l’impossibilité d’aimer fidèlement ;
+- l’importance de l’amour-propre dans nos décisions et nos actes ;
+- la faiblesse devant la puissance du désir ;
+- l’usage perverti du langage à des fins de séduction ou de tromperie : le ==langage est donc toujours proche du mensonge==.
 
-⇒ vision très pessimiste de l’H = ==discours des Jansénistes== (courant religieux rigoriste) XVII s Racine *Britannicus*
+C’est donc une vision très pessimiste de l’homme, celle du ==discours des jansénistes== (courant religieux rigoriste ; XVIIe siècle ; Racine, *Britannicus*).
 
-On remarque une absence d’humour / de distance ds une telle vision
+On remarque une absence d’humour, de distance dans une telle vision.
 
 <!-- Ce paragraphe est écrit à l’encre rouge dans le cours. -->
 
-⇒ Musset (au-dessus : Perdican) conclut cette diatribe contre l’H telle qu’on la retrouve dans les récits hideux des ✝ par une esthétique du tableau = images hyperboliques → dégoût + horreur
+Musset (Perdican) conclut donc cette diatribe contre l’homme, telle qu’on la retrouve dans les récits hideux des religieuses, par une ==esthétique du tableau== : des images hyperboliques, qui suscitent le dégoût et l’horreur.
 
-↳ image du dégoût (l. 20) → imaginaire de l’immondice repris par N ==« fange »== (boue épaisse & collante → traditionnelemᵗ représente souillure morale) → image de la culpabilité
-
-image hyperbolique avec négat° lexicale « sans fond » + métaphore « montagnes » → quantité importante
-
-↳ hauteur « montagnes » ; ↳ profondeur « sans fond »
-
-renvoyant le monde lui-m̂ à un tas d’immondices (caca) souillure + boue → occupent tt l’espace de l’image
-
-• P développe ==image grotesque== (alliant le comique & l’horreur) = ==« phoques »== + superlatif « le + informe », les V « ramper », « se tordre » → forme lourde et visqueuse sans grâce ĉ matière en-[incertain : dessat / deçà] de la créat° ou provenant direct des enfers
+- L’image du dégoût (l. 20) : l’imaginaire de l’immondice, repris par le nom ==« fange »== (boue épaisse et collante, qui représente traditionnellement la souillure morale) ; c’est une image de la culpabilité.
+- Une image hyperbolique, avec la négation lexicale « sans fond » et la métaphore « montagnes », qui marquent une quantité importante : la hauteur avec « montagnes », la profondeur avec « sans fond ». Elle renvoie le monde lui-même à un tas d’immondices (caca) : la souillure et la boue occupent tout l’espace de l’image.
+- Perdican développe une ==image grotesque== (alliant le comique et l’horreur) : ==« phoques »==, le superlatif « les plus informes », les verbes « ramper », « se tordre » donnent une forme lourde et visqueuse, sans grâce, comme une matière en [incertain : dessat / deçà] de la création, ou provenant directement des enfers.
 
 <!-- page 18 -->
 
-→ tt exprime le dégoût jusqu’à l’==allitérat° en f== → souffle d’écoeurement + mépris (dimension poétique dans l’horreur)
+Tout exprime le dégoût, jusqu’à l’==allitération en f==, qui fait entendre un souffle d’écœurement et de mépris (une dimension poétique dans l’horreur).
 
 :::a-retenir
-⇒ ==satire violente & désespérée== contre la dépravat° morale des H, par son excès, vire au ridicule et surtout, que le 1er mvt d’une démonstrat° qui invite Cam à regarder le monde imparfait des H avec courage & ♡
+Cette ==satire violente et désespérée== contre la dépravation morale des hommes vire au ridicule par son excès ; et surtout, elle n’est que le premier mouvement d’une démonstration qui invite Camille à regarder le monde imparfait des hommes avec courage et amour.
 
-Le 4ème tps de notre analyse = 2ème partie du raisonnemᵗ concessif après être entré dans les vues des nonnes, P va venir le réfuter en se livrant à un ==éloge de l’♡ humain== qui constitue la ==péroraison== de ce long discours.
+Le quatrième temps de notre analyse est la deuxième partie du raisonnement concessif : après être entré dans les vues des nonnes, Perdican va les réfuter en se livrant à un ==éloge de l’amour humain==, qui constitue la ==péroraison== de ce long discours.
 :::
 
 <!-- Ce passage est écrit à l’encre rouge dans le cours. -->
 
-## IV- éloge de l’amour ĉ seule expérience susceptible de donner du sens à notre existence ds un monde imparfait
+## IV. Quatrième mouvement : l’éloge de l’amour (l. 21-26)
 
-**A/** après avoir dressé le portrait des moeurs écoeurants, pt de vue exigeant et intransigeant des nonnes, P développe concept° perso de l’♡ à partir de « mais » (l. 21) → ==tournant ds le discours==
+Perdican fait l’éloge de l’amour comme seule expérience susceptible de donner du sens à notre existence dans un monde imparfait.
 
-==construct° emphatique== qui utilise 2 présentatifs « il y a » + « c’est » (l. 22) → mettre en valeur « l’union de 2 de ces être si imparfaits et si affreux »
+### A. Le tournant du discours
 
-• P utilise voc ✝ avec « saint », « sublime » pr qualifier l’♡ terrestre & charnel
+Après avoir dressé le portrait des mœurs écœurantes, point de vue exigeant et intransigeant des nonnes, Perdican développe sa conception personnelle de l’amour à partir du « mais » (l. 21) : c’est un ==tournant dans le discours==.
 
-→ ==déplacé le sacré du ciel vers H==
-
-• ==double antithèse== « sainte » ≠ « imparfait » + « sublime » ≠ « affreux » → invite C à redescendre de son idéalisme et à accepter l’imperfect° des H
+- Une ==construction emphatique==, qui utilise deux présentatifs, « il y a » et « c’est » (l. 22), met en valeur « l’union de deux de ces êtres si imparfaits et si affreux ».
+- Perdican utilise le vocabulaire religieux, avec « sainte », « sublime », pour qualifier l’amour terrestre et charnel : il ==déplace le sacré du ciel vers l’homme==.
+- Une ==double antithèse==, « sainte » contre « imparfaits » et « sublime » contre « affreux », invite Camille à redescendre de son idéalisme et à accepter l’imperfection des hommes.
 
 <!-- page 19 -->
 
-==l’♡ apparait ĉ force rédemptrice== (= ♡ peut apparaître ĉ issue qui permet d’échapper au désespoir fondamental auquel aboutit la vision des ✝, des espoirs qui poussent C à quitter le monde pour s’enfermer ds couvent) P lance appel à modestie + courage en utilisant rhétorique rappelle moralistes du XVIIe s (La Bruyère *==Les Caractères==*) → ==art de la maxime== à travers discours général sur l’expérience humaine + sentiments. Mais aussi à travers tt un travail (balancemᵗ (rhétorique)) entre 2 membres d’1 m̂ phrase de valeur inégale. Un 1er souvent fondé sur énumérat° et 1 second + court → effet de chute
+==L’amour apparaît comme une force rédemptrice== : il peut apparaître comme une issue qui permet d’échapper au désespoir fondamental auquel aboutit la vision des religieuses, des espoirs qui poussent Camille à quitter le monde pour s’enfermer dans un couvent.
 
-==« On est souvent … mais on aime »==
+Perdican lance un appel à la modestie et au courage, en utilisant une rhétorique qui rappelle les moralistes du XVIIe siècle (La Bruyère, *==Les Caractères==*) : c’est l’==art de la maxime==, à travers un discours général sur l’expérience humaine et les sentiments ; mais aussi à travers tout un travail de balancement (rhétorique) entre deux membres d’une même phrase, de valeur inégale : un premier, souvent fondé sur une énumération, et un second plus court, qui produit un ==effet de chute==.
 
-→ discours général avec présent + pronom perso « on » + adv fréquence « souvent »
+==« On est souvent … mais on aime »== :
 
-→ « mais » → prépare retournemᵗ bref & efficace
+- un discours général, avec le présent, le pronom personnel « on » et l’adverbe de fréquence « souvent » ;
+- « mais » prépare un retournement bref et efficace.
 
-⇒ P met en balance les souffrances morales que créent l’expérience amoureuse avec système ternaire et de l’autre simplicité du … « on aime » = 2 syllabes qui semblent peser + lourd que l’expérience de la tromperie / de blessure / malheur
+Perdican met donc en balance, d’un côté, les souffrances morales que crée l’expérience amoureuse, avec un système ternaire, et de l’autre la simplicité du … « on aime » : deux syllabes, qui semblent peser plus lourd que l’expérience de la tromperie, de la blessure, du malheur. Dans la brièveté, il recherche un effet percutant.
 
-→ dans brièveté recherche effet percutant
+La chute : l’==existence, le bonheur passe par l’acceptation des souffrances de la passion==.
 
-chute → ==existence / bonheur passe par acceptat° des souffrances de la passion==
-
-P ne parle plus du tt en libertin mais ==en héros romantique== (libertin cherche tjrs à contrôler ses passions pour être dans la maîtrise) (au-dessus : les souffrances)
-
-P : il faut accepter d’être affecté par l’♡ pr rendre possible le seul bonheur qu’elle peut donner parfois
+Perdican ne parle plus du tout en libertin, mais ==en héros romantique== (le libertin cherche toujours à contrôler ses passions, les souffrances, pour être dans la maîtrise). Pour Perdican, il faut accepter d’être affecté par l’amour pour rendre possible le seul bonheur qu’il peut donner parfois.
 
 <!-- page 20 -->
 
-voix passive ds structure ternaire → cmt passions soumettent individus : l’être passioné n’agit pas véritablemᵗ, ==c’est la passion qui agit à travers lui==. La possibilité du bonheur n’existe que dans la tension entre adv « souvent » et adv « parfois » qui n’est pas dans le texte mais qui décrit ce qu’il reste qd on souffre souvent.
+La voix passive, dans la structure ternaire, montre comment les passions soumettent les individus : l’être passionné n’agit pas véritablement, ==c’est la passion qui agit à travers lui==. La possibilité du bonheur n’existe que dans la tension entre l’adverbe « souvent » et l’adverbe « parfois », qui n’est pas dans le texte, mais qui décrit ce qu’il reste quand on souffre souvent.
 
-**B/** P se met en scène au soir de sa vie dvt le tombeau à travers prop. sub. circ. tps « qd on est sur le bord de sa tombe »
+### B. Le bilan au bord de la tombe
 
-→ dispositif scénique rappelle Chateaubriand *==Mémoire d’outre-Tombe==*, faisant le bilan de sa vie, tirant les leçons de celle-ci & exprimant ses satisfact°s & regrets
+Perdican se met en scène au soir de sa vie, devant le tombeau, à travers la proposition subordonnée circonstancielle de temps « quand on est sur le bord de sa tombe ». Ce dispositif scénique rappelle Chateaubriand dans les *==Mémoires d’outre-tombe==*, faisant le bilan de sa vie, tirant les leçons de celle-ci et exprimant ses satisfactions et ses regrets.
 
-mise en scène universelle pronom « on » = chaque H au soir de sa vie → évocat° théâtralisée, lieu de la scène marqué circ. lieu « sur le bord du tombeau »
+- La mise en scène est universelle : le pronom « on » désigne chaque homme au soir de sa vie.
+- L’évocation est théâtralisée : le lieu de la scène est marqué par le complément circonstanciel de lieu « sur le bord de sa tombe », qui pose visuellement la matérialité de la mort et la proximité avec elle.
+- L’attitude et le mouvement du personnage sont décrits (« on se retourne »), les jeux de regards aussi (« pour regarder en arrière ») : cela métaphorise spatialement le rapport au temps, c’est-à-dire ==regarder le passé, en faire le bilan==, dans un mouvement rétrospectif.
 
-→ poser visuellemᵗ matérialité de la mort + proximité avec elle
+Les paroles des personnages sont au discours direct : « J’ai souffert … j’ai aimé », avec un ==rythme ternaire==.
 
-L’attitude + mvt perso sont décrits « on se retourne »
-
-Les jeux de regards aussi « pour regarder en arrière »
-
-→ métaphorise spatialemᵗ rapport au tps = ==regarder le passé / en faire le bilan== dans un mvt rétrospectif.
-
-Les paroles des persos au discours direct
-
-« J’ai souffert … j’ai aimé » → ==rythme ternaire==
-
-• 1ère phrase discours direct perso mourant reprend éléments dbt de phrase → structure en écho « tromper », « souffrir », adv « souvent » → « j’ai souffert souvent, je me suis trompé » diff sur rapport au tps
-
-→ ==structure antithétique==
+- La première phrase au discours direct du personnage mourant reprend des éléments du début de la phrase : c’est une structure en écho (« tromper », « souffrir », l’adverbe « souvent » ; « j’ai souffert souvent, je me suis trompé »), avec une différence dans le rapport au temps : c’est une ==structure antithétique==.
 
 <!-- page 21 -->
 
-∅ présent vérité général mais passé composé valeur d’accompli ; on → je / maxime → expérience perso de celui qui a vécu (après)
+- Ce n’est pas le présent de vérité générale, mais le passé composé, à valeur d’accompli ; on passe du « on » au « je », de la maxime à l’expérience personnelle de celui qui a vécu (après). L’==expérience personnelle confirme donc la valeur de vérité de la maxime==, qui était abstraite.
+- Le personnage est mis en scène comme plein d’assurance dans le moment le plus dramatique de l’existence, la mort. Cette assurance se calme, semble tenir en quatre syllabes : ==« mais j’ai aimé »==. L’expérience de l’amour fait sortir du désespoir et du mal-être de notre condition (l’aporie de l’existence : elle n’a pas de sens).
+- Cette certitude est montrée par la tournure emphatique, qui met en valeur « moi » : l’authenticité et la vérité de l’existence, c’est l’expérience de l’amour et des souffrances qu’elle occasionne (« vivre »).
 
-⇒ ==expérience personnelle confirme valeur de vérité de la maxime== (qui était abstrait)
+La ==souffrance est donc le signe d’une existence véritable==, mais elle est l’envers d’une expérience sublime, qui justifie cette existence.
 
-→ le perso mis en scène ĉ plein d’assurance ds un moment le + dramatique de l’existence (au-dessus : la mort). Cette assurance se calme, semble tenir en 4 syllabes ==« mais j’ai aimé »==. → expérience de l’♡ fait sortir du désespoir + malêtre de notre condit° (aporie de l’existence (au-dessous : pas de sens))
+### C. « moi » contre l’« être factice »
 
-certitude est montrée par tournure emphatique met en valeur « moi » → authenticité + vérité existence = expérience de l’♡ + souffrances qu’elle occasionne « vivre »
+Dans le dernier segment de la phrase, ==« moi »== s’oppose à ==« être factice »==, un être de discours :
 
-⇒ ==souffrance = signe existence véritable== mais elle est l’envers d’une expérience sublime qui justifie cette existence
+- « moi » : l’être authentique ;
+- « être factice » : un groupe nominal développé par un groupe participial (GP), « créé par mon orgueil et mon ennui ». C’est une critique indirecte de Camille : Perdican dit « mon » pour ne pas utiliser « ton ».
 
-**C/** dernier segment de la phrase, ==« moi » ≠ « être factice »== = être de discours
+Le personnage fictif prend en charge l’« orgueil » et l’« ennui » : Perdican contourne ainsi l’attaque directe contre Camille. ==Perdican accuse implicitement Camille de se fabriquer un personnage==, qui la fait passer à côté de sa vraie vie : ce sont des variations sur les « masques de plâtre ».
 
-↳ « moi » : authentique
-
-↳ GN développé par GP* « créé par mon orgueil & mon ennui » → critique indirecte de C. « mon » (en marge : pour ne pas utiliser ton)
-
-\* GP = groupe participial
-
-Le perso fictif prend en charge « orgueil » + « ennui »
-
-⇒ contourner attaque direct à C.
-
-==P. accuse implicitemᵗ C. de se fabriquer un perso== qui la fait passer à côté de sa vraie vie
-
-→ variat°s sur les « masques de plâtre »
-
-Le N « orgueil » → forte connotat° ✝ pr le retourner contre C. (chez chrétiens, ==orgueil = 1 des 7 péchés capitaux==)
-
-Avec orgueil, P répond à la q° de C. l. 15
+Perdican emploie le nom « orgueil », à forte connotation religieuse, pour le retourner contre Camille (chez les chrétiens, l’==orgueil est l’un des sept péchés capitaux==). Avec « orgueil », Perdican répond à la question de Camille (l. 15).
 
 <!-- page 22 -->
 
-orgueil : ==refus fondamental de reconnaître ses limites== & ce que l’on doit à Dieu & aux autres
+:::definition[Orgueil]
+==Refus fondamental de reconnaître ses limites== et ce que l’on doit à Dieu et aux autres.
+:::
 
-→ obstacle à la vie céleste pr celle qui prétend tt donner à Dieu
+C’est un obstacle à la vie céleste pour celle qui prétend tout donner à Dieu.
 
-didascalie (*Il sort*)
+**La didascalie (*Il sort*).** Elle montre la mise en scène de l’action. (*Il sort*) est un ==geste brusque== : il souligne l’emportement du personnage et ne laisse aucune place à la réponse de Camille. La didascalie permet de manière théâtrale de parachever cette scène de séparation mise en scène dans la réplique : en interrompant l’échange, Perdican laisse Camille à ses idées.
 
-↳ mise en scène de l’action
-
-(*Il sort*) = ==geste brusque== → souligne emportemᵗ du perso & ne laisse aucune place à la réponse de C.
-
-→ didascalie permet de manière théatral de parachever cette scène de séparat° mis en scène ds la réplique en interrompant l’échange, P laisse C. à ses idées
-
-La séparat° est pr le moment dans le langage
-
-C. pas encore au couvent
-
-P. peut encore espérer que l’image qu’il a dressé du couvent et des ✝ aura une incidence sur l’opinion de C.
+La séparation est, pour le moment, dans le langage : Camille n’est pas encore au couvent. Perdican peut encore espérer que l’image qu’il a dressée du couvent et des religieuses aura une incidence sur l’opinion de Camille.
 
 <!-- Ce passage est écrit à l’encre rouge dans le cours. -->
 
-Le 3ème acte peut alors commencer
+Le troisième acte peut alors commencer : c’est l’acte des retournements de situation.
 
-→ acte des retournemᵗ de situation
+## Conclusion
 
-## CONCLUSION
+C’est une scène d’affrontement entre Camille et Perdican, une ==scène agonistique== entre deux personnages : elle ==ne relève pas du badinage==.
 
-Scène d’affrontemᵗ C/P → ==scène agonistique== entre 2 persos → ==ne relève pas du badinage==
-
-Si on peut encore être dans le jeu au dbt de la scène, on est à la fin ni dans un jeu de séduction, ni dans la légèreté
-
-→ propos empreint de gravité & est progressivemᵗ gagné par amertume traduite par ironie & colère
-
-met en scène des enjeux existentiels (gravité)
-
-==Musset propose 2 réact° / réponse à l’imperfect°==
+Si l’on peut encore être dans le jeu au début de la scène, on n’est, à la fin, ni dans un jeu de séduction, ni dans la légèreté. Le propos est empreint de gravité et progressivement gagné par l’amertume, traduite par l’ironie et la colère. La scène met en scène des enjeux existentiels (gravité).
 
 <!-- page 23 -->
 
-de la nature humaine : ==la fuite ou l’acceptat°==
+==Musset propose deux réactions, deux réponses à l’imperfection de la nature humaine== : ==la fuite ou l’acceptation==.
 
-Pour P, ==l’acceptat° lucide des passions== et de ses imperfect°s → mettre sens à l’existence loin des calculs de la raison & la foie → créer d’autres illusions et malheurs
+| Perdican | Camille |
+|---|---|
+| ==L’acceptation lucide des passions== et de leurs imperfections, pour donner un sens à l’existence loin des calculs de la raison et de la foi ; d’où la création d’autres illusions et d’autres malheurs. | ==Tendre vers un idéal== que seules la foi et l’amour de Dieu peuvent garantir (Dieu est parfait par définition, donc son amour est parfait) : un amour parfait, fait de constance, de fidélité et de paix. |
 
-Pour C, ==tendre vers un idéal== que seule la foie et l’♡ de Dieu peuvent garantir (Dieu est parfait par définition donc ♡ parfait) un amour parfait fait de constance, de fidélité et de paix.
+Les deux personnages sont donc engagés dans une quête d’authenticité et de vérité qui les condamne à la rupture : c’est un ==faux dénouement==. <!-- « faux dénouement » est écrit à l’encre rouge dans le cours. -->
 
-⇒ 2 persos engagés ds quête d’authenticité & vérité qui les condamne à la rupture → ==faux dénouement== <!-- « faux dénouement » est écrit à l’encre rouge dans le cours. -->
+C’est une scène à la tonalité polémique et lyrique, qui concentre les motifs attachés à la vision de l’amour chez Musset, et une ==vision désenchantée de l’humanité== : celle d’un auteur romantique.
 
-scène à la tonalité polémique & lyrique concentrant motifs attachés à la vision de l’♡ chez Musset + ==vision désenchantée de l’humanité== = auteur romantique.
+On retrouve ces motifs déployés d’une autre manière dans le chapitre 6 de *La Confession d’un enfant du siècle* (voir le texte complémentaire) :
 
-On les retrouve déployé d’une autre manière dans chapitre 6 de *Confession d’un enfant du siècle*
+- le mystère de l’amour, comme ce qui nous met en relation avec le divin ;
+- la fontaine, clepsydre qui accompagne les premiers temps, heureux et innocents, de l’amour ;
+- le dévoiement du miracle amoureux par la société.
 
-→ le mystère de l’♡ ĉ ce qui nous met en relat° avec divin, fontaine clepsydre qui accompagne 1ers tps heureux & innocent de l’♡, dévoiemᵗ du miracle amoureux par la société.
+Cette vision de l’amour est étroitement liée à l’expérience de Musset, à travers la passion folle qui l’a uni à ==George Sand==. Les deux dernières phrases du texte, Musset les reprend telles quelles d’une lettre qu’il lui adresse (date ?).
 
-vision de l’♡ étroitemᵗ liée à l’expérience de Musset à travers la passion folle qui l’a uni à ==George Sand==
+<!-- Ce passage est écrit à l’encre rouge dans le cours. -->
 
-Les 2 dernières phrases du texte, Musset les reprend telles quelles d’une lettre qu’il lui adresse
-
-date ?
-
-<!-- Les trois lignes qui suivent sont écrites à l’encre rouge dans le cours. -->
-
-⇒ expérience perso + pt de départ de condit° universelle
-
-==art prend sa source de le moi et son expression==
-
-→ ==ROMANTIQUE==
+:::a-retenir
+C’est donc une expérience personnelle, et le point de départ d’une condition universelle : l’==art prend sa source dans le moi et dans son expression==. C’est **==romantique==**.
+:::
 
 <!-- page 24 -->
 
-Enfin ce passage propose réflexion sur parole & enjeux
+Enfin, ce passage propose une réflexion sur la parole et ses enjeux.
 
-P. évoque ==parole essentielle qui est celle du sentimᵗ== = dimension lyrique, elle ne ment jamais & nous met en relat° avec notre être profond → vir indépendamᵗ des convent° [incertain : sociale / sociales]
+| Parole essentielle | Parole contrainte, inessentielle |
+|---|---|
+| ==Celle du sentiment== (dimension lyrique). | Celle des « leçons ». |
+| Elle ne ment jamais et nous met en relation avec notre être profond, pour vivre indépendamment des conventions sociales. | Elle nous éloigne des sentiments, de la sensibilité, des expériences personnelles, pour construire des « masques de plâtre ». |
 
-cette parole essentielle ≠ ==parole contrainte / inessentielle== celle des « leçons » qui nous éloigne des sentiments sensibilité, expériences perso pour construire des « masques de plâtre » → P. critique ici, discours idéalistes & théoriques qui refusent de voir les H tels qu’ils sont au nom d’idées générales & abstraites sans traduct° concrète ds nos existences.
+Perdican critique ici les discours idéalistes et théoriques qui refusent de voir les hommes tels qu’ils sont, au nom d’idées générales et abstraites, sans traduction concrète dans nos existences. À ce langage appris, Perdican oppose le ==langage des actes et le langage du corps== : on devient plus vrai quand on ne parle pas.
 
-Dans ce langage appris, P. oppose ==langage des actes & langage corps== → devient + vrai qd ne parle pas
+Dans cette scène, le lecteur peut voir la parole piégée par les … de l’amour-propre et de l’orgueil : les échanges témoignent d’un rapport de pouvoir dans le dialogue. Il s’agit de l’emporter sur l’autre en faisant feu de tout bois, [incertain : ou / en] personnaliser l’amour-propre pour persuader l’adversaire.
 
-Dans cette scène le lecteur peut voir parole piégée par les … de l’amour-propre & de l’orgueil → échanges témoignent de rapport de pouvoir ds dialogue s’agit de remporter sur l’autre en faisant feu de tt bois, [incertain : ou / en] personnaliser ♡-propre pour persuader l’adversaire
+Le lecteur, le spectateur peut voir que la parole échappe aux intentions de ceux qui l’emploient : la diatribe contre l’éducation religieuse, la colère et le désarroi qui transparaissent dans le discours de Perdican ==révèlent en creux l’amour qu’il éprouve pour Camille==. C’est la douleur de perdre Camille qui l’amène à une telle violence contre celle qu’il considère comme la cause de ses malheurs et de leurs malheurs.
 
-lecteur / spectateur voir parole échappe aux intentions de ceux qui l’emploie
-
-↳ diatribe contre éducat° ✝, colère + désarroi qui transparaissent ds le discours de P. ==révèlent en creux l’♡ qu’il éprouve pour C.== → douleur de perdre C. qui l’ammène à une telle violence contre celle qu’il considère être la cause de ses & leurs malheurs.
-
-Pour le moment, les sentiments de C. apparaissent pas, elle se confond avec le rôle qu’elle s’est choisie. faut attendre acte III pr que ==le masque de plâtre se fissure==
+Pour le moment, les sentiments de Camille n’apparaissent pas : elle se confond avec le rôle qu’elle s’est choisi. Il faut attendre l’acte III pour que ==le masque de plâtre se fissure==.
 
 <!-- Fin des notes manuscrites. Les deux feuilles imprimées suivent dans le classeur. -->
 
@@ -653,7 +477,9 @@ Pour le moment, les sentiments de C. apparaissent pas, elle se confond avec le r
 
 Sais-tu ce que c’est que des nonnes, malheureuse fille ? Elles qui te représentent l’amour des hommes comme un mensonge, savent-elles qu’il y a pis encore, ==le mensonge de l’amour divin== ? Savent-elles que c’est un crime qu’elles font de venir chuchoter à une vierge des paroles de femme ? Ah ! comme elles t’ont fait la leçon ! Comme j’avais prévu tout cela quand tu t’es arrêtée devant le portrait de notre vieille tante ! Tu voulais partir sans me serrer la main ; tu ne voulais revoir ni ce bois, ni cette pauvre petite fontaine, qui nous regarde tout en larmes ; tu reniais les jours de ton enfance, et ==le masque de plâtre== que les nonnes t’ont plaqué sur les joues me refusait un baiser de frère ; mais ton cœur a battu, il a oublié sa leçon, lui qui ne sait pas lire, et tu es revenue t’asseoir sur l’herbe où nous voilà. Eh bien ! Camille, ces femmes ont bien parlé ; elles t’ont mise dans le vrai chemin ; il pourra m’en coûter le bonheur de ma vie ; mais dis-leur cela de ma part : ==le ciel n’est pas pour elles==.
 
-(en marge : q° rhétoriques ; parallélisme)
+:::remarque
+Annoté en marge de la feuille : questions rhétoriques ; parallélisme.
+:::
 
 **CAMILLE.**
 
@@ -663,7 +489,9 @@ Sais-tu ce que c’est que des nonnes, malheureuse fille ? Elles qui te représe
 
 Adieu, Camille, retourne à ton couvent, et lorsqu’on te fera de ces récits hideux qui t’ont empoisonnée, réponds ce que je vais te dire : Tous les hommes sont menteurs, inconstants, faux, bavards, hypocrites, orgueilleux et lâches, méprisables et sensuels ; toutes les femmes sont perfides, artificieuses, vaniteuses, curieuses et dépravées ; le monde n’est qu’==un égoût sans fond== où les phoques les plus informes rampent et se tordent sur des montagnes de fange ; mais il y a au monde ==une chose sainte et sublime==, c’est l’union de deux de ces êtres si imparfaits et si affreux. On est souvent trompé en amour, souvent blessé et souvent malheureux ; mais on aime, et quand on est sur le bord de sa tombe, on se retourne pour regarder en arrière, et on se dit : J’ai souffert souvent, je me suis trompé quelquefois ; ==mais j’ai aimé==. C’est moi qui ai vécu, et non pas ==un être factice créé par mon orgueil et mon ennui==. *(Il sort.)*
 
-(en marge : énumérat°, accumulat°)
+:::remarque
+Annoté en marge de la feuille : énumération, accumulation.
+:::
 
 <!-- Repères de lignes du document : l. 5 « hommes comme un mensonge », l. 10 « le masque de plâtre », l. 15 « Ni pour moi », l. 20 « artificieuses », l. 25 « quelquefois ; mais j’ai aimé ». -->
 
