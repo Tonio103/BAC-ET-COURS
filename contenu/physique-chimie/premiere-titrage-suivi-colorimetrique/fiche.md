@@ -29,6 +29,7 @@
 
 :::hors-cours
 - Le cours écrit « la quantité de matière de diiode présente au départ dans la solution titrante » : le diiode est dans la solution **titrée**.
-- Orthographe : le cours écrit « les données indiquer » (« indiquées »), « appelé le réactif titrant » et « est placé dans une burette » (« appelée », « placée »).
+- Orthographe : le polycopié (corrigé dans le cours affiché) écrit « les données indiquer » (« indiquées »), « appelé le réactif titrant » et « est placé dans une burette » (« appelée », « placée »).
+- Le graphique de la page 2 place l’équivalence à 10 mL, alors que l’exemple de calcul, qui porte aussi sur le titrage du diiode de la Bétadine par l’ion thiosulfate, donne $V_E = 16{,}6$ mL : le cours ne dit pas s’il s’agit de deux échantillons différents.
 - Penser à convertir $V_E$ en litres avant de calculer $c_1 V_E$ : le cours écrit $16{,}6 \times 10^{-3}$ L.
 :::

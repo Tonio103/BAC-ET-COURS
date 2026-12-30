@@ -4,84 +4,84 @@
     "type": "notion",
     "recto": "Trois exemples d’ondes électromagnétiques",
     "verso": "La lumière, les rayons X, les ondes radio.",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "ji4nm2",
     "type": "autre",
     "recto": "Célérité des ondes électromagnétiques dans le vide",
     "verso": "$c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "b8u8hk",
     "type": "notion",
     "recto": "Domaines des ondes électromagnétiques, des plus grandes fréquences aux plus petites",
     "verso": "Rayons γ, X, UV, visible, IR, micro-ondes, ondes radio.",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "niq23e",
     "type": "autre",
     "recto": "Domaine de la lumière visible (dans le vide)",
     "verso": "De 400 à 800 nm.",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "hwd3aa",
     "type": "formule",
     "recto": "Relation entre longueur d’onde et fréquence",
     "verso": "$\\lambda = \\dfrac{c}{\\nu}$",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "8ogyjv",
     "type": "date",
     "recto": "Einstein postule que les transferts d’énergie entre lumière et matière sont quantifiés",
     "verso": "1905",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "z7n0ym",
     "type": "definition",
     "recto": "Photon",
     "verso": "Paquet d’énergie par lequel se font les transferts d’énergie entre lumière et matière ; particule de masse nulle.",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "f41krk",
     "type": "formule",
     "recto": "Énergie d’un photon",
     "verso": "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$ ($E$ en J, $\\nu$ en Hz, $\\lambda$ en m)",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "ge8f7i",
     "type": "autre",
     "recto": "Constante de Planck",
     "verso": "$h = 6{,}63 \\times 10^{-34}\\ \\text{J.s}$",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "0g30ob",
     "type": "autre",
     "recto": "Valeur de l’électronvolt",
     "verso": "$1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "9s8uxg",
     "type": "notion",
     "recto": "Pourquoi utiliser l’électronvolt ?",
     "verso": "Le joule est une unité trop grande pour les énergies du photon.",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "iysrbb",
     "type": "definition",
     "recto": "Dualité onde-corpuscule",
     "verso": "La lumière est à la fois particulaire et ondulatoire (relation de Planck-Einstein).",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "hqtp8x",

@@ -28,5 +28,5 @@
 :::hors-cours
 - La page 3 du TP (« 3. La synthèse soustractive… ») n’a pas été envoyée : cette partie manque.
 - Ce TP donne le visible de 380 à 750 nm, le cours du chapitre 6 de 400 à 800 nm : les deux documents ne donnent pas les mêmes bornes. Demande à ton professeur lesquelles il attend.
-- Orthographe : le cours écrit « triats/mm » (« traits »), « pixdel » (« pixel »), « deux types cellules » (« types de cellules ») et « la lumière produit » (« produite »).
+- Orthographe : la feuille du TP écrit « triats/mm » (« traits »), « pixdel » (« pixel »), « deux types cellules » (« types de cellules ») et « la lumière produit » (« produite »). Les trois premières sont corrigées dans le cours affiché ; la dernière est restée dans l’énoncé de l’exercice 1, recopié tel quel.
 :::

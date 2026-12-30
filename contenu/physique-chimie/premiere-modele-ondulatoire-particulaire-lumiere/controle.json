@@ -10,7 +10,7 @@
       "Pour 800 nm : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{800 \\times 10^{-9}} = 3{,}75 \\times 10^{14}$ Hz"
     ],
     "corrige": "D’après $\\lambda = \\dfrac{c}{\\nu}$, on a $\\nu = \\dfrac{c}{\\lambda}$, avec $c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$ et $\\lambda$ en mètres. Pour $\\lambda = 400\\ \\text{nm} = 400 \\times 10^{-9}$ m : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{400 \\times 10^{-9}} = 7{,}50 \\times 10^{14}$ Hz, soit $750 \\times 10^{12}$ Hz. Pour $\\lambda = 800\\ \\text{nm} = 800 \\times 10^{-9}$ m : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{800 \\times 10^{-9}} = 3{,}75 \\times 10^{14}$ Hz, soit $375 \\times 10^{12}$ Hz. On retrouve les valeurs du schéma du spectre.",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "qhmcnn",
@@ -22,7 +22,7 @@
       "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$ montre la nature à la fois particulaire et ondulatoire de la lumière : dualité onde-corpuscule"
     ],
     "corrige": "Le modèle ondulatoire n’explique pas toutes les propriétés de la lumière, en particulier son interaction avec la matière. Einstein postule en 1905 que les transferts d’énergie entre lumière et matière sont quantifiés : ils se font uniquement par paquets d’énergie, les photons, particules de masse nulle, et chaque rayonnement est constitué d’un nombre entier de photons. Chaque photon possède l’énergie $E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$ : cette relation de Planck-Einstein montre la nature à la fois particulaire et ondulatoire de la lumière, d’où le nom de dualité onde-corpuscule.",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "h8fl9m",
@@ -35,7 +35,7 @@
       "En électronvolts : $E = \\dfrac{4{,}97 \\times 10^{-19}}{1{,}60 \\times 10^{-19}} \\approx 3{,}11$ eV"
     ],
     "corrige": "D’après la relation de Planck-Einstein, $E = \\dfrac{h\\,c}{\\lambda}$, avec $\\lambda = 400\\ \\text{nm} = 400 \\times 10^{-9}$ m. Application numérique : $E = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{400 \\times 10^{-9}} \\approx 4{,}97 \\times 10^{-19}$ J. En électronvolts, on divise par $1{,}60 \\times 10^{-19}$ : $E = \\dfrac{4{,}97 \\times 10^{-19}}{1{,}60 \\times 10^{-19}} \\approx 3{,}11$ eV. Les résultats ont trois chiffres significatifs, comme les données.",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "baiom3",

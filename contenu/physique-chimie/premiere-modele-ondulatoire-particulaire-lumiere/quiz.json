@@ -10,7 +10,7 @@
     ],
     "bonneReponse": 2,
     "explication": "$\\lambda = c/\\nu$, avec c la célérité des ondes électromagnétiques dans le vide.",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "w6qp0a",
@@ -23,7 +23,7 @@
     ],
     "bonneReponse": 0,
     "explication": "Le visible s’étend de 400 à 800 nm ; dans l’ordre du cours (γ, X, UV, visible, IR, micro-ondes, ondes radio), les longueurs d’onde augmentent, et l’IR suit le visible.",
-    "section": "i-modele-ondulatoire-de-la-lumiere"
+    "section": "modele-ondulatoire-de-la-lumiere"
   },
   {
     "id": "kcjm6s",
@@ -36,7 +36,7 @@
     ],
     "bonneReponse": 3,
     "explication": "$E = hc/\\lambda$ : $E$ est inversement proportionnelle à $\\lambda$.",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "q8hatu",
@@ -49,7 +49,7 @@
     ],
     "bonneReponse": 1,
     "explication": "Le cours donne $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$.",
-    "section": "ii-le-photon"
+    "section": "le-photon"
   },
   {
     "id": "ow6t47",
