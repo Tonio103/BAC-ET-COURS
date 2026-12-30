@@ -1,26 +1,37 @@
 // En-tête collant des pages intérieures : bouton retour, titre, actions. Il se réduit au défilement.
-import { useEffect, useState, type ReactNode } from 'react';
+import { useEffect, useRef, useState, type ReactNode, type RefObject } from 'react';
 import { ArrowLeft } from 'lucide-react';
+import { enTeteReduit } from '../outils/defilement';
 import { useRetour } from '../outils/navigation';
 
-export function useDefilement(seuil = 24): boolean {
-  const [defile, setDefile] = useState(() => window.scrollY > seuil);
+/** Vrai quand l'en-tête `ref` doit être réduit (voir enTeteReduit : deux seuils, pour qu'il ne tremble pas). */
+export function useDefilement(ref: RefObject<HTMLElement | null>): boolean {
+  const [reduit, setReduit] = useState(false);
   useEffect(() => {
     let attente = 0;
-    const surDefilement = () => {
-      if (attente) return;
-      attente = window.requestAnimationFrame(() => {
-        attente = 0;
-        setDefile(window.scrollY > seuil);
-      });
+    let etat = false;
+    let hauteurOuvert = 0;
+    const evaluer = () => {
+      attente = 0;
+      // Hauteur mesurée seulement quand l'en-tête est ouvert (pendant sa réduction, elle diminue).
+      if (!etat && ref.current) hauteurOuvert = ref.current.offsetHeight;
+      const suivant = enTeteReduit(etat, window.scrollY, hauteurOuvert);
+      if (suivant !== etat) {
+        etat = suivant;
+        setReduit(suivant);
+      }
     };
+    const surDefilement = () => {
+      if (!attente) attente = window.requestAnimationFrame(evaluer);
+    };
+    evaluer();
     window.addEventListener('scroll', surDefilement, { passive: true });
     return () => {
       window.removeEventListener('scroll', surDefilement);
       window.cancelAnimationFrame(attente);
     };
-  }, [seuil]);
-  return defile;
+  }, [ref]);
+  return reduit;
 }
 
 export function BoutonRetour({ parent, libelle = 'Retour' }: { parent: string; libelle?: string }) {
@@ -44,9 +55,25 @@ interface Props {
 }
 
 export function EnTete({ titre, sousTitre, parent, actions, dessous, className = '' }: Props) {
-  const reduit = useDefilement();
+  const ref = useRef<HTMLElement>(null);
+  const reduit = useDefilement(ref);
+  // Hauteur de l'en-tête pour le défilement vers une partie (scroll-padding-top dans base.css) : la
+  // partie arrive juste en dessous, qu'il soit ouvert ou réduit.
+  useEffect(() => {
+    const el = ref.current;
+    if (!el) return;
+    const racine = document.documentElement;
+    const mesurer = () => racine.style.setProperty('--hauteur-en-tete', `${el.offsetHeight}px`);
+    mesurer();
+    const observateur = new ResizeObserver(mesurer);
+    observateur.observe(el);
+    return () => {
+      observateur.disconnect();
+      racine.style.removeProperty('--hauteur-en-tete');
+    };
+  }, []);
   return (
-    <header className={`en-tete${reduit ? ' en-tete-reduit' : ''} ${className}`}>
+    <header ref={ref} className={`en-tete${reduit ? ' en-tete-reduit' : ''} ${className}`}>
       <div className="en-tete-ligne">
         {parent !== undefined && <BoutonRetour parent={parent} />}
         <div className="en-tete-textes">

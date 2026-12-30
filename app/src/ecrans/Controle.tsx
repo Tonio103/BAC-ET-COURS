@@ -363,8 +363,9 @@ function Controle({ adresse }: { adresse: string }) {
       return (
         <div className="session controle">
           <TeteControle onQuitter={retour} libelleQuitter="Quitter le mini-contrôle" />
-          <main className="session-scene">
+          <div className="session-scene">
             <EtatVide
+              principal
               titre="Pas de mini-contrôle ici"
               action={
                 <button type="button" className="bouton bouton-principal" onClick={retour}>
@@ -374,7 +375,7 @@ function Controle({ adresse }: { adresse: string }) {
             >
               <p>Cette sélection n’a encore ni quiz ni questions rédigées : elles arrivent avec les cours.</p>
             </EtatVide>
-          </main>
+          </div>
         </div>
       );
     }
@@ -431,9 +432,10 @@ function Controle({ adresse }: { adresse: string }) {
     return (
       <div className="session controle avec-matiere" style={styleMatiere(m)}>
         <TeteControle onQuitter={quitter} libelleQuitter="Quitter le mini-contrôle" />
-        <main className="session-scene">
+        <div className="session-scene">
           {erreur ? (
             <EtatVide
+              principal
               Icone={CloudOff}
               titre="Questions introuvables"
               action={
@@ -447,7 +449,7 @@ function Controle({ adresse }: { adresse: string }) {
           ) : (
             <Chargement texte="Chargement du sujet…" />
           )}
-        </main>
+        </div>
       </div>
     );
   }
@@ -618,7 +620,7 @@ function Controle({ adresse }: { adresse: string }) {
         onPlan={() => ouvrir('fenetre', 'copie')}
       />
       <div className="controle-corps">
-        <main className="controle-scene">
+        <div className="controle-scene">
           {e &&
             (enPassage ? (
               <QuestionPassage
@@ -661,7 +663,7 @@ function Controle({ adresse }: { adresse: string }) {
                 onCours={() => ouvrir('cours', e.id)}
               />
             ))}
-        </main>
+        </div>
         <aside className="controle-cote" aria-label={enPassage ? 'Ta copie' : 'Ta correction'}>
           <h2 className="controle-cote-titre">{enPassage ? 'Ta copie' : 'Ta correction'}</h2>
           <div className="controle-cote-liste">{plan(false)}</div>
@@ -834,7 +836,7 @@ function Depart({
   return (
     <div className="session controle avec-matiere" style={styleMatiere(m)}>
       <TeteControle onQuitter={onQuitter} libelleQuitter="Quitter le mini-contrôle" />
-      <main className="controle-depart">
+      <div className="controle-depart">
         <hgroup className="controle-depart-tete">
           <h1 ref={refTitre} tabIndex={-1}>
             Mini-contrôle
@@ -947,7 +949,7 @@ function Depart({
             <Link to={`/controle?${autre.adresse}`}>Reprendre l’autre</Link>
           </p>
         )}
-      </main>
+      </div>
       <div className="session-pied controle-pied">
         <button
           type="button"
@@ -1428,7 +1430,7 @@ function Resultat({
   return (
     <div className="session controle avec-matiere" style={styleMatiere(m)}>
       <TeteControle onQuitter={onRetour} libelleQuitter={libelleRetour} titre="Mini-contrôle corrigé" />
-      <main className="controle-resultat">
+      <div className="controle-resultat">
         <h1 ref={refTitre} className="controle-resultat-titre" tabIndex={-1}>
           Ta note
         </h1>
@@ -1523,7 +1525,7 @@ function Resultat({
             </tfoot>
           </table>
         </section>
-      </main>
+      </div>
     </div>
   );
 }

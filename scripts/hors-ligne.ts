@@ -95,6 +95,7 @@ try {
     ['/progres', '.calendrier'],
     ['/reglages', '.reglages'],
     ['/bac', '.bac-tuiles'],
+    // Liste des textes si contenu/bac/francais.json existe, message d'attente sinon.
     ['/bac/francais', '.bac-textes, .etat-vide'],
   ];
   for (const [chemin, selecteur] of ecrans) {

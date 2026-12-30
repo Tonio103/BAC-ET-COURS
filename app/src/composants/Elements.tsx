@@ -11,17 +11,20 @@ export function Anneau({ valeur, taille = 36, libelle }: { valeur: number | null
   return (
     <svg className="anneau" width={taille} height={taille} viewBox={`0 0 ${taille} ${taille}`} role="img" aria-label={libelle}>
       <circle className="anneau-fond" cx={taille / 2} cy={taille / 2} r={rayon} strokeWidth={epaisseur} fill="none" />
-      <circle
-        className="anneau-valeur"
-        cx={taille / 2}
-        cy={taille / 2}
-        r={rayon}
-        strokeWidth={epaisseur}
-        fill="none"
-        strokeDasharray={`${circonference * part} ${circonference}`}
-        transform={`rotate(-90 ${taille / 2} ${taille / 2})`}
-        strokeLinecap="round"
-      />
+      {/* À 0 %, le bout arrondi d'un arc vide dessinait quand même un point de couleur. */}
+      {part > 0 && (
+        <circle
+          className="anneau-valeur"
+          cx={taille / 2}
+          cy={taille / 2}
+          r={rayon}
+          strokeWidth={epaisseur}
+          fill="none"
+          strokeDasharray={`${circonference * part} ${circonference}`}
+          transform={`rotate(-90 ${taille / 2} ${taille / 2})`}
+          strokeLinecap="round"
+        />
+      )}
     </svg>
   );
 }
@@ -45,16 +48,20 @@ export function EtatVide({
   titre,
   children,
   action,
+  principal = false,
 }: {
   Icone?: LucideIcon;
   titre: string;
   children?: ReactNode;
   action?: ReactNode;
+  /** Vrai sur un écran sans en-tête (session, quiz) : le titre devient le titre principal (h1). */
+  principal?: boolean;
 }) {
+  const Titre = principal ? 'h1' : 'h2';
   return (
     <div className="etat-vide">
       {Icone && <Icone size={40} aria-hidden="true" className="etat-vide-icone" />}
-      <h2 className="etat-vide-titre">{titre}</h2>
+      <Titre className="etat-vide-titre">{titre}</Titre>
       {children && <div className="etat-vide-texte">{children}</div>}
       {action && <div className="etat-vide-action">{action}</div>}
     </div>

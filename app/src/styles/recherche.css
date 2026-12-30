@@ -198,8 +198,3 @@ mark.surlignage {
   color: var(--sur-surlignage);
 }
 
-/* Arrivée sur une partie de la fiche ou sur une carte : elle ne passe pas sous l'en-tête collant. */
-.partie-fiche,
-.liste-cartes > li {
-  scroll-margin-top: 140px;
-}

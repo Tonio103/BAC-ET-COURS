@@ -3,6 +3,8 @@ import { Highlighter } from 'lucide-react';
 import { useEffect, useRef, useState } from 'react';
 import { useLocation, useSearchParams } from 'react-router';
 import { Interrupteur } from '../../composants/Elements';
+import { RepriseLecture, useSuiviLecture } from '../../composants/Lecture';
+import { useIndicesDefilement } from '../../outils/defilement';
 import { termesASurligner } from '../../outils/recherche';
 import { montrerMarque, surligner } from '../../outils/surligner';
 import type { ChapitreDetail } from '../../partage/types';
@@ -23,6 +25,10 @@ export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: 
   const aDuStabilo = [fiche.intro ?? '', ...fiche.parties.map((p) => p.html)].some((html) => html.includes('class="stabilo"'));
   const location = useLocation();
   const motsCherches = params.get('surligner');
+  const arriveeCiblee = Boolean(location.hash || motsCherches || params.get('imprimer'));
+
+  useIndicesDefilement(zone, fiche);
+  useSuiviLecture(zone, detail.cle, 'fiche');
 
   // Arrivée sur une partie (#ancre, depuis la recherche) : défilement, surlignage de la partie et des mots trouvés.
   useEffect(() => {
@@ -87,6 +93,7 @@ export function OngletFiche({ detail, titre }: { detail: ChapitreDetail; titre: 
   return (
     <div className="onglet-fiche">
       <h1 className="titre-impression">{titre}</h1>
+      <RepriseLecture key={detail.cle} chapitre={detail.cle} onglet="fiche" actif={!arriveeCiblee} onAller={montrer} />
       {aDesDefinitions && (
         <div className="fiche-outils">
           <Interrupteur libelle="Cacher les définitions" actif={cacher} onChange={setCacher} />

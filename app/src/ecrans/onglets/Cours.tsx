@@ -6,7 +6,9 @@ import { useLocation } from 'react-router';
 import { Highlighter, Images, TriangleExclamationPoint } from 'lucide-react';
 import { index } from '../../contenu';
 import { Feuille } from '../../composants/Feuille';
+import { BoutonSommaire, RepriseLecture, useSuiviLecture } from '../../composants/Lecture';
 import { Schema } from '../../composants/Schema';
+import { useIndicesDefilement } from '../../outils/defilement';
 import { entierDeParametre, useParametresFenetre } from '../../outils/navigation';
 import { termesASurligner } from '../../outils/recherche';
 import { elementsDePartie, montrerMarque, surligner } from '../../outils/surligner';
@@ -34,6 +36,7 @@ export function montrer(element: Element) {
 export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDetail; chapitre: ChapitreIndex; matiere: MatiereIndex }) {
   const cours = detail.cours!;
   const zone = useRef<HTMLDivElement>(null);
+  const sommaire = useRef<HTMLDetailsElement>(null);
   const [schemas, setSchemas] = useState<SchemaDuCours[]>([]);
   const fichier = `contenu/${chapitre.cle}/cours.md`;
   const location = useLocation();
@@ -45,6 +48,11 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
   const infoPassage =
     passage === null ? undefined : index.aVerifier.find((p) => p.cle === chapitre.cle && p.numero === passage);
   const indexPhoto = (nom: string | null) => (nom ? chapitre.photos.findIndex((p) => p.nom === nom) : -1);
+  // Arrivée sur un endroit précis (carte, quiz, recherche, passage à vérifier) : pas de « Reprendre ta lecture ».
+  const arriveeCiblee = Boolean(location.hash || marqueurDemande || motsCherches || passage !== null || plein !== null);
+
+  useIndicesDefilement(zone, cours.html);
+  useSuiviLecture(zone, chapitre.cle, 'cours');
 
   // Arrivée avec #ancre (depuis une carte, un quiz, la recherche) ou ?marqueur=N (liste à vérifier).
   useEffect(() => {
@@ -93,8 +101,9 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
   return (
     <div className="onglet-cours">
       <div className="cours-outils">
+        <RepriseLecture key={chapitre.cle} chapitre={chapitre.cle} onglet="cours" actif={!arriveeCiblee} onAller={montrer} />
         {cours.sommaire.length > 1 && (
-          <details className="sommaire bloc">
+          <details ref={sommaire} className="sommaire bloc">
             <summary>Sommaire</summary>
             <ol>
               {cours.sommaire.map((e) => (
@@ -147,6 +156,7 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
         }}
         dangerouslySetInnerHTML={{ __html: cours.html }}
       />
+      {cours.sommaire.length > 1 && <BoutonSommaire sommaire={sommaire} />}
       {schemas.map((s, i) =>
         createPortal(
           <Schema

@@ -337,6 +337,9 @@
 }
 .feuille-corps {
   display: grid;
+  /* minmax(0, 1fr) : un tableau ou une formule trop large défile dans sa case au lieu d'élargir
+     le panneau (le texte d'à côté sortait de l'écran). */
+  grid-template-columns: minmax(0, 1fr);
   gap: 12px;
   padding-top: 4px;
 }

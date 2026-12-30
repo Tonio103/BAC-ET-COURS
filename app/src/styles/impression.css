@@ -78,8 +78,15 @@
   .definitions-cachees .definition:not(.revelee)::before {
     content: none;
   }
-  .schema-actions {
-    display: none;
+  .schema-actions,
+  .indice-defilement,
+  .reprise-lecture,
+  .haut-du-cours {
+    display: none !important;
+  }
+  [data-defile] {
+    -webkit-mask-image: none !important;
+    mask-image: none !important;
   }
   .schema-dessin {
     overflow: visible;

@@ -1,7 +1,9 @@
 // « Voir dans le cours » pendant une session ou un quiz : la partie du cours dans un panneau,
 // sans quitter l'écran en cours.
+import { useRef } from 'react';
 import { Link } from 'react-router';
 import { urlChapitre } from '../contenu';
+import { useIndicesDefilement } from '../outils/defilement';
 import { extraireSection } from '../outils/extrait-cours';
 import type { ChapitreDetail, ChapitreIndex } from '../partage/types';
 import { Feuille } from './Feuille';
@@ -22,10 +24,12 @@ export function PanneauCours({
   onFermer: () => void;
 }) {
   const section = detail?.cours ? extraireSection(detail.cours.html, ancre) : null;
+  const zone = useRef<HTMLDivElement>(null);
+  useIndicesDefilement(zone, section?.html);
   return (
     <Feuille titre={section?.titre || 'Dans le cours'} onFermer={onFermer}>
       {section ? (
-        <div className="contenu-html extrait-cours" dangerouslySetInnerHTML={{ __html: section.html }} />
+        <div ref={zone} className="contenu-html extrait-cours" dangerouslySetInnerHTML={{ __html: section.html }} />
       ) : (
         <p className="discret">Cette partie du cours est introuvable.</p>
       )}
