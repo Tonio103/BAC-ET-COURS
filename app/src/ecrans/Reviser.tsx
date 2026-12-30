@@ -8,6 +8,7 @@ import { ARetravailler } from '../composants/ARetravailler';
 import { EtatVide, Segments } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
 import { LienBac } from '../composants/LienBac';
+import { BlocControleReviser } from '../composants/MiniControle';
 import { dureeEstimee, useCartesDuJour } from '../etat/calculs';
 import { modifierReglages, useProgression, type FiltreNiveau } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
@@ -268,6 +269,7 @@ export function Reviser() {
             <CartesDuJour />
             <RevisionLibre niveau={niveau} />
             <QuizMelange niveau={niveau} />
+            <BlocControleReviser niveau={niveau} />
             <ARetravailler niveau={niveau} className="reviser-retravailler" />
           </div>
           <LienBac className="reviser-bac" />

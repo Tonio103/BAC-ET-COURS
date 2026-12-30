@@ -79,7 +79,7 @@ Outil : `npm run photos -- lister`, `apercu` (copies JPEG hors du dépôt pour r
 - `npm run verifier` : contrôle tout `contenu/` ; code de sortie 1 s’il y a une erreur. Les avertissements (dont les passages à vérifier) ne bloquent pas.
 - `npm test` : tests Vitest. `npm run typecheck` : TypeScript.
 - `npm run build` : vérificateur puis build dans `dist/` (s’arrête si le contenu a une erreur).
-- `npm run captures` : captures Playwright à 375 et 1280 px, clair et sombre, dans `captures/` (ignoré par git). Les regarder après chaque grosse étape.
+- `npm run captures` : captures Playwright à 375 et 1280 px, clair et sombre, dans `captures/` (ignoré par git). Les regarder après chaque grosse étape. `npx tsx scripts/captures.ts --sans-build --ecran=controle*` : seulement les écrans dont le nom commence ainsi, sur le `dist/` existant.
 - `npm run hors-ligne` : vérifie avec Playwright que l’appli construite marche sans réseau, que le message de mise à jour fonctionne, et simule Cloudflare (module disparu, session Access expirée). À lancer après un changement de `scripts/pwa.ts`, de `MiseAJour.tsx`, de Mermaid ou des types de schémas.
 - `npm run id -- 12` : douze identifiants neufs.
 - `npm run photos -- lister` : contenu de `inbox/` (voir « Photos »).
@@ -92,7 +92,8 @@ Avant chaque commit : `npm run typecheck`, `npm test` et `npm run verifier` sans
 - `scripts/contenu/` : lecture et contrôle du contenu (Zod, remark, rehype, KaTeX, Mermaid via jsdom) et plugin Vite. L’appli importe `virtual:contenu` (index), `virtual:contenu/chapitre/<clé>` (détail chargé à la demande), `virtual:contenu/icones`, et à la demande `virtual:contenu/recherche` (écran Rechercher) et `virtual:contenu/bac` (espace Bac).
 - Le Markdown est converti en HTML au build : l’appli ne charge ni remark ni KaTeX (seulement la feuille de style KaTeX si un chapitre a des formules). rehype-katex doit produire le HTML de la même version de KaTeX que cette feuille de style : `overrides` dans `package.json`, contrôlé par `tests/markdown.test.ts`. Mermaid se charge seulement sur les écrans qui en ont besoin.
 - Hors connexion : `scripts/pwa.ts` (vite-plugin-pwa, Workbox). Le service worker garde dès la première visite l’appli, les chapitres, l’index de recherche, l’espace Bac et les seuls modules de Mermaid utiles à `flowchart`, `mindmap` et `timeline` (liste `MERMAID_UTILES`). Un autre type de schéma n’est gardé qu’après avoir été affiché une fois en ligne : l’ajouter à la liste s’il devient courant.
-- Progression : un seul objet versionné dans localStorage (`revisions.progression`), avec migration (version 2 : état des textes du bac) ; chaque accès est dans un try/catch.
+- Progression : un seul objet versionné dans localStorage (`revisions.progression`), avec migration (version 2 : état des textes du bac ; version 3 : notes des mini-contrôles) ; chaque accès est dans un try/catch.
+- Mini-contrôles : écran `/controle` (`?chapitre=<clé>`, `?matiere=<id>` ou `?chapitres=<clé>,<clé>`), `app/src/ecrans/Controle.tsx` ; composition, notation sur 20 et copie dans `app/src/etat/controle.ts` ; blocs d'accès (onglet Quiz, page matière, Réviser, Progrès) dans `app/src/composants/MiniControle.tsx`. La copie en cours est dans localStorage (`revisions.controle`), hors de la progression et de l'export.
 - CSS à variables, sans bibliothèque de composants. Mobile d’abord (375 px), mise en page ordinateur à partir de 1024 px, zones tactiles d’au moins 44 px, contrastes AA.
 
 ## Chapitre de démonstration

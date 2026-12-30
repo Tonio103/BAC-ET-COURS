@@ -38,10 +38,23 @@ describe('chapitresARetravailler', () => {
       'maths/premiere-b': [{ jour: J, score: 9, total: 10 }],
     };
     expect(chapitresARetravailler(chapitres, { cartes, quiz })).toEqual([
-      { cle: 'maths/premiere-d', quiz: 40, ratees: null },
-      { cle: 'maths/premiere-a', quiz: null, ratees: 50 },
-      { cle: 'maths/premiere-b', quiz: null, ratees: 33 },
+      { cle: 'maths/premiere-d', quiz: 40, ratees: null, controle: null },
+      { cle: 'maths/premiere-a', quiz: null, ratees: 50, controle: null },
+      { cle: 'maths/premiere-b', quiz: null, ratees: 33, controle: null },
     ]);
+  });
+
+  it('retient un chapitre dont le dernier mini-contrôle est sous 10 / 20', () => {
+    const note = (cle: string, points: number, total: number, chapitres = [cle]) => ({ jour: J, cle, chapitres, points, total });
+    const controles = [
+      note('maths/premiere-c', 3, 20),
+      note('maths/premiere-c', 9, 20), // la dernière note compte : 9 / 20
+      note('maths/premiere-d', 4, 20),
+      note('maths/premiere-d', 15, 20), // remontée : plus à retravailler
+      note('matiere:maths', 2, 20, ['maths/premiere-d']), // contrôle de toute la matière : ne juge pas un chapitre
+    ];
+    const r = chapitresARetravailler(chapitres, { cartes: {}, quiz: {}, controles });
+    expect(r).toEqual([{ cle: 'maths/premiere-c', quiz: null, ratees: null, controle: 9 }]);
   });
 
   it('s’arrête au maximum demandé', () => {

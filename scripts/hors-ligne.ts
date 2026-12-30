@@ -95,7 +95,7 @@ try {
     ['/progres', '.calendrier'],
     ['/reglages', '.reglages'],
     ['/bac', '.bac-tuiles'],
-    ['/bac/francais', '.etat-vide'],
+    ['/bac/francais', '.bac-textes, .etat-vide'],
   ];
   for (const [chemin, selecteur] of ecrans) {
     await page.goto(`${adresse}${chemin}`, { waitUntil: 'load' }).catch(() => {});
@@ -131,6 +131,19 @@ try {
       .then(() => true)
       .catch(() => false),
   );
+
+  // Mini-contrôle : le sujet se compose et une réponse s'écrit sans réseau.
+  await page.goto(`${adresse}/controle?chapitre=${encodeURIComponent('demo/premiere-mode-d-emploi')}`, {
+    waitUntil: 'load',
+  });
+  const controle = await page
+    .getByRole('button', { name: 'Commencer', exact: true })
+    .click({ timeout: 8_000 })
+    .then(() => page.locator('.controle-carte').first().waitFor({ timeout: 8_000 }))
+    .then(() => true)
+    .catch(() => false);
+  noter('hors connexion : mini-contrôle', controle);
+  await page.evaluate(() => localStorage.removeItem('revisions.controle')).catch(() => {});
 
   await page.goto(`${adresse}${CHAPITRE}/cours?photo=0`, { waitUntil: 'load' });
   const largeur = await page

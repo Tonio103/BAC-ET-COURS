@@ -22,6 +22,7 @@ function exemple(): Progression {
   p.reglages = { ...p.reglages, theme: 'sombre', taille: 'grand', dates: [{ id: 'd1', nom: 'Contrôle', date: '2027-01-15' }] };
   p.reprise = { cle: 'histoire/premiere-x', onglet: 'fiche' };
   p.recherches = ['révolution'];
+  p.controles = [{ jour: 20_481, cle: 'histoire/premiere-x', chapitres: ['histoire/premiere-x'], points: 13, total: 19, duree: 900 }];
   return p;
 }
 
@@ -49,8 +50,8 @@ describe('export de la progression', () => {
 
 describe('import d’une sauvegarde', () => {
   it('résume ce que contient le fichier', () => {
-    expect(resumer(exemple())).toEqual({ cartes: 2, quiz: 2, jours: 1, dates: 1, textes: 0 });
-    expect(resumer(progressionVide())).toEqual({ cartes: 0, quiz: 0, jours: 0, dates: 0, textes: 0 });
+    expect(resumer(exemple())).toEqual({ cartes: 2, quiz: 2, jours: 1, dates: 1, textes: 0, controles: 1 });
+    expect(resumer(progressionVide())).toEqual({ cartes: 0, quiz: 0, jours: 0, dates: 0, textes: 0, controles: 0 });
     expect(resumer({ ...progressionVide(), bac: { textes: { t1: 'maitrise', t2: 'en-cours' } } }).textes).toBe(2);
   });
 
@@ -96,11 +97,12 @@ describe('import d’une sauvegarde', () => {
 });
 
 describe('réinitialisation', () => {
-  it('efface cartes, quiz, activité, reprise et recherches, mais garde les réglages', () => {
+  it('efface cartes, quiz, mini-contrôles, activité, reprise et recherches, mais garde les réglages', () => {
     const p = exemple();
     const r = progressionReinitialisee(p);
     expect(r.cartes).toEqual({});
     expect(r.quiz).toEqual({});
+    expect(r.controles).toEqual([]);
     expect(r.activite).toEqual({});
     expect(r.reprise).toBeNull();
     expect(r.recherches).toEqual([]);

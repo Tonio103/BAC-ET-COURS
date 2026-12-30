@@ -19,7 +19,7 @@ const ENTREES = [
 ];
 
 /** Écrans plein écran, sans barre de navigation. */
-const PLEIN_ECRAN = ['/session', '/quiz'];
+const PLEIN_ECRAN = ['/session', '/quiz', '/controle'];
 
 function useEnLigne(): boolean {
   const [enLigne, setEnLigne] = useState(() => navigator.onLine);

@@ -7,6 +7,7 @@ import { useAnnonce } from '../composants/Annonce';
 import { Chargement, EtatVide } from '../composants/Elements';
 import { EnTete } from '../composants/EnTete';
 import { MentionOrigine } from '../composants/MentionOrigine';
+import { BlocControleChapitre } from '../composants/MiniControle';
 import { modifierProgression } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
 import { copier } from '../outils/presse-papiers';
@@ -253,7 +254,12 @@ function ContenuOnglet({ c, m, onglet }: { c: ChapitreIndex; m: MatiereIndex; on
     case 'cartes':
       return <OngletCartes detail={detail} chapitre={c} />;
     case 'quiz':
-      return <OngletQuiz detail={detail} chapitre={c} />;
+      return (
+        <>
+          <OngletQuiz detail={detail} chapitre={c} />
+          <BlocControleChapitre chapitre={c} />
+        </>
+      );
   }
 }
 

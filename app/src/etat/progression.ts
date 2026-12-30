@@ -2,11 +2,15 @@
 // Tous les accès au stockage sont protégés : en navigation privée ou si le stockage est plein,
 // l'appli continue de marcher et prévient que la progression ne sera pas gardée.
 import { useSyncExternalStore } from 'react';
+import { NOTES_GARDEES } from './controle';
 import type { EtatCarte } from './leitner';
 
 export const CLE_STOCKAGE = 'revisions.progression';
-/** Version 2 : ajout de « bac » (état des textes du récapitulatif de français). */
-export const VERSION_PROGRESSION = 2;
+/**
+ * Version 2 : ajout de « bac » (état des textes du récapitulatif de français).
+ * Version 3 : ajout de « controles » (notes des mini-contrôles).
+ */
+export const VERSION_PROGRESSION = 3;
 
 export type ChoixTheme = 'systeme' | 'clair' | 'sombre';
 export type TailleTexte = 'petit' | 'moyen' | 'grand';
@@ -36,6 +40,19 @@ export interface ScoreQuiz {
   total: number;
 }
 
+/** Note d'un mini-contrôle (etat/controle.ts) : points obtenus sur le total, ramenés sur 20 à l'affichage. */
+export interface NoteControle {
+  jour: number;
+  /** Chapitre (« matiere/dossier »), « matiere:<id> » ou « libre » (chapitres choisis). */
+  cle: string;
+  /** Chapitres sur lesquels portait le contrôle. */
+  chapitres: string[];
+  points: number;
+  total: number;
+  /** Temps passé sur le sujet, en secondes. */
+  duree?: number;
+}
+
 /** État d'un texte du bac choisi par l'élève ; sans état, le texte est « à travailler ». */
 export type StatutTexte = 'en-cours' | 'maitrise';
 export const STATUTS_TEXTE: readonly StatutTexte[] = ['en-cours', 'maitrise'];
@@ -60,6 +77,8 @@ export interface Progression {
   recherches: string[];
   /** Espace Bac : état de chaque texte, par identifiant. Gardé même si le texte disparaît du contenu. */
   bac: { textes: Record<string, StatutTexte> };
+  /** Notes des mini-contrôles, de la plus ancienne à la plus récente. */
+  controles: NoteControle[];
 }
 
 export const REGLAGES_PAR_DEFAUT: Reglages = {
@@ -82,6 +101,7 @@ export function progressionVide(): Progression {
     reprise: null,
     recherches: [],
     bac: { textes: {} },
+    controles: [],
   };
 }
 
@@ -168,7 +188,46 @@ export function migrer(brut: unknown): Progression {
       if (STATUTS_TEXTE.includes(statut as StatutTexte)) textes[id] = statut as StatutTexte;
     }
   }
-  return { version: VERSION_PROGRESSION, cartes, quiz, activite, reglages, reprise, recherches, bac: { textes } };
+  // Version 2 → 3 : « controles » n'existait pas ; la liste commence vide.
+  const controles: NoteControle[] = [];
+  if (Array.isArray(brut.controles)) {
+    for (const n of brut.controles) {
+      if (
+        !estObjet(n) ||
+        !Number.isInteger(n.jour) ||
+        typeof n.cle !== 'string' ||
+        !Array.isArray(n.chapitres) ||
+        !n.chapitres.every((c) => typeof c === 'string') ||
+        !Number.isInteger(n.points) ||
+        !Number.isInteger(n.total) ||
+        (n.total as number) <= 0 ||
+        (n.points as number) < 0 ||
+        (n.points as number) > (n.total as number)
+      ) {
+        continue;
+      }
+      const note: NoteControle = {
+        jour: n.jour as number,
+        cle: n.cle,
+        chapitres: n.chapitres as string[],
+        points: n.points as number,
+        total: n.total as number,
+      };
+      if (Number.isInteger(n.duree) && (n.duree as number) >= 0) note.duree = n.duree as number;
+      controles.push(note);
+    }
+  }
+  return {
+    version: VERSION_PROGRESSION,
+    cartes,
+    quiz,
+    activite,
+    reglages,
+    reprise,
+    recherches,
+    bac: { textes },
+    controles: controles.slice(-NOTES_GARDEES),
+  };
 }
 
 // --- Accès au stockage, toujours protégés ---

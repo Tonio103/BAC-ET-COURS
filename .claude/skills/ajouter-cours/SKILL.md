@@ -65,7 +65,7 @@ Deux temps : d'abord une transcription exacte (brouillon de travail, hors du dé
 - Relecture : reprendre chaque photo et la comparer, ligne à ligne, à la transcription exacte, pour repérer les oublis et les erreurs de lecture ; puis vérifier que la mise au propre garde chaque information de la transcription, et rien de plus.
 - Stabilo, après la relecture : entourer de `==…==` les mots importants (notions, termes définis, procédés, noms, dates, formules clés), peu par paragraphe, jamais dans un titre ni autour d'un marqueur. Ne rien changer d'autre : le texte sans les `==` doit rester identique à la mise au propre.
 
-## 5. Fiche, schémas, flashcards, quiz (section 7)
+## 5. Fiche, schémas, flashcards, quiz, mini-contrôle (section 7)
 
 Tout vient du cours, dans la langue du cours.
 
@@ -86,6 +86,12 @@ Tout vient du cours, dans la langue du cours.
   - 5 à 15 questions ; quatre propositions plausibles, une seule juste ;
   - `bonneReponse` répartie entre 0 et 3 ;
   - explication d'une ou deux phrases, tirée du cours.
+- `controle.json` (questions rédigées des mini-contrôles, que l'appli mêle aux QCM du quiz et note sur 20) :
+  - 4 à 12 questions selon la densité du cours, de types variés : `restitution` (une définition, une liste, une formule du cours), `explication` (dire pourquoi ou comment, avec les mots du cours), `application` (refaire un exemple ou un exercice du cours), `analyse` (commenter une citation du cours) ;
+  - `consigne` précise, qui dit ce qu'on attend (« Cite… », « Explique… ») ; `attendus` : 1 à 5 éléments de réponse, un point chacun, courts et vérifiables, que l'élève cochera en comparant sa réponse ; `corrige` : la réponse rédigée, en Markdown (formules `$…$` permises), qui contient tous les attendus ; `section` : ancre de la partie de `cours.md` où se trouve la réponse ;
+  - tout vient du cours, comme le quiz : une application reprend les données d'un exemple ou d'un exercice du cours, jamais un chiffre inventé ; une analyse porte sur une citation qui est dans le cours ; rien ne s'appuie sur un passage `[illisible]` ou `[incertain : …]`, ni sur le bloc `:::hors-cours` ;
+  - pas de question qui répète une carte ou un QCM mot pour mot : on demande de rédiger, de relier ou d'expliquer ;
+  - si le cours est trop court pour quatre questions honnêtes, pas de `controle.json` (le mini-contrôle n'aura que des QCM), et on le dit dans le récapitulatif.
 - Identifiants : `npm run id -- <nombre>`, jamais à la main.
 - Mise à jour d'un chapitre :
   - garder les identifiants existants (la progression y est attachée) ;
@@ -115,7 +121,7 @@ Tout vient du cours, dans la langue du cours.
 ## 8. Récapitulatif, court, en français
 
 - Chapitres créés ou mis à jour (matière, titre).
-- Cartes et questions ajoutées, modifiées, supprimées (avec la raison).
+- Cartes, questions du quiz et du mini-contrôle ajoutées, modifiées, supprimées (avec la raison).
 - Passages à vérifier : chaque `[illisible]` et `[incertain : …]` avec son fichier, sa ligne, sa partie et sa page (le vérificateur les liste).
 - Ce qui reste à confirmer : ordre des pages changé, doublons, `dateCours` qui n'est pas écrite dans le cours, fichiers laissés dans `inbox/`.
 

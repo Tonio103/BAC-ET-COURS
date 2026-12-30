@@ -5,6 +5,7 @@ import { Link } from 'react-router';
 import { ChevronRight } from 'lucide-react';
 import { tousLesChapitres, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
 import { useProgression, type FiltreNiveau } from '../etat/progression';
+import { formaterNote, SEUIL_NOTE } from '../etat/controle';
 import { chapitresARetravailler, SEUIL_QUIZ } from '../etat/retravailler';
 import { styleMatiere } from '../outils/matiere';
 import { IconeMatiere } from './IconeMatiere';
@@ -19,8 +20,8 @@ export function ARetravailler({ niveau, className = '' }: { niveau: FiltreNiveau
       </h2>
       {faibles.length === 0 ? (
         <p className="discret">
-          Rien pour l’instant. Un chapitre apparaît ici quand la moyenne de ses quiz passe sous {SEUIL_QUIZ} % ou quand
-          beaucoup de ses cartes sont ratées.
+          Rien pour l’instant. Un chapitre apparaît ici quand la moyenne de ses quiz passe sous {SEUIL_QUIZ} %, quand
+          son dernier mini-contrôle est sous {SEUIL_NOTE} / 20 ou quand beaucoup de ses cartes sont ratées.
         </p>
       ) : (
         <ul className="liste-chapitres">
@@ -31,6 +32,7 @@ export function ARetravailler({ niveau, className = '' }: { niveau: FiltreNiveau
             const raisons = [
               f.quiz !== null ? `moyenne des quiz : ${f.quiz} %` : null,
               f.ratees !== null ? `${f.ratees} % des cartes vues ratées` : null,
+              f.controle !== null ? `dernier mini-contrôle : ${formaterNote(f.controle)} / 20` : null,
             ].filter(Boolean);
             return (
               <li key={f.cle}>

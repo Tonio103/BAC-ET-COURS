@@ -6,6 +6,7 @@ import { EnTete } from '../composants/EnTete';
 import { Anneau, EtatVide } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
 import { sousTitreChapitre } from '../composants/MentionOrigine';
+import { LienControleMatiere } from '../composants/MiniControle';
 import { maitrise } from '../etat/calculs';
 import { useProgression } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
@@ -127,6 +128,7 @@ export function Matiere() {
             </span>
           )}
         </div>
+        <LienControleMatiere m={m} chapitres={chapitres} />
 
         {groupes.length === 0 ? (
           <EtatVide Icone={Inbox} titre="Pas encore de chapitre ici">

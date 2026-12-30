@@ -2,7 +2,8 @@
 // dans captures/ (ignoré par git). Contrôle aussi l'accessibilité de chaque écran avec axe-core.
 // Construit l'appli si dist/ n'existe pas, puis la sert avec « vite preview ».
 //
-// Options : --sans-build (utilise dist/ tel quel), --ecran=<nom> (un seul écran).
+// Options : --sans-build (utilise dist/ tel quel), --ecran=<nom> (un seul écran ; « controle* » : ceux
+// dont le nom commence par « controle »).
 import { execSync } from 'node:child_process';
 import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from 'node:fs';
 import path from 'node:path';
@@ -15,6 +16,8 @@ const racine = path.resolve(path.dirname(fileURLToPath(import.meta.url)), '..');
 const dossier = path.join(racine, 'captures');
 const options = new Set(process.argv.slice(2));
 const ecranDemande = [...options].find((o) => o.startsWith('--ecran='))?.slice('--ecran='.length);
+const demande = (nom: string) =>
+  !ecranDemande || (ecranDemande.endsWith('*') ? nom.startsWith(ecranDemande.slice(0, -1)) : nom === ecranDemande);
 
 interface Ecran {
   nom: string;
@@ -46,6 +49,64 @@ async function repondre(page: Page, juste: boolean) {
   throw new Error('réponse introuvable');
 }
 const SESSION = `/session?mode=tout&chapitre=${encodeURIComponent('demo/premiere-mode-d-emploi')}`;
+const CONTROLE = `/controle?chapitre=${encodeURIComponent('demo/premiere-mode-d-emploi')}`;
+
+/** Mini-contrôle : choisit une réponse juste ou fausse au QCM affiché (ordre des réponses mélangé). */
+async function repondreControle(page: Page, juste: boolean) {
+  const choix = page.locator('label.controle-choix');
+  for (let i = 0; i < (await choix.count()); i++) {
+    const texte = sansMarkdown(await choix.nth(i).locator('.controle-choix-texte').innerText());
+    if (JUSTES.has(texte) === juste) {
+      await choix.nth(i).click();
+      return;
+    }
+  }
+  throw new Error('réponse introuvable');
+}
+
+/**
+ * Passe le mini-contrôle de démonstration jusqu'à la question `arret` (toutes sans arrêt) : un QCM
+ * faux, les autres justes ; une question rédigée sur trois laissée sans réponse.
+ */
+async function passerControle(page: Page, arret = Infinity) {
+  // La copie de l'écran précédent est encore là (même navigateur) : on l'efface depuis une page sans
+  // l'appli (qui la réenregistrerait en se fermant), puis on revient sur un départ neuf.
+  const adresse = page.url();
+  await page.goto(new URL('icone.svg', adresse).href);
+  await page.evaluate(() => localStorage.removeItem('revisions.controle'));
+  await page.goto(adresse, { waitUntil: 'networkidle' });
+  await page.getByRole('button', { name: 'Commencer', exact: true }).click();
+  for (let i = 0; i < 30 && i < arret; i++) {
+    await page.locator('.controle-question').waitFor();
+    if (await page.locator('label.controle-choix').count()) {
+      await repondreControle(page, i !== 1);
+    } else if (i % 3 !== 0) {
+      await page
+        .getByLabel('Ta réponse')
+        .fill('On efface les dossiers contenu/demo/ et sources/demo/.\nUne carte de la boîte 4 revient au bout de 14 jours.');
+    }
+    const suivante = page.getByRole('button', { name: 'Suivante', exact: true });
+    if (!(await suivante.count())) break;
+    if (i + 1 < arret) await suivante.click();
+  }
+}
+
+/** Rend la copie, puis coche le premier attendu de chaque question rédigée jusqu'à la question `arret`. */
+async function corrigerControle(page: Page, arret = Infinity) {
+  await page.getByRole('button', { name: 'Rendre ma copie', exact: true }).first().click();
+  const confirmation = page.getByRole('dialog', { name: 'Rendre ta copie ?' });
+  // Une confirmation s'il reste des questions sans réponse, sinon la correction tout de suite.
+  await Promise.race([confirmation.waitFor(), page.locator('.controle-attendus, .controle-retour').first().waitFor()]);
+  if (await confirmation.isVisible()) await confirmation.getByRole('button', { name: 'Rendre ma copie' }).click();
+  for (let i = 0; i < 30 && i < arret; i++) {
+    await page.locator('.controle-question').waitFor();
+    const cases = page.locator('.controle-attendus:not(:disabled) input[type="checkbox"]');
+    if (await cases.count()) await cases.first().check();
+    const suivante = page.getByRole('button', { name: 'Suivante', exact: true });
+    if (!(await suivante.count())) break;
+    if (i + 1 < arret) await suivante.click();
+  }
+}
 const ECRANS: Ecran[] = [
   { nom: 'accueil', url: '/', pleinePage: true },
   { nom: 'matiere', url: '/m/demo', pleinePage: true },
@@ -176,6 +237,85 @@ const ECRANS: Ecran[] = [
       await page.waitForSelector('.quiz-fin');
     },
   },
+  // Mini-contrôle : départ, un QCM, une question rédigée, la copie, la correction et la note.
+  { nom: 'controle-depart', url: CONTROLE, pleinePage: true },
+  { nom: 'controle-matiere', url: '/controle?matiere=demo', pleinePage: true },
+  {
+    nom: 'controle-qcm',
+    url: CONTROLE,
+    preparer: async (page) => {
+      await passerControle(page, 1);
+    },
+  },
+  {
+    nom: 'controle-redigee',
+    url: CONTROLE,
+    preparer: async (page) => {
+      // Les QCM d'abord (cinq dans la démonstration), puis les questions rédigées.
+      await passerControle(page, 8);
+    },
+  },
+  {
+    nom: 'controle-copie',
+    url: CONTROLE,
+    preparer: async (page) => {
+      await passerControle(page, 4);
+      if (await page.getByRole('button', { name: 'Voir toute la copie' }).isVisible()) {
+        await page.getByRole('button', { name: 'Voir toute la copie' }).click();
+        await page.getByRole('dialog').waitFor();
+      }
+    },
+  },
+  {
+    nom: 'controle-rendre',
+    url: CONTROLE,
+    preparer: async (page) => {
+      await passerControle(page);
+      await page.getByRole('button', { name: 'Rendre ma copie', exact: true }).first().click();
+      await page.getByRole('dialog').waitFor();
+    },
+  },
+  {
+    nom: 'controle-correction-qcm',
+    url: CONTROLE,
+    pleinePage: true,
+    preparer: async (page) => {
+      await passerControle(page);
+      await corrigerControle(page, 2);
+    },
+  },
+  {
+    nom: 'controle-correction',
+    url: CONTROLE,
+    pleinePage: true,
+    preparer: async (page) => {
+      await passerControle(page);
+      await corrigerControle(page, 8);
+    },
+  },
+  {
+    nom: 'controle-cours',
+    url: CONTROLE,
+    preparer: async (page) => {
+      await passerControle(page);
+      await corrigerControle(page, 8);
+      await page.getByRole('button', { name: 'Voir dans le cours' }).first().click();
+      await page.waitForSelector('dialog.feuille[open]');
+    },
+  },
+  {
+    nom: 'controle-note',
+    url: CONTROLE,
+    pleinePage: true,
+    preparer: async (page) => {
+      await passerControle(page);
+      await corrigerControle(page);
+      await page.getByRole('button', { name: 'Voir ma note', exact: true }).first().click();
+      await page.locator('.controle-note').waitFor();
+    },
+  },
+  // Après le mini-contrôle : l'onglet Quiz et Progrès montrent la note.
+  { nom: 'chapitre-quiz-controle', url: `${CHAPITRE}/quiz`, pleinePage: true },
   // Après les sessions et les quiz : Progrès montre leur activité.
   { nom: 'rechercher', url: '/rechercher' },
   {
@@ -266,7 +406,7 @@ try {
           return x / 2_147_483_648;
         };
       });
-      for (const ecran of ECRANS.filter((e) => !ecranDemande || e.nom === ecranDemande)) {
+      for (const ecran of ECRANS.filter((e) => demande(e.nom))) {
         const page = await contexte.newPage();
         const erreurs: string[] = [];
         page.on('pageerror', (e) => erreurs.push(e.message));
