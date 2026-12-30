@@ -229,8 +229,9 @@ function Quiz() {
   if (pool.length === 0) {
     return (
       <div className="session">
-        <main className="session-scene">
+        <div className="session-scene">
           <EtatVide
+            principal
             titre="Aucune question ici"
             action={
               <button type="button" className="bouton bouton-principal" onClick={retour}>
@@ -240,7 +241,7 @@ function Quiz() {
           >
             <p>Cette sélection n’a pas encore de quiz : les questions arrivent avec les cours.</p>
           </EtatVide>
-        </main>
+        </div>
       </div>
     );
   }
@@ -264,7 +265,7 @@ function Quiz() {
     return (
       <div className="session quiz avec-matiere" style={styleMatiere(m)}>
         {barre}
-        <main className="session-fin quiz-fin">
+        <div className="session-fin quiz-fin">
           <h1 ref={titreFin} className="session-fin-titre" tabIndex={-1}>
             {essai.boucle ? 'Erreurs refaites' : 'Quiz terminé'}
           </h1>
@@ -340,7 +341,7 @@ function Quiz() {
               </ol>
             </section>
           )}
-        </main>
+        </div>
         {panneau}
       </div>
     );
@@ -350,9 +351,10 @@ function Quiz() {
     return (
       <div className="session quiz avec-matiere" style={styleMatiere(m)}>
         {barre}
-        <main className="session-scene">
+        <div className="session-scene">
           {erreur ? (
             <EtatVide
+              principal
               Icone={CloudOff}
               titre="Questions introuvables"
               action={
@@ -366,7 +368,7 @@ function Quiz() {
           ) : (
             <Chargement texte="Chargement des questions…" />
           )}
-        </main>
+        </div>
       </div>
     );
   }
@@ -375,7 +377,7 @@ function Quiz() {
   return (
     <div className="session quiz avec-matiere" style={styleMatiere(m)}>
       {barre}
-      <main className="quiz-scene">
+      <div className="quiz-scene">
         <div className="quiz-carte">
           <div className="carte-bandeau">
             <span className="carte-type">Question</span>
@@ -442,7 +444,7 @@ function Quiz() {
             )}
           </section>
         )}
-      </main>
+      </div>
       <div className="session-pied quiz-pied">
         {courante ? (
           <button type="button" className="bouton bouton-principal bouton-large" onClick={suivante}>

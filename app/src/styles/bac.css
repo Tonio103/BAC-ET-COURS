@@ -18,6 +18,11 @@
 .reviser-bac {
   margin-top: 4px;
 }
+/* « .reviser .bloc » met les blocs de Réviser en colonne : le lien garde sa ligne (icône, texte, flèche). */
+.reviser .bloc.bloc-lien {
+  flex-direction: row;
+  gap: 12px;
+}
 
 /* Page d'entrée */
 .bac-tuiles {

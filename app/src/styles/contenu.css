@@ -10,12 +10,10 @@
   margin-top: 1.6em;
   color: var(--m-texte, var(--texte));
   font-size: 1.3rem;
-  scroll-margin-top: 140px;
 }
 .contenu-html h3 {
   margin-top: 1.3em;
   font-size: 1.1rem;
-  scroll-margin-top: 140px;
 }
 .contenu-html > :is(h2, h3):first-child {
   margin-top: 0;
@@ -72,6 +70,23 @@
   overflow-x: auto;
   overflow-y: hidden;
   padding: 4px 0;
+}
+/* Tableau ou formule plus large que l'écran (outils/defilement.ts) : le bord qui cache encore une
+   partie s'estompe, et une phrase au-dessus du tableau dit qu'il se fait glisser. */
+.contenu-html [data-defile='debut'] {
+  -webkit-mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, #000 calc(100% - 36px), transparent);
+}
+.contenu-html [data-defile='milieu'] {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+  mask-image: linear-gradient(to right, transparent, #000 36px, #000 calc(100% - 36px), transparent);
+}
+.contenu-html [data-defile='fin'] {
+  -webkit-mask-image: linear-gradient(to right, transparent, #000 36px);
+  mask-image: linear-gradient(to right, transparent, #000 36px);
+}
+.contenu-html .indice-defilement + table {
+  margin-top: 4px;
 }
 
 /* Encadrés du cours : À retenir, Définition, Exemple… */

@@ -264,7 +264,7 @@ function Session() {
     return (
       <div className="session avec-matiere" style={styleMatiere(m)}>
         {barre}
-        <main className="session-fin">
+        <div className="session-fin">
           <h1 ref={titreFin} className="session-fin-titre" tabIndex={-1}>
             {boucle ? 'Ratées revues' : 'Session terminée'}
           </h1>
@@ -300,7 +300,7 @@ function Session() {
               </button>
             )}
           </div>
-        </main>
+        </div>
       </div>
     );
   }
@@ -309,9 +309,10 @@ function Session() {
     return (
       <div className="session avec-matiere" style={styleMatiere(m)}>
         {barre}
-        <main className="session-scene">
+        <div className="session-scene">
           {erreur ? (
             <EtatVide
+              principal
               Icone={CloudOff}
               titre="Cartes introuvables"
               action={
@@ -325,7 +326,7 @@ function Session() {
           ) : (
             <Chargement texte="Chargement des cartes…" />
           )}
-        </main>
+        </div>
       </div>
     );
   }
@@ -344,7 +345,7 @@ function Session() {
   return (
     <div className="session avec-matiere" style={styleMatiere(m)}>
       {barre}
-      <main className="session-scene">
+      <div className="session-scene">
         <h1 className="visuellement-cache">
           Carte {position + 1} sur {total}
         </h1>
@@ -402,7 +403,7 @@ function Session() {
             </span>
           )}
         </div>
-      </main>
+      </div>
       <div className="session-pied">
         {retournee ? (
           <div className="reponses" role="group" aria-label="Ta réponse">
@@ -467,8 +468,9 @@ function SessionVide({ demande, onRetour }: { demande: Demande; onRetour: () => 
           : null;
   return (
     <div className="session">
-      <main className="session-scene">
+      <div className="session-scene">
         <EtatVide
+          principal
           titre={titre}
           action={
             <div className="session-fin-actions">
@@ -487,7 +489,7 @@ function SessionVide({ demande, onRetour }: { demande: Demande; onRetour: () => 
             {texte} {cartes.length > 0 && <span className="discret">({pluriel(cartes.length, 'carte')} dans la sélection.)</span>}
           </p>
         </EtatVide>
-      </main>
+      </div>
     </div>
   );
 }

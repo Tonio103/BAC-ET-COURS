@@ -7,7 +7,9 @@
 html {
   -webkit-text-size-adjust: 100%;
   text-size-adjust: 100%;
-  scroll-padding-top: 140px;
+  /* Une partie atteinte par un lien (sommaire, carte, recherche) arrive sous l'en-tête collant,
+     mesuré par composants/EnTete.tsx. */
+  scroll-padding-top: calc(var(--hauteur-en-tete, 0px) + 16px);
 }
 
 body {

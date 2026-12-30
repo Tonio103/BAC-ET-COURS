@@ -302,7 +302,9 @@
   list-style: none;
 }
 .sommaire a {
-  display: block;
+  display: flex;
+  align-items: center;
+  min-height: var(--zone-tactile);
   padding: 9px 8px;
   border-radius: var(--rayon-petit);
   color: var(--texte);

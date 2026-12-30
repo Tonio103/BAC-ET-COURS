@@ -7,6 +7,7 @@ import { Highlighter, Images, TriangleExclamationPoint } from 'lucide-react';
 import { index } from '../../contenu';
 import { Feuille } from '../../composants/Feuille';
 import { Schema } from '../../composants/Schema';
+import { useIndicesDefilement } from '../../outils/defilement';
 import { entierDeParametre, useParametresFenetre } from '../../outils/navigation';
 import { termesASurligner } from '../../outils/recherche';
 import { elementsDePartie, montrerMarque, surligner } from '../../outils/surligner';
@@ -45,6 +46,8 @@ export function OngletCours({ detail, chapitre, matiere }: { detail: ChapitreDet
   const infoPassage =
     passage === null ? undefined : index.aVerifier.find((p) => p.cle === chapitre.cle && p.numero === passage);
   const indexPhoto = (nom: string | null) => (nom ? chapitre.photos.findIndex((p) => p.nom === nom) : -1);
+
+  useIndicesDefilement(zone, cours.html);
 
   // Arrivée avec #ancre (depuis une carte, un quiz, la recherche) ou ?marqueur=N (liste à vérifier).
   useEffect(() => {

@@ -95,7 +95,8 @@ try {
     ['/progres', '.calendrier'],
     ['/reglages', '.reglages'],
     ['/bac', '.bac-tuiles'],
-    ['/bac/francais', '.etat-vide'],
+    // Liste des textes si contenu/bac/francais.json existe, message d'attente sinon.
+    ['/bac/francais', '.bac-ligne-texte, .etat-vide'],
   ];
   for (const [chemin, selecteur] of ecrans) {
     await page.goto(`${adresse}${chemin}`, { waitUntil: 'load' }).catch(() => {});

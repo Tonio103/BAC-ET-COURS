@@ -191,7 +191,8 @@ const ECRANS: Ecran[] = [
     url: '/rechercher?q=cartes',
     preparer: async (page) => {
       await page.locator('section[aria-labelledby="groupe-passages"] .resultat').first().click();
-      await page.locator('mark.surlignage').first().waitFor();
+      // Les résultats de la recherche ont aussi des <mark class="surlignage"> : attendre ceux du cours.
+      await page.locator('.contenu-html mark.surlignage').first().waitFor();
     },
   },
   { nom: 'progres', url: '/progres', pleinePage: true },
