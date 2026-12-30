@@ -1,0 +1,77 @@
+[
+  {
+    "id": "48gxt8",
+    "type": "explication",
+    "consigne": "Explique la différence entre un tableau de signes et un tableau de variations, en précisant ce qu’indique et à quoi sert chacun.",
+    "attendus": [
+      "Tableau de signes : indique si les valeurs de la fonction sont positives, négatives ou nulles",
+      "Il sert à étudier le signe d’une fonction et à résoudre des inéquations",
+      "Tableau de variations : indique si la fonction augmente ou diminue sur un intervalle",
+      "Croissante : quand $x$ augmente, $f(x)$ augmente ; décroissante : quand $x$ augmente, $f(x)$ diminue"
+    ],
+    "corrige": "Un tableau de signes indique si les valeurs d’une fonction ou d’une expression sont positives (+), négatives (−) ou nulles (0) ; il sert à étudier le signe d’une fonction et à résoudre des inéquations. Un tableau de variations indique si la fonction augmente ou diminue sur un intervalle : elle est croissante si, quand $x$ augmente, $f(x)$ augmente, et décroissante si, quand $x$ augmente, $f(x)$ diminue.",
+    "section": "ne-pas-confondre-les-deux-tableaux"
+  },
+  {
+    "id": "2egjr5",
+    "type": "application",
+    "consigne": "Dresse, en le décrivant en mots, le tableau de signes de $f(x) = ax + b$ dans le cas $a < 0$, en suivant la méthode du cours.",
+    "attendus": [
+      "On cherche d’abord la racine en résolvant $ax + b = 0$",
+      "La racine sépare les deux signes : $f$ y vaut 0",
+      "Comme $a < 0$ : signe + avant la racine, signe − après"
+    ],
+    "corrige": "On cherche d’abord la racine de $f$ en résolvant l’équation $ax + b = 0$ ; en cette valeur, $f$ vaut 0. Dans le tableau, la racine sépare les deux signes : comme $a < 0$, le signe est + avant la racine et − après.",
+    "section": "pour-une-fonction-affine"
+  },
+  {
+    "id": "vy44y0",
+    "type": "application",
+    "consigne": "Dresse, en le décrivant en mots, le tableau de signes de $ax^2 + bx + c$ dans le cas où $\\Delta > 0$ et $a > 0$, en notant $x_1 < x_2$ les deux racines.",
+    "attendus": [
+      "On calcule d’abord le discriminant $\\Delta = b^2 - 4ac$ : ici, deux racines $x_1$ et $x_2$",
+      "Signe + avant $x_1$ et après $x_2$ (à l’extérieur des racines)",
+      "Signe − entre $x_1$ et $x_2$",
+      "L’expression vaut 0 en $x_1$ et en $x_2$"
+    ],
+    "corrige": "On commence par calculer le discriminant $\\Delta = b^2 - 4ac$ ; comme $\\Delta > 0$, l’expression a deux racines, $x_1$ et $x_2$, où elle vaut 0. Comme $a > 0$, elle est de signe + à l’extérieur des racines, c’est-à-dire avant $x_1$ et après $x_2$, et de signe − entre $x_1$ et $x_2$.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "67sgb5",
+    "type": "restitution",
+    "consigne": "Décris le signe de $ax^2 + bx + c$ dans chacun des trois cas suivants : $\\Delta > 0$ avec $a < 0$ ; $\\Delta = 0$ ; $\\Delta < 0$.",
+    "attendus": [
+      "$\\Delta > 0$ et $a < 0$ : signe − à l’extérieur des racines, + entre les racines",
+      "$\\Delta = 0$ : signe de $a$, sauf à la racine où l’expression vaut 0",
+      "$\\Delta < 0$ : toujours le signe de $a$"
+    ],
+    "corrige": "Si $\\Delta > 0$ et $a < 0$, l’expression a deux racines ; elle est de signe − à l’extérieur des racines et de signe + entre elles. Si $\\Delta = 0$, elle garde le signe de $a$, sauf à la racine où elle vaut zéro. Si $\\Delta < 0$, elle garde toujours le signe de $a$.",
+    "section": "pour-une-fonction-du-second-degre"
+  },
+  {
+    "id": "ukcbtt",
+    "type": "application",
+    "consigne": "Dresse, en le décrivant en mots, le tableau de variations de $f(x) = ax^2 + bx + c$ dans le cas $a < 0$, en précisant la valeur de $x$ où le sens de variation change et la nature du sommet.",
+    "attendus": [
+      "Abscisse du sommet : $\\alpha = \\dfrac{-b}{2a}$",
+      "Avant $\\alpha$ : $f$ est croissante",
+      "Après $\\alpha$ : $f$ est décroissante",
+      "Le sommet est un maximum"
+    ],
+    "corrige": "On calcule l’abscisse du sommet, $\\alpha = \\dfrac{-b}{2a}$, que l’on place sur la ligne de $x$. Comme $a < 0$, la fonction croît puis décroît : elle est croissante avant $\\alpha$ et décroissante après. Le sommet est donc un maximum.",
+    "section": "pour-une-fonction-du-second-degre-2"
+  },
+  {
+    "id": "e8wwqm",
+    "type": "restitution",
+    "consigne": "Indique l’outil à utiliser dans chacune de ces situations : on te demande les racines d’un trinôme ; on te demande son minimum ou son maximum ; on te demande de résoudre une inéquation.",
+    "attendus": [
+      "Racines d’un trinôme : calculer le discriminant",
+      "Minimum ou maximum d’un trinôme : calculer le sommet",
+      "Inéquation : tableau de signes, puis lecture de l’intervalle solution"
+    ],
+    "corrige": "Pour trouver les racines d’un trinôme, on calcule le discriminant. Pour trouver son minimum ou son maximum, on calcule le sommet. Pour résoudre une inéquation, on dresse un tableau de signes, puis on lit l’intervalle solution.",
+    "section": "les-reflexes-a-retenir"
+  }
+]

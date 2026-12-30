@@ -1,0 +1,99 @@
+[
+  {
+    "id": "foib6s",
+    "type": "restitution",
+    "consigne": "Définis la nation au sens de 1789 et indique d’où viennent ses principes.",
+    "attendus": [
+      "Une nation fondée sur la souveraineté du peuple",
+      "Composée de citoyens libres et égaux en droits",
+      "Principes hérités des Lumières et des exemples américain et britannique"
+    ],
+    "corrige": "De la nuit du 4 août à la fête de la Fédération du 14 juillet 1790, en passant par la Déclaration des Droits de l’Homme et du Citoyen, un même projet guide l’Assemblée constituante : redéfinir la nation comme une nation de citoyens souveraine. Au sens de 1789, la nation est fondée sur la souveraineté du peuple et composée de citoyens libres et égaux en droits, dans un cadre politique stable qui reste à définir. Ces principes sont hérités des Lumières, mais aussi des exemples américain (la révolution américaine et sa constitution) et britannique.",
+    "section": "de-la-nuit-du-4-aout-a-la-fete-de-la-federation"
+  },
+  {
+    "id": "2ty1to",
+    "type": "explication",
+    "consigne": "Explique pourquoi la Révolution se radicalise, en présentant les facteurs dont discutent les historiens.",
+    "attendus": [
+      "Ceux qui n’ont pas leur place dans le nouvel ordre : le roi et la cour, une partie de la noblesse, les catholiques qui refusent la Constitution civile du clergé",
+      "La désorganisation de l’État et des finances publiques, et la dégradation de la situation économique",
+      "Les rapports heurtés entre les élus et les révolutionnaires des sections parisiennes, et les conflits entre leaders",
+      "L’entrée en guerre, le 20 avril 1792"
+    ],
+    "corrige": "Plusieurs facteurs, dont les historiens discutent le poids, expliquent la radicalisation de la Révolution. Ceux qui ne trouvent pas leur place dans le nouvel ordre entrent en conflit avec lui : le roi et la cour, une partie de la noblesse, les catholiques qui refusent la Constitution civile du clergé. L’État et les finances publiques sont désorganisés, et la situation économique se dégrade. Les rapports sont heurtés entre les représentants élus et les révolutionnaires des sections parisiennes et des grandes villes, et les leaders révolutionnaires s’opposent entre eux. Enfin, l’entrée en guerre, le 20 avril 1792, bouleverse l’évolution politique du pays.",
+    "section": "pourquoi-la-revolution-se-radicalise"
+  },
+  {
+    "id": "69rxj3",
+    "type": "restitution",
+    "consigne": "Date l’entrée en guerre de la France, en précisant contre qui elle déclare la guerre, puis la bataille de Valmy et la proclamation de la République.",
+    "attendus": [
+      "Le 20 avril 1792, contre le « roi de Bohème et de Hongrie » François II",
+      "Valmy : le 20 septembre 1792",
+      "La République est proclamée le 21 septembre 1792"
+    ],
+    "corrige": "Le 20 avril 1792, la France déclare la guerre au « roi de Bohème et de Hongrie » François II. La bataille de Valmy a lieu le 20 septembre 1792, et la République est proclamée le lendemain, le 21 septembre 1792, après cette victoire. La Convention est élue au suffrage universel, avec cependant une forte abstention.",
+    "section": "la-guerre-et-la-republique"
+  },
+  {
+    "id": "vqsxng",
+    "type": "analyse",
+    "consigne": "À Valmy, le 20 septembre 1792, Goethe salue le début d’une « neue Epoche der Weltgeschichte », une nouvelle époque de l’histoire du monde. Explique ce que montre ce mot célèbre.",
+    "attendus": [
+      "La portée universelle de la Révolution",
+      "La fascination qu’elle exerce hors de France",
+      "La résistance qu’elle provoque chez les monarchies européennes"
+    ],
+    "corrige": "Goethe assiste à la bataille de Valmy aux côtés du duc de Brunswick. En saluant le début d’une « neue Epoche der Weltgeschichte », une nouvelle époque de l’histoire du monde, il montre la portée universelle de la Révolution et la fascination qu’elle exerce hors de France. Mais son mot rappelle aussi la résistance qu’elle provoque chez les monarchies européennes. La guerre que mène alors la France est une guerre idéologique : ses armées, formées en partie de citoyens, combattent au nom de la libération des nations opprimées par les monarques.",
+    "section": "la-guerre-et-la-republique"
+  },
+  {
+    "id": "xu6v5m",
+    "type": "analyse",
+    "consigne": "La Constitution de 1791 envisageait un « royaume un et uni » autour de « la Nation, la Loi et le Roi ». En partant de cette formule, explique pourquoi le procès et la mort de Louis XVI marquent une rupture.",
+    "attendus": [
+      "En 1791, le projet est de stabiliser une monarchie constitutionnelle, unie autour du roi",
+      "La Convention juge le roi au nom de la souveraineté nationale ; la Constitution de 1791 n’est plus d’actualité depuis la République",
+      "L’exécution du 21 janvier 1793 : le régicide, acte fondateur et symbolique"
+    ],
+    "corrige": "La Constitution de 1791 voulait terminer la Révolution en stabilisant une monarchie constitutionnelle : le royaume, « un et uni », se rassemblait autour de « la Nation, la Loi et le Roi ». Le 3 décembre 1792, la Convention décide pourtant de juger le roi, en estimant en avoir le droit au nom de la souveraineté nationale. Le roi et ses avocats s’en tiennent à la Constitution de 1791, qui n’est plus d’actualité depuis la proclamation de la République. Jugé lors de la séance permanente des 16 et 17 janvier 1793, Louis XVI est exécuté le 21 janvier 1793 : on passe ainsi au régicide, acte fondateur et symbolique.",
+    "section": "proces-et-mort-de-louis-xvi-decembre-1792-janvier-1793"
+  },
+  {
+    "id": "b4l8o2",
+    "type": "explication",
+    "consigne": "Montre, à partir de l’itinéraire de Madame Roland, comment une femme peut s’impliquer dans la Révolution, et quelles en sont les limites.",
+    "attendus": [
+      "Inspiratrice politique des Girondins, réunis dans le salon de l’hôtel du ministre de l’Intérieur",
+      "Elle écrit la lettre au roi sur le droit de veto, qui coûte son ministère à Roland (13 juin 1792)",
+      "Les femmes s’insèrent dans la vie politique, mais en sont aussi exclues (archives des clubs)"
+    ],
+    "corrige": "Jeune fille cultivée d’origine bourgeoise, lectrice de Rousseau, Manon Roland forme avec son mari un tandem intellectuel enthousiaste pour la Révolution. Quand Roland devient ministre de l’Intérieur, le 23 mars 1792, le salon de l’hôtel du ministre devient le lieu de rendez-vous des Girondins, dont elle est l’inspiratrice politique. Elle écrit la lettre au roi qui coûte son ministère à Roland, renvoyé le 13 juin 1792 pour avoir voulu convaincre le roi de renoncer à son droit de veto. Arrêtée après la proscription des Girondins, elle écrit ses Mémoires, puis elle est guillotinée le 8 novembre 1793. Son itinéraire montre que les femmes s’insèrent dans la vie politique, culturelle et intellectuelle, mais qu’elles en sont aussi exclues, comme le montrent les archives des clubs.",
+    "section": "madame-roland-une-femme-en-revolution"
+  },
+  {
+    "id": "kmnhve",
+    "type": "explication",
+    "consigne": "Montre que la Terreur, apogée des tensions de la Révolution, associe répression et projets démocratiques.",
+    "attendus": [
+      "Une répression politique ample et violente : les libertés des citoyens sont suspendues",
+      "L’abolition de l’esclavage dans les colonies françaises, le 16 pluviôse an II (4 février 1794)",
+      "L’envoi de représentants en mission (recentralisation) et la défense militaire face à l’Europe"
+    ],
+    "corrige": "La Terreur est l’apogée de toutes les tensions de la Révolution, qui laisseront des traces durables dans la mémoire nationale. On y trouve une répression politique ample et violente, qui suspend les libertés des citoyens. Mais on y trouve aussi des projets démocratiques, comme l’abolition de l’esclavage dans les colonies françaises, le 16 pluviôse an II (4 février 1794). La Terreur tente enfin de recentraliser le pouvoir par l’envoi de représentants en mission, et elle organise la défense militaire de la France face à l’Europe.",
+    "section": "vendee-levee-en-masse-et-terreur"
+  },
+  {
+    "id": "wigoo4",
+    "type": "explication",
+    "consigne": "Explique comment la Convention thermidorienne puis le Directoire cherchent à « finir la Révolution en France tout en la continuant en Europe ».",
+    "attendus": [
+      "Stabiliser l’ordre politique par un repli sur les « notables »",
+      "La nation a une vocation universelle : elle est exportée par la « guerre de libération »",
+      "Les Républiques sœurs (1795-1799 : Hollande, Suisse, Italie) : bon accueil des « patriotes », puis hostilité face à l’occupation militaire"
+    ],
+    "corrige": "La Convention thermidorienne, puis le Directoire, tentent de stabiliser l’ordre politique en amorçant un repli sur les « notables ». Mais les révolutionnaires pensent que la nation a une vocation universelle : à partir du Directoire, elle est exportée par les élites et surtout par la « guerre de libération », lancée en réponse aux attaques venues de l’étranger. La France contribue ainsi à créer des « Républiques sœurs » entre 1795 et 1799, en Hollande, en Suisse ou en Italie. Les principes révolutionnaires et l’abolition de la féodalité y sont souvent bien accueillis par les « patriotes » locaux, mais l’hostilité et la déception contre la France grandissent à mesure que l’occupation militaire se prolonge.",
+    "section": "la-convention-thermidorienne-et-le-directoire"
+  }
+]

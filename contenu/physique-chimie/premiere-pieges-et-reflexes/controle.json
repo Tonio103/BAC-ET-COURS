@@ -1,0 +1,108 @@
+[
+  {
+    "id": "y1c2fo",
+    "type": "application",
+    "consigne": "Le vecteur vitesse d’un mobile a pour coordonnées $\\vec{v}(3{,}0\\,;-4{,}0)$ en m.s⁻¹. Calcule la valeur de la vitesse en détaillant. Un élève écrit son résultat $\\vec{v} = 5{,}0$ m.s⁻¹ : explique son erreur.",
+    "attendus": [
+      "$v = \\sqrt{v_x^2 + v_y^2} = \\sqrt{3{,}0^2 + (-4{,}0)^2}$",
+      "$v = 5{,}0$ m.s⁻¹",
+      "Erreur : un vecteur n’est pas égal à un nombre ; on écrit $v = 5{,}0$ m.s⁻¹, sans flèche"
+    ],
+    "corrige": "La valeur de la vitesse est la norme du vecteur vitesse : $v = \\sqrt{v_x^2 + v_y^2} = \\sqrt{3{,}0^2 + (-4{,}0)^2} = 5{,}0$ m.s⁻¹. Écrire $\\vec{v} = 5{,}0$ m.s⁻¹ est faux : un vecteur, qui a une direction, un sens et une longueur, n’est pas égal à un nombre. La norme s’écrit sans flèche : $v = 5{,}0$ m.s⁻¹, un nombre positif avec son unité.",
+    "section": "un-vecteur-ou-sa-norme"
+  },
+  {
+    "id": "96f0li",
+    "type": "explication",
+    "consigne": "Un mobile a un mouvement circulaire uniforme. Un élève affirme : « La vitesse est constante, donc $\\Delta\\vec{v} = \\vec{0}$. » Repère l’erreur de raisonnement et corrige-la, en précisant la direction de $\\Delta\\vec{v}$.",
+    "attendus": [
+      "Erreur : une valeur constante ne veut pas dire un vecteur constant",
+      "La direction de $\\vec{v}$ tourne, donc $\\vec{v}$ change et $\\Delta\\vec{v} \\neq \\vec{0}$",
+      "$\\Delta\\vec{v}$ est dirigé vers le centre du cercle"
+    ],
+    "corrige": "Dans un mouvement circulaire uniforme, seule la valeur $v$ reste la même : la direction de $\\vec{v}$ tourne. Le vecteur vitesse change donc, et $\\Delta\\vec{v} \\neq \\vec{0}$ ; il est dirigé **vers le centre du cercle**. L’élève confond la valeur de la vitesse et le vecteur vitesse : $v_{\\text{final}} - v_{\\text{initial}} = 0$, mais $\\Delta\\vec{v}$ n’est pas nul.",
+    "section": "le-vecteur-variation-de-vitesse"
+  },
+  {
+    "id": "831w0z",
+    "type": "explication",
+    "consigne": "Un élève affirme : « Pour qu’un système ait un mouvement rectiligne uniforme, il faut une force dans le sens du mouvement. » Explique pourquoi c’est faux, à l’aide de la relation approchée $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$.",
+    "attendus": [
+      "Mouvement rectiligne uniforme : le vecteur vitesse ne change pas, $\\Delta\\vec{v} = \\vec{0}$",
+      "Donc $\\sum\\vec{F} = \\vec{0}$ : les forces se compensent"
+    ],
+    "corrige": "Dans un mouvement rectiligne uniforme, le vecteur vitesse garde la même valeur, la même direction et le même sens : $\\Delta\\vec{v} = \\vec{0}$. D’après la relation $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$, on a alors $\\sum\\vec{F} = \\vec{0}$ : les forces **se compensent**. Un mouvement rectiligne uniforme se fait donc avec des forces qui se compensent, et non avec une force dans le sens du mouvement.",
+    "section": "principe-d-inertie-et-forces"
+  },
+  {
+    "id": "68cjm1",
+    "type": "restitution",
+    "consigne": "Donne l’expression de la valeur de la force gravitationnelle et celle de la force électrique entre deux corps, en précisant pour chacune quand elle est attractive. Indique ensuite l’unité de chaque grandeur.",
+    "attendus": [
+      "$F = G\\,\\dfrac{m_1 m_2}{d^2}$ : toujours attractive",
+      "$F = k\\,\\dfrac{|q_1 q_2|}{d^2}$ (valeur absolue) : attractive si les charges sont de signes contraires, répulsive si elles sont de mêmes signes",
+      "$F$ en N, $m$ en kg, $q$ en C, $d$ en m (pas en cm ni en km)"
+    ],
+    "corrige": "La force gravitationnelle a pour valeur $F = G\\,\\dfrac{m_1 m_2}{d^2}$ ; elle est **toujours attractive**. La force électrique a pour valeur $F = k\\,\\dfrac{|q_1 q_2|}{d^2}$, avec une valeur absolue car une valeur est positive ; elle est attractive si les charges sont de **signes contraires** et répulsive si elles sont de **mêmes signes**. $F$ s’exprime en N, $m$ en kg, $q$ en C et $d$ en m.",
+    "section": "attraction-ou-repulsion"
+  },
+  {
+    "id": "e66510",
+    "type": "application",
+    "consigne": "L’échelle d’un schéma est 1 cm pour 0,5 m.s⁻¹. Calcule la valeur représentée par une flèche de 3,2 cm, puis la longueur de la flèche à tracer pour représenter 2,0 m.s⁻¹.",
+    "attendus": [
+      "Valeur = longueur × échelle : $3{,}2 \\times 0{,}5 = 1{,}6$ m.s⁻¹",
+      "Longueur = valeur ÷ échelle : $2{,}0 \\div 0{,}5 = 4{,}0$ cm"
+    ],
+    "corrige": "La valeur représentée vaut longueur mesurée × échelle : $3{,}2 \\times 0{,}5 = 1{,}6$ m.s⁻¹. La longueur à tracer vaut valeur ÷ échelle : $2{,}0 \\div 0{,}5 = 4{,}0$ cm. Vérification : la flèche la plus longue représente bien la valeur la plus grande.",
+    "section": "lire-et-utiliser-une-echelle"
+  },
+  {
+    "id": "98fvz9",
+    "type": "application",
+    "consigne": "Calcule l’énergie d’un photon de longueur d’onde $\\lambda = 600$ nm, en joules puis en électronvolts, en détaillant. Données : $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^{8}$ m.s⁻¹ ; $1$ eV $= 1{,}60 \\times 10^{-19}$ J.",
+    "attendus": [
+      "$E = \\dfrac{hc}{\\lambda}$ avec $\\lambda$ en mètres : $600 \\times 10^{-9}$ m",
+      "$E = 3{,}32 \\times 10^{-19}$ J",
+      "$E = \\dfrac{3{,}32 \\times 10^{-19}}{1{,}60 \\times 10^{-19}} = 2{,}07$ eV"
+    ],
+    "corrige": "On convertit la longueur d’onde en mètres : $\\lambda = 600 \\times 10^{-9}$ m. Alors $E = \\dfrac{hc}{\\lambda} = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{600 \\times 10^{-9}} = 3{,}32 \\times 10^{-19}$ J, soit $E = \\dfrac{3{,}32 \\times 10^{-19}}{1{,}60 \\times 10^{-19}} = 2{,}07$ eV.",
+    "section": "energie-d-un-photon"
+  },
+  {
+    "id": "p4a3wu",
+    "type": "application",
+    "consigne": "Un atome d’hydrogène passe du niveau $\\mathcal{E}_3 = -1{,}51$ eV au niveau $\\mathcal{E}_2 = -3{,}39$ eV. Un élève écrit $\\Delta\\mathcal{E} = -3{,}39 - 1{,}51$ : explique son erreur. Indique s’il s’agit d’une émission ou d’une absorption, calcule $\\Delta\\mathcal{E}$ en eV puis en J, puis la longueur d’onde du photon : est-elle dans le visible ? Données : $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^{8}$ m.s⁻¹ ; $1$ eV $= 1{,}60 \\times 10^{-19}$ J.",
+    "attendus": [
+      "Erreur : il faut écrire $-3{,}39 - (-1{,}51)$, en valeur absolue",
+      "Descente vers un niveau plus bas : émission d’un photon",
+      "$\\Delta\\mathcal{E} = 1{,}88$ eV $= 3{,}01 \\times 10^{-19}$ J",
+      "$\\lambda = \\dfrac{hc}{\\Delta\\mathcal{E}} = 6{,}61 \\times 10^{-7}$ m $= 661$ nm : dans le visible (rouge)"
+    ],
+    "corrige": "L’élève a oublié que le niveau initial est négatif : $\\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}| = |-3{,}39 - (-1{,}51)| = 1{,}88$ eV. L’atome descend vers un niveau plus bas : il **émet** un photon. En joules : $\\Delta\\mathcal{E} = 1{,}88 \\times 1{,}60 \\times 10^{-19} = 3{,}01 \\times 10^{-19}$ J. Alors $\\lambda = \\dfrac{hc}{\\Delta\\mathcal{E}} = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{3{,}01 \\times 10^{-19}} = 6{,}61 \\times 10^{-7}$ m $= 661$ nm, entre 400 et 800 nm : le photon est dans le visible (rouge).",
+    "section": "transitions-entre-niveaux-d-energie"
+  },
+  {
+    "id": "h1gzh5",
+    "type": "application",
+    "consigne": "Une bouteille de 1,0 L d’une solution à 0,10 mol.L⁻¹ contient 0,10 mol de soluté. On en prélève 10,0 mL. Un élève affirme que le prélèvement est moins concentré que la bouteille : corrige-le, puis calcule la quantité de matière de soluté contenue dans le prélèvement.",
+    "attendus": [
+      "La concentration ne change pas : le prélèvement est toujours à 0,10 mol.L⁻¹",
+      "Seule la quantité de matière diminue, en proportion du volume prélevé",
+      "$n = c \\times V = 0{,}10 \\times 10{,}0 \\times 10^{-3} = 1{,}0 \\times 10^{-3}$ mol (volume en L)"
+    ],
+    "corrige": "Prélever une partie d’une solution ne change pas sa concentration : chaque litre contient la même chose, donc le prélèvement est toujours à **0,10 mol.L⁻¹**. Seule la quantité de matière diminue, en proportion du volume prélevé : $n = c \\times V = 0{,}10 \\times 10{,}0 \\times 10^{-3} = 1{,}0 \\times 10^{-3}$ mol, avec le volume converti en litres.",
+    "section": "quel-volume-quelle-quantite"
+  },
+  {
+    "id": "y6mb1j",
+    "type": "explication",
+    "consigne": "Un élève écrit : « L’oxydant est oxydé. » Corrige cette phrase en définissant l’oxydant et le réducteur, puis indique de quel côté se trouvent les électrons dans la demi-équation $\\text{Cu}^{2+} + 2e^- = \\text{Cu}$.",
+    "attendus": [
+      "L’oxydant capte un ou plusieurs électrons : il est réduit ; le réducteur en cède",
+      "Les électrons sont du côté de l’oxydant, ici $\\text{Cu}^{2+}$"
+    ],
+    "corrige": "La phrase est fausse : l’oxydant est **réduit**. Un oxydant est une espèce capable de **capter** un ou plusieurs électrons ; un réducteur, une espèce capable d’en **céder**. Dans une demi-équation, les électrons sont du côté de l’oxydant : dans $\\text{Cu}^{2+} + 2e^- = \\text{Cu}$, l’oxydant est $\\text{Cu}^{2+}$.",
+    "section": "oxydoreduction-les-reflexes"
+  }
+]

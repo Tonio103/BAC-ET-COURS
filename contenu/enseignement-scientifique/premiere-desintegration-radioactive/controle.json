@@ -1,0 +1,99 @@
+[
+  {
+    "id": "zb12rd",
+    "type": "restitution",
+    "consigne": "Définis la demi-vie d’un noyau radioactif, en précisant sur quel ensemble de noyaux elle se mesure et de quoi elle est caractéristique.",
+    "attendus": [
+      "Durée nécessaire pour que la moitié des noyaux initialement présents se soit désintégrée",
+      "Dans un échantillon macroscopique",
+      "Caractéristique du noyau radioactif considéré"
+    ],
+    "corrige": "La demi-vie d’un noyau radioactif, notée $T_{1/2}$, est la durée nécessaire pour que la moitié des noyaux initialement présents dans un échantillon macroscopique se soit désintégrée. Elle est caractéristique du noyau radioactif considéré.",
+    "section": "definition"
+  },
+  {
+    "id": "gtab2k",
+    "type": "explication",
+    "consigne": "Le cours simule des noyaux radioactifs avec des dés. Explique ce que représentent un lancer et un dé qui tombe sur 6, puis ce que la simulation montre pour un seul dé et pour un grand nombre de dés.",
+    "attendus": [
+      "Un lancer représente une unité de temps ; un dé qui tombe sur 6 est un noyau qui se désintègre (on le retire)",
+      "Pour un seul dé, on ne sait jamais quand sortira le 6 : l’instant de la désintégration est aléatoire",
+      "Pour un grand nombre de dés, le nombre de dés restants diminue de façon régulière : l’évolution est prévisible"
+    ],
+    "corrige": "Chaque lancer représente une unité de temps, et un dé qui tombe sur 6 représente un noyau qui se désintègre : on le retire, puis on relance les autres. Pour un seul dé, on ne sait jamais quand sortira le 6, de même que l’instant où un noyau donné se désintègre est aléatoire. Pour un grand nombre de dés, le nombre de dés restants diminue de façon régulière : à l’échelle d’un échantillon, qui contient un nombre immense de noyaux, l’évolution devient prévisible.",
+    "section": "une-loi-previsible-pour-un-echantillon"
+  },
+  {
+    "id": "lefwuj",
+    "type": "explication",
+    "consigne": "Un échantillon contient au départ $N_0$ noyaux radioactifs. Explique comment évolue le nombre de noyaux restants de demi-vie en demi-vie, donne le nombre de noyaux restants au bout de $n$ demi-vies et nomme la suite que forment ces nombres.",
+    "attendus": [
+      "À chaque demi-vie, le nombre de noyaux restants est divisé par 2 : $\\dfrac{N_0}{2}$, $\\dfrac{N_0}{4}$, $\\dfrac{N_0}{8}$…",
+      "Au bout de $n$ demi-vies, il reste $\\dfrac{N_0}{2^n}$ noyaux",
+      "Suite géométrique de raison $\\dfrac{1}{2}$"
+    ],
+    "corrige": "À chaque demi-vie, le nombre de noyaux restants est divisé par 2 : il reste $\\dfrac{N_0}{2}$ noyaux au bout d’une demi-vie, $\\dfrac{N_0}{4}$ au bout de deux et $\\dfrac{N_0}{8}$ au bout de trois. Au bout de $n$ demi-vies ($n$ entier), il reste donc $\\dfrac{N_0}{2^n}$ noyaux. Ces nombres forment une suite géométrique de raison $\\dfrac{1}{2}$.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "xd7bu2",
+    "type": "application",
+    "consigne": "Un échantillon contient 8 000 noyaux d’iode 131, dont la demi-vie est de 8 jours. Calcule, en détaillant la méthode, le nombre de noyaux restants au bout de 24 jours.",
+    "attendus": [
+      "Nombre de demi-vies, durée et demi-vie dans la même unité (le jour) : $n = \\dfrac{24}{8} = 3$",
+      "Formule : il reste $\\dfrac{N_0}{2^n}$ noyaux",
+      "Calcul : $\\dfrac{8\\,000}{2^3} = \\dfrac{8\\,000}{8}$",
+      "Résultat : 1 000 noyaux"
+    ],
+    "corrige": "On calcule d’abord le nombre de demi-vies écoulées, avec la durée et la demi-vie dans la même unité, le jour : $n = \\dfrac{24}{8} = 3$. Au bout de $n$ demi-vies, il reste $\\dfrac{N_0}{2^n}$ noyaux, soit $\\dfrac{8\\,000}{2^3} = \\dfrac{8\\,000}{8} = 1\\,000$ noyaux d’iode 131.",
+    "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
+  },
+  {
+    "id": "qahx4e",
+    "type": "application",
+    "consigne": "Un bois ancien contient 4 fois moins de carbone 14 qu’un bois actuel. La demi-vie du carbone 14 est de 5 730 ans. Calcule, en justifiant chaque étape, le temps écoulé depuis la mort de l’arbre.",
+    "attendus": [
+      "Justification : $4 = 2^2$, donc 2 demi-vies se sont écoulées",
+      "Calcul : $2 \\times 5\\,730$",
+      "Résultat : 11 460 ans depuis la mort de l’arbre"
+    ],
+    "corrige": "À chaque demi-vie, la quantité de carbone 14 est divisée par 2. Le bois en contient 4 fois moins qu’un bois actuel, or $4 = 2^2$ : 2 demi-vies se sont écoulées depuis la mort de l’arbre. Le temps écoulé est donc $2 \\times 5\\,730 = 11\\,460$ ans.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "cjutwy",
+    "type": "explication",
+    "consigne": "Explique pourquoi la mesure du carbone 14 qui reste dans des os, des cheveux ou du bois permet de retrouver la date de la mort, puis indique la limite de cette méthode.",
+    "attendus": [
+      "Tant qu’un être vivant vit, il renouvelle son carbone",
+      "À sa mort, ce renouvellement s’arrête et le carbone 14 se désintègre, avec une demi-vie de 5 730 ans",
+      "Limite : au-delà d’environ 30 000 ans, il reste trop peu de carbone 14 pour le compter"
+    ],
+    "corrige": "Le carbone 14 se forme dans la haute atmosphère, et sa proportion est à peu près constante dans tout ce qui est en contact avec l’atmosphère. Tant qu’un être vivant vit, il renouvelle son carbone ; à sa mort, ce renouvellement s’arrête et le carbone 14 qu’il contient se désintègre, avec une demi-vie de 5 730 ans. En mesurant le carbone 14 qui reste, on retrouve donc la date de la mort. Au-delà d’environ 30 000 ans, il en reste trop peu pour le compter : la méthode ne marche plus.",
+    "section": "le-carbone-14"
+  },
+  {
+    "id": "fb8mhz",
+    "type": "explication",
+    "consigne": "On dispose de la courbe du nombre de noyaux restants en fonction du temps. Explique, étape par étape, comment y lire la demi-vie, puis comment vérifier la valeur trouvée.",
+    "attendus": [
+      "Lire $N_0$ sur l’axe vertical (à la date 0), calculer $\\dfrac{N_0}{2}$ et le repérer sur cet axe",
+      "Rejoindre la courbe, puis lire la date correspondante sur l’axe horizontal : c’est la demi-vie",
+      "Vérification : il faut la même durée pour passer de $\\dfrac{N_0}{2}$ à $\\dfrac{N_0}{4}$ que de $N_0$ à $\\dfrac{N_0}{2}$"
+    ],
+    "corrige": "On lit sur l’axe vertical le nombre initial $N_0$, à la date 0, puis on calcule $\\dfrac{N_0}{2}$ et on le repère sur cet axe. On rejoint la courbe à cette hauteur et on lit la date correspondante sur l’axe horizontal : c’est la demi-vie. Pour vérifier, on contrôle qu’il faut la même durée pour passer de $\\dfrac{N_0}{2}$ à $\\dfrac{N_0}{4}$ que pour passer de $N_0$ à $\\dfrac{N_0}{2}$.",
+    "section": "lire-une-demi-vie-sur-un-graphique"
+  },
+  {
+    "id": "57u0kr",
+    "type": "restitution",
+    "consigne": "Présente les trois repères historiques de la radioactivité donnés dans le cours : pour chacun, la date, les scientifiques et ce qu’ils ont découvert ou produit.",
+    "attendus": [
+      "1896 : Henri Becquerel découvre que l’uranium émet son propre rayonnement",
+      "1898 : Pierre et Marie Curie nomment le phénomène « radioactivité » et découvrent le radium",
+      "1934 : Irène Curie et Frédéric Joliot produisent une substance radioactive qui n’existe pas dans la nature : la radioactivité artificielle"
+    ],
+    "corrige": "En 1896, Henri Becquerel découvre par hasard que des sels d’uranium impressionnent une plaque photographique, même dans l’obscurité : l’uranium émet son propre rayonnement. En 1898, Pierre et Marie Curie nomment ce phénomène « radioactivité » et découvrent d’autres substances radioactives naturelles, dont le radium. En 1934, Irène Curie et Frédéric Joliot produisent une substance radioactive qui n’existe pas dans la nature : c’est la radioactivité artificielle.",
+    "section": "reperes-historiques"
+  }
+]

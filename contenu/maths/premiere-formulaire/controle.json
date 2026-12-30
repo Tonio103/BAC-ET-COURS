@@ -1,0 +1,99 @@
+[
+  {
+    "id": "9ck9ly",
+    "type": "restitution",
+    "consigne": "Pour $f(x) = ax^2 + bx + c$ avec $a \\neq 0$, donne la formule du discriminant, puis les racines de $f$ selon le signe de $\\Delta$.",
+    "attendus": [
+      "$\\Delta = b^2 - 4ac$",
+      "Si $\\Delta > 0$ : $x_1 = \\dfrac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\dfrac{-b + \\sqrt{\\Delta}}{2a}$",
+      "Si $\\Delta = 0$ : une racine, $x_0 = \\dfrac{-b}{2a}$ ; si $\\Delta < 0$ : pas de racine réelle"
+    ],
+    "corrige": "Le discriminant est $\\Delta = b^2 - 4ac$. Si $\\Delta > 0$, $f$ a deux racines, $x_1 = \\dfrac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\dfrac{-b + \\sqrt{\\Delta}}{2a}$, et sa forme factorisée est $a(x - x_1)(x - x_2)$. Si $\\Delta = 0$, elle a une racine, $x_0 = \\dfrac{-b}{2a}$. Si $\\Delta < 0$, elle n’a pas de racine réelle, et $f(x)$ a toujours le signe de $a$.",
+    "section": "second-degre"
+  },
+  {
+    "id": "jla7kj",
+    "type": "application",
+    "consigne": "Dans le cas $\\Delta > 0$, calcule $x_1 + x_2$ à partir des expressions des deux racines, en détaillant, et retrouve la formule de la somme des racines.",
+    "attendus": [
+      "Même dénominateur $2a$ : $x_1 + x_2 = \\dfrac{-b - \\sqrt{\\Delta} + (-b + \\sqrt{\\Delta})}{2a}$",
+      "Les $\\sqrt{\\Delta}$ s’éliminent : $x_1 + x_2 = \\dfrac{-2b}{2a}$",
+      "Résultat : $x_1 + x_2 = -\\dfrac{b}{a}$"
+    ],
+    "corrige": "Les deux racines ont le même dénominateur $2a$ : $x_1 + x_2 = \\dfrac{-b - \\sqrt{\\Delta} + (-b + \\sqrt{\\Delta})}{2a}$. Les termes $-\\sqrt{\\Delta}$ et $+\\sqrt{\\Delta}$ s’éliminent, d’où $x_1 + x_2 = \\dfrac{-2b}{2a}$. En simplifiant par 2, on obtient $x_1 + x_2 = -\\dfrac{b}{a}$, la formule du formulaire.",
+    "section": "second-degre"
+  },
+  {
+    "id": "asjs56",
+    "type": "restitution",
+    "consigne": "Pour une suite arithmétique de raison $r$, puis pour une suite géométrique de raison $q$, donne la relation entre deux termes consécutifs, le terme général en fonction de $u_0$ et l’expression de $u_n$ en fonction de $u_p$.",
+    "attendus": [
+      "Arithmétique : $u_{n+1} = u_n + r$ et $u_n = u_0 + nr$",
+      "Géométrique : $u_{n+1} = q\\,u_n$ et $u_n = u_0\\,q^n$",
+      "Entre les rangs $n$ et $p$ : $u_n = u_p + (n - p)r$ (arithmétique) et $u_n = u_p\\,q^{n-p}$ (géométrique)"
+    ],
+    "corrige": "Pour une suite arithmétique de raison $r$ : $u_{n+1} = u_n + r$, $u_n = u_0 + nr$ et $u_n = u_p + (n - p)r$. Pour une suite géométrique de raison $q$ : $u_{n+1} = q\\,u_n$, $u_n = u_0\\,q^n$ et $u_n = u_p\\,q^{n-p}$.",
+    "section": "suites"
+  },
+  {
+    "id": "2ezfuf",
+    "type": "explication",
+    "consigne": "Soit $a$ un réel. En utilisant une propriété de la fonction exponentielle, justifie que la suite $(e^{na})$ est géométrique, et donne sa raison.",
+    "attendus": [
+      "$e^{(n+1)a} = e^{na + a}$",
+      "Avec $e^{x+y} = e^x e^y$ : $e^{(n+1)a} = e^{na} \\times e^a$",
+      "Chaque terme est le précédent multiplié par $e^a$ : suite géométrique de raison $e^a$"
+    ],
+    "corrige": "On note $u_n = e^{na}$. Alors $u_{n+1} = e^{(n+1)a} = e^{na + a}$, et la propriété $e^{x+y} = e^x e^y$ donne $u_{n+1} = e^{na} \\times e^a = e^a\\,u_n$. La relation $u_{n+1} = q\\,u_n$ est vérifiée avec $q = e^a$ : la suite $(e^{na})$ est géométrique de raison $e^a$.",
+    "section": "fonction-exponentielle"
+  },
+  {
+    "id": "6c2rfl",
+    "type": "application",
+    "consigne": "Retrouve, avec les formules d’opérations du cours, la dérivée de $\\dfrac{1}{x}$ (à partir de la dérivée de $\\dfrac{1}{v}$) et celle de $e^{ax}$ (à partir de la dérivée de $g(ax + b)$), en précisant chaque fois les fonctions utilisées.",
+    "attendus": [
+      "Pour $\\dfrac{1}{x}$ : $v(x) = x$ et $v'(x) = 1$",
+      "$\\left(\\dfrac{1}{x}\\right)' = -\\dfrac{1}{x^2}$",
+      "Pour $e^{ax}$ : $g = \\exp$, $b = 0$ et $g' = \\exp$",
+      "$(e^{ax})' = a\\,e^{ax}$"
+    ],
+    "corrige": "Pour $\\dfrac{1}{x}$, on prend $v(x) = x$, de dérivée $v'(x) = 1$ ; la formule $\\left(\\dfrac{1}{v}\\right)' = -\\dfrac{v'}{v^2}$ donne $-\\dfrac{1}{x^2}$, pour $x \\neq 0$. Pour $e^{ax}$, on prend $g = \\exp$ et $b = 0$ ; comme $\\exp' = \\exp$, la formule $(g(ax + b))' = a\\,g'(ax + b)$ donne $a\\,e^{ax}$. On retrouve les dérivées du tableau des fonctions usuelles.",
+    "section": "operations"
+  },
+  {
+    "id": "xj1fpy",
+    "type": "restitution",
+    "consigne": "Donne l’équation de la tangente à la courbe de $f$ au point d’abscisse $a$, puis indique ce que le signe de $f'$ sur un intervalle dit des variations de $f$, et ce que vaut $f'$ en un extremum.",
+    "attendus": [
+      "Tangente : $y = f(a) + f'(a)(x - a)$",
+      "$f' > 0$ : $f$ strictement croissante ; $f' < 0$ : $f$ strictement décroissante",
+      "En un extremum, à l’intérieur d’un intervalle : $f' = 0$"
+    ],
+    "corrige": "La tangente à la courbe de $f$ au point d’abscisse $a$ a pour équation $y = f(a) + f'(a)(x - a)$. Si $f' > 0$ sur un intervalle, $f$ y est strictement croissante ; si $f' < 0$, elle y est strictement décroissante. En un extremum situé à l’intérieur d’un intervalle, $f' = 0$.",
+    "section": "derivation"
+  },
+  {
+    "id": "fqv91g",
+    "type": "application",
+    "consigne": "À l’aide du tableau de valeurs du cours, vérifie la relation $\\cos^2 x + \\sin^2 x = 1$ pour $x = \\dfrac{\\pi}{6}$, en détaillant le calcul.",
+    "attendus": [
+      "$\\cos \\dfrac{\\pi}{6} = \\dfrac{\\sqrt{3}}{2}$ et $\\sin \\dfrac{\\pi}{6} = \\dfrac{1}{2}$",
+      "$\\left(\\dfrac{\\sqrt{3}}{2}\\right)^2 + \\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{3}{4} + \\dfrac{1}{4}$",
+      "Résultat : 1, la relation est vérifiée"
+    ],
+    "corrige": "D’après le tableau, $\\cos \\dfrac{\\pi}{6} = \\dfrac{\\sqrt{3}}{2}$ et $\\sin \\dfrac{\\pi}{6} = \\dfrac{1}{2}$. Donc $\\cos^2 \\dfrac{\\pi}{6} + \\sin^2 \\dfrac{\\pi}{6} = \\left(\\dfrac{\\sqrt{3}}{2}\\right)^2 + \\left(\\dfrac{1}{2}\\right)^2 = \\dfrac{3}{4} + \\dfrac{1}{4} = 1$ : la relation est vérifiée.",
+    "section": "trigonometrie"
+  },
+  {
+    "id": "4b1eif",
+    "type": "restitution",
+    "consigne": "Donne l’expression du produit scalaire $\\vec{u} \\cdot \\vec{v}$ avec l’angle, puis avec les coordonnées $\\vec{u}\\,(x\\,;y)$ et $\\vec{v}\\,(x'\\,;y')$, et la condition d’orthogonalité de deux vecteurs.",
+    "attendus": [
+      "Avec l’angle : $\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\vec{u}, \\vec{v})$",
+      "Avec les coordonnées : $\\vec{u} \\cdot \\vec{v} = xx' + yy'$",
+      "Orthogonalité : $\\vec{u} \\cdot \\vec{v} = 0$"
+    ],
+    "corrige": "Avec l’angle : $\\vec{u} \\cdot \\vec{v} = \\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\vec{u}, \\vec{v})$. Avec les coordonnées : $\\vec{u} \\cdot \\vec{v} = xx' + yy'$. Deux vecteurs $\\vec{u}$ et $\\vec{v}$ sont orthogonaux lorsque $\\vec{u} \\cdot \\vec{v} = 0$.",
+    "section": "produit-scalaire"
+  }
+]

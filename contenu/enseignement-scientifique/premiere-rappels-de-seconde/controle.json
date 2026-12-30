@@ -1,0 +1,99 @@
+[
+  {
+    "id": "ox99pr",
+    "type": "explication",
+    "consigne": "Compare l’organisation d’un organisme unicellulaire et celle d’un organisme pluricellulaire, puis cite les échelles du vivant, de la plus petite à la plus grande.",
+    "attendus": [
+      "Unicellulaire : une seule cellule assure toutes les fonctions",
+      "Pluricellulaire : des organes formés de tissus, eux-mêmes formés de cellules spécialisées qui assurent des fonctions particulières",
+      "Échelles : molécule, cellule, tissu, organe, organisme"
+    ],
+    "corrige": "Chez un organisme unicellulaire, une seule cellule assure toutes les fonctions. Chez un organisme pluricellulaire, les organes sont formés de tissus, eux-mêmes formés de cellules spécialisées qui assurent des fonctions particulières ; dans un tissu, les cellules sont entourées d’une matrice extracellulaire (une paroi chez les végétaux), dont les molécules assurent pour la plupart l’adhérence entre cellules. Les échelles du vivant sont, de la plus petite à la plus grande : molécule, cellule, tissu, organe, organisme.",
+    "section": "des-cellules-specialisees"
+  },
+  {
+    "id": "3l1bao",
+    "type": "explication",
+    "consigne": "Explique ce que toutes les cellules d’un organisme ont en commun sur le plan génétique, et pourquoi, puis ce qui caractérise une cellule spécialisée.",
+    "attendus": [
+      "Issues d’une cellule unique, elles possèdent au départ la même information génétique, organisée en gènes constitués d’ADN",
+      "Une cellule spécialisée n’exprime qu’une partie de son ADN"
+    ],
+    "corrige": "Toutes les cellules d’un organisme sont issues d’une cellule unique : elles possèdent donc au départ la même information génétique, organisée en gènes constitués d’ADN (acide désoxyribonucléique). Une cellule spécialisée, elle, n’exprime qu’une partie de son ADN.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "3owzc0",
+    "type": "restitution",
+    "consigne": "Décris la structure de la molécule d’ADN, puis indique ce qui porte l’information génétique.",
+    "attendus": [
+      "Double hélice formée de deux brins de nucléotides : adénine (A), thymine (T), cytosine (C), guanine (G)",
+      "Brins complémentaires : A face à T, C face à G",
+      "Information portée par la séquence des nucléotides (un gène est une portion d’ADN)"
+    ],
+    "corrige": "L’ADN est une double hélice formée de deux brins de nucléotides : adénine (A), thymine (T), cytosine (C) et guanine (G). Les deux brins sont complémentaires : A est face à T, et C face à G. Un gène est une portion d’ADN, et l’information génétique est portée par la séquence des nucléotides.",
+    "section": "l-adn-support-de-l-information-genetique"
+  },
+  {
+    "id": "g4saet",
+    "type": "restitution",
+    "consigne": "Définis le métabolisme d’une cellule, puis distingue une cellule autotrophe d’une cellule hétérotrophe.",
+    "attendus": [
+      "Métabolisme : ensemble des transformations biochimiques qui se déroulent dans une cellule pour assurer ses besoins",
+      "Autotrophe : produit sa matière organique à partir de matière minérale (par exemple par la photosynthèse)",
+      "Hétérotrophe : a besoin de matière organique"
+    ],
+    "corrige": "Le métabolisme est l’ensemble des transformations biochimiques qui se déroulent dans une cellule pour assurer ses besoins ; il dépend de l’équipement de la cellule, ses organites et ses macromolécules, dont les enzymes. Une cellule autotrophe produit sa matière organique à partir de matière minérale, par exemple par la photosynthèse. Une cellule hétérotrophe, elle, a besoin de matière organique.",
+    "section": "le-metabolisme"
+  },
+  {
+    "id": "jgy25m",
+    "type": "explication",
+    "consigne": "Cite les trois échelles de la biodiversité, puis explique sur quoi repose la diversité des individus d’une même espèce.",
+    "attendus": [
+      "Diversité génétique, diversité des espèces, diversité des écosystèmes",
+      "La diversité des individus repose sur la variabilité de l’ADN",
+      "Différents allèles d’un même gène coexistent dans une population",
+      "Ces allèles viennent de mutations"
+    ],
+    "corrige": "La biodiversité, diversité du vivant et sa dynamique, se décrit à trois échelles : la diversité génétique (entre individus d’une même espèce), la diversité des espèces et la diversité des écosystèmes. La diversité des individus d’une même espèce repose sur la variabilité de l’ADN : différents allèles d’un même gène coexistent dans une population, et ces allèles viennent de mutations.",
+    "section": "les-echelles-de-la-biodiversite"
+  },
+  {
+    "id": "f6pg0o",
+    "type": "explication",
+    "consigne": "Compare la dérive génétique et la sélection naturelle : définis chacune de ces forces de l’évolution et précise dans quel cas la dérive génétique est plus rapide.",
+    "attendus": [
+      "Dérive génétique : modification aléatoire de la fréquence des allèles d’une population au fil des générations",
+      "La dérive génétique est plus rapide quand la population est petite",
+      "Sélection naturelle : due à la pression du milieu et aux interactions entre organismes, elle fait que certains individus ont plus de descendants que d’autres"
+    ],
+    "corrige": "La dérive génétique est une modification aléatoire de la fréquence des allèles d’une population au fil des générations ; elle est plus rapide quand la population est petite. La sélection naturelle, elle, est due à la pression du milieu et aux interactions entre organismes : elle fait que certains individus ont plus de descendants que d’autres.",
+    "section": "les-forces-de-l-evolution"
+  },
+  {
+    "id": "1o6msi",
+    "type": "restitution",
+    "consigne": "Définis une crise biologique, puis donne les deux exemples du cours, avec les causes les plus probables du premier.",
+    "attendus": [
+      "Modification importante de la biodiversité : extinctions massives suivies de diversification",
+      "La limite Crétacé-Paléocène, avec un impact météoritique et une crise volcanique comme causes les plus probables",
+      "La crise actuelle, souvent appelée « 6e crise biologique »"
+    ],
+    "corrige": "Une crise biologique est une modification importante de la biodiversité : des extinctions massives suivies de diversification. Le cours en donne deux exemples : la limite Crétacé-Paléocène, dont les causes les plus probables sont un impact météoritique et une crise volcanique, et la crise actuelle, souvent appelée « 6e crise biologique ».",
+    "section": "la-biodiversite-change-au-cours-du-temps"
+  },
+  {
+    "id": "ridpc5",
+    "type": "explication",
+    "consigne": "Explique, étape par étape, comment l’altération et l’érosion des reliefs aboutissent à la formation de roches sédimentaires détritiques.",
+    "attendus": [
+      "Altération : modification physique et chimique des roches, dont l’eau est le principal facteur",
+      "Érosion : ablation et transport des produits de l’altération",
+      "Sédimentation : les produits transportés se déposent",
+      "Compaction et cimentation après enfouissement : roches sédimentaires détritiques (conglomérats, grès, pélites)"
+    ],
+    "corrige": "L’érosion touche tous les reliefs. Les roches subissent d’abord une altération, c’est-à-dire une modification physique et chimique, qui dépend de la nature des roches, du climat et de la végétation. Les produits de l’altération sont ensuite enlevés et transportés : c’est l’érosion ; l’eau est le principal facteur d’altération et d’érosion. Les produits transportés se déposent : c’est la sédimentation. Après enfouissement, la compaction et la cimentation de ces dépôts forment des roches sédimentaires détritiques, comme les conglomérats, les grès et les pélites.",
+    "section": "la-dynamique-des-paysages"
+  }
+]

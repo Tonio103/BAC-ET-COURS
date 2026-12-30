@@ -1,0 +1,108 @@
+[
+  {
+    "id": "lemm6c",
+    "type": "restitution",
+    "consigne": "Énonce le principe d’inertie dans sa formulation usuelle, avec sa réciproque, puis sa contraposée.",
+    "attendus": [
+      "Dans un référentiel galiléen, si les forces qui s’exercent sur un système se compensent, il est immobile ou en mouvement rectiligne uniforme",
+      "Réciproquement, si le système est immobile ou en mouvement rectiligne uniforme, les forces qui s’exercent sur lui se compensent",
+      "Contraposée : si le système n’est ni immobile ni en mouvement rectiligne uniforme, les forces ne se compensent pas"
+    ],
+    "corrige": "Dans un **référentiel galiléen**, si les forces qui s’exercent sur un système **se compensent**, alors ce système est **immobile ou en mouvement rectiligne uniforme**. Réciproquement, si un système est immobile ou en mouvement rectiligne uniforme, alors les forces qui s’exercent sur lui se compensent. Contraposée : si un système n’est ni immobile ni en mouvement rectiligne uniforme, alors les forces qui s’exercent sur lui **ne se compensent pas**.",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "twe9f2",
+    "type": "application",
+    "consigne": "Sur une chronophotographie, les positions successives d’un palet, étudié dans le référentiel terrestre supposé galiléen, sont alignées et également espacées. Rédige la justification de ce que l’on peut dire des forces qui s’exercent sur lui, en trois temps : constat, loi, conclusion.",
+    "attendus": [
+      "Constat : points alignés et également espacés, donc mouvement rectiligne uniforme",
+      "Loi : principe d’inertie, dans le référentiel terrestre supposé galiléen",
+      "Conclusion : les forces qui s’exercent sur le palet se compensent"
+    ],
+    "corrige": "Dans le référentiel terrestre, supposé galiléen, le palet a un **mouvement rectiligne uniforme** (points alignés et également espacés). D’après le **principe d’inertie**, les forces qui s’exercent sur lui **se compensent**.",
+    "section": "principe-d-inertie-et-sa-contraposee"
+  },
+  {
+    "id": "388nty",
+    "type": "restitution",
+    "consigne": "Énonce la relation approchée entre la variation du vecteur vitesse et les forces, avec ses conditions d’application, puis indique ce qu’elle implique pour la direction et le sens de $\\sum\\vec{F}$.",
+    "attendus": [
+      "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$",
+      "Conditions : référentiel galiléen, système modélisé par un point matériel de masse $m$, deux instants voisins séparés de $\\Delta t$",
+      "$\\sum\\vec{F}$ et $\\Delta\\vec{v}$ ont la même direction et le même sens"
+    ],
+    "corrige": "Dans un référentiel galiléen, pour un système modélisé par un point matériel de masse $m$, entre deux instants voisins séparés de $\\Delta t$ : $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$. La somme des forces et la variation du vecteur vitesse ont donc **la même direction et le même sens**.",
+    "section": "relation-approchee-entre-variation-de-vitesse-et-forces"
+  },
+  {
+    "id": "mid56q",
+    "type": "restitution",
+    "consigne": "Écris les expressions vectorielles de la force gravitationnelle et de la force électrique exercées par le corps 2 sur le corps 1, en précisant le vecteur $\\vec{u}$.",
+    "attendus": [
+      "$\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$",
+      "$\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$",
+      "$\\vec{u}$ est unitaire, dirigé de 1 vers 2"
+    ],
+    "corrige": "Force gravitationnelle : $\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$. Force électrique : $\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$. Le vecteur $\\vec{u}$ est **unitaire** et dirigé **de 1 vers 2** ; $G = 6{,}67 \\times 10^{-11}$ N.m².kg⁻² et $k = 8{,}99 \\times 10^{9}$ N.m².C⁻².",
+    "section": "lois-d-interaction-gravitationnelle-et-de-coulomb"
+  },
+  {
+    "id": "m5u3a8",
+    "type": "application",
+    "consigne": "Un électron et un proton interagissent. Rédige la justification du sens de la force $\\vec{F}_{e/p}$ exercée par l’électron sur le proton, puis compare sa valeur à celle de $\\vec{F}_{p/e}$ en nommant la loi utilisée.",
+    "attendus": [
+      "Les charges sont de signes opposés, donc la force est attractive",
+      "$\\vec{F}_{e/p}$ est dirigée du proton vers l’électron",
+      "D’après le principe des actions réciproques, $F_{p/e} = F_{e/p}$"
+    ],
+    "corrige": "Les charges de l’électron et du proton sont de **signes opposés** : la force électrique est donc **attractive**, et $\\vec{F}_{e/p}$ est dirigée **du proton vers l’électron**. D’après le **principe des actions réciproques**, $\\vec{F}_{p/e} = -\\vec{F}_{e/p}$, donc $F_{p/e} = F_{e/p}$ : les deux forces ont la même valeur.",
+    "section": "lois-d-interaction-gravitationnelle-et-de-coulomb"
+  },
+  {
+    "id": "o0pny1",
+    "type": "restitution",
+    "consigne": "Définis une onde mécanique progressive, puis donne l’expression de sa célérité en précisant ce que représente $\\tau$.",
+    "attendus": [
+      "Propagation d’une perturbation mécanique dans un milieu matériel",
+      "Sans transport de matière, mais avec transport d’énergie",
+      "$v = \\dfrac{MM'}{\\tau}$, avec $\\tau$ le retard de M’ sur M"
+    ],
+    "corrige": "Une onde mécanique progressive est la propagation d’une **perturbation mécanique** dans un **milieu matériel**, **sans transport de matière** mais **avec transport d’énergie**. Sa célérité vaut $v = \\dfrac{MM'}{\\tau}$, où $\\tau$ est le retard de M’ sur M : M’ reproduit la perturbation de M avec ce retard.",
+    "section": "onde-mecanique-progressive-et-celerite"
+  },
+  {
+    "id": "yeb22s",
+    "type": "restitution",
+    "consigne": "Écris la relation de Planck-Einstein, puis l’égalité qui donne l’énergie du photon lors d’une transition entre deux niveaux d’énergie d’un atome.",
+    "attendus": [
+      "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$",
+      "$E = \\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$"
+    ],
+    "corrige": "Relation de Planck-Einstein : $E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$. Lors d’une transition, l’énergie du photon est égale à l’écart entre les deux niveaux : $E = \\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$.",
+    "section": "photon-et-transitions-d-energie"
+  },
+  {
+    "id": "cfagx8",
+    "type": "explication",
+    "consigne": "Explique, étape par étape, la méthode du cours pour remplacer les valeurs dans une formule et calculer avec des puissances de 10.",
+    "attendus": [
+      "Convertir toutes les données dans les unités de la formule",
+      "Remplacer en gardant les puissances de 10 et en entourant les dénominateurs de parenthèses",
+      "Donner le résultat en notation scientifique, avec un nombre adapté de chiffres significatifs et l’unité"
+    ],
+    "corrige": "On commence par **convertir** toutes les données dans les unités de la formule. On remplace ensuite en gardant les puissances de 10 et en **entourant les dénominateurs de parenthèses**. On regroupe les nombres ensemble et les puissances de 10 ensemble ($10^a \\times 10^b = 10^{a+b}$). Enfin, on donne le résultat en **notation scientifique**, avec un nombre adapté de chiffres significatifs et l’unité.",
+    "section": "remplacer-et-calculer"
+  },
+  {
+    "id": "fbuj55",
+    "type": "explication",
+    "consigne": "Un élève exploite un diagramme de niveaux d’énergie. Il calcule $\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}$, obtient un nombre négatif qu’il garde tel quel, puis l’utilise en eV dans $E = \\dfrac{h\\,c}{\\lambda}$ pour trouver $\\lambda$. Quelles règles de la checklist « Lumière » n’a-t-il pas respectées ? Explique.",
+    "attendus": [
+      "Prendre la valeur absolue : $\\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$, une énergie de photon est positive",
+      "Convertir $\\Delta\\mathcal{E}$ en joules avant de calculer $\\lambda$, et exprimer $\\lambda$ en mètres"
+    ],
+    "corrige": "La checklist « Lumière » demande de prendre la **valeur absolue** : $\\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$, car une énergie de photon est positive. Elle demande aussi d’avoir $\\Delta\\mathcal{E}$ **en joules** et $\\lambda$ en mètres : l’élève devait convertir son énergie, donnée en eV, avant de calculer $\\lambda$.",
+    "section": "par-chapitre"
+  }
+]

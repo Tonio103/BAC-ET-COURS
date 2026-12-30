@@ -1,0 +1,99 @@
+[
+  {
+    "id": "dbt6k5",
+    "type": "restitution",
+    "consigne": "Écris la loi de gravitation universelle et la loi de Coulomb, chacune sous forme vectorielle puis en valeur, et donne l’unité de la force, des masses, des charges et de la distance.",
+    "attendus": [
+      "$\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$ ; $F = G\\,\\dfrac{m_1 m_2}{d^2}$",
+      "$\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$ ; $F = k\\,\\dfrac{|q_1 q_2|}{d^2}$",
+      "$F$ en newton (N), $m$ en kilogramme (kg), $q$ en coulomb (C), $d$ en mètre (m)"
+    ],
+    "corrige": "Loi de gravitation universelle : $\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$, de valeur $F = G\\,\\dfrac{m_1 m_2}{d^2}$. Loi de Coulomb : $\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$, de valeur $F = k\\,\\dfrac{|q_1 q_2|}{d^2}$. La force s’exprime en **newton** (N), la masse en **kilogramme** (kg), la charge en **coulomb** (C) et la distance en **mètre** (m).",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "4o4ug1",
+    "type": "application",
+    "consigne": "À partir des relations $\\vec{F}_{1/2} = m_2\\,\\vec{\\mathcal{G}}_1$ et $\\vec{F}_{1/2} = q_2\\,\\vec{E}_1$, exprime le champ gravitationnel $\\vec{\\mathcal{G}}_1$ et le champ électrostatique $\\vec{E}_1$, puis déduis-en l’unité de chaque champ.",
+    "attendus": [
+      "$\\vec{\\mathcal{G}}_1 = \\dfrac{\\vec{F}_{1/2}}{m_2}$",
+      "$\\vec{E}_1 = \\dfrac{\\vec{F}_{1/2}}{q_2}$",
+      "Champ gravitationnel en $\\text{N.kg}^{-1}$ (une force divisée par une masse)",
+      "Champ électrostatique en $\\text{N.C}^{-1}$ (une force divisée par une charge)"
+    ],
+    "corrige": "En divisant par $m_2$ : $\\vec{\\mathcal{G}}_1 = \\dfrac{\\vec{F}_{1/2}}{m_2}$ ; c’est une force en N divisée par une masse en kg, donc le champ gravitationnel s’exprime en $\\text{N.kg}^{-1}$. En divisant par $q_2$ : $\\vec{E}_1 = \\dfrac{\\vec{F}_{1/2}}{q_2}$ ; c’est une force en N divisée par une charge en C, donc le champ électrostatique s’exprime en $\\text{N.C}^{-1}$.",
+    "section": "interactions-et-champs"
+  },
+  {
+    "id": "w9qqfc",
+    "type": "restitution",
+    "consigne": "Écris l’expression du vecteur vitesse à partir du vecteur position, avec ses coordonnées, puis celle de la variation du vecteur vitesse au point $M_i$ d’une chronophotographie, et enfin la relation approchée entre forces et variation de vitesse.",
+    "attendus": [
+      "$\\vec{v}(t) = \\dfrac{d\\,\\overrightarrow{OM}(t)}{dt}$, soit $v_x(t) = \\dfrac{dx(t)}{dt}$ et $v_y(t) = \\dfrac{dy(t)}{dt}$",
+      "$\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$",
+      "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$"
+    ],
+    "corrige": "Le vecteur vitesse est $\\vec{v}(t) = \\dfrac{d\\,\\overrightarrow{OM}(t)}{dt}$, soit $v_x(t) = \\dfrac{dx(t)}{dt}$ et $v_y(t) = \\dfrac{dy(t)}{dt}$. Sur une chronophotographie, $\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$. La relation approchée entre forces et variation de vitesse s’écrit $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$.",
+    "section": "mouvement"
+  },
+  {
+    "id": "urtumn",
+    "type": "application",
+    "consigne": "À partir de l’expression de la célérité $v = \\dfrac{MM'}{\\tau}$, exprime le retard $\\tau$ de l’onde entre M et M’, puis donne l’unité de chaque grandeur.",
+    "attendus": [
+      "$\\tau = \\dfrac{MM'}{v}$",
+      "$v$ en $\\text{m.s}^{-1}$, $MM'$ en m, $\\tau$ en s"
+    ],
+    "corrige": "En isolant $\\tau$ : $\\tau = \\dfrac{MM'}{v}$. La célérité $v$ s’exprime en $\\text{m.s}^{-1}$, la distance $MM'$ en mètres et le retard $\\tau$ en secondes.",
+    "section": "ondes-mecaniques"
+  },
+  {
+    "id": "fs3czh",
+    "type": "application",
+    "consigne": "Lors d’une transition entre deux niveaux d’énergie, un atome émet un photon. À partir de la relation de Planck-Einstein, exprime la longueur d’onde de ce photon en fonction de $\\Delta\\mathcal{E}$, puis précise les unités à utiliser.",
+    "attendus": [
+      "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$",
+      "$E = \\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$",
+      "$\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}}$",
+      "$\\Delta\\mathcal{E}$ en joules ($1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$) et $\\lambda$ en mètres"
+    ],
+    "corrige": "D’après la relation de Planck-Einstein, $E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$. Lors de la transition, l’énergie du photon vaut $E = \\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}|$. On en déduit $\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}}$, avec $\\Delta\\mathcal{E}$ **en joules** (on convertit avec $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}\\ \\text{J}$) et $\\lambda$ en mètres.",
+    "section": "lumiere-et-energie"
+  },
+  {
+    "id": "l7t8on",
+    "type": "explication",
+    "consigne": "Explique la méthode pour déterminer l’avancement maximal d’une transformation, puis écris l’expression de $x_{\\max 2}$ obtenue pour l’ion thiosulfate $\\text{S}_2\\text{O}_3^{2-}$, de coefficient 2, dans l’exemple du cours.",
+    "attendus": [
+      "Supposer chaque réactif limitant : $n_f = n_i - \\text{coefficient} \\times x_{\\max} = 0$",
+      "Calculer $x_{\\max}$ pour chaque réactif et garder le plus petit",
+      "$x_{\\max 2} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_i}{2}$"
+    ],
+    "corrige": "On suppose tour à tour chaque réactif limitant, c’est-à-dire $n_f = n_i - \\text{coefficient} \\times x_{\\max} = 0$, et on calcule $x_{\\max}$ pour chacun ; l’avancement maximal est **le plus petit** de ces avancements. Pour l’ion thiosulfate, de coefficient 2 : $x_{\\max 2} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_i}{2}$.",
+    "section": "chimie"
+  },
+  {
+    "id": "tafivh",
+    "type": "application",
+    "consigne": "Pour un titrage de réaction support $a\\,\\text{A} + b\\,\\text{B}$, écris la relation à l’équivalence. Applique-la au titrage du diiode $\\text{I}_2$ (coefficient 1) par l’ion thiosulfate $\\text{S}_2\\text{O}_3^{2-}$ (coefficient 2), puis exprime $n(\\text{I}_2)_i$ en fonction de la concentration $c_1$ de la solution titrante et du volume $V_E$ versé à l’équivalence.",
+    "attendus": [
+      "$\\dfrac{n(\\text{A})_i}{a} = \\dfrac{n(\\text{B})_{\\text{versée}}}{b}$",
+      "$\\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$",
+      "$n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} = c_1 V_E$, donc $n(\\text{I}_2)_i = \\dfrac{c_1 V_E}{2}$"
+    ],
+    "corrige": "À l’équivalence : $\\dfrac{n(\\text{A})_i}{a} = \\dfrac{n(\\text{B})_{\\text{versée}}}{b}$. Pour le diiode et l’ion thiosulfate : $\\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$. Comme $n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} = c_1 V_E$, on obtient $n(\\text{I}_2)_i = \\dfrac{c_1 V_E}{2}$.",
+    "section": "chimie"
+  },
+  {
+    "id": "s1v1ja",
+    "type": "restitution",
+    "consigne": "Écris les formules de seconde suivantes : la concentration en masse d’une solution, la relation de dilution, la loi de la réfraction et l’indice d’un milieu.",
+    "attendus": [
+      "$c_m = \\dfrac{m_{\\text{soluté}}}{V_{\\text{solution}}}$",
+      "$c_{\\text{mère}} V_{\\text{mère}} = c_{\\text{fille}} V_{\\text{fille}}$",
+      "$n_1 \\sin i_1 = n_2 \\sin i_2$ et $n = \\dfrac{c}{v}$"
+    ],
+    "corrige": "Concentration en masse : $c_m = \\dfrac{m_{\\text{soluté}}}{V_{\\text{solution}}}$. Dilution : $c_{\\text{mère}} V_{\\text{mère}} = c_{\\text{fille}} V_{\\text{fille}}$. Réfraction : $n_1 \\sin i_1 = n_2 \\sin i_2$, et l’indice d’un milieu vaut $n = \\dfrac{c}{v}$.",
+    "section": "formules-de-seconde"
+  }
+]

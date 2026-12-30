@@ -1,0 +1,99 @@
+[
+  {
+    "id": "qweyuj",
+    "type": "restitution",
+    "consigne": "Formule la problématique de l’extrait, puis annonce son mouvement en trois paragraphes.",
+    "attendus": [
+      "Problématique : comment, en cherchant à décourager les courtisans, La Boétie amène-t-il son lecteur à réfléchir aux liens qui unissent les hommes et à la manière de lire les signes du réel ?",
+      "Mouvement : une définition de l’amitié fondée sur la vertu ; aucune amitié possible entre le tyran et ses favoris ; l’éloge du discernement à travers le modèle de la fable"
+    ],
+    "corrige": "Problématique : comment, en cherchant à décourager les courtisans, La Boétie amène-t-il son lecteur à réfléchir plus largement aux liens qui unissent les hommes et à la manière de lire les signes du réel ? Le texte suit trois paragraphes : le premier définit l’amitié et la fonde sur la vertu ; le deuxième montre qu’aucune amitié n’est possible entre le tyran et ses favoris ; le troisième fait l’éloge du discernement à travers le modèle de la fable.",
+    "section": "introduction"
+  },
+  {
+    "id": "feki97",
+    "type": "analyse",
+    "consigne": "Analyse la phrase qui ouvre le passage, « Le tyran n’est jamais aimé et n’aime jamais » : quels procédés, et quelle image du tyran donnent-ils ?",
+    "attendus": [
+      "Présent de vérité générale, deux négations et répétition de « jamais » : une affirmation absolue",
+      "Structure en miroir (voix passive, puis voix active) : le tyran est enfermé dans une solitude totale",
+      "On ne sait ni par qui il n’est pas aimé ni qui il n’aime pas : il n’a d’ami ni en public ni en privé, tyrannie et amitié semblent s’exclure"
+    ],
+    "corrige": "La phrase est courte et catégorique. Le présent de vérité générale, les deux négations et la répétition de « jamais » rendent l’affirmation absolue. La structure en miroir, voix passive puis voix active, enferme le tyran dans une solitude totale. On ne sait ni par qui il n’est pas aimé, ni qui il n’aime pas : il n’a d’ami ni en public ni en privé. Tyrannie et amitié semblent donc s’exclure.",
+    "section": "une-definition-de-l-amitie-fondee-sur-la-vertu"
+  },
+  {
+    "id": "6zw01z",
+    "type": "analyse",
+    "consigne": "Montre comment les structures restrictives « ne saurait exister qu’entre gens de bien » et « ne s’établit que par une estime mutuelle » reprennent la conception de l’amitié de Cicéron.",
+    "attendus": [
+      "Les structures restrictives réservent l’amitié aux êtres vertueux",
+      "Les « gens de bien » traduisent les *viri boni* de Cicéron (*De amicitia*) : des hommes qui maîtrisent leurs passions",
+      "« mutuelle » suppose l’égalité et la réciprocité : l’ami est un miroir de soi"
+    ],
+    "corrige": "La Boétie reprend la conception de Cicéron dans le *De amicitia*. Les deux structures restrictives réservent l’amitié aux êtres vertueux : les « gens de bien » traduisent les *viri boni* de Cicéron, des hommes qui maîtrisent leurs passions. L’adjectif « mutuelle » suppose l’égalité et la réciprocité : l’ami est un miroir de soi. La comparaison « pas tant par les bienfaits que par une vie bonne » met l’intérêt au second plan : ce qui compte, c’est la recherche commune d’une vie vertueuse.",
+    "section": "une-definition-de-l-amitie-fondee-sur-la-vertu"
+  },
+  {
+    "id": "5439x3",
+    "type": "analyse",
+    "consigne": "Analyse l’opposition entre « complot » et « compagnie » à la fin du premier paragraphe : quels liens entre les hommes La Boétie distingue-t-il ?",
+    "attendus": [
+      "La négation oppose « complot » à « compagnie », « se craignent » à « s’aiment », « complices » à « amis »",
+      "Le complot vise un crime : son but est immoral, et la peur rend cette relation fragile",
+      "La cité (*polis*) a pour but la paix et la concorde : la démarche est philosophique"
+    ],
+    "corrige": "Après avoir exclu l’amitié là où sont « la cruauté », « la déloyauté », « l’injustice », La Boétie la définit par son contraire, avec « les méchants ». La négation oppose « complot » à « compagnie », « se craignent » à « s’aiment », « complices » à « amis ». Le complot vise un crime : son but est immoral, et la peur rend cette relation fragile. Or la cité, la *polis*, a pour but la paix et la concorde. La démarche est donc philosophique : La Boétie distingue les différents liens qui peuvent unir les hommes.",
+    "section": "une-definition-de-l-amitie-fondee-sur-la-vertu"
+  },
+  {
+    "id": "t03ibp",
+    "type": "analyse",
+    "consigne": "Par quelles images La Boétie montre-t-il, au début du deuxième paragraphe, que l’amitié suppose l’égalité ?",
+    "attendus": [
+      "Une image spatiale, « au-dessus de tous » : la hiérarchie",
+      "Une image de l’excès : le tyran est « au-delà des bornes de l’amitié »",
+      "La personnification et la métaphore de la marche : l’amitié « ne veut jamais boiter », elle « marche toujours d’un pas égal »"
+    ],
+    "corrige": "Après la concession « Quand même la chose serait possible », hypothèse au conditionnel, La Boétie rend concrète l’idée que l’amitié suppose l’égalité. L’image spatiale « au-dessus de tous » traduit la hiérarchie, puis l’image de l’excès place le tyran « au-delà des bornes de l’amitié ». L’amitié est personnifiée : elle « se nourrit de l’égalité », elle « ne veut jamais boiter », elle « marche toujours d’un pas égal ». La métaphore de la marche oppose boiter et avancer d’un pas égal, et les adverbes « jamais » et « toujours » n’admettent aucune exception.",
+    "section": "le-tyran-et-ses-favoris-une-relation-fondee-sur-l-inimitie"
+  },
+  {
+    "id": "he9tdi",
+    "type": "explication",
+    "consigne": "Compare les voleurs « lors du partage du butin » et les favoris du tyran : pourquoi même la morale de l’intérêt disparaît-elle avec le tyran ?",
+    "attendus": [
+      "Les voleurs sont « pairs et compagnons » : une sorte de justice paradoxale entre criminels",
+      "Ils se craignent et restent unis pour ne pas affaiblir leur force : l’intérêt crée, pour un temps, une forme d’égalité",
+      "Le tyran « peut tout » et « il n’y a ni droit, ni devoir qui l’oblige » : ses favoris ne peuvent fonder sur lui aucune assurance",
+      "« sa volonté vaille raison » : le désir prend la place de la raison, c’est l’autoritarisme"
+    ],
+    "corrige": "Les voleurs, au partage du butin, sont « pairs et compagnons » : il existe entre ces criminels une sorte de justice paradoxale. Certes, « ils ne s’aiment pas les uns les autres », mais ils se craignent, et cette crainte les tient ensemble, car ils veulent « éviter d’amoindrir leur force en se désunissant » : l’intérêt crée, pour un temps, une forme d’égalité. Avec le tyran, même cette morale de l’intérêt disparaît : les favoris « ne peuvent fonder sur lui aucune assurance », car il « peut tout » : son pouvoir est absolu, et « il n’y a ni droit, ni devoir qui l’oblige », alors que droits et devoirs protègent la place de chacun dans la communauté. Avec « sa volonté vaille raison », le désir prend la place de la raison : c’est une définition de l’autoritarisme, l’abus d’autorité. L’antithèse entre « compagnon » et « maître de tous » installe une relation de maître à esclave.",
+    "section": "le-tyran-et-ses-favoris-une-relation-fondee-sur-l-inimitie"
+  },
+  {
+    "id": "h3r4ca",
+    "type": "analyse",
+    "consigne": "Analyse la question rhétorique « n’est-ce pas pitié », puis les hyperboles et les négations de ce passage : que dénonce La Boétie chez les courtisans ?",
+    "attendus": [
+      "Question rhétorique avec inversion du sujet ; « pitié » : un jugement dépréciatif mêlé de compassion",
+      "Hyperboles (« tant d’exemples manifestes », « un danger si présent ») : l’évidence que les courtisans refusent de voir",
+      "Négations (« personne ne veuille se faire sage », « il n’y en a pas un seul ») : un aveuglement sans exception"
+    ],
+    "corrige": "Le connecteur « Dès lors » présente ce paragraphe comme une conséquence : La Boétie dénonce l’illusion des courtisans, qui croient profiter des faveurs du tyran. La question rhétorique « n’est-ce pas pitié », avec inversion du sujet, porte par le nom « pitié » un jugement dépréciatif mêlé de compassion. Les hyperboles « tant d’exemples manifestes », « un danger si présent », « tant de gens s’approchant si volontiers », renforcées par « tant » et « si », traduisent l’évidence que les courtisans refusent de voir. Les négations « personne ne veuille se faire sage » et « il n’y en a pas un seul » montrent un aveuglement sans exception, dû au manque de sagesse et au manque de courage.",
+    "section": "l-eloge-du-discernement-le-modele-de-la-fable"
+  },
+  {
+    "id": "jk1nq2",
+    "type": "analyse",
+    "consigne": "Analyse la façon dont La Boétie reprend la fable du Lion et du Renard, en particulier la réponse « je vois beaucoup de traces » : que doit faire le lecteur, et quelle leçon en tirer ?",
+    "attendus": [
+      "La fable est un apologue : le Renard représente la ruse, et le Lion, qui « faisait le malade », feint et tend le piège",
+      "« je vois beaucoup de traces » : verbe de perception, l’observation au premier plan ; les antithèses font apparaître une incohérence",
+      "La Boétie n’explicite pas la morale : c’est au lecteur de comprendre que les bêtes ont été dévorées",
+      "Il faut être rusé pour comprendre la ruse"
+    ],
+    "corrige": "Pour illustrer la méthode « en méditant les malheurs d’autrui », La Boétie se tourne vers Ésope. La fable est un apologue, un récit concret dont il faut dégager le sens caché : le Renard représente la ruse, le Lion la force et la souveraineté, mais la relative « qui faisait le malade » montre un Lion qui feint : c’est lui qui tend le piège. Dans « je vois beaucoup de traces », le verbe de perception et le nom « traces » mettent l’observation au premier plan ; les antithèses « qui avancent » / « qui revient » et « beaucoup » / « pas une seule » font apparaître une incohérence. La fable repose sur l’implicite : La Boétie ne reprend pas la morale d’Ésope, et c’est au lecteur de comprendre que les bêtes ne ressortent pas de la tanière parce qu’elles ont été dévorées. On en retient qu’il faut être rusé pour comprendre la ruse.",
+    "section": "l-eloge-du-discernement-le-modele-de-la-fable"
+  }
+]

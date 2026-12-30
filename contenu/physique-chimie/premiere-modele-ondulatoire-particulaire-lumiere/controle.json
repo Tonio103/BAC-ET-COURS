@@ -1,0 +1,90 @@
+[
+  {
+    "id": "49pgo8",
+    "type": "application",
+    "consigne": "Le domaine de la lumière visible s’étend de 400 à 800 nm. Calcule, en détaillant, la fréquence des deux radiations qui limitent ce domaine, dans le vide.",
+    "attendus": [
+      "$\\lambda = \\dfrac{c}{\\nu}$ donc $\\nu = \\dfrac{c}{\\lambda}$, avec $c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$",
+      "$\\lambda$ convertie en mètres : $400\\ \\text{nm} = 400 \\times 10^{-9}$ m",
+      "Pour 400 nm : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{400 \\times 10^{-9}} = 7{,}50 \\times 10^{14}$ Hz",
+      "Pour 800 nm : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{800 \\times 10^{-9}} = 3{,}75 \\times 10^{14}$ Hz"
+    ],
+    "corrige": "D’après $\\lambda = \\dfrac{c}{\\nu}$, on a $\\nu = \\dfrac{c}{\\lambda}$, avec $c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$ et $\\lambda$ en mètres. Pour $\\lambda = 400\\ \\text{nm} = 400 \\times 10^{-9}$ m : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{400 \\times 10^{-9}} = 7{,}50 \\times 10^{14}$ Hz, soit $750 \\times 10^{12}$ Hz. Pour $\\lambda = 800\\ \\text{nm} = 800 \\times 10^{-9}$ m : $\\nu = \\dfrac{3{,}00 \\times 10^{8}}{800 \\times 10^{-9}} = 3{,}75 \\times 10^{14}$ Hz, soit $375 \\times 10^{12}$ Hz. On retrouve les valeurs du schéma du spectre.",
+    "section": "i-modele-ondulatoire-de-la-lumiere"
+  },
+  {
+    "id": "qhmcnn",
+    "type": "explication",
+    "consigne": "Explique ce qu’Albert Einstein postule en 1905 sur les transferts d’énergie entre lumière et matière, et pourquoi la relation de Planck-Einstein conduit à parler de dualité onde-corpuscule.",
+    "attendus": [
+      "Les transferts d’énergie entre lumière et matière sont quantifiés",
+      "Ils se font par paquets d’énergie, les photons (particules de masse nulle), en nombre entier",
+      "$E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$ montre la nature à la fois particulaire et ondulatoire de la lumière : dualité onde-corpuscule"
+    ],
+    "corrige": "Le modèle ondulatoire n’explique pas toutes les propriétés de la lumière, en particulier son interaction avec la matière. Einstein postule en 1905 que les transferts d’énergie entre lumière et matière sont quantifiés : ils se font uniquement par paquets d’énergie, les photons, particules de masse nulle, et chaque rayonnement est constitué d’un nombre entier de photons. Chaque photon possède l’énergie $E = h\\,\\nu = \\dfrac{h\\,c}{\\lambda}$ : cette relation de Planck-Einstein montre la nature à la fois particulaire et ondulatoire de la lumière, d’où le nom de dualité onde-corpuscule.",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "h8fl9m",
+    "type": "application",
+    "consigne": "Calcule l’énergie d’un photon associé à la radiation de longueur d’onde 400 nm dans le vide, en joules puis en électronvolts. Données du cours : $h = 6{,}63 \\times 10^{-34}$ J.s ; $c = 3{,}00 \\times 10^{8}\\ \\text{m.s}^{-1}$ ; $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J.",
+    "attendus": [
+      "Formule : $E = \\dfrac{h\\,c}{\\lambda}$, avec $\\lambda$ en mètres",
+      "Application numérique : $E = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{400 \\times 10^{-9}}$",
+      "Résultat : $E \\approx 4{,}97 \\times 10^{-19}$ J",
+      "En électronvolts : $E = \\dfrac{4{,}97 \\times 10^{-19}}{1{,}60 \\times 10^{-19}} \\approx 3{,}11$ eV"
+    ],
+    "corrige": "D’après la relation de Planck-Einstein, $E = \\dfrac{h\\,c}{\\lambda}$, avec $\\lambda = 400\\ \\text{nm} = 400 \\times 10^{-9}$ m. Application numérique : $E = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{400 \\times 10^{-9}} \\approx 4{,}97 \\times 10^{-19}$ J. En électronvolts, on divise par $1{,}60 \\times 10^{-19}$ : $E = \\dfrac{4{,}97 \\times 10^{-19}}{1{,}60 \\times 10^{-19}} \\approx 3{,}11$ eV. Les résultats ont trois chiffres significatifs, comme les données.",
+    "section": "ii-le-photon"
+  },
+  {
+    "id": "baiom3",
+    "type": "restitution",
+    "consigne": "Explique ce que signifie « les niveaux d’énergie d’un atome sont quantifiés », puis définis l’état fondamental, les états excités et l’état ionisé sur un diagramme de niveaux d’énergie.",
+    "attendus": [
+      "Quantifiés : leur énergie ne peut prendre que certaines valeurs",
+      "État fondamental : niveau le plus bas, état stable ; états excités : les autres niveaux, moins stables",
+      "État ionisé : état de plus haute énergie, perte d’un électron, $\\mathcal{E}_\\infty = 0$ eV ; les autres énergies sont négatives"
+    ],
+    "corrige": "En 1913, Niels Bohr introduit la notion de niveaux d’énergie : ils sont quantifiés, c’est-à-dire que leur énergie ne peut prendre que certaines valeurs. Le niveau le plus bas correspond à l’état stable de l’atome, appelé état fondamental ; les autres niveaux correspondent à des états moins stables, appelés états excités. L’état de plus haute énergie correspond à la perte d’un électron : l’atome est dit ionisé, et son énergie $\\mathcal{E}_\\infty$ vaut 0 eV par convention ; les énergies des autres états sont négatives.",
+    "section": "quantification-de-l-energie-des-atomes"
+  },
+  {
+    "id": "x81nli",
+    "type": "application",
+    "consigne": "L’atome d’hydrogène est dans son état fondamental, d’énergie $\\mathcal{E}_1 = -13{,}6$ eV. Calcule, en eV puis en J, l’énergie qu’il doit recevoir pour passer à l’état ionisé.",
+    "attendus": [
+      "État ionisé : $\\mathcal{E}_\\infty = 0$ eV",
+      "$\\Delta\\mathcal{E} = |\\mathcal{E}_\\infty - \\mathcal{E}_1| = |0 - (-13{,}6)| = 13{,}6$ eV",
+      "En joules : $\\Delta\\mathcal{E} = 13{,}6 \\times 1{,}60 \\times 10^{-19} \\approx 2{,}18 \\times 10^{-18}$ J"
+    ],
+    "corrige": "Par convention, l’état ionisé a l’énergie $\\mathcal{E}_\\infty = 0$ eV ; ici $\\mathcal{E}_{\\text{final}} > \\mathcal{E}_{\\text{initial}}$, l’atome gagne de l’énergie. La variation d’énergie de l’atome est $\\Delta\\mathcal{E} = |\\mathcal{E}_{\\text{final}} - \\mathcal{E}_{\\text{initial}}| = |\\mathcal{E}_\\infty - \\mathcal{E}_1| = |0 - (-13{,}6)| = 13{,}6$ eV. En joules, avec $1\\ \\text{eV} = 1{,}60 \\times 10^{-19}$ J : $\\Delta\\mathcal{E} = 13{,}6 \\times 1{,}60 \\times 10^{-19} \\approx 2{,}18 \\times 10^{-18}$ J.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "s94lqc",
+    "type": "application",
+    "consigne": "Dans l’atome d’hydrogène, on considère la transition du niveau $\\mathcal{E}_3 = -1{,}51$ eV vers le niveau $\\mathcal{E}_2 = -3{,}39$ eV. Indique s’il s’agit d’une émission ou d’une absorption, calcule l’énergie du photon en eV puis en J, puis la longueur d’onde de la radiation, et dis si elle correspond à une raie dans le visible.",
+    "attendus": [
+      "Émission : $\\mathcal{E}_{\\text{final}} < \\mathcal{E}_{\\text{initial}}$, flèche vers le bas",
+      "$\\Delta\\mathcal{E} = |-3{,}39 - (-1{,}51)| = 1{,}88$ eV",
+      "En joules : $\\Delta\\mathcal{E} = 1{,}88 \\times 1{,}60 \\times 10^{-19} \\approx 3{,}01 \\times 10^{-19}$ J",
+      "$\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}} \\approx 6{,}61 \\times 10^{-7}$ m, soit 661 nm",
+      "Comprise entre 400 et 800 nm : visible, raie colorée dans le spectre d’émission"
+    ],
+    "corrige": "$\\mathcal{E}_{\\text{final}} = \\mathcal{E}_2$ est inférieure à $\\mathcal{E}_{\\text{initial}} = \\mathcal{E}_3$ : l’atome perd de l’énergie, c’est une émission, représentée par une flèche verticale dirigée vers le bas. Le photon émis a pour énergie $E = \\Delta\\mathcal{E} = |\\mathcal{E}_2 - \\mathcal{E}_3| = |-3{,}39 - (-1{,}51)| = 1{,}88$ eV, soit $1{,}88 \\times 1{,}60 \\times 10^{-19} \\approx 3{,}01 \\times 10^{-19}$ J. De $E = \\dfrac{h\\,c}{\\lambda}$, on tire $\\lambda = \\dfrac{h\\,c}{E} = \\dfrac{6{,}63 \\times 10^{-34} \\times 3{,}00 \\times 10^{8}}{3{,}01 \\times 10^{-19}} \\approx 6{,}61 \\times 10^{-7}$ m, soit 661 nm. Cette longueur d’onde est comprise entre 400 et 800 nm : la radiation est visible et donne une raie colorée dans le spectre d’émission de l’hydrogène.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  },
+  {
+    "id": "1llstd",
+    "type": "explication",
+    "consigne": "Compare l’émission et l’absorption de lumière par un atome : comparaison des niveaux d’énergie, représentation sur un diagramme d’énergie, et ce que l’on observe dans le spectre lorsque la radiation appartient au domaine du visible.",
+    "attendus": [
+      "Émission : $\\mathcal{E}_{\\text{final}} < \\mathcal{E}_{\\text{initial}}$, l’atome perd de l’énergie, emportée par un photon ; flèche vers le bas",
+      "Absorption : $\\mathcal{E}_{\\text{final}} > \\mathcal{E}_{\\text{initial}}$, l’atome gagne de l’énergie en absorbant un photon ; flèche vers le haut",
+      "Dans le visible : raie colorée dans le spectre d’émission, raie noire dans le spectre d’absorption"
+    ],
+    "corrige": "Lors d’une émission, $\\mathcal{E}_{\\text{final}} < \\mathcal{E}_{\\text{initial}}$ : l’atome perd de l’énergie, transportée par un photon d’énergie $E = \\Delta\\mathcal{E}$ ; on représente la transition par une flèche verticale dirigée vers le bas. Lors d’une absorption, $\\mathcal{E}_{\\text{final}} > \\mathcal{E}_{\\text{initial}}$ : l’atome gagne de l’énergie en absorbant un photon d’énergie $E = \\Delta\\mathcal{E}$ ; la flèche est dirigée vers le haut. Dans les deux cas, la radiation est monochromatique, de fréquence telle que $h\\,\\nu = \\Delta\\mathcal{E}$ ; si cette fréquence appartient au domaine du visible, on observe une raie colorée dans le spectre d’émission et une raie noire dans le spectre d’absorption.",
+    "section": "emission-et-absorption-de-la-lumiere-par-un-atome"
+  }
+]

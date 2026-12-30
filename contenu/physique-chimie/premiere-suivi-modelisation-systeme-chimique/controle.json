@@ -1,0 +1,90 @@
+[
+  {
+    "id": "qdkj77",
+    "type": "restitution",
+    "consigne": "Définis un oxydant et un réducteur. À l’aide de la demi-équation redox du couple $\\text{Cu}^{2+}(\\text{aq})/\\text{Cu}(\\text{s})$, justifie que le cation $\\text{Cu}^{2+}$ est un oxydant et l’atome Cu un réducteur.",
+    "attendus": [
+      "Oxydant : espèce chimique capable de capter un ou plusieurs électrons",
+      "Réducteur : espèce chimique capable de céder un ou plusieurs électrons",
+      "$\\text{Cu}^{2+}(\\text{aq}) + 2\\text{e}^- = \\text{Cu}(\\text{s})$ : $\\text{Cu}^{2+}$ capte deux électrons, Cu en cède deux"
+    ],
+    "corrige": "Un oxydant est une espèce chimique capable de capter un ou plusieurs électrons ; un réducteur est une espèce chimique capable de céder un ou plusieurs électrons. La demi-équation du couple est $\\text{Cu}^{2+}(\\text{aq}) + 2\\text{e}^- = \\text{Cu}(\\text{s})$ : le cation $\\text{Cu}^{2+}$ peut capter deux électrons pour donner un atome de cuivre, c’est donc un oxydant ; l’atome Cu peut céder deux électrons pour donner un cation $\\text{Cu}^{2+}$, c’est donc un réducteur. Ces deux espèces sont conjuguées.",
+    "section": "couple-oxydant-reducteur"
+  },
+  {
+    "id": "1td1wf",
+    "type": "application",
+    "consigne": "Établis la demi-équation redox du couple $\\text{Cr}_2\\text{O}_7^{2-}(\\text{aq})/\\text{Cr}^{3+}(\\text{aq})$ en suivant, étape par étape, la méthode du cours.",
+    "attendus": [
+      "Conservation de l’élément Cr : $\\text{Cr}_2\\text{O}_7^{2-}(\\text{aq}) = 2\\text{Cr}^{3+}(\\text{aq})$",
+      "Conservation de l’élément O avec l’eau : $7\\text{H}_2\\text{O}(\\text{l})$ à droite",
+      "Conservation de l’élément H avec les ions hydrogène : $14\\text{H}^+(\\text{aq})$ à gauche",
+      "Conservation de la charge avec les électrons : $6\\text{e}^-$ à gauche",
+      "Demi-équation finale : $\\text{Cr}_2\\text{O}_7^{2-}(\\text{aq}) + 14\\text{H}^+(\\text{aq}) + 6\\text{e}^- = 2\\text{Cr}^{3+}(\\text{aq}) + 7\\text{H}_2\\text{O}(\\text{l})$"
+    ],
+    "corrige": "On écrit les deux espèces conjuguées de part et d’autre du signe = : $\\text{Cr}_2\\text{O}_7^{2-}(\\text{aq}) = \\text{Cr}^{3+}(\\text{aq})$. Conservation de l’élément chrome (autre que H et O) : $\\text{Cr}_2\\text{O}_7^{2-}(\\text{aq}) = 2\\text{Cr}^{3+}(\\text{aq})$. Conservation de l’élément oxygène avec l’eau : 7 atomes O à gauche, donc $7\\text{H}_2\\text{O}(\\text{l})$ à droite ; puis conservation de l’élément hydrogène : 14 atomes H à droite, donc $14\\text{H}^+(\\text{aq})$ à gauche. Conservation de la charge : à gauche $-2 + 14 = +12$, à droite $2 \\times (+3) = +6$, on ajoute donc $6\\text{e}^-$ à gauche. On obtient $\\text{Cr}_2\\text{O}_7^{2-}(\\text{aq}) + 14\\text{H}^+(\\text{aq}) + 6\\text{e}^- = 2\\text{Cr}^{3+}(\\text{aq}) + 7\\text{H}_2\\text{O}(\\text{l})$. Sur la copie, on modifie la même ligne au fur et à mesure : seule cette dernière ligne doit apparaître.",
+    "section": "couple-oxydant-reducteur"
+  },
+  {
+    "id": "4hihxt",
+    "type": "application",
+    "consigne": "La réaction entre l’aluminium Al(s) et les ions cuivre (II) $\\text{Cu}^{2+}(\\text{aq})$ fait intervenir les couples $\\text{Al}^{3+}(\\text{aq})/\\text{Al}(\\text{s})$ et $\\text{Cu}^{2+}(\\text{aq})/\\text{Cu}(\\text{s})$. Écris les deux demi-équations redox avec les réactifs à gauche, puis établis l’équation de la réaction en justifiant les coefficients.",
+    "attendus": [
+      "$\\text{Cu}^{2+}(\\text{aq}) + 2\\text{e}^- = \\text{Cu}(\\text{s})$",
+      "$\\text{Al}(\\text{s}) = \\text{Al}^{3+}(\\text{aq}) + 3\\text{e}^-$",
+      "Demi-équation du cuivre multipliée par 3 et celle de l’aluminium par 2, pour que les électrons n’apparaissent pas dans le bilan",
+      "$3\\,\\text{Cu}^{2+}(\\text{aq}) + 2\\,\\text{Al}(\\text{s}) \\rightarrow 3\\,\\text{Cu}(\\text{s}) + 2\\,\\text{Al}^{3+}(\\text{aq})$"
+    ],
+    "corrige": "Les réactifs Al(s) et $\\text{Cu}^{2+}(\\text{aq})$ sont placés à gauche : $\\text{Cu}^{2+}(\\text{aq}) + 2\\text{e}^- = \\text{Cu}(\\text{s})$ et $\\text{Al}(\\text{s}) = \\text{Al}^{3+}(\\text{aq}) + 3\\text{e}^-$. L’oxydant $\\text{Cu}^{2+}$ d’un couple réagit avec le réducteur Al de l’autre couple. Pour que les électrons n’apparaissent pas dans le bilan, on multiplie la première demi-équation par 3 et la seconde par 2 : les 6 électrons cédés par l’aluminium sont captés par les ions cuivre (II). L’équation de la réaction est $3\\,\\text{Cu}^{2+}(\\text{aq}) + 2\\,\\text{Al}(\\text{s}) \\rightarrow 3\\,\\text{Cu}(\\text{s}) + 2\\,\\text{Al}^{3+}(\\text{aq})$.",
+    "section": "equation-de-la-reaction-d-oxydoreduction"
+  },
+  {
+    "id": "oac29u",
+    "type": "application",
+    "consigne": "Pour la réaction $\\text{I}_2(\\text{aq}) + 2\\,\\text{S}_2\\text{O}_3^{2-}(\\text{aq}) \\rightarrow 2\\,\\text{I}^-(\\text{aq}) + \\text{S}_4\\text{O}_6^{2-}(\\text{aq})$, 0,10 mol de diiode disparaît. À l’aide de l’avancement x, calcule les quantités de matière d’ions thiosulfate consommés, d’ions iodure formés et d’ions tétrathionate formés.",
+    "attendus": [
+      "$n(\\text{I}_2)_{\\text{consommé}} = 1 \\times x$, donc $x = 0{,}10$ mol",
+      "$n(\\text{S}_2\\text{O}_3^{2-})_{\\text{consommé}} = 2 \\times x = 0{,}20$ mol",
+      "$n(\\text{I}^-)_{\\text{formé}} = 2 \\times x = 0{,}20$ mol",
+      "$n(\\text{S}_4\\text{O}_6^{2-})_{\\text{formé}} = 1 \\times x = 0{,}10$ mol"
+    ],
+    "corrige": "La quantité de matière d’un réactif consommé ou d’un produit formé est égale à son nombre stœchiométrique multiplié par l’avancement x. Pour le diiode, $n(\\text{I}_2)_{\\text{consommé}} = 1 \\times x = 0{,}10$ mol, donc $x = 0{,}10$ mol. Alors $n(\\text{S}_2\\text{O}_3^{2-})_{\\text{consommé}} = 2 \\times x = 2 \\times 0{,}10 = 0{,}20$ mol ; $n(\\text{I}^-)_{\\text{formé}} = 2 \\times x = 0{,}20$ mol ; $n(\\text{S}_4\\text{O}_6^{2-})_{\\text{formé}} = 1 \\times x = 0{,}10$ mol.",
+    "section": "avancement"
+  },
+  {
+    "id": "irfjtr",
+    "type": "application",
+    "consigne": "Pour la réaction $\\text{I}_2(\\text{aq}) + 2\\,\\text{S}_2\\text{O}_3^{2-}(\\text{aq}) \\rightarrow 2\\,\\text{I}^-(\\text{aq}) + \\text{S}_4\\text{O}_6^{2-}(\\text{aq})$, écris la ligne « Final » du tableau d’avancement : la quantité de matière de chaque espèce à l’état final, en fonction de sa quantité initiale et de l’avancement final $x_f$. Explique la règle utilisée.",
+    "attendus": [
+      "$n(\\text{I}_2)_f = n(\\text{I}_2)_i - x_f$",
+      "$n(\\text{S}_2\\text{O}_3^{2-})_f = n(\\text{S}_2\\text{O}_3^{2-})_i - 2x_f$",
+      "$n(\\text{I}^-)_f = n(\\text{I}^-)_i + 2x_f$",
+      "$n(\\text{S}_4\\text{O}_6^{2-})_f = n(\\text{S}_4\\text{O}_6^{2-})_i + x_f$"
+    ],
+    "corrige": "L’avancement vaut 0 à l’état initial et $x_f$ à l’état final. Les réactifs sont consommés : on retire à leur quantité initiale leur nombre stœchiométrique multiplié par $x_f$ ; les produits sont formés : on l’ajoute. Ligne « Final » : $n(\\text{I}_2)_f = n(\\text{I}_2)_i - x_f$ ; $n(\\text{S}_2\\text{O}_3^{2-})_f = n(\\text{S}_2\\text{O}_3^{2-})_i - 2x_f$ ; $n(\\text{I}^-)_f = n(\\text{I}^-)_i + 2x_f$ ; $n(\\text{S}_4\\text{O}_6^{2-})_f = n(\\text{S}_4\\text{O}_6^{2-})_i + x_f$. Cette ligne décrit la composition du système à l’état final.",
+    "section": "tableau-d-avancement"
+  },
+  {
+    "id": "lqejzf",
+    "type": "application",
+    "consigne": "La réaction $\\text{I}_2(\\text{aq}) + 2\\,\\text{S}_2\\text{O}_3^{2-}(\\text{aq}) \\rightarrow 2\\,\\text{I}^-(\\text{aq}) + \\text{S}_4\\text{O}_6^{2-}(\\text{aq})$ est considérée comme totale. Exprime son avancement maximal $x_{\\max}$ en faisant successivement l’hypothèse que chaque réactif est limitant, puis explique comment on conclut sur $x_{\\max}$ et sur le réactif limitant.",
+    "attendus": [
+      "Hypothèse 1, diiode limitant : $n(\\text{I}_2)_i - x_{\\max 1} = 0$, donc $x_{\\max 1} = n(\\text{I}_2)_i$",
+      "Hypothèse 2, ion thiosulfate limitant : $n(\\text{S}_2\\text{O}_3^{2-})_i - 2x_{\\max 2} = 0$, donc $x_{\\max 2} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_i}{2}$",
+      "$x_{\\max}$ est la plus petite des deux valeurs ; le réactif limitant est celui qui la donne (valeurs égales : mélange stœchiométrique)"
+    ],
+    "corrige": "Hypothèse 1 : si le diiode est le réactif limitant, $n(\\text{I}_2)_f = 0$ ; or $n(\\text{I}_2)_f = n(\\text{I}_2)_i - x_{\\max 1}$, donc $x_{\\max 1} = n(\\text{I}_2)_i$. Hypothèse 2 : si l’ion thiosulfate est le réactif limitant, $n(\\text{S}_2\\text{O}_3^{2-})_f = 0$ ; or $n(\\text{S}_2\\text{O}_3^{2-})_f = n(\\text{S}_2\\text{O}_3^{2-})_i - 2x_{\\max 2}$, donc $x_{\\max 2} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_i}{2}$. L’avancement maximal est la plus petite de ces deux valeurs : si $x_{\\max 1} < x_{\\max 2}$, $x_{\\max} = x_{\\max 1}$ et le diiode est le réactif limitant ; si $x_{\\max 1} > x_{\\max 2}$, $x_{\\max} = x_{\\max 2}$ et c’est l’ion thiosulfate ; si elles sont égales, les deux réactifs sont limitants et le mélange est stœchiométrique.",
+    "section": "avancement-maximal"
+  },
+  {
+    "id": "yfce6n",
+    "type": "explication",
+    "consigne": "Explique ce qui distingue une transformation totale d’une transformation non totale, en comparant l’avancement final $x_f$ et l’avancement maximal $x_{\\max}$.",
+    "attendus": [
+      "Totale : $x_f$ atteint $x_{\\max}$, à l’épuisement d’un ou de plusieurs réactifs (réactif limitant)",
+      "Non totale : $x_f < x_{\\max}$, l’avancement qui aurait été atteint si la transformation avait été totale"
+    ],
+    "corrige": "Pour une transformation totale, l’avancement final $x_f$ atteint une valeur maximale, notée $x_{\\max}$, qui correspond à l’épuisement d’un ou de plusieurs réactifs, appelés réactifs limitants. Pour une transformation non totale, l’avancement final $x_f$ est inférieur à l’avancement maximal $x_{\\max}$ qui aurait été atteint si la transformation avait été totale.",
+    "section": "iii-transformation-totale-et-non-totale"
+  }
+]

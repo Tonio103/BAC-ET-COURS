@@ -1,0 +1,99 @@
+[
+  {
+    "id": "55zo9p",
+    "type": "restitution",
+    "consigne": "Définis une fonction paire et une fonction impaire, avec la symétrie de leur courbe, puis indique la parité de chacune des cinq fonctions de référence.",
+    "attendus": [
+      "Paire : $f(-x) = f(x)$, courbe symétrique par rapport à l’axe des ordonnées",
+      "Impaire : $f(-x) = -f(x)$, courbe symétrique par rapport à l’origine du repère",
+      "Valeur absolue et carré : paires ; inverse et cube : impaires",
+      "Racine carrée : ni paire ni impaire, car elle n’est pas définie pour $x < 0$"
+    ],
+    "corrige": "Une fonction $f$ est paire si, pour tout $x$ de son ensemble de définition, $-x$ en fait aussi partie et $f(-x) = f(x)$ : sa courbe est symétrique par rapport à l’axe des ordonnées. Elle est impaire si, pour tout $x$ de son ensemble de définition, $-x$ en fait aussi partie et $f(-x) = -f(x)$ : sa courbe est symétrique par rapport à l’origine du repère. La valeur absolue et la fonction carré sont paires ($|-x| = |x|$ et $(-x)^2 = x^2$) ; la fonction inverse et la fonction cube sont impaires ($\\dfrac{1}{-x} = -\\dfrac{1}{x}$ et $(-x)^3 = -x^3$) ; la fonction racine carrée n’est ni paire ni impaire, car elle n’est pas définie pour $x < 0$.",
+    "section": "fonction-paire-fonction-impaire"
+  },
+  {
+    "id": "h68myv",
+    "type": "application",
+    "consigne": "Calcule $|-3|$ et $|3|$ en utilisant la définition de la valeur absolue, puis calcule la distance entre 2 et 7 à l’aide de la valeur absolue, en détaillant.",
+    "attendus": [
+      "$|-3| = 3$ et $|3| = 3$",
+      "La distance entre 2 et 7 s’écrit $|2 - 7|$",
+      "$|2 - 7| = |-5| = 5$"
+    ],
+    "corrige": "Comme $-3 < 0$, $|-3| = -(-3) = 3$ ; comme $3 \\geqslant 0$, $|3| = 3$. La distance entre 2 et 7 est $|2 - 7| = |-5| = 5$.",
+    "section": "la-fonction-valeur-absolue"
+  },
+  {
+    "id": "asfr7s",
+    "type": "restitution",
+    "consigne": "Dresse, en le décrivant en mots, le tableau de variations de la fonction carré sur $\\mathbb{R}$.",
+    "attendus": [
+      "Sur $]-\\infty\\,;0]$ : flèche qui descend, la fonction est décroissante",
+      "Valeur 0 pour $x = 0$",
+      "Sur $[0\\,;+\\infty[$ : flèche qui monte, la fonction est croissante"
+    ],
+    "corrige": "Sur la ligne de $x$, on place $-\\infty$, 0 et $+\\infty$. Sur la ligne de $x^2$, une flèche descend sur $]-\\infty\\,;0]$ jusqu’à la valeur 0, placée sous $x = 0$, puis une flèche monte sur $[0\\,;+\\infty[$ : la fonction carré est décroissante sur $]-\\infty\\,;0]$ et croissante sur $[0\\,;+\\infty[$.",
+    "section": "la-fonction-carre"
+  },
+  {
+    "id": "9b2ttk",
+    "type": "explication",
+    "consigne": "La fonction inverse est décroissante sur $]-\\infty\\,;0[$ et sur $]0\\,;+\\infty[$. Explique, avec le contre-exemple du cours, pourquoi on ne dit pas qu’elle est décroissante sur $\\mathbb{R}^*$.",
+    "attendus": [
+      "On prend $-1 < 1$, deux nombres de $\\mathbb{R}^*$",
+      "$\\dfrac{1}{-1} = -1$ et $\\dfrac{1}{1} = 1$, donc $\\dfrac{1}{-1} < \\dfrac{1}{1}$",
+      "Les images sont dans le même ordre que les nombres, alors qu’une fonction décroissante inverse l’ordre"
+    ],
+    "corrige": "Les nombres $-1$ et $1$ sont dans $\\mathbb{R}^*$ et $-1 < 1$. Pourtant $\\dfrac{1}{-1} = -1 < \\dfrac{1}{1} = 1$ : les images sont rangées dans le même ordre que les nombres, alors qu’une fonction décroissante inverse l’ordre. On dit donc seulement que la fonction inverse est décroissante sur $]-\\infty\\,;0[$ et décroissante sur $]0\\,;+\\infty[$.",
+    "section": "la-fonction-inverse"
+  },
+  {
+    "id": "bxbcjk",
+    "type": "application",
+    "consigne": "Sans calculer les carrés, compare $(-3)^2$ et $(-2)^2$ en suivant la méthode du cours, puis vérifie par le calcul.",
+    "attendus": [
+      "$-3$ et $-2$ sont dans $]-\\infty\\,;0]$, où la fonction carré est décroissante",
+      "Elle inverse l’ordre : $-3 < -2$ donne $(-3)^2 > (-2)^2$",
+      "Vérification : $(-3)^2 = 9$, $(-2)^2 = 4$ et $9 > 4$"
+    ],
+    "corrige": "Les nombres $-3$ et $-2$ sont dans un même intervalle, $]-\\infty\\,;0]$, où la fonction carré est décroissante. Sur cet intervalle, elle inverse l’ordre : comme $-3 < -2$, on a $(-3)^2 > (-2)^2$. Vérification : $(-3)^2 = 9$, $(-2)^2 = 4$, et $9 > 4$.",
+    "section": "comparer-deux-images"
+  },
+  {
+    "id": "dpmjhs",
+    "type": "application",
+    "consigne": "Calcule $x^2$ et $x^3$ pour $x = 0{,}5$ puis pour $x = 2$, range chaque fois $x$, $x^2$ et $x^3$ dans l’ordre croissant, et énonce la propriété du cours que tu retrouves.",
+    "attendus": [
+      "Pour $x = 0{,}5$ : $x^2 = 0{,}25$ et $x^3 = 0{,}125$, donc $x^3 < x^2 < x$",
+      "Pour $x = 2$ : $x^2 = 4$ et $x^3 = 8$, donc $x < x^2 < x^3$",
+      "Propriété : si $0 \\leqslant x \\leqslant 1$, $x^3 \\leqslant x^2 \\leqslant x$ ; si $x \\geqslant 1$, $x \\leqslant x^2 \\leqslant x^3$"
+    ],
+    "corrige": "Pour $x = 0{,}5$ : $x^2 = 0{,}25$ et $x^3 = 0{,}125$, donc $x^3 < x^2 < x$. Pour $x = 2$ : $x^2 = 4$ et $x^3 = 8$, donc $x < x^2 < x^3$. On retrouve la propriété du cours : pour $0 \\leqslant x \\leqslant 1$, $x^3 \\leqslant x^2 \\leqslant x$, et pour $x \\geqslant 1$, $x \\leqslant x^2 \\leqslant x^3$ ; les trois courbes se coupent aux points d’abscisses 0 et 1.",
+    "section": "position-des-courbes-de-x-x-et-x-pour-x-positif"
+  },
+  {
+    "id": "fsov9g",
+    "type": "application",
+    "consigne": "Résous l’inéquation $x^2 < 9$ en suivant, étape par étape, la méthode du cours.",
+    "attendus": [
+      "Équation $x^2 = 9$ : $x = -3$ ou $x = 3$",
+      "La parabole est sous la droite $y = 9$ entre $-3$ et $3$",
+      "Solutions : les $x$ de $]-3\\,;3[$"
+    ],
+    "corrige": "On résout d’abord l’équation $x^2 = 9$ : comme $9 > 0$, elle a deux solutions, $x = -\\sqrt{9} = -3$ et $x = \\sqrt{9} = 3$. On imagine ensuite la parabole, courbe de la fonction carré, et la droite horizontale $y = 9$ : la parabole est sous la droite entre ces deux valeurs. Les solutions de $x^2 < 9$ sont donc les $x$ de $]-3\\,;3[$.",
+    "section": "resoudre-des-equations-et-des-inequations"
+  },
+  {
+    "id": "6watmj",
+    "type": "restitution",
+    "consigne": "Donne les dérivées des fonctions carré, cube, inverse et racine carrée, avec l’ensemble où chacune est dérivable, puis cite les deux fonctions de référence qui ne sont pas dérivables en 0.",
+    "attendus": [
+      "$(x^2)' = 2x$ et $(x^3)' = 3x^2$, sur $\\mathbb{R}$",
+      "$\\left(\\dfrac{1}{x}\\right)' = -\\dfrac{1}{x^2}$ sur $]-\\infty\\,;0[$ et $]0\\,;+\\infty[$ ; $(\\sqrt{x})' = \\dfrac{1}{2\\sqrt{x}}$ sur $]0\\,;+\\infty[$",
+      "Non dérivables en 0 : la racine carrée et la valeur absolue"
+    ],
+    "corrige": "La fonction carré a pour dérivée $2x$ et la fonction cube $3x^2$, toutes deux sur $\\mathbb{R}$. La fonction inverse est dérivable sur $]-\\infty\\,;0[$ et sur $]0\\,;+\\infty[$, de dérivée $-\\dfrac{1}{x^2}$ ; la fonction racine carrée est dérivable sur $]0\\,;+\\infty[$, de dérivée $\\dfrac{1}{2\\sqrt{x}}$. La racine carrée et la valeur absolue ne sont pas dérivables en 0 : pour la valeur absolue, la courbe a une pente de $-1$ à gauche de 0 et de $1$ à droite.",
+    "section": "en-premiere-leurs-derivees"
+  }
+]

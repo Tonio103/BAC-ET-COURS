@@ -1,0 +1,99 @@
+[
+  {
+    "id": "o0eu6r",
+    "type": "analyse",
+    "consigne": "Nomme le procédé du registre polémique dans chacune de ces citations du *Discours* et précise son effet : « tyranneau » ; la tyrannie, « une zone pourrie dans notre corps » ; « A-t-il du pouvoir sur vous, si ce n’est par vous ? ».",
+    "attendus": [
+      "« tyranneau » : un néologisme, formé avec le suffixe péjoratif -eau",
+      "« une zone pourrie dans notre corps » : une métaphore qui fait de la tyrannie une maladie",
+      "« A-t-il du pouvoir sur vous… » : une question rhétorique qui interpelle l’auditoire pour l’orienter vers l’action"
+    ],
+    "corrige": "Ces procédés du registre polémique expriment l’indignation (révolte, colère) de La Boétie. « Tyranneau » est un néologisme, un mot inventé : le suffixe péjoratif -eau sert à désigner les courtisans du tyran. « Une zone pourrie dans notre corps » est une métaphore dévalorisante, qui fait de la tyrannie une maladie. Enfin, la question rhétorique « A-t-il du pouvoir sur vous, si ce n’est par vous ? » interpelle l’auditoire et l’oriente vers l’action.",
+    "section": "les-procedes-du-registre-polemique"
+  },
+  {
+    "id": "5xhbz1",
+    "type": "restitution",
+    "consigne": "La Boétie ne se contente pas de dénoncer la tyrannie : il en analyse les causes. Présente les quatre causes de la soumission qu’il distingue, en donnant pour chacune un exemple ou une image du cours.",
+    "attendus": [
+      "La force ou la tromperie, avec Denys de Syracuse (ou Alexandre le Grand qui soumet Sparte ou Athènes)",
+      "L’habitude, avec les Cimmériens d’Homère (ou les deux Spartiates et le Persan)",
+      "L’abêtissement du peuple, avec les jeux, « une drogue » (ou les offrandes, les banquets, la religion)",
+      "L’organisation pyramidale du pouvoir : six courtisans tiennent six cents hommes, qui en tiennent six mille"
+    ],
+    "corrige": "La première cause est la force ou la tromperie : Denys de Syracuse, capitaine victorieux devenu roi puis tyran, a abusé de la crédulité du peuple ; mais ce n’est pas l’essentiel, car les gardes ne sont que des « épouvantails ». La deuxième est l’habitude : nés dans un pays dominé, les hommes confondent nature et coutume, comme les Cimmériens, qui ne regrettent pas le soleil qu’ils n’ont jamais vu. La troisième est l’abêtissement du peuple : les divertissements (les jeux sont « une drogue »), les offrandes et les banquets, le tyran qui se présente en défenseur du peuple, et la religion, qui lui sert de « bouclier ». La quatrième est l’organisation pyramidale du pouvoir : le tyran tient six courtisans, qui tiennent six cents hommes, qui en tiennent six mille ; « ainsi le tyran asservit les sujets les uns par les autres ».",
+    "section": "pas-seulement-une-denonciation-une-analyse-des-causes-de-la-soumission"
+  },
+  {
+    "id": "axranj",
+    "type": "explication",
+    "consigne": "Explique pourquoi, pour La Boétie, la soumission est contre-nature et la liberté vaut plus que la vie. Appuie-toi sur la nature de l’homme et sur l’exemple des animaux.",
+    "attendus": [
+      "L’homme est « le seul être né pour vivre librement » : asservi, il est dénaturé",
+      "Se soumettre, c’est se trahir soi-même, trahir sa nature et son humanité",
+      "Les animaux veulent être libres : l’éléphant préfère briser ses défenses et les laisser au chasseur plutôt que d’être capturé"
+    ],
+    "corrige": "Pour La Boétie, l’homme est « le seul être né pour vivre librement » : l’homme asservi est donc un homme dénaturé. Se soumettre, c’est se trahir soi-même, trahir sa nature et son humanité ; la nature a créé les hommes « esclaves de personne ». Les animaux eux-mêmes veulent être libres : certains se laissent mourir une fois pris, et l’éléphant préfère briser ses défenses et les laisser au chasseur plutôt que d’être capturé. La liberté est donc inscrite dans la nature et vaut plus que la vie.",
+    "section": "pour-la-boetie-la-vraie-nature-de-l-homme-est-d-etre-libre"
+  },
+  {
+    "id": "kd30t5",
+    "type": "explication",
+    "consigne": "La Boétie propose deux solutions pour se défaire de la tyrannie. Explique la première et la limite qu’il lui reconnaît, puis dis pourquoi l’éducation est pour lui la solution principale.",
+    "attendus": [
+      "La résistance passive : il suffit de vouloir être libre, « soyez résolus à ne plus servir, et vous voilà libres »",
+      "Sa limite : tout l’essai montre que les hommes, justement, ne veulent pas être libres",
+      "L’éducation traite le mal à la racine : « Le naturel se perd – si bon soit-il – s’il n’est entretenu par l’éducation »"
+    ],
+    "corrige": "La première solution est la résistance passive : le tyran n’est qu’un « hommeau » qui ne tire son pouvoir que de la soumission, et « il n’est besoin que d’une simple volonté » : « soyez résolus à ne plus servir, et vous voilà libres ». La Boétie en reconnaît la limite : ce conseil sert peu, puisque tout l’essai montre que les hommes, justement, ne veulent pas être libres. Il faut donc traiter le mal à la racine par l’éducation, la seule qui entretienne la volonté d’être libre : « Le naturel se perd – si bon soit-il – s’il n’est entretenu par l’éducation ». L’apologue des deux chiens de Lycurgue le montre : l’un, élevé en cuisine, court à l’écuelle ; l’autre, élevé à la chasse, court après le lièvre.",
+    "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
+  },
+  {
+    "id": "5jagja",
+    "type": "explication",
+    "consigne": "Pour certains lecteurs, le *Discours* n’est qu’une réflexion académique. Montre qu’il suit les règles de la rhétorique enseignée à la Renaissance.",
+    "attendus": [
+      "Il répond à un sujet paradoxal, sans doute inspiré de Sénèque : comment se fait-il que les hommes acceptent de se soumettre ?",
+      "Il suit le plan du discours : exorde (introduction), développement, péroraison (conclusion)",
+      "Il mobilise les trois moyens de persuasion antiques : logos, pathos et ethos"
+    ],
+    "corrige": "Le *Discours* suit le genre codifié du discours et les règles des cours de rhétorique de la Renaissance, sous l’influence de Cicéron et de Quintilien. Il répond à un sujet, « comment se fait-il que les hommes acceptent de se soumettre ? », sans doute inspiré de Sénèque : un paradoxe qui teste les compétences d’un étudiant. Son argumentation suit la méthode enseignée : un exorde qui s’ouvre sur une citation d’Homère (*captatio benevolentiae*), un développement, une péroraison. Il mobilise le logos, le pathos et l’ethos, et des procédés variés (questions rhétoriques, apologues, citations poétiques) pour plaire et instruire, avec des exemples tirés de l’histoire grecque et romaine et de l’observation de la nature.",
+    "section": "un-exercice-d-eloquence-d-un-jeune-humaniste-eloquence-art-de-bien-parler"
+  },
+  {
+    "id": "fvz3xc",
+    "type": "explication",
+    "consigne": "Explique pourquoi on peut dire que le *Discours* n’incite jamais explicitement à agir contre l’ordre établi.",
+    "attendus": [
+      "Il n’appelle pas à la révolte : « Encore n’est-il pas besoin de combattre », il suffit de ne plus soutenir le tyran",
+      "Il critique les conspirateurs ambitieux qui pratiquent le tyrannicide : il veut des moyens non violents",
+      "Il ne critique pas explicitement la monarchie française : ses tyrans viennent de l’Antiquité ou de pays lointains"
+    ],
+    "corrige": "La Boétie reste modéré : « Encore n’est-il pas besoin de combattre », car le tyran est défait de lui-même si le pays ne consent pas à sa servitude ; il demande seulement qu’on ne le soutienne plus. Il critique les conspirateurs ambitieux qui pratiquent le tyrannicide pour prendre le pouvoir : « il ne faut pas abuser du saint nom de liberté pour accomplir une mauvaise action ». Sa vie le confirme : sa devise est *Pax et Lex* et, magistrat, il a servi loyalement le roi. Enfin, il ne vise pas explicitement la monarchie française : il dénonce des tyrans de l’Antiquité (Néron, César) ou de pays lointains (le sultan ottoman), et il met à part les rois de France.",
+    "section": "un-texte-qui-n-incite-jamais-explicitement-a-agir-contre-l-ordre-etabli"
+  },
+  {
+    "id": "kisvba",
+    "type": "analyse",
+    "consigne": "Dès l’exorde, La Boétie écrit : « C’est un malheur extrême d’être le sujet d’un maître dont on ne peut jamais s’assurer qu’il est bon puisqu’il est toujours en son pouvoir d’être mauvais quand il le voudra. » Explique en quoi cette phrase remet en cause l’opposition traditionnelle entre roi et tyran.",
+    "attendus": [
+      "L’opposition traditionnelle (Platon) : le roi règne selon les lois, pour le bien commun ; le tyran gouverne par la peur, la violence et son caprice",
+      "Toute monarchie peut dégénérer en tyrannie, faute de contre-pouvoir",
+      "La tyrannie serait donc inhérente à la monarchie"
+    ],
+    "corrige": "Traditionnellement, depuis Platon, on oppose le roi, qui règne selon les lois, pour le bien commun et avec le consentement, au tyran, qui gouverne par la peur, la violence et son caprice. Or cette phrase montre qu’un maître peut toujours devenir mauvais quand il le veut : toute monarchie peut dégénérer en tyrannie, faute de contre-pouvoir. La tyrannie serait donc inhérente à la monarchie. La typologie des tyrans va dans le même sens : en rangeant la succession dynastique parmi les façons de devenir tyran, La Boétie vise le principe même de la monarchie héréditaire.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  },
+  {
+    "id": "p07ml0",
+    "type": "explication",
+    "consigne": "Quelle conception de la souveraineté le *Discours* suggère-t-il ? Explique pourquoi elle est subversive pour l’époque.",
+    "attendus": [
+      "C’est le peuple qui confie le pouvoir au roi, qui doit en échange garantir la liberté",
+      "S’il abuse, le peuple a le droit et même le devoir de lui retirer son soutien : l’idée d’un pacte",
+      "Le roi tiendrait son pouvoir du peuple et non de Dieu : la désobéissance civile devient possible"
+    ],
+    "corrige": "La thèse originale de La Boétie est que la puissance du tyran repose exclusivement sur le consentement populaire. Il ne remettrait pas en cause la monarchie, mais suggérerait que le roi a des devoirs envers le peuple : c’est le peuple qui lui confie le pouvoir, et en échange le roi doit garantir la liberté. S’il abuse, le peuple a le droit et même le devoir de lui retirer son soutien : c’est l’idée d’un pacte de droits et de devoirs. C’est subversif pour l’époque, car le roi tiendrait alors son pouvoir du peuple et non de Dieu, et la désobéissance civile devient une possibilité.",
+    "section": "pourtant-un-texte-bien-plus-ambigu-un-essai-subversif"
+  }
+]

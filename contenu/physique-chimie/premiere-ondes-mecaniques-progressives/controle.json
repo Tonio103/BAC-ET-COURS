@@ -1,0 +1,89 @@
+[
+  {
+    "id": "idygct",
+    "type": "restitution",
+    "consigne": "Définis une perturbation mécanique et une onde mécanique progressive, en expliquant comment la perturbation se propage, puis donne les trois exemples d’ondes mécaniques cités dans le cours.",
+    "attendus": [
+      "Perturbation mécanique : déformation locale et temporelle de la matière",
+      "Elle se transmet de proche en proche dans un milieu matériel, grâce aux propriétés élastiques du milieu",
+      "Onde mécanique progressive : propagation de cette perturbation dans le milieu",
+      "Exemples : la houle, les ondes sonores, les ondes sismiques"
+    ],
+    "corrige": "Une perturbation mécanique est une déformation locale et temporelle de la matière. Elle se propage lorsqu’elle se transmet de proche en proche dans un milieu matériel, grâce aux propriétés élastiques du milieu. Une onde mécanique progressive est la propagation de cette perturbation dans le milieu : la houle, les ondes sonores et les ondes sismiques en sont des exemples.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "dm0jod",
+    "type": "explication",
+    "consigne": "Explique pourquoi la propagation d’une onde mécanique se fait sans transport de matière mais avec un transport d’énergie, puis pourquoi il n’existe pas d’onde mécanique dans le vide.",
+    "attendus": [
+      "Après le passage de la perturbation, le milieu revient à son état initial : pas de transport de matière",
+      "Les constituants du milieu, en se déplaçant, acquièrent de l’énergie mécanique qu’ils transmettent à leurs voisins immédiats : transport d’énergie",
+      "Dans le vide, il n’y a pas de milieu matériel : la perturbation ne se propage pas, donc il n’y a pas d’onde mécanique"
+    ],
+    "corrige": "Après le passage de la perturbation, le milieu revient à son état initial : l’onde ne transporte pas de matière. En revanche, les constituants du milieu subissent un déplacement : ils acquièrent de l’énergie mécanique, qu’ils transmettent à leurs voisins immédiats, ce qui fait que l’onde transporte de l’énergie. Une perturbation mécanique se transmet de proche en proche dans un milieu matériel : dans le vide, elle ne se propage pas, donc il n’y a pas d’onde mécanique.",
+    "section": "i-definitions"
+  },
+  {
+    "id": "30fcb4",
+    "type": "explication",
+    "consigne": "Le cours donne trois exemples : une perturbation qui se propage le long d’une corde, les vaguelettes circulaires à la surface de l’eau et le son émis par une flûte. Pour chacun, indique le nombre de dimensions de l’onde et justifie.",
+    "attendus": [
+      "Corde : onde à une dimension, car elle se propage le long de la corde",
+      "Vaguelettes : onde à deux dimensions, car elle se propage à la surface de l’eau",
+      "Son de la flûte : onde à trois dimensions, car il est entendu dans toutes les directions"
+    ],
+    "corrige": "Une onde se propage, à partir de la source, dans toutes les directions qui lui sont offertes. La perturbation qui se propage le long d’une corde est une onde à une dimension. Les vaguelettes circulaires se propagent à la surface de l’eau : c’est une onde à deux dimensions. Le son d’une flûte peut être entendu dans toutes les directions : c’est une onde à trois dimensions.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "itfajp",
+    "type": "restitution",
+    "consigne": "Définis une onde transversale et une onde longitudinale, en précisant les deux directions que l’on compare.",
+    "attendus": [
+      "On compare la direction du déplacement d’un point du milieu à la direction de propagation de l’onde",
+      "Onde transversale : ces directions sont perpendiculaires",
+      "Onde longitudinale : ces directions sont parallèles"
+    ],
+    "corrige": "On compare la direction du déplacement d’un point du milieu, lors du passage de la perturbation, à la direction de propagation de l’onde. L’onde est transversale si ces deux directions sont perpendiculaires, et longitudinale si elles sont parallèles.",
+    "section": "ii-proprietes"
+  },
+  {
+    "id": "bbavfq",
+    "type": "application",
+    "consigne": "Sur les deux graphiques du cours, une perturbation se propage le long d’une corde. À la date $t$, le point M est au sommet de la perturbation ; à la date $t' = t + \\tau$, c’est le point M’, situé à la distance $\\ell$ de M, qui est au sommet. Exprime le retard $\\tau$, puis la célérité $v$ de l’onde en fonction de $\\ell$, $t$ et $t'$, en précisant les unités.",
+    "attendus": [
+      "Retard : $\\tau = t' - t$",
+      "Formule : $v = \\dfrac{MM'}{\\tau}$",
+      "Expression : $v = \\dfrac{\\ell}{t' - t}$",
+      "Unités : $v$ en m.s⁻¹, $\\ell$ en m, $t$ et $t'$ en s"
+    ],
+    "corrige": "M’ subit la même perturbation que M avec un retard $\\tau$, qui est la durée mise par l’onde pour parcourir la distance MM’ : $\\tau = t' - t$. La célérité est $v = \\dfrac{MM'}{\\tau}$, avec $MM' = \\ell$, donc $v = \\dfrac{\\ell}{t' - t}$, avec $v$ en m.s⁻¹, $\\ell$ en m, $t$ et $t'$ en s.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "yk30c4",
+    "type": "explication",
+    "consigne": "Explique de quoi dépend la célérité d’une onde, et illustre ta réponse avec les célérités données dans le cours pour l’air, l’eau et l’acier à température ambiante.",
+    "attendus": [
+      "La célérité est une propriété du milieu de propagation",
+      "Elle ne dépend pas de la façon dont la source a engendré l’onde",
+      "Elle est constante dans un milieu donné, dans des conditions données, pour un même type d’onde",
+      "Air : $3{,}4 \\times 10^{2}$ m.s⁻¹ ; eau : $1{,}5 \\times 10^{3}$ m.s⁻¹ ; acier : $5{,}6 \\times 10^{3}$ m.s⁻¹"
+    ],
+    "corrige": "La célérité d’une onde est une propriété du milieu de propagation : elle ne dépend pas de la façon dont la source a engendré l’onde, et elle est constante dans un milieu donné, dans des conditions données, pour un même type d’onde. Le tableau du cours le montre : à température ambiante, elle vaut $3{,}4 \\times 10^{2}$ m.s⁻¹ dans l’air, $1{,}5 \\times 10^{3}$ m.s⁻¹ dans l’eau et $5{,}6 \\times 10^{3}$ m.s⁻¹ dans l’acier.",
+    "section": "iii-celerite-et-retard"
+  },
+  {
+    "id": "u4i2ve",
+    "type": "explication",
+    "consigne": "Explique ce qu’est l’amortissement d’une onde, et indique quelle référence on choisit pour déterminer la célérité d’une onde amortie.",
+    "attendus": [
+      "Le milieu absorbe une partie de l’énergie transportée par la perturbation",
+      "L’onde est alors modifiée",
+      "Référence : le début ou la fin de la perturbation"
+    ],
+    "corrige": "Quand la perturbation se propage, le milieu peut absorber une partie de l’énergie qu’elle transporte : on dit qu’il y a amortissement, et l’onde est alors modifiée. Pour déterminer la célérité d’une onde amortie, on choisit comme référence le début ou la fin de la perturbation.",
+    "section": "iii-celerite-et-retard"
+  }
+]

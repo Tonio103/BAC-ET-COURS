@@ -1,0 +1,99 @@
+[
+  {
+    "id": "5k4nqw",
+    "type": "application",
+    "consigne": "Dans un repère orthonormé $(O\\,;\\vec{i}\\,;\\vec{j})$, on considère les points $A\\begin{pmatrix} x_A \\\\ y_A \\end{pmatrix}$ et $B\\begin{pmatrix} x_B \\\\ y_B \\end{pmatrix}$. Exprime les coordonnées du vecteur $\\vec{AB}$, puis sa norme, en citant les propriétés utilisées.",
+    "attendus": [
+      "$\\vec{AB}\\begin{pmatrix} x_B - x_A \\\\ y_B - y_A \\end{pmatrix}$",
+      "Norme d’un vecteur : $\\|\\vec{u}\\| = \\sqrt{u_x^2 + u_y^2}$ (Pythagore)",
+      "$\\|\\vec{AB}\\| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$"
+    ],
+    "corrige": "Le vecteur $\\vec{AB}$ a pour coordonnées $\\begin{pmatrix} x_B - x_A \\\\ y_B - y_A \\end{pmatrix}$. La norme d’un vecteur $\\vec{u}\\begin{pmatrix} u_x \\\\ u_y \\end{pmatrix}$ est $\\|\\vec{u}\\| = \\sqrt{u_x^2 + u_y^2}$ (démonstration à partir du théorème de Pythagore). Donc $\\|\\vec{AB}\\| = \\sqrt{(x_B - x_A)^2 + (y_B - y_A)^2}$.",
+    "section": "proprietes"
+  },
+  {
+    "id": "95tr32",
+    "type": "application",
+    "consigne": "Un objet A de masse m est soumis à son poids $\\vec{P}$. Donne les quatre caractéristiques de ce poids, puis ses coordonnées dans un repère orthonormé $(O\\,;\\vec{i}\\,;\\vec{j})$ où $\\vec{i}$ est horizontal vers la droite et $\\vec{j}$ vertical vers le haut. Vérifie enfin, avec la formule de la norme, que la norme de ce vecteur vaut bien P.",
+    "attendus": [
+      "Direction verticale, sens vers le bas",
+      "Valeur $P = m\\,g$, origine A",
+      "$\\vec{P}(0\\,;-P)$ : coordonnée nulle selon $\\vec{i}$, égale à $-P$ selon $\\vec{j}$",
+      "Norme : $\\sqrt{0^2 + (-P)^2} = P$"
+    ],
+    "corrige": "Le poids a une direction verticale, un sens vers le bas, une valeur $P = m\\,g$ et pour origine le point A. Comme il est vertical, sa coordonnée selon $\\vec{i}$, horizontal, est nulle ; comme il est dirigé vers le bas alors que $\\vec{j}$ est dirigé vers le haut, sa coordonnée selon $\\vec{j}$ vaut $-P$ : $\\vec{P}(0\\,;-P)$. Sa norme vaut $\\|\\vec{P}\\| = \\sqrt{0^2 + (-P)^2} = \\sqrt{P^2} = P$.",
+    "section": "ii-forces-et-coordonnees"
+  },
+  {
+    "id": "3b3qs7",
+    "type": "restitution",
+    "consigne": "Énonce la relation approchée entre le vecteur variation de la vitesse d’un système et la somme des forces qui lui sont appliquées, en précisant le type de référentiel et ce que représente chaque grandeur.",
+    "attendus": [
+      "Dans un référentiel galiléen",
+      "$m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$",
+      "m : masse du système modélisé par un point matériel ; $\\Delta t$ : durée séparant deux instants voisins"
+    ],
+    "corrige": "Dans un référentiel galiléen, pour un système modélisé par un point matériel de masse m, le vecteur variation de la vitesse $\\Delta\\vec{v}$ et la somme $\\sum\\vec{F}$ des forces appliquées à ce système pendant une durée $\\Delta t$ séparant deux instants voisins vérifient la relation approchée $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$.",
+    "section": "approximation"
+  },
+  {
+    "id": "nii9t5",
+    "type": "explication",
+    "consigne": "Explique les deux façons d’utiliser la relation $m \\times \\Delta\\vec{v} = \\sum\\vec{F} \\times \\Delta t$, puis montre qu’elle est compatible avec le principe d’inertie.",
+    "attendus": [
+      "Estimer $\\Delta\\vec{v}$ entre deux instants rapprochés quand les forces appliquées sont connues",
+      "Estimer $\\sum\\vec{F}$ quand $\\Delta\\vec{v}$ entre deux instants rapprochés est connu",
+      "Si $\\sum\\vec{F} = \\vec{0}$, alors $\\Delta\\vec{v} = \\vec{0}$, et inversement"
+    ],
+    "corrige": "La relation permet d’estimer le vecteur variation de la vitesse du système entre deux instants rapprochés lorsque les forces appliquées au système sont connues. Elle permet aussi d’estimer la somme des forces qui s’appliquent sur le système lorsque le vecteur variation de la vitesse entre deux instants rapprochés est connu. Elle est compatible avec le principe d’inertie : si la somme des forces est nulle, alors la variation du vecteur vitesse est égale à $\\vec{0}$, et inversement.",
+    "section": "approximation"
+  },
+  {
+    "id": "bowjrc",
+    "type": "restitution",
+    "consigne": "Définis un référentiel galiléen, puis cite les trois référentiels galiléens donnés par le cours, avec la condition de durée qui les accompagne quand elle est précisée.",
+    "attendus": [
+      "Référentiel dans lequel peut s’appliquer le principe d’inertie",
+      "Référentiel terrestre, pour des durées d’expérience de l’ordre de la minute",
+      "Référentiel géocentrique (expériences de durée plus grande) et référentiel héliocentrique"
+    ],
+    "corrige": "Un référentiel galiléen est un référentiel dans lequel peut s’appliquer le principe d’inertie. C’est le cas du référentiel terrestre pour des durées d’expérience suffisamment petites (de l’ordre de la minute), du référentiel géocentrique pour des expériences de durée plus grande, et du référentiel héliocentrique.",
+    "section": "approximation"
+  },
+  {
+    "id": "eovyxq",
+    "type": "application",
+    "consigne": "Sur une chronophotographie, on a relevé les positions $M_0$ à $M_4$ d’un mobile. Écris la relation qui donne le vecteur variation de vitesse au point $M_i$, applique-la au point $M_2$, puis explique comment on construit ce vecteur.",
+    "attendus": [
+      "$\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$",
+      "$\\Delta\\vec{v}(t_2) = \\vec{v}(t_3) - \\vec{v}(t_1)$",
+      "Construction en $M_2$ : on ajoute $\\vec{v}(t_3)$ et $-\\vec{v}(t_1)$"
+    ],
+    "corrige": "Sur une chronophotographie, la variation du vecteur vitesse au point $M_i$ est $\\Delta\\vec{v}(t_i) = \\vec{v}(t_{i+1}) - \\vec{v}(t_{i-1})$. Au point $M_2$ : $\\Delta\\vec{v}(t_2) = \\vec{v}(t_3) - \\vec{v}(t_1)$, où $\\vec{v}(t_1)$ est le vecteur vitesse en $M_1$ et $\\vec{v}(t_3)$ le vecteur vitesse en $M_3$. Pour le construire, on place en $M_2$ le vecteur $\\vec{v}(t_3)$ et on lui ajoute le vecteur $-\\vec{v}(t_1)$ : la somme obtenue est $\\Delta\\vec{v}(t_2)$.",
+    "section": "approximation"
+  },
+  {
+    "id": "k4phva",
+    "type": "explication",
+    "consigne": "Un système S décrit une trajectoire circulaire de centre O et subit une force $\\vec{F}$ dirigée vers O. On construit $\\Delta\\vec{v}(t) = \\vec{v}(t+\\Delta t) - \\vec{v}(t)$. Explique pourquoi il faut choisir deux instants très proches, en comparant les deux cas présentés dans le cours.",
+    "attendus": [
+      "La relation n’est valable qu’entre deux instants rapprochés",
+      "Plus $\\Delta t$ est proche de zéro, plus la direction et le sens de $\\Delta\\vec{v}$ et de $\\sum\\vec{F}$ sont proches",
+      "Durée trop grande : $\\Delta\\vec{v}(t)$ ne pointe pas vers O ; instants très proches : il pointe vers O, comme $\\vec{F}$"
+    ],
+    "corrige": "La relation $\\Delta\\vec{v}(t) = \\vec{v}(t+\\Delta t) - \\vec{v}(t)$ n’est valable qu’entre deux instants rapprochés dans le temps : plus la différence entre ces instants est proche de zéro, plus la direction et le sens du vecteur variation de vitesse sont proches de ceux de la somme des forces exercées sur le système. Si la durée choisie est trop grande, $\\Delta\\vec{v}(t)$ ne pointe pas vers O et sa direction s’écarte de celle de $\\vec{F}$ ; pour deux instants très proches, $\\Delta\\vec{v}(t)$ pointe vers O, comme $\\vec{F}$.",
+    "section": "approximation"
+  },
+  {
+    "id": "97evkw",
+    "type": "restitution",
+    "consigne": "Dans un repère orthonormé $(O\\,;\\vec{i}\\,;\\vec{j})$, le vecteur position d’un point M est $\\vec{OM}(t)\\begin{pmatrix} x(t) \\\\ y(t) \\end{pmatrix}$. Comment appelle-t-on x(t) et y(t) ? Exprime le vecteur vitesse $\\vec{v}(t)$ et ses coordonnées, et nomme ces dernières.",
+    "attendus": [
+      "x(t) et y(t) : équations horaires du mouvement",
+      "$\\vec{v}(t) = \\dfrac{d\\,\\overrightarrow{OM}(t)}{dt}$, dérivée du vecteur position par rapport au temps",
+      "$v_x(t) = \\dfrac{dx(t)}{dt}$ et $v_y(t) = \\dfrac{dy(t)}{dt}$ : équations horaires de la vitesse"
+    ],
+    "corrige": "x(t) et y(t) sont les équations horaires du mouvement du point M. Le vecteur vitesse est la dérivée du vecteur position par rapport au temps : $\\vec{v}(t) = \\dfrac{d\\,\\overrightarrow{OM}(t)}{dt}$, de coordonnées $v_x(t) = \\dfrac{dx(t)}{dt}$ et $v_y(t) = \\dfrac{dy(t)}{dt}$. $v_x(t)$ et $v_y(t)$ sont les équations horaires de la vitesse.",
+    "section": "vecteur-vitesse-et-vecteur-position"
+  }
+]

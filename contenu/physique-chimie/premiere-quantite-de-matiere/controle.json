@@ -1,0 +1,81 @@
+[
+  {
+    "id": "or3vqz",
+    "type": "application",
+    "consigne": "Une goutte d’eau a une masse de 0,050 g. Données : $M(\\text{H}) = 1{,}0\\ \\text{g.mol}^{-1}$ et $M(\\text{O}) = 16{,}0\\ \\text{g.mol}^{-1}$. Calcule la masse molaire de l’eau $\\text{H}_2\\text{O}$, puis la quantité de matière d’eau contenue dans la goutte, en détaillant.",
+    "attendus": [
+      "$M(\\text{H}_2\\text{O}) = 2 \\times M(\\text{H}) + M(\\text{O}) = 18{,}0\\ \\text{g.mol}^{-1}$",
+      "Formule : $n = \\dfrac{m}{M}$",
+      "Calcul : $n = \\dfrac{0{,}050}{18{,}0}$",
+      "Résultat : $n = 2{,}8 \\times 10^{-3}$",
+      "Unité : mol"
+    ],
+    "corrige": "On additionne les masses molaires atomiques : $M(\\text{H}_2\\text{O}) = 2 \\times M(\\text{H}) + 1 \\times M(\\text{O}) = 2 \\times 1{,}0 + 16{,}0 = 18{,}0\\ \\text{g.mol}^{-1}$. La goutte est un échantillon de corps pur, donc $n = \\dfrac{m}{M} = \\dfrac{0{,}050}{18{,}0} = 2{,}8 \\times 10^{-3}$ mol.",
+    "section": "de-la-masse-a-la-quantite-de-matiere"
+  },
+  {
+    "id": "4xts5v",
+    "type": "application",
+    "consigne": "Un échantillon contient 0,40 mol de dichlore gazeux. Sous une pression d’une atmosphère et à 20 °C, le volume molaire du dichlore vaut $V_m = 24\\ \\text{L.mol}^{-1}$. Calcule le volume occupé par cet échantillon, en détaillant.",
+    "attendus": [
+      "Formule : $V = n \\times V_m$",
+      "Calcul : $V = 0{,}40 \\times 24$",
+      "Résultat : $V = 9{,}6$",
+      "Unité : L"
+    ],
+    "corrige": "D’après $n = \\dfrac{V}{V_m}$, on a $V = n \\times V_m = 0{,}40 \\times 24 = 9{,}6$ L.",
+    "section": "gaz-le-volume-molaire"
+  },
+  {
+    "id": "ajp7pn",
+    "type": "application",
+    "consigne": "Le sérum physiologique contient 9 g de chlorure de sodium NaCl par litre de solution. Données : $M(\\text{Na}) = 23\\ \\text{g.mol}^{-1}$ et $M(\\text{Cl}) = 35\\ \\text{g.mol}^{-1}$. Calcule la masse molaire de NaCl, puis la concentration en quantité de matière de NaCl dans le sérum, en détaillant.",
+    "attendus": [
+      "$M(\\text{NaCl}) = M(\\text{Na}) + M(\\text{Cl}) = 58\\ \\text{g.mol}^{-1}$",
+      "Formule : $c = \\dfrac{c_m}{M}$ (ou $n = \\dfrac{m}{M}$ pour un litre de solution)",
+      "Calcul : $\\dfrac{9}{58}$",
+      "Résultat : $c \\approx 0{,}2$",
+      "Unité : $\\text{mol.L}^{-1}$"
+    ],
+    "corrige": "$M(\\text{NaCl}) = M(\\text{Na}) + M(\\text{Cl}) = 23 + 35 = 58\\ \\text{g.mol}^{-1}$. La concentration en masse vaut $c_m = 9\\ \\text{g.L}^{-1}$ : un litre de solution contient $n = \\dfrac{m}{M} = \\dfrac{9}{58} \\approx 0{,}2$ mol de NaCl, donc $c \\approx 0{,}2\\ \\text{mol.L}^{-1}$. On peut aussi calculer directement $c = \\dfrac{c_m}{M}$.",
+    "section": "concentration-en-masse-et-masse-molaire"
+  },
+  {
+    "id": "3fn8gu",
+    "type": "explication",
+    "consigne": "Une solution absorbe le vert et le bleu, dont le mélange donne le cyan. Prévois sa couleur et justifie ta réponse à l’aide de la notion de couleurs complémentaires.",
+    "attendus": [
+      "Une solution a la couleur complémentaire de la couleur qu’elle absorbe",
+      "Deux couleurs complémentaires sont diamétralement opposées sur le cercle chromatique",
+      "Le rouge est la couleur complémentaire du cyan : la solution est rouge"
+    ],
+    "corrige": "La solution absorbe le vert et le bleu, c’est-à-dire le cyan. Si une espèce absorbe surtout une couleur, sa solution a la couleur complémentaire de la couleur absorbée, qui est diamétralement opposée sur le cercle chromatique. Le rouge étant la couleur complémentaire du cyan, la solution est rouge.",
+    "section": "couleur-d-une-espece-en-solution"
+  },
+  {
+    "id": "fzea70",
+    "type": "restitution",
+    "consigne": "Énonce la loi de Beer-Lambert sous la forme qui fait intervenir le coefficient d’absorption molaire, en précisant la signification et l’unité de chaque grandeur, puis ses conditions de validité.",
+    "attendus": [
+      "$A = \\varepsilon \\times \\ell \\times c$ : l’absorbance est proportionnelle à la concentration",
+      "$A$ : absorbance, sans unité",
+      "$\\ell$ : longueur de solution traversée, en cm ; $c$ en $\\text{mol.L}^{-1}$ ; $\\varepsilon$ en $\\text{L.mol}^{-1}\\text{.cm}^{-1}$",
+      "Conditions : solution peu concentrée et lumière monochromatique"
+    ],
+    "corrige": "Pour une solution peu concentrée et une lumière monochromatique, l’absorbance est proportionnelle à la concentration du soluté : $A = \\varepsilon \\times \\ell \\times c$. $A$ est l’absorbance, sans unité ; $\\ell$ la longueur de solution traversée par la lumière, en cm ; $c$ la concentration, en $\\text{mol.L}^{-1}$ ; $\\varepsilon$ le coefficient d’absorption molaire de l’espèce, en $\\text{L.mol}^{-1}\\text{.cm}^{-1}$. On l’écrit aussi $A = k \\times c$, avec $k = \\varepsilon \\times \\ell$.",
+    "section": "loi-de-beer-lambert"
+  },
+  {
+    "id": "041zmb",
+    "type": "explication",
+    "consigne": "Décris les étapes d’un dosage par étalonnage d’une espèce colorée par mesures d’absorbance, en justifiant le choix de la longueur d’onde de travail.",
+    "attendus": [
+      "Préparer une gamme étalon : des solutions de l’espèce de concentrations connues",
+      "Régler le spectrophotomètre sur la longueur d’onde du maximum d’absorption, où la mesure est plus sensible",
+      "Mesurer l’absorbance des étalons, tracer $A = f(c)$ et vérifier que c’est une droite qui passe par l’origine",
+      "Mesurer l’absorbance de la solution à doser et lire sa concentration sur la droite (report de point) ou calculer $c = \\dfrac{A}{k}$"
+    ],
+    "corrige": "On prépare une gamme étalon, c’est-à-dire des solutions de l’espèce colorée de concentrations connues, par exemple par dilution d’une solution mère. On règle le spectrophotomètre sur la longueur d’onde du maximum d’absorption, car la mesure y est plus sensible. On mesure l’absorbance de chaque étalon et on trace $A = f(c)$ : si les points sont alignés sur une droite qui passe par l’origine, la loi de Beer-Lambert est vérifiée. On mesure enfin l’absorbance de la solution à doser et on lit sa concentration sur la droite (report de point), ou on calcule $c = \\dfrac{A}{k}$ avec $k$ le coefficient directeur ; cette concentration doit se trouver dans l’intervalle de la gamme.",
+    "section": "dosage-par-etalonnage"
+  }
+]

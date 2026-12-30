@@ -1,0 +1,90 @@
+[
+  {
+    "id": "ae1ey3",
+    "type": "restitution",
+    "consigne": "Donne les quatre régimes qui se succèdent en France de 1799 à 1848, avec leurs dates et leurs chefs.",
+    "attendus": [
+      "Consulat : 1799-1804, Bonaparte Premier consul",
+      "Premier Empire : 1804-1814 (et les Cent-Jours en 1815), Napoléon Ier",
+      "Restauration : 1814-1830, Louis XVIII puis Charles X",
+      "Monarchie de Juillet : 1830-1848, Louis-Philippe Ier"
+    ],
+    "corrige": "De 1799 à 1848, la France connaît quatre régimes, qui durent chacun environ quinze ans : le Consulat (1799-1804), dirigé par Bonaparte, Premier consul ; le Premier Empire (1804-1814, puis les Cent-Jours en 1815), sous Napoléon Ier ; la Restauration (1814-1830), avec Louis XVIII puis Charles X ; la monarchie de Juillet (1830-1848), sous Louis-Philippe Ier. Le fil rouge de la période est une question : que garder de la Révolution ?",
+    "section": "les-regimes"
+  },
+  {
+    "id": "5m7yd5",
+    "type": "explication",
+    "consigne": "Napoléon, restaurateur ou fossoyeur de la Révolution ? Explique ce qu’il confisque de l’héritage révolutionnaire et ce qu’il en garde.",
+    "attendus": [
+      "Démocratie autoritaire : suffrage universel et pouvoir personnel, avec des plébiscites",
+      "Censure (4 journaux à Paris) et candidature officielle",
+      "Il garde l’égalité devant la loi, la souveraineté nationale et la propriété (Code civil, 1804)",
+      "Le Code civil maintient la domination du père, du mari et du patron"
+    ],
+    "corrige": "Napoléon est d’abord un homme de l’ordre qui confisque la liberté politique : sa Constitution habille un pouvoir personnel. C’est une démocratie autoritaire, qui associe le suffrage universel à un pouvoir personnel approuvé par des plébiscites, des votes par oui ou non ; la censure ne laisse que quatre journaux à Paris, et la candidature officielle permet à l’administration de choisir et de favoriser ses candidats. Mais il est aussi un homme de la Révolution : il en garde l’égalité devant la loi, la souveraineté nationale et la propriété, inscrites dans le Code civil de 1804, diffusé en Europe. Ce Code garde pourtant la domination du père, du mari et du patron.",
+    "section": "seance-6-napoleon-1799-1815"
+  },
+  {
+    "id": "wxrcik",
+    "type": "analyse",
+    "consigne": "Goethe voit en Napoléon « un demi-dieu ». À quelle image de Napoléon cette formule appartient-elle ? Nuance-la à l’aide du bilan que fait le cours.",
+    "attendus": [
+      "Elle appartient à la légende dorée de Napoléon",
+      "Une légende noire s’y oppose, dès 1814",
+      "Bilan du cours : l’ordre au prix de la liberté"
+    ],
+    "corrige": "En faisant de Napoléon « un demi-dieu », Goethe participe à la légende dorée de l’empereur. Mais une légende noire s’y oppose dès 1814. Le bilan du cours invite à nuancer : Napoléon apporte l’ordre, mais au prix de la liberté, et son empire, qui a compté 130 départements et placé sa famille sur les trônes, s’effondre après la Russie (1812).",
+    "section": "seance-6-napoleon-1799-1815"
+  },
+  {
+    "id": "h636d7",
+    "type": "explication",
+    "consigne": "Explique comment les vainqueurs réunis au Congrès de Vienne (1814-1815) réorganisent l’Europe après Napoléon : principes, carte et alliances.",
+    "attendus": [
+      "Légitimité dynastique : le trône revient à la famille d’avant la Révolution (les Bourbons en France)",
+      "Équilibre des puissances : aucun État ne doit dominer les autres",
+      "États tampons autour de la France : Pays-Bas avec la Belgique, Suisse, Savoie et Nice",
+      "Sainte-Alliance (26 septembre 1815 : Russie, Autriche, Prusse), contre les révolutions"
+    ],
+    "corrige": "Les vainqueurs, l’Autriche, la Prusse, la Russie et le Royaume-Uni, redessinent l’Europe sans les peuples ; la figure centrale du Congrès est Metternich. Ils appliquent deux principes : la légitimité dynastique, qui rend le trône aux familles d’avant la Révolution (les Bourbons en France, Ferdinand VII en Espagne, Pie VII à Rome), et l’équilibre des puissances, selon lequel aucun État ne doit dominer les autres. Sur la carte, des États tampons entourent la France (les Pays-Bas avec la Belgique, la Suisse, la Savoie et Nice), tandis que la Russie, la Prusse et l’Autriche sont agrandies. Enfin, la Sainte-Alliance, pacte chrétien conclu le 26 septembre 1815 entre la Russie, l’Autriche et la Prusse, est dirigée contre les révolutions ; le Royaume-Uni s’y ajoute dans la Quadruple-Alliance, en novembre 1815.",
+    "section": "seance-7-le-congres-de-vienne-1814-1815"
+  },
+  {
+    "id": "pot6h3",
+    "type": "explication",
+    "consigne": "Explique comment les idées nationales et libérales progressent en Europe entre 1815 et 1830, en t’appuyant sur l’exemple de la Grèce.",
+    "attendus": [
+      "Nation, liberté et souveraineté vont ensemble : une force de progrès, pas encore le nationalisme",
+      "Les idées circulent par les cafés, les universités, la presse, les sociétés secrètes (carbonari) et le romantisme",
+      "Grèce : massacre de Chio par les Ottomans (1822), qui indigne l’Europe (comités philhellènes)"
+    ],
+    "corrige": "Entre 1815 et 1830, la nation, la liberté et la souveraineté vont ensemble : le mouvement des nationalités, volonté d’un peuple d’avoir son État, est une force de progrès, et non encore le nationalisme de la fin du XIXe siècle. Ces idées circulent par les cafés, les universités, la presse, les sociétés secrètes comme les carbonari, et le romantisme. Des révolutions éclatent en 1820-1821 : l’Autriche intervient en Italie, la France en Espagne. En Grèce, le massacre de Chio par les Ottomans (1822) provoque l’indignation de l’Europe, avec Delacroix (1824), Hugo, Byron et les comités philhellènes, qui soutiennent la cause grecque. L’ordre de Vienne se fissure.",
+    "section": "seance-8-l-eveil-des-nationalites-1815-1830"
+  },
+  {
+    "id": "ze1v44",
+    "type": "explication",
+    "consigne": "Explique les causes et le déroulement de la révolution de juillet 1830, puis présente le régime qui en sort.",
+    "attendus": [
+      "Virage ultra de Charles X (roi en 1824) : milliard des émigrés (1825), ministère Polignac (1829)",
+      "Ordonnances de Saint-Cloud : presse suspendue, Chambre dissoute, vote restreint",
+      "Trois Glorieuses (27-29 juillet 1830) : la bourgeoisie et le peuple contre la noblesse",
+      "Louis-Philippe, « roi des Français » : régime bourgeois, suffrage toujours censitaire"
+    ],
+    "corrige": "Devenu roi en 1824, Charles X opère un virage ultra : milliard des émigrés en 1825 (les émigrés sont les nobles partis pendant la Révolution, dont les biens ont été confisqués), puis ministère Polignac en 1829. En juillet 1830, les ordonnances de Saint-Cloud, décisions du roi seul, suspendent la presse, dissolvent la Chambre et restreignent le vote. Elles déclenchent les Trois Glorieuses, du 27 au 29 juillet 1830, où la bourgeoisie et le peuple s’opposent à la noblesse. Il en sort la monarchie de Juillet : Louis-Philippe devient « roi des Français », dans un régime bourgeois où le suffrage reste censitaire, avec Guizot.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  },
+  {
+    "id": "mvskql",
+    "type": "restitution",
+    "consigne": "Définis la Charte de 1814 et le suffrage censitaire, et montre en quoi la Charte est un compromis.",
+    "attendus": [
+      "Charte : texte accordé par le roi, et non constitution votée",
+      "Un compromis avec 1789, car le retour à avant 1789 est impossible",
+      "Suffrage censitaire : seuls votent ceux qui paient assez d’impôt (environ 100 000 électeurs)"
+    ],
+    "corrige": "La Charte de 1814 est un texte accordé par le roi Louis XVIII : ce n’est pas une constitution votée par un parlement. Comme un retour à la situation d’avant 1789 est impossible, elle est un compromis avec 1789. Sous la Restauration, il y a deux chambres : les pairs, nommés par le roi, et les députés, élus au suffrage censitaire, où seuls votent ceux qui paient assez d’impôt, soit environ 100 000 électeurs.",
+    "section": "seance-9-restauration-et-trois-glorieuses-1814-1848"
+  }
+]

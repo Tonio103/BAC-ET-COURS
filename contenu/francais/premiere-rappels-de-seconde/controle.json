@@ -1,0 +1,98 @@
+[
+  {
+    "id": "v3m0ve",
+    "type": "restitution",
+    "consigne": "Cite les quatre objets d’étude du programme de français de seconde, en donnant pour chacun la période qui lui est associée.",
+    "attendus": [
+      "La poésie, du Moyen Âge au XVIIIe siècle",
+      "La littérature d’idées et la presse, du XIXe au XXIe siècle",
+      "Le roman et le récit, du XVIIIe au XXIe siècle",
+      "Le théâtre, du XVIIe au XXIe siècle"
+    ],
+    "corrige": "Le programme de seconde compte quatre objets d’étude, chacun associé à une période large : la poésie du Moyen Âge au XVIIIe siècle ; la littérature d’idées et la presse du XIXe au XXIe siècle ; le roman et le récit du XVIIIe au XXIe siècle ; le théâtre du XVIIe au XXIe siècle. Ils donnent des repères sur les formes, les genres et les grandes périodes de l’histoire littéraire, pour approfondir en première.",
+    "section": "les-quatre-objets-d-etude"
+  },
+  {
+    "id": "6lamyg",
+    "type": "restitution",
+    "consigne": "Présente l’objet d’étude consacré à la poésie en seconde : son objectif, son corpus et les mouvements cités par le programme.",
+    "attendus": [
+      "Objectif : situer la poésie dans son histoire (continuités, évolutions, ruptures), en restant sensible aux émotions du poème",
+      "Corpus : des textes réunis autour d’un thème ou d’une forme, et la lecture cursive d’au moins un recueil ou une section de recueil",
+      "Mouvements : la fin’amor, l’Humanisme, la Pléiade, la préciosité, le classicisme"
+    ],
+    "corrige": "L’étude de la poésie du Moyen Âge au XVIIIe siècle vise à situer la poésie dans son histoire, avec ses continuités, ses évolutions et ses ruptures, tout en restant sensible aux émotions du poème. Le corpus réunit des textes autour d’un thème ou d’une forme poétique, avec la lecture cursive d’au moins un recueil ou une section de recueil. Le programme cite plusieurs mouvements : la fin’amor, l’Humanisme, la Pléiade, la préciosité et le classicisme.",
+    "section": "la-poesie-du-moyen-age-au-xviiie-siecle"
+  },
+  {
+    "id": "arfbuy",
+    "type": "restitution",
+    "consigne": "Présente l’objet d’étude « la littérature d’idées et la presse » : son objectif, ce que l’on dégage d’une argumentation, et les trois genres de discours cités par le programme.",
+    "attendus": [
+      "Objectif : former le jugement et l’esprit critique",
+      "On dégage la visée d’une argumentation et ses présupposés, et on la relie à un courant de pensée",
+      "Les trois genres de discours : épidictique, judiciaire, délibératif"
+    ],
+    "corrige": "Cet objet d’étude vise à former le jugement et l’esprit critique. Face à une argumentation, on en dégage la visée et les présupposés, et on la relie à un courant de pensée. Les textes peuvent prendre des formes très diverses (chanson ou poème à visée argumentative, récit, roman, discours, article, essai, plaidoirie), et le corpus est un groupement de textes autour d’un débat d’idées, qui intègre la presse et les médias. Le programme cite trois genres de discours : épidictique, judiciaire et délibératif.",
+    "section": "la-litterature-d-idees-et-la-presse-du-xixe-au-xxie-siecle"
+  },
+  {
+    "id": "ye8fbb",
+    "type": "explication",
+    "consigne": "Explique pourquoi l’étude du théâtre en seconde tient compte de la représentation, et dans quels contextes on situe une pièce.",
+    "attendus": [
+      "Le théâtre est un art du spectacle : on tient compte de la représentation et de la mise en scène",
+      "Au moins trois éléments de mise en scène : direction d’acteurs, costumes, accessoires, décors, lumière, son",
+      "On situe la pièce dans le contexte de sa création et de sa réception, et dans l’histoire du genre"
+    ],
+    "corrige": "Le programme rappelle que le théâtre est un art du spectacle : on étudie donc une pièce en tenant compte de sa représentation et de sa mise en scène, c’est-à-dire de la direction d’acteurs, des costumes, des accessoires, des décors, de la lumière et du son. L’étude vise aussi à enrichir la culture théâtrale : on situe la pièce dans le contexte de sa création et de sa réception, et dans l’histoire du genre.",
+    "section": "le-theatre-du-xviie-au-xxie-siecle"
+  },
+  {
+    "id": "ug31d5",
+    "type": "restitution",
+    "consigne": "Qu’est-ce qu’une phrase complexe ? Définis les trois façons dont ses propositions peuvent être reliées.",
+    "attendus": [
+      "Juxtaposition : par un signe de ponctuation (virgule, point-virgule, deux-points)",
+      "Coordination : par une conjonction de coordination (mais, ou, et, donc, or, ni, car)",
+      "Subordination : une proposition subordonnée dépend d’une proposition principale"
+    ],
+    "corrige": "Une phrase complexe contient plusieurs propositions, qui peuvent être reliées de trois façons. Par juxtaposition, elles sont séparées par un signe de ponctuation : virgule, point-virgule ou deux-points. Par coordination, elles sont reliées par une conjonction de coordination : mais, ou, et, donc, or, ni, car. Par subordination, une proposition subordonnée dépend d’une proposition principale. Au lycée, on étudie aussi le sens de ces liens : cause, conséquence, opposition, etc.",
+    "section": "la-phrase-complexe"
+  },
+  {
+    "id": "bqu8e5",
+    "type": "explication",
+    "consigne": "Explique ce qui distingue une subordonnée relative d’une subordonnée conjonctive.",
+    "attendus": [
+      "Relative : introduite par un pronom relatif, elle complète un nom, son antécédent, et le pronom a une fonction dans la relative",
+      "Conjonctive : introduite par une conjonction de subordination ; « que » conjonctif n’a aucune fonction dans la subordonnée"
+    ],
+    "corrige": "La subordonnée relative commence par un pronom relatif (qui, que, quoi, dont, où, lequel, auquel, duquel…) : elle complète un nom, son antécédent, et le pronom relatif a une fonction dans la relative. La subordonnée conjonctive commence par une conjonction de subordination (que, quand, parce que, si…) : le mot « que » conjonctif n’a aucune fonction dans la subordonnée.",
+    "section": "relative-ou-conjonctive"
+  },
+  {
+    "id": "jolslk",
+    "type": "application",
+    "consigne": "Dans « Le livre que je lis » et dans « Je pense que tu as raison », donne la nature de chaque subordonnée et justifie ta réponse par le rôle de « que ».",
+    "attendus": [
+      "« Le livre que je lis » : relative, car « que » remplace « le livre » et il est complément d’objet de « lis »",
+      "« Je pense que tu as raison » : conjonctive, car « que » ne remplace rien"
+    ],
+    "corrige": "Dans « Le livre que je lis », la subordonnée est relative : « que » est un pronom relatif qui remplace son antécédent, « le livre », et il est complément d’objet de « lis ». Dans « Je pense que tu as raison », la subordonnée est conjonctive : « que » est une conjonction de subordination, qui ne remplace rien et n’a aucune fonction dans la subordonnée.",
+    "section": "relative-ou-conjonctive"
+  },
+  {
+    "id": "cwg04p",
+    "type": "restitution",
+    "consigne": "Quels points de grammaire le programme demande-t-il de travailler dès la seconde, et lesquels sont étudiés en première ?",
+    "attendus": [
+      "Les accords dans le groupe nominal et entre le sujet et le verbe",
+      "Le verbe : valeurs temporelles, aspectuelles, modales, et concordance des temps",
+      "Les relations au sein de la phrase complexe et la syntaxe des subordonnées relatives",
+      "En première : les subordonnées circonstancielles, l’interrogation et la négation"
+    ],
+    "corrige": "Dès la seconde, le programme demande de travailler les accords dans le groupe nominal et entre le sujet et le verbe ; le verbe, avec ses valeurs temporelles, aspectuelles et modales, et la concordance des temps ; les relations au sein de la phrase complexe ; la syntaxe des propositions subordonnées relatives. Les subordonnées circonstancielles, l’interrogation et la négation sont étudiées en première.",
+    "section": "les-points-de-grammaire-de-seconde"
+  }
+]

@@ -1,0 +1,99 @@
+[
+  {
+    "id": "ba8eem",
+    "type": "restitution",
+    "consigne": "Formule la problématique de l’analyse, puis explique ce que la référence à Aristote permet de conclure sur ceux qui servent.",
+    "attendus": [
+      "Problématique : comment La Boétie montre-t-il que la servitude, d’abord imposée par la force, devient une seconde nature sous l’effet de l’habitude et de l’éducation ?",
+      "Aristote : on devient vertueux par la nature, l’habitude et la raison",
+      "Si les hommes servent, c’est qu’ils n’utilisent pas leur raison"
+    ],
+    "corrige": "Le passage part d’un paradoxe : comment un peuple nombreux et naturellement libre accepte-t-il de servir un seul homme ? La force ne suffit pas, et le premier argument est l’habitude. D’où la problématique : comment La Boétie montre-t-il que la servitude, d’abord imposée par la force, devient une seconde nature sous l’effet de l’habitude et de l’éducation ? Selon Aristote (*La Politique*, livre VII), on devient vertueux par la nature, l’habitude et la raison : si les hommes servent, c’est donc qu’ils n’utilisent pas leur raison.",
+    "section": "l-essentiel"
+  },
+  {
+    "id": "4jkgkg",
+    "type": "analyse",
+    "consigne": "Dans les lignes 1 à 6, analyse la concession « il est vrai » et l’opposition entre « ceux qui viennent ensuite » et « leurs prédécesseurs » : comment la contrainte devient-elle servitude ?",
+    "attendus": [
+      "Concession « il est vrai », cause « parce que […] force » et voix passive (« contraint », « vaincu ») : l’origine de la domination est violente",
+      "Deux générations : ceux qui sont soumis par la force, puis ceux qui naissent dans la servitude",
+      "La tyrannie s’installe quand une génération née dans la servitude prend le relais"
+    ],
+    "corrige": "La phrase, construite autour de « mais », énonce une vérité générale (« on », présent, pluriels, tournures impersonnelles). La concession « il est vrai », la cause « parce que […] force » et la voix passive (« contraint », « vaincu », avec « force » pour complément d’agent) reconnaissent que l’origine de la domination est violente. Mais La Boétie distingue deux générations : ceux qui sont soumis par la force, et « ceux qui viennent ensuite », nés dans la servitude, opposés à « leurs prédécesseurs ». La tyrannie s’installe quand cette génération née dans la servitude prend le relais. Machiavel opposait de même le prince nouveau, qui prend le pouvoir par la force, au prince héréditaire, soutenu par l’habitude, les lois et les institutions.",
+    "section": "l-habitude-transforme-la-contrainte-en-servitude-l-1-6"
+  },
+  {
+    "id": "qgpk0q",
+    "type": "analyse",
+    "consigne": "Analyse l’exemple de l’héritier « si prodigue », « si négligent » : quels procédés, et que montre-t-il du rapport des hommes à leurs biens et à leur liberté ?",
+    "attendus": [
+      "Hyperboles « si prodigue », « si négligent »",
+      "Vocabulaire juridique (« registre », « vérifier », « droit de sa succession ») : l’héritier vérifie pourtant ses droits",
+      "L’homme défend ses biens mais pas sa liberté : la cupidité serait-elle plus forte que la liberté ?"
+    ],
+    "corrige": "Le passage suit un mouvement concessif inversé : d’abord l’objection (« pourtant »), puis l’idée reçue (« mais »). L’héritier est décrit par des hyperboles, « si prodigue », « si négligent », et pourtant il vérifie ses droits, comme le montre le vocabulaire juridique (« registre », « vérifier », « droit de sa succession »). L’exemple montre que l’homme défend ses biens mais pas sa liberté : la cupidité serait-elle plus forte que la liberté ?",
+    "section": "biens-materiels-contre-liberte-l-7-13"
+  },
+  {
+    "id": "jzzro7",
+    "type": "analyse",
+    "consigne": "Dans « apprendre à avaler et à trouver doux le venin de la servitude », explique comment La Boétie détourne l’exemple de Mithridate, et analyse l’effet des verbes « trouver » et « apprendre ».",
+    "attendus": [
+      "Mithridate s’habituait au poison pour s’immuniser : La Boétie détourne l’image vers la servitude",
+      "« trouver doux » : la servitude devient agréable, donc plus dangereuse ; elle reste mortelle sans qu’on en ait conscience",
+      "« apprendre » : la servitude est une mauvaise pédagogue"
+    ],
+    "corrige": "Mithridate, roi du Pont, s’habituait au poison pour s’immuniser. La Boétie détourne cette image : on apprend « à avaler et à trouver doux le venin de la servitude ». Avec « trouver », l’adjectif « doux » montre que la servitude devient agréable, donc plus dangereuse : elle reste mortelle, mais on n’en a plus conscience. Le verbe « apprendre » fait de la servitude une mauvaise pédagogue. Dans ce mouvement, la personnification de l’habitude et les hyperboles de la totalité (« en toute chose », « à son plus haut point ») en font une force autonome.",
+    "section": "biens-materiels-contre-liberte-l-7-13"
+  },
+  {
+    "id": "2x9y9x",
+    "type": "analyse",
+    "consigne": "Analyse la concession « On ne peut nier que la nature ait une influence sur nous », puis « mais il faut avouer » : quel rapport entre la nature et l’habitude La Boétie établit-il ?",
+    "attendus": [
+      "La concession reconnaît l’influence de la nature, personnifiée et inégalitaire (« bien nés ou mal nés »)",
+      "« mais il faut avouer » et le comparatif « moins de pouvoir… que » : l’habitude l’emporte sur la nature",
+      "« l’habitude nous fait toujours à sa façon » : l’image du sculpteur, un processus inévitable"
+    ],
+    "corrige": "La concession « On ne peut nier que la nature ait une influence sur nous » reconnaît le rôle de la nature, personnifiée, qui agit à la place de Dieu ; elle est inégalitaire (« bien nés ou mal nés »), d’où le rôle correcteur de la justice et de l’éducation. Mais la tournure impersonnelle de contrainte « mais il faut avouer » et le comparatif « moins de pouvoir… que » montrent que l’habitude l’emporte. « L’habitude nous fait toujours à sa façon » donne l’image d’un sculpteur, et « toujours », « quoi qu’il en soit », « si bon soit-il » montrent que ce processus est inévitable.",
+    "section": "l-education-plus-forte-que-la-nature-l-14-25"
+  },
+  {
+    "id": "x9u5jf",
+    "type": "analyse",
+    "consigne": "Explique la métaphore horticole de l’extrait : que représentent le jardinier et la greffe, et que montrent les exemples des germes et des herbes ?",
+    "attendus": [
+      "Le jardinier est le maître, la greffe est l’éducation",
+      "Les germes qui « dégénèrent, tombent et s’anéantissent » : la nature est fragile",
+      "Les herbes (« à tel endroit » / « ailleurs ») : les comportements dépendent du lieu"
+    ],
+    "corrige": "La métaphore horticole est un lieu commun humaniste (Érasme, Rabelais, Pseudo-Plutarque) : le jardinier est le maître, la greffe est l’éducation. Le rythme ternaire « dégénèrent, tombent et s’anéantissent » et les expressions « si maigres », « le moindre choc » montrent que la nature des germes est fragile. Chez les arbres fruitiers, la greffe oppose le « fruit naturel » aux « fruits étrangers » : cette image d’habitude, d’ordinaire positive, produit ici le désir de servitude. Pour les herbes, la nature (« leur propriété ») fait face au milieu (« le gel, le temps, le terrain ou la main du jardinier ») : « à tel endroit » / « ailleurs », les comportements dépendent du lieu.",
+    "section": "l-education-plus-forte-que-la-nature-l-14-25"
+  },
+  {
+    "id": "sa1ij6",
+    "type": "analyse",
+    "consigne": "Analyse l’opposition entre les Vénitiens, « cette poignée de gens », et les sujets de « celui que nous appelons Grand Sultan », jusqu’à la chute « sortant d’une cité d’hommes, il est entré dans un parc de bêtes ».",
+    "attendus": [
+      "« cette poignée de gens » : atténuation, un petit peuple libre face à un grand empire",
+      "Le refus du maître (« roi de tous », « le plus mauvais d’entre eux ») : La Boétie ne distingue pas roi et tyran",
+      "La périphrase « celui que nous appelons Grand Sultan » : distance critique face à un pouvoir absolu",
+      "La chute est une métaphore de la déshumanisation : même nature, éducations différentes"
+    ],
+    "corrige": "La Boétie passe de la théorie à un exemple concret contemporain : l’expérience confirme la théorie. « Cette poignée de gens » est une atténuation : un petit peuple libre face à un grand empire, comme David face à Goliath. Le portrait des Vénitiens procède par accumulation (« nés et élevés », « éduqués et formés ») ; leur refus du maître (« roi de tous », « le plus mauvais d’entre eux ») montre que La Boétie ne distingue pas roi et tyran, et le polyptote « librement » / « liberté » parcourt ce portrait. Cette Venise est idéalisée : c’est en réalité une oligarchie. À l’inverse, la périphrase « celui que nous appelons Grand Sultan » marque une distance critique face à un pouvoir absolu, dont les sujets « ne veulent être nés que pour le servir ». La chute, « sortant d’une cité d’hommes, il est entré dans un parc de bêtes », est une métaphore de la déshumanisation : même nature, éducations différentes.",
+    "section": "venitiens-et-ottomans-l-26-35"
+  },
+  {
+    "id": "yu72r6",
+    "type": "explication",
+    "consigne": "Retrace le raisonnement progressif de l’extrait, puis formule son idée centrale et ce qu’elle laisse espérer de l’éducation.",
+    "attendus": [
+      "La force soumet une première génération, l’habitude rend la servitude volontaire, l’éducation transforme la nature, Venise et les Ottomans le prouvent",
+      "Idée centrale : la servitude n’est pas une fatalité naturelle, elle est apprise, transmise et intériorisée",
+      "Une bonne éducation pourrait libérer les hommes : la confiance humaniste dans l’éducation"
+    ],
+    "corrige": "Le raisonnement est progressif : la force soumet une première génération, l’habitude rend ensuite la servitude volontaire, l’éducation transforme la nature, et l’exemple de Venise et des Ottomans le prouve. L’idée centrale est que la servitude n’est pas une fatalité naturelle : elle est apprise, transmise et intériorisée, et le « venin » devient « doux ». Mais une bonne éducation pourrait libérer les hommes : c’est la confiance humaniste dans l’éducation.",
+    "section": "conclusion"
+  }
+]

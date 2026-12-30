@@ -1,0 +1,98 @@
+[
+  {
+    "id": "no5zyw",
+    "type": "application",
+    "consigne": "Résous l’inéquation $-2x + 6 > 0$ en détaillant chaque étape, puis donne l’ensemble des solutions sous forme d’intervalle.",
+    "attendus": [
+      "On retranche 6 : $-2x > -6$",
+      "On divise par $-2$, nombre strictement négatif : le sens de l’inégalité change",
+      "$x < 3$",
+      "Solutions : $]-\\infty\\,;3[$"
+    ],
+    "corrige": "On retranche 6 aux deux membres : $-2x > -6$. On divise ensuite par $-2$, qui est strictement négatif, ce qui change le sens de l’inégalité : $x < 3$. Les solutions sont les $x$ de $]-\\infty\\,;3[$ : le crochet est tourné vers l’extérieur en 3, qui n’est pas compris, et il est toujours ouvert du côté de $-\\infty$.",
+    "section": "equations-et-inequations"
+  },
+  {
+    "id": "lx2xbi",
+    "type": "application",
+    "consigne": "Factorise $x^2 - 9$ en précisant l’identité remarquable utilisée, puis résous l’équation $x^2 - 9 = 0$ avec la règle du produit nul.",
+    "attendus": [
+      "Identité $(a + b)(a - b) = a^2 - b^2$, avec $a = x$ et $b = 3$ : $x^2 - 9 = (x + 3)(x - 3)$",
+      "Produit nul : $x + 3 = 0$ ou $x - 3 = 0$",
+      "Solutions : $-3$ et $3$"
+    ],
+    "corrige": "On écrit $x^2 - 9 = x^2 - 3^2$ et on utilise l’identité $(a + b)(a - b) = a^2 - b^2$ dans le sens de la factorisation, avec $a = x$ et $b = 3$ : $x^2 - 9 = (x + 3)(x - 3)$. L’équation devient $(x + 3)(x - 3) = 0$, qui équivaut, d’après la règle du produit nul, à $x + 3 = 0$ ou $x - 3 = 0$. Les solutions sont donc $-3$ et $3$.",
+    "section": "identites-remarquables"
+  },
+  {
+    "id": "n4f20b",
+    "type": "application",
+    "consigne": "Calcule $\\sqrt{9 + 16}$, puis $\\sqrt{9} + \\sqrt{16}$. Peut-on écrire $\\sqrt{a + b} = \\sqrt{a} + \\sqrt{b}$ ? Justifie.",
+    "attendus": [
+      "$\\sqrt{9 + 16} = \\sqrt{25} = 5$",
+      "$\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$",
+      "Non : pour $a$ et $b$ strictement positifs, $\\sqrt{a + b} < \\sqrt{a} + \\sqrt{b}$"
+    ],
+    "corrige": "$\\sqrt{9 + 16} = \\sqrt{25} = 5$, alors que $\\sqrt{9} + \\sqrt{16} = 3 + 4 = 7$. Les deux résultats sont différents : $\\sqrt{a + b}$ n’est pas égal à $\\sqrt{a} + \\sqrt{b}$. Pour $a$ et $b$ strictement positifs, on a même $\\sqrt{a + b} < \\sqrt{a} + \\sqrt{b}$.",
+    "section": "puissances-et-racines-carrees"
+  },
+  {
+    "id": "lw8rpo",
+    "type": "application",
+    "consigne": "Calcule 40 % de 50 %, en nommant la règle utilisée pour une partie d’une partie.",
+    "attendus": [
+      "Pour une partie d’une partie, on multiplie les proportions",
+      "$0{,}4 \\times 0{,}5 = 0{,}2$, soit 20 %"
+    ],
+    "corrige": "Pour une partie d’une partie, on multiplie les proportions : 40 % de 50 % font $0{,}4 \\times 0{,}5 = 0{,}2$, soit 20 %.",
+    "section": "proportions-et-evolutions"
+  },
+  {
+    "id": "vmm8pm",
+    "type": "application",
+    "consigne": "Un prix subit une hausse de 20 % suivie d’une baisse de 20 %. Calcule le coefficient multiplicateur global en détaillant, puis interprète le résultat.",
+    "attendus": [
+      "Coefficients multiplicateurs : 1,2 pour la hausse, 0,8 pour la baisse",
+      "Évolutions successives, on multiplie : $1{,}2 \\times 0{,}8 = 0{,}96$",
+      "Baisse globale de 4 % : on ne revient pas au prix de départ"
+    ],
+    "corrige": "Le coefficient multiplicateur vaut $CM = 1 + t$ : $1 + 0{,}2 = 1{,}2$ pour la hausse de 20 %, et $1 + (-0{,}2) = 0{,}8$ pour la baisse de 20 %. Pour des évolutions successives, on multiplie les coefficients multiplicateurs : $1{,}2 \\times 0{,}8 = 0{,}96$. Or $0{,}96 = 1 - 0{,}04$ : c’est une baisse globale de 4 %, et non un retour au prix de départ.",
+    "section": "proportions-et-evolutions"
+  },
+  {
+    "id": "q1460v",
+    "type": "restitution",
+    "consigne": "Donne la formule du déterminant de $\\vec{u}\\,(x\\,;y)$ et $\\vec{v}\\,(x'\\,;y')$, le critère de colinéarité qui l’utilise, et deux usages de ce critère en géométrie.",
+    "attendus": [
+      "$\\det(\\vec{u}, \\vec{v}) = xy' - x'y$",
+      "$\\vec{u}$ et $\\vec{v}$ sont colinéaires si et seulement si ce déterminant est nul",
+      "Il sert à montrer que des points sont alignés ou que des droites sont parallèles"
+    ],
+    "corrige": "Le déterminant de $\\vec{u}\\,(x\\,;y)$ et $\\vec{v}\\,(x'\\,;y')$ est $\\det(\\vec{u}, \\vec{v}) = xy' - x'y$. Les deux vecteurs sont colinéaires si et seulement si ce déterminant est nul. Ce critère sert à montrer que des points sont alignés ou que des droites sont parallèles.",
+    "section": "vecteurs"
+  },
+  {
+    "id": "bzztbq",
+    "type": "restitution",
+    "consigne": "Énonce les trois règles qui permettent d’utiliser un arbre pondéré.",
+    "attendus": [
+      "Les branches issues d’un même nœud ont une somme égale à 1",
+      "La probabilité d’un chemin est le produit des probabilités de ses branches",
+      "La probabilité d’un événement est la somme des probabilités des chemins qui y mènent"
+    ],
+    "corrige": "Sur chaque branche, on écrit la probabilité, et les branches issues d’un même nœud ont une somme égale à 1. La probabilité d’un chemin est le produit des probabilités de ses branches. La probabilité d’un événement est la somme des probabilités des chemins qui y mènent.",
+    "section": "probabilites"
+  },
+  {
+    "id": "cdniw5",
+    "type": "explication",
+    "consigne": "Donne la formule de $P_A(B)$, puis explique, avec l’exemple du test et de la maladie du cours, pourquoi il ne faut pas confondre $P_A(B)$ et $P_B(A)$.",
+    "attendus": [
+      "$P_A(B) = \\dfrac{P(A \\cap B)}{P(A)}$, avec $P(A) \\neq 0$",
+      "$P_A(B)$ est la probabilité de $B$ sachant $A$, $P_B(A)$ celle de $A$ sachant $B$",
+      "« Positif au test sachant qu’on est malade » n’est pas « malade sachant qu’on est positif »"
+    ],
+    "corrige": "La probabilité de $B$ sachant $A$, avec $P(A) \\neq 0$, est $P_A(B) = \\dfrac{P(A \\cap B)}{P(A)}$. $P_B(A)$ est la probabilité de $A$ sachant $B$ : ce n’est pas la même probabilité. Par exemple, la probabilité d’être positif au test sachant qu’on est malade n’est pas la probabilité d’être malade sachant qu’on est positif.",
+    "section": "probabilites"
+  }
+]

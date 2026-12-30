@@ -1,0 +1,90 @@
+[
+  {
+    "id": "org1qe",
+    "type": "restitution",
+    "consigne": "Donne l’expression vectorielle de la force gravitationnelle $\\vec{F}_{2/1}$ exercée par le corps 2 sur le corps 1, en précisant la signification et l’unité de chaque grandeur, ainsi que la valeur de la constante qui y apparaît.",
+    "attendus": [
+      "$\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$",
+      "$F_{2/1}$ en newton (N) ; $m_1$ et $m_2$, masses des corps 1 et 2, en kilogramme (kg)",
+      "$d$ : distance entre les centres de gravité des deux corps, en mètre (m)",
+      "$G$ : constante de gravitation universelle, $6{,}67 \\times 10^{-11}\\ \\text{N.m}^2.\\text{kg}^{-2}$",
+      "$\\vec{u}$ : vecteur unitaire dirigé de 1 vers 2"
+    ],
+    "corrige": "$\\vec{F}_{2/1} = G\\,\\dfrac{m_1 m_2}{d^2}\\,\\vec{u}$, où $F_{2/1}$ est la valeur de la force, en newton (N) ; $m_1$ et $m_2$ les masses des corps 1 et 2, en kilogramme (kg) ; $d$ la distance qui sépare les centres de gravité des deux corps, en mètre (m) ; $G = 6{,}67 \\times 10^{-11}\\ \\text{N.m}^2.\\text{kg}^{-2}$ la constante de gravitation universelle ; $\\vec{u}$ le vecteur unitaire dirigé de 1 vers 2. Cette force est attractive, et la force exercée par le corps 1 sur le corps 2 vaut $\\vec{F}_{1/2} = -\\vec{F}_{2/1}$.",
+    "section": "la-force-d-interaction-gravitationnelle-et-les-masses"
+  },
+  {
+    "id": "759aph",
+    "type": "explication",
+    "consigne": "À partir de la loi de Coulomb, $\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$, avec $\\vec{u}$ le vecteur unitaire orienté de 1 vers 2, explique pourquoi deux charges de même signe se repoussent et deux charges de signes contraires s’attirent.",
+    "attendus": [
+      "Même signe : $q_1 q_2 > 0$, donc $\\vec{F}_{2/1}$ est de sens opposé à $\\vec{u}$",
+      "$\\vec{F}_{2/1}$, appliquée en $q_1$, est alors dirigée à l’opposé de $q_2$ : répulsion",
+      "Signes contraires : $q_1 q_2 < 0$, donc $\\vec{F}_{2/1}$ est dans le sens de $\\vec{u}$, vers $q_2$ : attraction",
+      "$\\vec{F}_{1/2} = -\\vec{F}_{2/1}$ : la force exercée sur $q_2$ a la même valeur et le sens opposé"
+    ],
+    "corrige": "Dans $\\vec{F}_{2/1} = -k\\,\\dfrac{q_1 q_2}{d^2}\\,\\vec{u}$, $k$ et $d^2$ sont positifs : le sens de $\\vec{F}_{2/1}$ dépend du signe du produit $q_1 q_2$. Si les charges sont de même signe, $q_1 q_2 > 0$ : $\\vec{F}_{2/1}$ est de sens opposé à $\\vec{u}$ ; appliquée en $q_1$, elle est dirigée à l’opposé de $q_2$ : c’est une répulsion. Si les charges sont de signes contraires, $q_1 q_2 < 0$ : $\\vec{F}_{2/1}$ est dans le sens de $\\vec{u}$, donc dirigée vers $q_2$ : c’est une attraction. Dans les deux cas, la force exercée par le corps 1 sur le corps 2 est $\\vec{F}_{1/2} = -\\vec{F}_{2/1}$.",
+    "section": "la-force-d-interaction-electrique-et-les-charges-electriques"
+  },
+  {
+    "id": "ufqh2k",
+    "type": "explication",
+    "consigne": "Compare l’interaction gravitationnelle et l’interaction électrostatique : donne leurs analogies et leurs différences.",
+    "attendus": [
+      "Analogies : variation en $1/d^2$ et portée illimitée",
+      "Analogie : force dirigée selon la droite qui relie les centres des deux corps",
+      "Différence : l’interaction gravitationnelle concerne la masse des corps, l’interaction électrostatique leur charge",
+      "Différence : l’interaction gravitationnelle est toujours attractive, l’interaction électrostatique est attractive ou répulsive",
+      "Différence : influence à l’échelle astronomique pour la gravitation, à l’échelle atomique et humaine pour l’interaction électrostatique"
+    ],
+    "corrige": "Les deux interactions varient en $1/d^2$, ont une portée illimitée et sont dirigées selon la droite qui relie les centres des deux corps. En revanche, l’interaction gravitationnelle concerne la masse des corps, est toujours attractive et a une influence à l’échelle astronomique ; l’interaction électrostatique concerne la charge des corps, est attractive ou répulsive et a une influence à l’échelle atomique et humaine.",
+    "section": "comparaisons-des-deux-interactions"
+  },
+  {
+    "id": "2ofpqw",
+    "type": "application",
+    "consigne": "Un corps de masse $m$ est placé au voisinage de la surface de la Terre, de masse $M_T$ et de rayon $R_T$ : la distance entre les centres des deux corps vaut alors $R_T$. À partir de l’expression de la force gravitationnelle et de la relation entre force et champ gravitationnel, retrouve l’expression du champ de pesanteur $\\vec{g}$.",
+    "attendus": [
+      "Force exercée par la Terre sur le corps : $\\vec{F} = G\\,\\dfrac{M_T\\,m}{R_T^2}\\,\\vec{u}$, avec $\\vec{u}$ dirigé vers la Terre, verticalement vers le bas",
+      "Relation entre force et champ : $\\vec{F} = m\\,\\vec{g}$, donc $\\vec{g} = \\dfrac{\\vec{F}}{m}$",
+      "La masse $m$ se simplifie : $\\vec{g} = G\\,\\dfrac{M_T}{R_T^2}\\,\\vec{u}$"
+    ],
+    "corrige": "La Terre exerce sur le corps la force gravitationnelle $\\vec{F}_{T/\\text{corps}} = G\\,\\dfrac{M_T\\,m}{R_T^2}\\,\\vec{u}$, où $\\vec{u}$ est le vecteur unitaire dirigé du corps vers la Terre, c’est-à-dire verticalement vers le bas. Le corps est placé dans le champ gravitationnel de la Terre, le champ de pesanteur : $\\vec{F}_{T/\\text{corps}} = m\\,\\vec{g}$. Donc $\\vec{g} = \\dfrac{\\vec{F}_{T/\\text{corps}}}{m} = G\\,\\dfrac{M_T}{R_T^2}\\,\\vec{u}$.",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "4udtck",
+    "type": "application",
+    "consigne": "Un électron, de charge $-e$, est placé dans une zone où règne un champ électrostatique $\\vec{E}$. À l’aide de la relation entre force et champ électrostatiques, exprime la force $\\vec{F}$ qu’il subit, compare son sens à celui de $\\vec{E}$ et donne sa valeur.",
+    "attendus": [
+      "$\\vec{F} = q\\,\\vec{E}$ avec $q = -e$, soit $\\vec{F} = -e\\,\\vec{E}$",
+      "$\\vec{F}$ a la même direction que $\\vec{E}$ et le sens opposé, car $-e < 0$",
+      "Valeur : $F = |-e| \\times E = e \\times E$"
+    ],
+    "corrige": "Une charge $q$ placée dans un champ électrostatique $\\vec{E}$ subit la force électrostatique $\\vec{F} = q\\,\\vec{E}$. Pour l’électron, $q = -e$, donc $\\vec{F} = -e\\,\\vec{E}$. Comme $-e$ est négatif, $\\vec{F}$ a la même direction que $\\vec{E}$ mais le sens opposé. Sa valeur est $F = |-e| \\times E = e \\times E$.",
+    "section": "champ-electrostatique"
+  },
+  {
+    "id": "78inpq",
+    "type": "restitution",
+    "consigne": "Définis les lignes de champ, puis décris les lignes du champ gravitationnel autour de la Terre et dans une petite zone au voisinage de sa surface.",
+    "attendus": [
+      "Courbes tangentes aux vecteurs du champ, orientées dans le même sens que le champ",
+      "Autour de la Terre : des droites qui convergent vers son centre, orientées vers elle",
+      "Dans une petite zone près de la surface (champ de pesanteur) : des lignes parallèles, verticales, dirigées vers le bas"
+    ],
+    "corrige": "Les lignes de champ sont les courbes tangentes aux vecteurs du champ ; elles sont orientées dans le même sens que le champ. Autour de la Terre, les lignes du champ gravitationnel sont des droites qui convergent vers son centre et sont orientées vers elle. Dans une petite zone au voisinage de la surface, où l’on parle de champ de pesanteur, elles sont parallèles, verticales et dirigées vers le bas.",
+    "section": "champ-gravitationnel"
+  },
+  {
+    "id": "0ag25t",
+    "type": "explication",
+    "consigne": "On observe les lignes de champ électrostatique autour d’une charge. Explique comment leur sens permet de savoir si la charge est positive ou négative.",
+    "attendus": [
+      "Si les lignes partent de la charge, elle est positive",
+      "Si les lignes arrivent sur la charge, elle est négative"
+    ],
+    "corrige": "Le sens des lignes de champ électrostatique dépend du signe de la charge qui crée le champ. Autour d’une charge positive, les lignes de champ partent de la charge ; autour d’une charge négative, elles arrivent sur la charge. Il suffit donc de regarder si les flèches s’éloignent de la charge (positive) ou vont vers elle (négative).",
+    "section": "champ-electrostatique"
+  }
+]

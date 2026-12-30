@@ -1,0 +1,99 @@
+[
+  {
+    "id": "kokbi6",
+    "type": "restitution",
+    "consigne": "Énonce les trois principes de la théorie cellulaire, puis indique quelle observation, à partir des années 1870, a appuyé le troisième.",
+    "attendus": [
+      "Tout organisme vivant est composé d’une ou de plusieurs cellules",
+      "La cellule est l’unité de structure et de fonction du vivant",
+      "Toute cellule provient d’une autre cellule, par division cellulaire",
+      "Walter Flemming observe la division des cellules, la mitose"
+    ],
+    "corrige": "D’après la théorie cellulaire, tout organisme vivant est composé d’une ou de plusieurs cellules ; la cellule est l’unité de structure et de fonction du vivant ; toute cellule provient d’une autre cellule, par division cellulaire (« omnis cellula e cellula », énoncé par Virchow en 1855). À partir des années 1870, Walter Flemming observe la division des cellules, la mitose, ce qui appuie ce troisième principe.",
+    "section": "la-theorie-cellulaire"
+  },
+  {
+    "id": "p2mpp7",
+    "type": "explication",
+    "consigne": "Montre que les observations de Hooke et de Leeuwenhoek, au XVIIe siècle, ne suffisaient pas à établir que la cellule est l’unité de base du vivant.",
+    "attendus": [
+      "Hooke ne voyait que des parois : les cellules du liège sont mortes et vidées de leur contenu",
+      "Leeuwenhoek observe en 1674 les premières cellules vivantes (protozoaires, spermatozoïdes)",
+      "L’idée que la cellule est l’unité de base de tous les êtres vivants ne s’impose qu’au XIXe siècle"
+    ],
+    "corrige": "Robert Hooke nomme « cellules » les cavités qu’il observe dans le liège, mais il n’en voit que les parois : ces cellules sont mortes et vidées de leur contenu. En 1674, Antoni van Leeuwenhoek observe pour la première fois des cellules vivantes, par exemple des protozoaires dans l’eau douce et des spermatozoïdes. Mais ni l’un ni l’autre n’a pu établir que la cellule est l’unité de base de tous les êtres vivants : il a fallu observer des structures semblables dans de très nombreux organismes, et cette idée ne s’impose qu’au XIXe siècle.",
+    "section": "le-microscope-optique"
+  },
+  {
+    "id": "y3th54",
+    "type": "explication",
+    "consigne": "Explique ce que le microscope électronique, mis au point dans les années 1930, a apporté à l’étude de la cellule, en distinguant le MET et le MEB.",
+    "attendus": [
+      "Il utilise un faisceau d’électrons au lieu de la lumière visible",
+      "MET : le faisceau traverse une coupe très fine ; MEB : il observe la surface de l’échantillon",
+      "Le MET a permis d’explorer l’ultrastructure des cellules, en particulier leurs organites"
+    ],
+    "corrige": "Le microscope électronique utilise un faisceau d’électrons au lieu de la lumière visible. Le microscope électronique à transmission (MET) fait passer ce faisceau à travers une coupe très fine de l’échantillon ; le microscope électronique à balayage (MEB) en observe la surface. Le MET a permis d’explorer l’intérieur des cellules, leur ultrastructure, en particulier leurs organites, et de comprendre le lien entre l’échelle des molécules et celle de la cellule.",
+    "section": "le-microscope-electronique"
+  },
+  {
+    "id": "f5vwya",
+    "type": "restitution",
+    "consigne": "D’après le programme, qu’est-ce que la cellule ? Précise le rôle de la membrane plasmique et les deux façons dont les substances la traversent.",
+    "attendus": [
+      "Un milieu réactionnel aqueux séparé de l’extérieur par la membrane plasmique, qui contrôle les échanges",
+      "Diffusion passive, ou transport actif, qui demande une protéine de transport et de l’énergie"
+    ],
+    "corrige": "D’après le programme, la cellule, unité fondamentale du vivant, est un milieu réactionnel aqueux séparé de l’extérieur par la membrane plasmique. Cette membrane sépare le contenu de la cellule de l’extérieur tout en permettant des échanges contrôlés : elle laisse passer ou non certaines molécules et certains ions. Les passages se font par diffusion passive, ou par transport actif, qui demande une protéine de transport et de l’énergie.",
+    "section": "une-frontiere-avec-l-exterieur"
+  },
+  {
+    "id": "ljnxdc",
+    "type": "explication",
+    "consigne": "En partant de la structure d’un phospholipide, explique comment les phospholipides s’organisent dans la membrane plasmique, et pourquoi.",
+    "attendus": [
+      "Le phospholipide est amphiphile : tête (groupement phosphate) hydrophile, queues (acides gras) hydrophobes",
+      "Dans l’eau, les phospholipides cachent leurs parties hydrophobes ; or l’intérieur et l’extérieur de la cellule sont deux milieux aqueux",
+      "Bicouche lipidique : têtes hydrophiles tournées vers l’eau de chaque côté, queues hydrophobes au milieu"
+    ],
+    "corrige": "Un phospholipide est une molécule amphiphile : sa tête, le groupement phosphate, est hydrophile, et ses queues, formées d’acides gras, sont hydrophobes. Dans l’eau, les phospholipides se regroupent en cachant leurs parties hydrophobes. Comme l’intérieur et l’extérieur de la cellule sont deux milieux aqueux, ils s’organisent en une double couche, la bicouche lipidique : les têtes hydrophiles sont tournées vers l’eau de chaque côté, les queues hydrophobes sont au milieu.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "r10e2a",
+    "type": "application",
+    "consigne": "Une protéine transmembranaire possède une partie hydrophobe et deux parties hydrophiles. En t’appuyant sur l’organisation de la bicouche lipidique, indique où se place chacune de ces parties et justifie.",
+    "attendus": [
+      "La partie hydrophobe est enchâssée dans la bicouche",
+      "Les deux parties hydrophiles sont de part et d’autre, l’une à l’extérieur, l’autre à l’intérieur de la cellule, au contact de l’eau",
+      "Justification : la structure de la membrane est stabilisée par le caractère hydrophile ou hydrophobe des parties de ses molécules"
+    ],
+    "corrige": "La partie hydrophobe de la protéine, qui fuit le contact avec l’eau, est enchâssée dans la bicouche, dont le milieu est occupé par les queues hydrophobes des phospholipides. Ses deux parties hydrophiles, qui restent au contact de l’eau, sont de part et d’autre : l’une à l’extérieur, l’autre à l’intérieur de la cellule, deux milieux aqueux. La structure de la membrane est ainsi stabilisée par le caractère hydrophile ou hydrophobe des différentes parties de ses molécules.",
+    "section": "des-lipides-et-des-proteines"
+  },
+  {
+    "id": "dypbdp",
+    "type": "explication",
+    "consigne": "Décris les mouvements des constituants de la membrane qui justifient l’expression « mosaïque fluide », puis l’effet de la température sur cette fluidité.",
+    "attendus": [
+      "Constituants en mouvement permanent : les phospholipides tournent sur eux-mêmes, se déplacent dans leur couche et passent d’une couche à l’autre (flip-flop)",
+      "Les protéines se déplacent moins, car elles peuvent être retenues par d’autres structures",
+      "Quand la température augmente, la membrane devient plus fluide"
+    ],
+    "corrige": "Les constituants de la membrane ne sont pas fixés les uns aux autres : ils sont en mouvement permanent, d’où l’expression « mosaïque fluide ». Les phospholipides tournent sur eux-mêmes, se déplacent dans leur couche et peuvent passer d’une couche à l’autre (le « flip-flop »). Les protéines se déplacent moins, car elles peuvent être retenues par d’autres structures. Quand la température augmente, la membrane devient plus fluide.",
+    "section": "une-mosaique-fluide"
+  },
+  {
+    "id": "iambdx",
+    "type": "explication",
+    "consigne": "Explique comment le modèle de membrane de Danielli et Davson (1935) a été remis en cause puis remplacé, et ce que cette histoire montre sur les modèles scientifiques.",
+    "attendus": [
+      "Danielli et Davson : une bicouche de lipides recouverte de protéines sur ses deux faces, que les premières images de Robertson semblaient confirmer",
+      "Les images obtenues par cryofracture semblent montrer des protéines à l’intérieur de la bicouche",
+      "Singer et Nicolson (1972) : la mosaïque fluide, des protéines insérées plus ou moins profondément dans une bicouche fluide",
+      "Un modèle est accepté ou rejeté selon sa capacité à rendre compte des observations, et il peut être révisé"
+    ],
+    "corrige": "En 1935, Danielli et Davson proposent une bicouche de lipides recouverte de protéines sur ses deux faces ; les premières images au microscope électronique, obtenues par Robertson, semblaient confirmer ce modèle. Mais les images obtenues par cryofracture semblent indiquer que des protéines se trouvent à l’intérieur de la bicouche, ce qui le remet en cause. En 1972, Singer et Nicolson proposent la mosaïque fluide : des protéines insérées plus ou moins profondément dans une bicouche fluide, modèle encore affiné depuis (radeaux lipidiques, 1988). Un modèle scientifique est donc accepté ou rejeté selon sa capacité à rendre compte des observations, et il peut être révisé pour intégrer de nouvelles données.",
+    "section": "l-histoire-du-modele-de-la-membrane"
+  }
+]

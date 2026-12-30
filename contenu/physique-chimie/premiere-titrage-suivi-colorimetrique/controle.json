@@ -1,0 +1,108 @@
+[
+  {
+    "id": "shju7l",
+    "type": "restitution",
+    "consigne": "Définis un titrage. Indique ensuite les trois propriétés que doit avoir une réaction pour être utilisée comme réaction de titrage, et le nom donné à cette réaction.",
+    "attendus": [
+      "Titrage : doser une substance en la faisant réagir avec une solution préalablement étalonnée d’une autre substance",
+      "La réaction doit être totale, rapide et unique",
+      "Elle s’appelle la réaction support du titrage"
+    ],
+    "corrige": "Un titrage consiste à doser une substance en la faisant réagir avec une **solution préalablement étalonnée** d’une autre substance. Pour être utilisée comme réaction de titrage, la réaction doit être **totale**, **rapide** et **unique** : on l’appelle la **réaction support du titrage**.",
+    "section": "definition"
+  },
+  {
+    "id": "9810ju",
+    "type": "explication",
+    "consigne": "Décris le dispositif d’un titrage : où place-t-on la solution titrée et la solution titrante ? Explique pourquoi la solution titrante est placée dans une burette graduée.",
+    "attendus": [
+      "Solution titrée (un volume précis) dans un bécher ou un erlenmeyer",
+      "Solution titrante dans une burette graduée, pour connaître à tout moment le volume versé"
+    ],
+    "corrige": "Un volume précis de la solution titrée, qui contient le réactif titré, est placé dans un **bécher** ou un **erlenmeyer**. La solution titrante, de concentration connue, est placée dans une **burette graduée** : on peut ainsi connaître à tout moment le volume de solution versé dans le milieu réactionnel.",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "b9qtfo",
+    "type": "restitution",
+    "consigne": "La mise en œuvre d’un titrage s’accompagne d’incertitudes de mesure. Cite leurs deux origines en précisant ce que chacune désigne ici, puis indique avec quelle verrerie on prélève la solution titrée pour diminuer ces incertitudes.",
+    "attendus": [
+      "Le matériel utilisé : la verrerie de précision",
+      "La méthode : l’appréciation de la lecture des volumes et du changement de couleur",
+      "Prélèvement de la solution titrée avec une pipette jaugée (à un ou deux traits)"
+    ],
+    "corrige": "Les incertitudes de mesure sont liées au **matériel** utilisé, ici la verrerie de précision, et à la **méthode**, ici l’appréciation de la lecture des volumes et du changement de couleur. Pour les diminuer, on prélève l’échantillon de solution titrée avec une **pipette jaugée** à un ou deux traits.",
+    "section": "dispositif-de-titrage"
+  },
+  {
+    "id": "prnprm",
+    "type": "explication",
+    "consigne": "Au cours d’un titrage, on ajoute progressivement le réactif titrant. Explique quel est le réactif limitant avant l’équivalence, ce que devient le réactif titré à l’équivalence, et quel est le réactif limitant après l’équivalence.",
+    "attendus": [
+      "Avant l’équivalence : le réactif titrant est limitant (il réagit jusqu’à disparaître entièrement)",
+      "À l’équivalence : la quantité de matière de réactif titré devient nulle",
+      "Après l’équivalence : le réactif titré est limitant et le titrant s’accumule dans le milieu"
+    ],
+    "corrige": "Avant l’équivalence, le réactif titrant ajouté réagit avec le réactif titré jusqu’à disparaître entièrement : le réactif limitant est le **réactif titrant**, et la quantité de réactif titré diminue sans être nulle. À l’équivalence, la quantité de matière de réactif titré devient **nulle**. Après l’équivalence, le réactif titrant ajouté s’accumule dans le milieu réactionnel : le réactif limitant est le **réactif titré**.",
+    "section": "evolution-des-quantites-de-matiere-des-reactifs-et-des-produits"
+  },
+  {
+    "id": "hk9y52",
+    "type": "analyse",
+    "consigne": "Le graphique du cours donne l’évolution des quantités de matière au cours du titrage du diiode par l’ion thiosulfate, en fonction du volume versé $V$ : $n_{\\text{I}_2}$ diminue jusqu’à 0 à $V = 10$ mL ; $n_{\\text{I}^-}$ et $n_{\\text{S}_4\\text{O}_6^{2-}}$ augmentent jusqu’à 10 mL puis restent constantes ; $n_{\\text{S}_2\\text{O}_3^{2-}}$ reste nulle jusqu’à 10 mL puis augmente. Indique le volume versé à l’équivalence et justifie-le à l’aide des courbes du réactif titré et du réactif titrant.",
+    "attendus": [
+      "Volume versé à l’équivalence : 10 mL",
+      "À 10 mL, $n_{\\text{I}_2}$ devient nulle : le réactif titré (le diiode) a entièrement disparu",
+      "$n_{\\text{S}_2\\text{O}_3^{2-}}$ nulle jusqu’à 10 mL (titrant limitant), puis croissante (il s’accumule) : changement de réactif limitant"
+    ],
+    "corrige": "L’équivalence est atteinte pour un volume versé de **10 mL**. Jusqu’à 10 mL, $n_{\\text{S}_2\\text{O}_3^{2-}}$ reste nulle : l’ion thiosulfate versé réagit entièrement, c’est le réactif limitant. À 10 mL, $n_{\\text{I}_2}$ devient nulle : le diiode, réactif titré, a entièrement disparu. Au-delà, l’ion thiosulfate s’accumule et les quantités de $\\text{I}^-$ et de $\\text{S}_4\\text{O}_6^{2-}$ restent constantes : le réactif limitant est devenu le réactif titré, il y a eu **changement de réactif limitant**.",
+    "section": "evolution-des-quantites-de-matiere-des-reactifs-et-des-produits"
+  },
+  {
+    "id": "a9klxl",
+    "type": "restitution",
+    "consigne": "Définis l’équivalence d’un titrage en précisant dans quelles proportions les réactifs ont été introduits, puis définis le volume versé à l’équivalence.",
+    "attendus": [
+      "Équivalence : état du système chimique pour lequel il y a changement de réactif limitant",
+      "Réactifs introduits dans les proportions stœchiométriques : les deux sont totalement consommés",
+      "Volume versé à l’équivalence $V_E$ : volume de solution titrante ajouté à l’équivalence"
+    ],
+    "corrige": "L’équivalence d’un titrage est l’état du système chimique pour lequel il y a **changement de réactif limitant**. Le réactif titré et le réactif titrant ont alors été introduits dans les **proportions stœchiométriques** de la réaction support du titrage : les deux réactifs sont totalement consommés. Le volume de solution titrante ajouté à l’équivalence s’appelle le **volume versé à l’équivalence**, noté $V_E$.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "1cudvb",
+    "type": "explication",
+    "consigne": "Dans un titrage avec suivi colorimétrique, explique les deux façons de repérer l’équivalence décrites dans le cours.",
+    "attendus": [
+      "Quand l’une des espèces titrée ou titrante est colorée : par le changement de couleur de la solution",
+      "En ajoutant une espèce qui change de couleur à l’équivalence, par exemple un indicateur coloré acido-basique (couleur selon le pH)"
+    ],
+    "corrige": "Dans un titrage colorimétrique, l’équivalence doit être accompagnée d’un changement de couleur du milieu. Si l’une des espèces titrée ou titrante est colorée, on repère l’équivalence par le **changement de couleur de la solution**. On peut aussi ajouter au milieu réactionnel une espèce qui change de couleur au moment de l’équivalence, par exemple un **indicateur coloré acido-basique**, dont la couleur dépend de l’acidité, du pH, de la solution.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "tnh0ft",
+    "type": "application",
+    "consigne": "On titre le diiode contenu dans un échantillon de Bétadine par l’ion thiosulfate. Réaction support du titrage : $\\text{I}_2(\\text{aq}) + 2\\,\\text{S}_2\\text{O}_3^{2-}(\\text{aq}) \\rightarrow 2\\,\\text{I}^-(\\text{aq}) + \\text{S}_4\\text{O}_6^{2-}(\\text{aq})$. En notant $x_E$ l’avancement à l’équivalence, écris les quantités de matière des deux réactifs à l’équivalence en justifiant, puis déduis-en la relation entre $n(\\text{I}_2)_i$ et $n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}$.",
+    "attendus": [
+      "Justification : à l’équivalence, réactifs introduits dans les proportions stœchiométriques (les deux réactifs sont limitants)",
+      "$n(\\text{I}_2)_E = 0 = n(\\text{I}_2)_i - 1 \\times x_E$ et $n(\\text{S}_2\\text{O}_3^{2-})_E = 0 = n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} - 2 \\times x_E$",
+      "$x_E = \\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$"
+    ],
+    "corrige": "À l’équivalence, les réactifs ont été introduits dans les **proportions stœchiométriques** : les deux réactifs sont limitants. Donc $n(\\text{I}_2)_E = 0 = n(\\text{I}_2)_i - 1 \\times x_E$ et $n(\\text{S}_2\\text{O}_3^{2-})_E = 0 = n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} - 2 \\times x_E$. On en déduit $x_E = \\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$, soit $n(\\text{I}_2)_i = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  },
+  {
+    "id": "4zmk0e",
+    "type": "application",
+    "consigne": "Dans le titrage du diiode par l’ion thiosulfate, la solution titrante a une concentration en ions thiosulfate $c_1 = 5{,}00 \\times 10^{-2}\\ \\text{mol.L}^{-1}$, et l’équivalence est atteinte pour $V_E = 16{,}6$ mL de solution titrante versée. Sachant qu’à l’équivalence $n(\\text{I}_2)_i = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$, calcule la quantité de matière initiale de diiode en détaillant.",
+    "attendus": [
+      "$n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} = c_1 V_E$, donc $n(\\text{I}_2)_i = \\dfrac{c_1 V_E}{2}$",
+      "$V_E$ converti en litres : $16{,}6 \\times 10^{-3}$ L",
+      "$n(\\text{I}_2)_i = 4{,}15 \\times 10^{-4}$ mol"
+    ],
+    "corrige": "La quantité de matière d’ions thiosulfate versée à l’équivalence vaut $n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} = c_1 V_E$, donc $n(\\text{I}_2)_i = \\dfrac{c_1 V_E}{2}$. Avec $V_E = 16{,}6 \\times 10^{-3}$ L : $n(\\text{I}_2)_i = \\dfrac{5{,}00 \\times 10^{-2} \\times 16{,}6 \\times 10^{-3}}{2} = 4{,}15 \\times 10^{-4}$ mol.",
+    "section": "definition-et-reperage-de-l-equivalence"
+  }
+]

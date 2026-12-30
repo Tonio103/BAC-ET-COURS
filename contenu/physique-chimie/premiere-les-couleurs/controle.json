@@ -1,0 +1,98 @@
+[
+  {
+    "id": "9q1r86",
+    "type": "restitution",
+    "consigne": "Explique comment on obtient le spectre de la lumière blanche et ce qu’il montre, puis donne les limites du domaine visible indiquées dans ce TP.",
+    "attendus": [
+      "La lumière blanche est décomposée (dispersée) par un prisme ou par un réseau",
+      "Le spectre montre toutes les radiations qui la composent, chacune caractérisée par une longueur d’onde",
+      "Domaine visible : de 380 nm (limite UV) à 750 nm (limite IR)"
+    ],
+    "corrige": "La lumière blanche peut être **décomposée** (dispersée) par un **prisme** ou par un **réseau** : on obtient son spectre, sur lequel apparaissent toutes les radiations qui la composent. Chaque radiation est caractérisée par une **longueur d’onde** ; celles du domaine visible sont comprises entre **380 nm** (limite UV) et **750 nm** (limite IR).",
+    "section": "la-lumiere-blanche"
+  },
+  {
+    "id": "i0u173",
+    "type": "explication",
+    "consigne": "Compare les deux types de cellules photosensibles de la rétine : à quoi les bâtonnets sont-ils sensibles et quelle vision permettent-ils ? Quel est le rôle des cônes, et quelles en sont les trois sortes ?",
+    "attendus": [
+      "Bâtonnets : sensibles à toute radiation visible, avec une très forte sensibilité",
+      "Bâtonnets : vision à très basse luminosité (vision nocturne), mais en noir et blanc",
+      "Cônes : vision des couleurs ; cônes L (rouge), M (vert) et S (bleu)"
+    ],
+    "corrige": "La rétine contient des **bâtonnets** et des **cônes**. Les bâtonnets sont sensibles à toute radiation lumineuse visible et leur sensibilité est très forte : ils permettent une vision à très basse luminosité, comme en vision nocturne, mais en noir et blanc. Les cônes sont responsables de la **vision des couleurs** ; il en existe trois sortes : les cônes L, sensibles au rouge, les cônes M, sensibles au vert, et les cônes S, sensibles au bleu.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "dhc4d9",
+    "type": "explication",
+    "consigne": "Explique comment le cerveau perçoit un objet blanc, puis du jaune, à partir des signaux des cônes. Explique ensuite pourquoi on ne verrait qu’une seule couleur si l’on ne disposait que d’un seul type de cône.",
+    "attendus": [
+      "Blanc : les trois types de cônes sont excités de la même manière et le cerveau combine les trois informations",
+      "Jaune : signal d’égale intensité des cônes verts et rouges, mais pas des cônes bleus",
+      "Un seul type de cône serait activé quelle que soit la longueur d’onde reçue : une seule couleur"
+    ],
+    "corrige": "Face à un objet blanc, qui émet toutes les radiations du spectre visible, les trois types de cônes (rouges, verts, bleus) sont excités de la même manière et transmettent chacun un signal au cerveau, qui **combine les trois informations** pour « créer » le blanc. Pour le jaune, le cerveau reçoit un signal d’égale intensité des cônes **verts et rouges**, mais pas des cônes bleus. Avec un seul type de cône, celui-ci serait activé quelle que soit la longueur d’onde de la radiation reçue : on ne verrait qu’**une seule couleur**.",
+    "section": "vision-des-couleurs-et-trichromie"
+  },
+  {
+    "id": "wer8sw",
+    "type": "restitution",
+    "consigne": "Définis des couleurs primaires entre elles, puis des couleurs complémentaires. Cite ensuite les trois lumières primaires de la synthèse additive.",
+    "attendus": [
+      "Primaires : aucune ne peut être reproduite par un mélange des autres",
+      "Complémentaires : leur mélange donne un résultat sans dominante colorée (sur l’échelle du noir et du blanc, de gris)",
+      "Lumières primaires : rouge, vert et bleu"
+    ],
+    "corrige": "Des couleurs sont **primaires** entre elles si aucune ne peut être reproduite par un mélange des autres. Deux couleurs sont **complémentaires** si leur mélange peut produire un résultat sans dominante colorée, c’est-à-dire situé sur l’échelle du noir et du blanc (échelle de gris). La synthèse additive crée des lumières colorées à partir de trois lumières primaires : le **rouge**, le **vert** et le **bleu**.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "dkctls",
+    "type": "application",
+    "consigne": "À l’aide du schéma de la synthèse additive du cours (superposition de trois lampes rouge, verte et bleue) et de la définition de deux couleurs complémentaires, montre que la lumière jaune et la lumière bleue sont complémentaires.",
+    "attendus": [
+      "Rouge + vert donne du jaune",
+      "Jaune + bleu revient à superposer rouge, vert et bleu, ce qui donne du blanc",
+      "Le blanc est sans dominante colorée : jaune et bleu sont complémentaires"
+    ],
+    "corrige": "D’après le schéma, la superposition des lumières rouge et verte donne du **jaune**. Superposer du jaune et du bleu revient donc à superposer les trois lumières rouge, verte et bleue, ce qui donne du **blanc**. Le blanc est sans dominante colorée (il est sur l’échelle du noir et du blanc) : d’après la définition, le jaune et le bleu sont **complémentaires**.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "3z68h1",
+    "type": "application",
+    "consigne": "Exercice 1 du cours : chaque pixel d’un écran de smartphone est constitué de trois sous-pixels rouge, vert et bleu, dont l’intensité lumineuse peut varier. Indique quels sous-pixels sont allumés lorsque la lumière produite par l’écran est jaune, et justifie.",
+    "attendus": [
+      "Les sous-pixels rouge et vert sont allumés, le sous-pixel bleu est éteint",
+      "Justification : en synthèse additive, rouge + vert donne du jaune"
+    ],
+    "corrige": "En synthèse additive, la superposition des lumières **rouge** et **verte** donne du jaune. Pour que l’écran produise une lumière jaune, les sous-pixels rouge et vert sont donc allumés, et le sous-pixel bleu est éteint.",
+    "section": "la-synthese-additive"
+  },
+  {
+    "id": "ys3zi8",
+    "type": "explication",
+    "consigne": "Une lumière blanche traverse un filtre magenta puis éclaire un citron ; on recommence avec un filtre bleu. Explique pourquoi le citron paraît rouge dans le premier cas et noir dans le second.",
+    "attendus": [
+      "Filtre magenta : il absorbe V, donc seules R et B éclairent le citron",
+      "Le citron absorbe B et diffuse R : il paraît rouge",
+      "Filtre bleu : il absorbe R et V, donc seule B éclaire le citron",
+      "Le citron absorbe B et ne diffuse aucune lumière : il paraît noir"
+    ],
+    "corrige": "La lumière blanche contient R, V et B. Le filtre magenta **absorbe V** : seules R et B éclairent le citron. Le citron absorbe B et **diffuse R** : il paraît **rouge**. Le filtre bleu **absorbe R et V** : seule B éclaire le citron. Comme le citron absorbe B, il ne diffuse aucune lumière : il paraît **noir**.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-coloree"
+  },
+  {
+    "id": "95ipx8",
+    "type": "application",
+    "consigne": "Exercice 2 du cours : un enfant joue à l’extérieur avec un ballon cyan, éclairé par la lumière blanche (R + V + B). Indique quelles lumières colorées le ballon absorbe et lesquelles il diffuse. L’enfant porte des lunettes de soleil jaunes, qui jouent le rôle de filtre : explique de quelle couleur il perçoit alors le ballon.",
+    "attendus": [
+      "Cyan = vert + bleu : le ballon diffuse V et B et absorbe R",
+      "Les lunettes jaunes absorbent le bleu, comme le filtre jaune du tableau",
+      "Seule la lumière verte atteint l’œil : l’enfant voit le ballon vert"
+    ],
+    "corrige": "En synthèse additive, le cyan correspond au vert et au bleu superposés. Éclairé en lumière blanche (R + V + B), le ballon cyan **absorbe le rouge** et **diffuse le vert et le bleu**. Les lunettes jaunes se comportent comme le filtre jaune du tableau : elles **absorbent le bleu**. De la lumière diffusée par le ballon, seul le vert traverse les lunettes : l’enfant voit le ballon **vert**.",
+    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+  }
+]

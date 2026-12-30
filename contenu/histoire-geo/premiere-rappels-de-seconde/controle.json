@@ -1,0 +1,99 @@
+[
+  {
+    "id": "i08e83",
+    "type": "restitution",
+    "consigne": "Donne les dates-clés par lesquelles le programme marque les quatre grandes périodes de l’histoire, et explique pourquoi ce choix ne va pas de soi.",
+    "attendus": [
+      "476 ; 1453 ou 1492 ; 1789",
+      "On retient 1453 ou 1492 pour le début de l’époque moderne, selon ce qu’on veut mettre en avant",
+      "Il existe d’autres découpages du temps : dynasties, ères, époques, âges, siècles"
+    ],
+    "corrige": "Le programme marque chacune des quatre grandes périodes de l’histoire par une date-clé : 476, 1453 ou 1492, et 1789. Ce choix ne va pas de soi : pour le début de l’époque moderne, on retient 1453 ou 1492, selon ce qu’on veut mettre en avant. Il existe d’ailleurs d’autres façons de découper le temps : les dynasties, les ères, les époques, les âges ou les siècles.",
+    "section": "introduction-la-periodisation"
+  },
+  {
+    "id": "homl9i",
+    "type": "explication",
+    "consigne": "Explique pourquoi l’Antiquité méditerranéenne est présentée comme « le creuset de l’Europe », en comparant Athènes et Rome.",
+    "attendus": [
+      "Athènes associe régime démocratique et empire maritime (Périclès)",
+      "Rome développe un empire territorial immense (principat d’Auguste)",
+      "Dans l’empire romain se mêlent les héritages culturels et religieux de la Méditerranée ; il se christianise sous Constantin"
+    ],
+    "corrige": "L’Antiquité méditerranéenne, qui laisse des empreintes grecques et romaines, est le creuset de l’Europe. Athènes associe un régime démocratique et un empire maritime : c’est le temps de Périclès et de la démocratie athénienne. Rome développe un empire territorial immense, né avec le principat d’Auguste, où se mêlent les héritages culturels et religieux de la Méditerranée ; sous Constantin, cet empire se christianise et se réorganise territorialement.",
+    "section": "le-monde-mediterraneen-empreintes-de-l-antiquite-et-du-moyen-age"
+  },
+  {
+    "id": "v7byjq",
+    "type": "explication",
+    "consigne": "Explique les conséquences de la découverte du « Nouveau Monde » et de l’ouverture atlantique aux XVe et XVIe siècles.",
+    "attendus": [
+      "Les échanges basculent de la Méditerranée vers l’Atlantique : le début d’une forme de mondialisation",
+      "Empires coloniaux et circulation économique entre les Amériques, l’Afrique, l’Asie et l’Europe (l’or et l’argent)",
+      "Le développement de l’esclavage, avec l’économie sucrière des îles portugaises et du Brésil",
+      "Pour les populations des Amériques : conquête, métissage, choc microbien"
+    ],
+    "corrige": "Après 1453 et 1492, les échanges basculent de la Méditerranée vers l’Atlantique : c’est le début d’une forme de mondialisation. Des empires coloniaux se forment, avec des conquistadores, des marchands et des missionnaires, et une circulation économique relie les Amériques, l’Afrique, l’Asie et l’Europe, comme le montrent l’or et l’argent venus des Amériques. L’économie « sucrière » se développe dans les îles portugaises et au Brésil, avec l’esclavage. La connaissance du monde progresse, tandis que le devenir des populations des Amériques est marqué par la conquête, le métissage et le choc microbien.",
+    "section": "xve-xvie-siecles-un-nouveau-rapport-au-monde"
+  },
+  {
+    "id": "6pfaev",
+    "type": "restitution",
+    "consigne": "Présente les mutations de l’Europe à la Renaissance, puis cite des repères du programme, avec leur date quand elle est donnée.",
+    "attendus": [
+      "Une volonté de rompre avec le « Moyen Âge » et de revenir à l’Antiquité",
+      "Imprimerie, nouveau rapport aux textes, vision renouvelée de l’homme, réformes protestante et catholique",
+      "Au moins deux repères : 1508, Michel-Ange et la chapelle Sixtine ; Érasme, prince des humanistes ; 1517, Luther"
+    ],
+    "corrige": "À la Renaissance, une effervescence intellectuelle et artistique veut rompre avec le « Moyen Âge » et revenir à l’Antiquité. Elle s’accompagne de l’imprimerie, d’un nouveau rapport aux textes et d’une vision renouvelée de l’homme, et des réformes protestante et catholique. Le programme retient trois repères : en 1508, Michel-Ange entreprend la fresque de la chapelle Sixtine ; Érasme est le prince des humanistes ; en 1517, Luther ouvre le temps des réformes.",
+    "section": "xve-xvie-siecles-un-nouveau-rapport-au-monde"
+  },
+  {
+    "id": "il9d9c",
+    "type": "explication",
+    "consigne": "Explique comment le modèle britannique s’affirme aux XVIIe et XVIIIe siècles, et quelle influence il exerce.",
+    "attendus": [
+      "Le Parlement affirme ses droits face à la couronne, autour de la révolution de 1688",
+      "Habeas Corpus (1679) et Bill of Rights (1689) : le refus de l’arbitraire royal",
+      "Il inspire les Lumières : Voltaire, *Lettres philosophiques* (1726-1733)",
+      "Les colons américains retournent ces valeurs contre leur métropole et fondent un régime doté d’une constitution écrite"
+    ],
+    "corrige": "Autour de la révolution de 1688, le Parlement affirme ses droits face à la couronne : l’Habeas Corpus (1679) et le Bill of Rights (1689) marquent le refus de l’arbitraire royal. Ce modèle inspire des philosophes des Lumières, comme Voltaire avec les *Lettres philosophiques* ou *Lettres anglaises* (1726-1733). Il inspire ensuite les colons américains, qui retournent les valeurs anglaises contre leur métropole et fondent un régime doté d’une constitution écrite, dont Washington est le premier président. Les principes démocratiques y ont cependant des limites, pour les esclaves et les Indiens d’Amérique.",
+    "section": "l-etat-a-l-epoque-moderne-france-et-angleterre"
+  },
+  {
+    "id": "afwg7e",
+    "type": "restitution",
+    "consigne": "Présente le développement des sciences aux XVIIe et XVIIIe siècles, avec trois repères du programme.",
+    "attendus": [
+      "Essor de l’esprit scientifique au XVIIe siècle : Galilée, symbole de la rupture scientifique",
+      "Diffusion au XVIIIe siècle (*L’Encyclopédie*), avec le rôle de femmes comme Émilie du Châtelet, femme de science",
+      "1712 : machine à vapeur de Thomas Newcomen, aux origines de la « révolution industrielle »"
+    ],
+    "corrige": "L’esprit scientifique connaît un essor au XVIIe siècle : Galilée est le symbole de cette rupture scientifique. Il se diffuse au XVIIIe siècle, par exemple par *L’Encyclopédie*, avec le rôle des physiocrates et celui de femmes dans la vie scientifique et culturelle, comme Émilie du Châtelet, femme de science. De nouvelles techniques apparaissent aux origines de la « révolution industrielle » : en 1712, Thomas Newcomen met au point une machine à vapeur pour pomper l’eau dans les mines.",
+    "section": "dynamiques-et-ruptures-dans-les-societes-des-xviie-et-xviiie-siecles"
+  },
+  {
+    "id": "l4pmbp",
+    "type": "restitution",
+    "consigne": "Définis la notion de transition telle que l’emploie le programme de géographie.",
+    "attendus": [
+      "Une phase de changements majeurs, plutôt que le passage d’un état stable à un autre",
+      "Elle n’a rien de linéaire : ses évolutions peuvent être très diverses selon les contextes"
+    ],
+    "corrige": "D’après le programme, une transition est une phase de changements majeurs, plutôt que le passage d’un état stable à un autre état stable. Elle n’a rien de linéaire et peut déboucher sur des évolutions très diverses selon les contextes. Elle prolonge la notion de développement durable, étudiée au collège.",
+    "section": "la-notion-de-transition"
+  },
+  {
+    "id": "52i3d2",
+    "type": "explication",
+    "consigne": "Montre que l’Afrique australe réunit les grandes questions de géographie de l’année : environnement, développement et mobilités.",
+    "attendus": [
+      "Des milieux très divers, exploités pour leurs ressources, à valoriser et à ménager",
+      "Des transitions rapides et diverses, avec des inégalités et des logiques ségrégatives particulièrement marquées",
+      "Des mobilités complexes (migrations, tourisme) qui créent de nouvelles inégalités"
+    ],
+    "corrige": "Le thème de l’Afrique australe applique à une région les questions de l’année. Pour l’environnement, ses milieux, très divers et exploités pour leurs ressources, sont à valoriser et à ménager. Pour le développement, ces pays inégalement développés connaissent des transitions démographique, économique, urbaine ou environnementale, rapides et diverses, avec des inégalités et des logiques ségrégatives particulièrement marquées. Pour les mobilités, ses territoires sont traversés et remodelés par des mobilités complexes, migrations (exil, transit, installation) et tourisme (écotourisme, safaris), qui créent de nouvelles inégalités.",
+    "section": "l-afrique-australe-un-espace-en-profonde-mutation"
+  }
+]

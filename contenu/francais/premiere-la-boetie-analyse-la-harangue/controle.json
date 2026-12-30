@@ -1,0 +1,99 @@
+[
+  {
+    "id": "o8p241",
+    "type": "restitution",
+    "consigne": "Formule la problématique de l’analyse de ce passage, puis annonce les quatre mouvements du texte.",
+    "attendus": [
+      "Problématique : dans quelle mesure ce texte est-il un réquisitoire paradoxal où l’éloquence humaniste cherche à transformer un peuple passif en agent de son histoire ?",
+      "I. Un appel au réveil des consciences",
+      "II. Un double réquisitoire contre le tyran et le peuple",
+      "III. La résistance passive",
+      "IV. La métaphore médicale et la réflexion pensée comme une enquête"
+    ],
+    "corrige": "Problématique : dans quelle mesure ce texte est-il un réquisitoire paradoxal où l’éloquence humaniste cherche à transformer un peuple passif en agent de son histoire ? Le texte s’ouvre sur un appel au réveil des consciences (l. 1-8), puis développe un double réquisitoire contre le tyran et le peuple. Il propose ensuite une solution, la résistance passive, avant de finir sur la métaphore médicale et une réflexion pensée comme une enquête (l. 29-34).",
+    "section": "plan"
+  },
+  {
+    "id": "taheri",
+    "type": "analyse",
+    "consigne": "Analyse l’apostrophe qui ouvre le texte, « pauvres et misérables peuples insensés », « nations obstinées en votre mal » : quels procédés, et pourquoi parle-t-on d’une *captatio benevolentiae* paradoxale ?",
+    "attendus": [
+      "Apostrophe et périphrases péjoratives",
+      "Adjectifs de compassion (« pauvres », « misérables ») et de moraliste (« insensés », « obstinées » désignent des vices)",
+      "*Captatio benevolentiae* paradoxale : elle capte l’attention sans chercher à plaire"
+    ],
+    "corrige": "L’orateur interpelle directement le peuple par une apostrophe et des périphrases péjoratives. Les adjectifs mêlent la compassion (« pauvres », « misérables ») et le regard du moraliste : « insensés », « obstinées », « aveugles » désignent des vices, et le passage repose sur l’antithèse bien / mal. C’est une *captatio benevolentiae* paradoxale : elle capte l’attention sans chercher à plaire. L’ethos est celui d’un orateur honnête et bienveillant, qui dit une vérité déplaisante pour ouvrir les yeux du peuple.",
+    "section": "un-appel-au-reveil-des-consciences-l-1-8"
+  },
+  {
+    "id": "n07av0",
+    "type": "analyse",
+    "consigne": "Analyse la gradation de la dépossession et la correction « non pas… mais bien » (l. 1-8) : que révèlent-elles de la situation du peuple ?",
+    "attendus": [
+      "Gradation : revenu, champs, maisons, « meubles anciens de vos pères », puis « vos biens, vos familles et vos vies »",
+      "Verbes violents (piller, voler, dépouiller) : la force sans le droit",
+      "Correction : un seul ennemi, le tyran, qui fait de la politique une guerre contre son peuple"
+    ],
+    "corrige": "La gradation va du revenu aux champs, aux maisons et aux « meubles anciens de vos pères », puis jusqu’à « vos biens, vos familles et vos vies ». Les verbes violents (piller, voler, dépouiller) montrent la force sans le droit, et l’ironie (« on dirait que » le bonheur est de vivre « en location ») accompagne cette dépossession. L’argument part de l’intérêt personnel du peuple, pas d’un idéal abstrait : il vise le plus grand nombre. La correction « non pas… mais bien » désigne un seul ennemi, le tyran, qui fait de la politique une guerre contre son peuple ; et, paradoxe, le peuple met son courage au service de cet ennemi.",
+    "section": "un-appel-au-reveil-des-consciences-l-1-8"
+  },
+  {
+    "id": "2jadh8",
+    "type": "analyse",
+    "consigne": "Analyse l’énumération « deux yeux, deux mains, un corps », qui décrit « Celui qui est votre maître », puis les questions rhétoriques qui suivent : comment La Boétie démystifie-t-il le tyran ?",
+    "attendus": [
+      "L’énumération et les tournures restrictives font du maître un homme ordinaire : son caractère sacré est contesté",
+      "Questions rhétoriques de plus en plus longues (style asianiste) : la puissance du tyran vient de ceux qui le servent",
+      "Antithèse « tant d’yeux » / « deux yeux » : c’est le peuple qui rend le tyran omniprésent"
+    ],
+    "corrige": "« Celui qui est votre maître » installe une relation maître / esclave. Mais l’énumération « deux yeux, deux mains, un corps » et les tournures restrictives font de ce maître un homme ordinaire : La Boétie conteste le caractère sacré du roi (sacre, rois thaumaturges). Les questions rhétoriques, de plus en plus longues (style asianiste), montrent que la puissance du tyran vient de ceux qui le servent, et l’antithèse « tant d’yeux » / « deux yeux » révèle que c’est le peuple qui le rend omniprésent.",
+    "section": "un-double-requisitoire-l-9-25"
+  },
+  {
+    "id": "ymsn3q",
+    "type": "analyse",
+    "consigne": "Pourquoi peut-on parler d’un double réquisitoire ? Analyse les attributs « receleurs », « complices », « traîtres », puis les antithèses entre les actes du peuple et le but du tyran.",
+    "attendus": [
+      "Attributs accusateurs en rythme ternaire : le peuple est coupable",
+      "Antithèses entre les actes du peuple (semer, élever, travailler) et le but du tyran (détruire, « luxure », « boucherie ») : il pervertit le sens de leurs actions"
+    ],
+    "corrige": "Le texte accuse à la fois le tyran et le peuple. Les attributs accusateurs « receleurs », « complices », « traîtres », en rythme ternaire, font du peuple un coupable. Les antithèses opposent les actes du peuple (semer, élever, travailler) au but du tyran (détruire, « luxure », « boucherie ») : le tyran pervertit le sens de leurs actions. La période oratoire mène à un climax (« même les bêtes ne… pas »), et les images animales (« bride », « bêtes », « se vautrer ») disent la déchéance de l’homme.",
+    "section": "un-double-requisitoire-l-9-25"
+  },
+  {
+    "id": "wtbc95",
+    "type": "analyse",
+    "consigne": "Analyse la correction « non pas de vous délivrer, mais seulement de le vouloir » et l’injonction « Soyez résolus à ne plus servir » : quelle solution La Boétie propose-t-il, et comment la rend-il convaincante ?",
+    "attendus": [
+      "La correction montre que la volonté suffit",
+      "Impératif et « je » d’un orateur engagé : fonction performative du langage",
+      "On ne pousse pas le tyran, on cesse de le soutenir : la résistance passive"
+    ],
+    "corrige": "L’apodose, courte et surprenante, ouvre un espoir. La correction « non pas de vous délivrer, mais seulement de le vouloir » montre que la volonté suffit. L’impératif « Soyez résolus à ne plus servir » et le « je » d’un orateur engagé donnent au langage une fonction performative. Le futur « verrez » et le présentatif « voilà » annoncent une chute rapide et certaine : on ne pousse pas le tyran, on cesse de le soutenir. L’image du colosse dont le peuple est le socle, qui rappelle la statue aux pieds d’argile du livre de Daniel, montre qu’une puissance redoutable en apparence repose sur une base fragile.",
+    "section": "la-resistance-passive-l-26-28"
+  },
+  {
+    "id": "vnp5gv",
+    "type": "analyse",
+    "consigne": "Dans la dernière partie (l. 29-34), analyse la concession « certes », la métaphore filée de la maladie et l’injonction « Cherchons donc » : comment le ton et la démarche de l’orateur changent-ils ?",
+    "attendus": [
+      "La concession « certes » tempère les espoirs suscités, pour mieux renforcer la thèse ensuite",
+      "Métaphore filée de la maladie (« plaies », « mortel ») : le désir de servitude est une maladie, l’orateur un médecin",
+      "L’exhortation risque d’être inutile : il renonce au style de la harangue pour une posture analytique",
+      "« Cherchons donc » : une démarche rationnelle (logos plutôt que pathos) et prudente, qui associe le lecteur"
+    ],
+    "corrige": "Le ton change : moins de véhémence, une posture plus analytique. Avec « mais » et la concession « certes », l’orateur tempère les espoirs qu’il a suscités : il admet un argument adverse pour mieux renforcer sa thèse ensuite. La métaphore filée de la maladie (« plaies », « mortel ») fait du désir de servitude une maladie et de l’orateur un médecin ; si le mal dure « depuis longtemps », l’exhortation risque d’être inutile, et il renonce au style de la harangue. La métaphore de l’enracinement fait de sa réflexion une enquête sur la cause cachée des symptômes. « Cherchons donc », modalité injonctive avec un « donc » de conséquence, marque une démarche rationnelle (logos plutôt que pathos) et prudente (« si nous pouvons »), qui associe le lecteur.",
+    "section": "la-metaphore-medicale-et-l-enquete-l-29-34"
+  },
+  {
+    "id": "lrnivr",
+    "type": "explication",
+    "consigne": "En conclusion, montre ce que ce discours apporte au lecteur et quels remèdes à la tyrannie il expose.",
+    "attendus": [
+      "Un discours énergique qui révèle une réalité déplaisante et donne au lecteur le désir d’agir",
+      "Les remèdes : la résistance passive et la recherche des causes dans l’Histoire"
+    ],
+    "corrige": "Par les procédés de la harangue (apostrophe, anaphore, gradation, injonctions, questions rhétoriques, antithèses, métaphores, périodes oratoires), ce discours énergique révèle une réalité déplaisante et donne au lecteur le désir d’agir. Il expose les dangers de la tyrannie et ses remèdes : la résistance passive et la recherche des causes dans l’Histoire. C’est un texte humaniste, qui fait l’éloge de la liberté et a foi dans la raison.",
+    "section": "conclusion"
+  }
+]

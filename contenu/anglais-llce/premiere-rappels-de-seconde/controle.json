@@ -1,0 +1,88 @@
+[
+  {
+    "id": "onb1v2",
+    "type": "restitution",
+    "consigne": "Présente l’axe obligatoire du programme de seconde de 2025 : son numéro et son intitulé, ce qu’il étudie, et l’objet d’étude que le programme propose pour lui.",
+    "attendus": [
+      "L’axe 6, « Les pays du Commonwealth : héritages, unité, diversité »",
+      "Des pays qui partagent un patrimoine linguistique et un héritage politique complexe",
+      "Objet d’étude proposé : de l’empire aux indépendances"
+    ],
+    "corrige": "Dans le programme de 2025, cinq des six axes doivent être traités, dont obligatoirement l’axe 6, « Les pays du Commonwealth : héritages, unité, diversité ». Il porte sur des pays qui partagent un patrimoine linguistique et un héritage politique complexe. Le programme propose pour lui l’objet d’étude « de l’empire aux indépendances ».",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "it89zj",
+    "type": "explication",
+    "consigne": "Compare l’organisation des axes culturels de seconde dans le programme de 2019 et dans celui de 2025, et cite les intitulés d’axes que l’on retrouve dans les deux.",
+    "attendus": [
+      "2019 : une thématique, « l’art de vivre ensemble »",
+      "2019 : huit axes, dont au moins six traités",
+      "2025 : six axes, dont cinq à traiter, l’axe 6 étant obligatoire",
+      "Intitulés communs : « Vivre entre générations », « Représentation de soi et rapport à autrui », « Le passé dans le présent »"
+    ],
+    "corrige": "Le programme de 2019 organisait la seconde autour d’une thématique, « l’art de vivre ensemble », en huit axes, dont au moins six étaient traités. Le programme de 2025 propose six axes, dont cinq doivent être traités dans l’année, avec obligatoirement l’axe 6, sur les pays du Commonwealth. Trois intitulés se retrouvent dans les deux programmes : « Vivre entre générations », « Représentation de soi et rapport à autrui » et « Le passé dans le présent ».",
+    "section": "le-programme-de-2019"
+  },
+  {
+    "id": "po3hci",
+    "type": "restitution",
+    "consigne": "Donne l’intitulé des axes 1, 3 et 5 du programme de 2025 et, pour chacun, l’objet d’étude que propose le programme.",
+    "attendus": [
+      "Axe 1, « Représentation de soi et rapport à autrui » : la construction des canons de beauté, des Préraphaélites aux *beauty pageants*",
+      "Axe 3, « Le passé dans le présent » : la culture aborigène dans l’Australie contemporaine",
+      "Axe 5, « Créer et recréer » : l’évolution d’un mythe, le cowboy"
+    ],
+    "corrige": "L’axe 1, « Représentation de soi et rapport à autrui », peut s’étudier à travers la construction des canons de beauté, des Préraphaélites aux *beauty pageants*. L’axe 3, « Le passé dans le présent », à travers la culture aborigène dans l’Australie contemporaine. L’axe 5, « Créer et recréer », à travers l’évolution d’un mythe, le cowboy.",
+    "section": "le-programme-de-2025"
+  },
+  {
+    "id": "fj5g8e",
+    "type": "restitution",
+    "consigne": "Quels niveaux le programme de 2025 vise-t-il en fin de seconde ? Précise l’échelle utilisée et le passage que l’entrée au lycée doit conforter.",
+    "attendus": [
+      "B1+ en langue vivante A",
+      "A2+ en langue vivante B",
+      "Échelle du CECRL, le Cadre européen commun de référence pour les langues",
+      "Le passage du niveau A2 au niveau B1"
+    ],
+    "corrige": "En fin de seconde, le programme de 2025 vise le niveau B1+ en langue vivante A et A2+ en langue vivante B, sur l’échelle du CECRL (Cadre européen commun de référence pour les langues). L’entrée au lycée doit conforter le passage du niveau A2 au niveau B1.",
+    "section": "les-niveaux-vises"
+  },
+  {
+    "id": "ei2gek",
+    "type": "application",
+    "consigne": "Le programme donne ces marqueurs de temps : *two days ago*, *for three years*, *since 2018*. Pour chacun, indique le temps qu’il accompagne et justifie.",
+    "attendus": [
+      "*two days ago* : le prétérit, pour une action datée, coupée du présent",
+      "*for three years* : souvent le *present perfect* ; *for* est suivi d’une durée",
+      "*since 2018* : souvent le *present perfect* ; *since* est suivi d’un point de départ",
+      "Avec *for* et *since* : une action commencée dans le passé qui dure encore"
+    ],
+    "corrige": "*Ago* accompagne le prétérit : *two days ago* situe une action datée, coupée du présent. *For* et *since* accompagnent souvent le *present perfect*, pour une action commencée dans le passé qui dure encore : *for* est suivi d’une durée (*for three years*), *since* d’un point de départ (*since 2018*).",
+    "section": "le-verbe"
+  },
+  {
+    "id": "be2a2r",
+    "type": "application",
+    "consigne": "Dans les phrases du programme *She introduced herself.* et *They enjoyed seeing each other.*, relève le pronom réfléchi et le pronom réciproque.",
+    "attendus": [
+      "Pronom réfléchi : *herself*",
+      "Pronom réciproque : *each other*"
+    ],
+    "corrige": "Dans *She introduced herself.*, *herself* est un pronom réfléchi, de la même famille que *myself, himself, ourselves, themselves*. Dans *They enjoyed seeing each other.*, *each other* est un pronom réciproque.",
+    "section": "le-verbe"
+  },
+  {
+    "id": "0sykq2",
+    "type": "application",
+    "consigne": "Indique ce qu’exprime chacun de ces outils de la phrase cités par le programme : *yet*, *by* + V-ing, *so as to* + base verbale.",
+    "attendus": [
+      "*yet* : l’opposition et la concession",
+      "*by* + V-ing : le moyen",
+      "*so as to* + base verbale : le but"
+    ],
+    "corrige": "*Yet* exprime l’opposition et la concession, comme *but, whereas, however*. *By* + V-ing exprime le moyen. *So as to* + base verbale exprime le but, comme *in order to* + base verbale.",
+    "section": "la-phrase"
+  }
+]
