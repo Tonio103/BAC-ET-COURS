@@ -36,6 +36,6 @@
 - $x(t)$, $y(t)$ : équations horaires du mouvement ; $v_x(t)$, $v_y(t)$ : équations horaires de la vitesse.
 
 :::hors-cours
-- Orthographe : le cours écrit « quelque soit » (« quel que soit »), « suffisamment petite » (« petites ») et « le vecteur position […] est donnée » (« donné »).
+- Orthographe : le polycopié du cours écrit « quelque soit » (« quel que soit »), « suffisamment petite » (« petites ») et « le vecteur position […] est donnée » (« donné ») ; le cours affiché ici est corrigé.
 - Le principe d’inertie est seulement rappelé dans ce cours, sans son énoncé.
 :::

@@ -85,6 +85,6 @@
       "Non totale : $x_f < x_{\\max}$, l’avancement qui aurait été atteint si la transformation avait été totale"
     ],
     "corrige": "Pour une transformation totale, l’avancement final $x_f$ atteint une valeur maximale, notée $x_{\\max}$, qui correspond à l’épuisement d’un ou de plusieurs réactifs, appelés réactifs limitants. Pour une transformation non totale, l’avancement final $x_f$ est inférieur à l’avancement maximal $x_{\\max}$ qui aurait été atteint si la transformation avait été totale.",
-    "section": "iii-transformation-totale-et-non-totale"
+    "section": "transformation-totale-et-non-totale"
   }
 ]

@@ -123,21 +123,21 @@
     "type": "definition",
     "recto": "Système chimique",
     "verso": "Espèces chimiques dont les quantités de matière évoluent d’un état initial vers un état final.",
-    "section": "ii-evolution-d-un-systeme-chimique"
+    "section": "evolution-d-un-systeme-chimique"
   },
   {
     "id": "dwfwcb",
     "type": "definition",
     "recto": "Réaction chimique (dans ce cours)",
     "verso": "L’évolution d’un système chimique de l’état initial vers l’état final.",
-    "section": "ii-evolution-d-un-systeme-chimique"
+    "section": "evolution-d-un-systeme-chimique"
   },
   {
     "id": "ghkaee",
     "type": "notion",
     "recto": "Que deviennent les quantités de réactifs et de produits ?",
     "verso": "Celles des réactifs diminuent, celles des produits augmentent.",
-    "section": "ii-evolution-d-un-systeme-chimique"
+    "section": "evolution-d-un-systeme-chimique"
   },
   {
     "id": "cflv3r",

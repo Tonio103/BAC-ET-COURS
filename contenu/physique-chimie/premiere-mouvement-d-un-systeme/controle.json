@@ -22,7 +22,7 @@
       "Norme : $\\sqrt{0^2 + (-P)^2} = P$"
     ],
     "corrige": "Le poids a une direction verticale, un sens vers le bas, une valeur $P = m\\,g$ et pour origine le point A. Comme il est vertical, sa coordonnée selon $\\vec{i}$, horizontal, est nulle ; comme il est dirigé vers le bas alors que $\\vec{j}$ est dirigé vers le haut, sa coordonnée selon $\\vec{j}$ vaut $-P$ : $\\vec{P}(0\\,;-P)$. Sa norme vaut $\\|\\vec{P}\\| = \\sqrt{0^2 + (-P)^2} = \\sqrt{P^2} = P$.",
-    "section": "ii-forces-et-coordonnees"
+    "section": "forces-et-coordonnees"
   },
   {
     "id": "3b3qs7",

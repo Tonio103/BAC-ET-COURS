@@ -60,28 +60,28 @@
     "type": "notion",
     "recto": "Les quatre caractéristiques d’une force vues en seconde",
     "verso": "La direction, le sens, la norme (ou valeur) et le point d’origine.",
-    "section": "ii-forces-et-coordonnees"
+    "section": "forces-et-coordonnees"
   },
   {
     "id": "ngl6g3",
     "type": "notion",
     "recto": "En première, comment caractérise-t-on plutôt une force ?",
     "verso": "Par ses coordonnées dans un repère orthonormé.",
-    "section": "ii-forces-et-coordonnees"
+    "section": "forces-et-coordonnees"
   },
   {
     "id": "4urn3d",
     "type": "notion",
     "recto": "Caractéristiques du poids d’un objet A de masse m",
     "verso": "Direction verticale, sens vers le bas, valeur $P = m\\,g$, origine A.",
-    "section": "ii-forces-et-coordonnees"
+    "section": "forces-et-coordonnees"
   },
   {
     "id": "663y4t",
     "type": "formule",
     "recto": "Coordonnées du poids, $\\vec{j}$ vers le haut",
     "verso": "$\\vec{P}(0\\,;-P)$",
-    "section": "ii-forces-et-coordonnees"
+    "section": "forces-et-coordonnees"
   },
   {
     "id": "1xcpt2",
