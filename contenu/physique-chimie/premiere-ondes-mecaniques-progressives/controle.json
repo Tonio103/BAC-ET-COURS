@@ -10,7 +10,7 @@
       "Exemples : la houle, les ondes sonores, les ondes sismiques"
     ],
     "corrige": "Une perturbation mécanique est une déformation locale et temporelle de la matière. Elle se propage lorsqu’elle se transmet de proche en proche dans un milieu matériel, grâce aux propriétés élastiques du milieu. Une onde mécanique progressive est la propagation de cette perturbation dans le milieu : la houle, les ondes sonores et les ondes sismiques en sont des exemples.",
-    "section": "i-definitions"
+    "section": "definitions"
   },
   {
     "id": "dm0jod",
@@ -22,7 +22,7 @@
       "Dans le vide, il n’y a pas de milieu matériel : la perturbation ne se propage pas, donc il n’y a pas d’onde mécanique"
     ],
     "corrige": "Après le passage de la perturbation, le milieu revient à son état initial : l’onde ne transporte pas de matière. En revanche, les constituants du milieu subissent un déplacement : ils acquièrent de l’énergie mécanique, qu’ils transmettent à leurs voisins immédiats, ce qui fait que l’onde transporte de l’énergie. Une perturbation mécanique se transmet de proche en proche dans un milieu matériel : dans le vide, elle ne se propage pas, donc il n’y a pas d’onde mécanique.",
-    "section": "i-definitions"
+    "section": "definitions"
   },
   {
     "id": "30fcb4",
@@ -34,7 +34,7 @@
       "Son de la flûte : onde à trois dimensions, car il est entendu dans toutes les directions"
     ],
     "corrige": "Une onde se propage, à partir de la source, dans toutes les directions qui lui sont offertes. La perturbation qui se propage le long d’une corde est une onde à une dimension. Les vaguelettes circulaires se propagent à la surface de l’eau : c’est une onde à deux dimensions. Le son d’une flûte peut être entendu dans toutes les directions : c’est une onde à trois dimensions.",
-    "section": "ii-proprietes"
+    "section": "proprietes"
   },
   {
     "id": "itfajp",
@@ -46,7 +46,7 @@
       "Onde longitudinale : ces directions sont parallèles"
     ],
     "corrige": "On compare la direction du déplacement d’un point du milieu, lors du passage de la perturbation, à la direction de propagation de l’onde. L’onde est transversale si ces deux directions sont perpendiculaires, et longitudinale si elles sont parallèles.",
-    "section": "ii-proprietes"
+    "section": "proprietes"
   },
   {
     "id": "bbavfq",
@@ -59,7 +59,7 @@
       "Unités : $v$ en m.s⁻¹, $\\ell$ en m, $t$ et $t'$ en s"
     ],
     "corrige": "M’ subit la même perturbation que M avec un retard $\\tau$, qui est la durée mise par l’onde pour parcourir la distance MM’ : $\\tau = t' - t$. La célérité est $v = \\dfrac{MM'}{\\tau}$, avec $MM' = \\ell$, donc $v = \\dfrac{\\ell}{t' - t}$, avec $v$ en m.s⁻¹, $\\ell$ en m, $t$ et $t'$ en s.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   },
   {
     "id": "yk30c4",
@@ -72,7 +72,7 @@
       "Air : $3{,}4 \\times 10^{2}$ m.s⁻¹ ; eau : $1{,}5 \\times 10^{3}$ m.s⁻¹ ; acier : $5{,}6 \\times 10^{3}$ m.s⁻¹"
     ],
     "corrige": "La célérité d’une onde est une propriété du milieu de propagation : elle ne dépend pas de la façon dont la source a engendré l’onde, et elle est constante dans un milieu donné, dans des conditions données, pour un même type d’onde. Le tableau du cours le montre : à température ambiante, elle vaut $3{,}4 \\times 10^{2}$ m.s⁻¹ dans l’air, $1{,}5 \\times 10^{3}$ m.s⁻¹ dans l’eau et $5{,}6 \\times 10^{3}$ m.s⁻¹ dans l’acier.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   },
   {
     "id": "u4i2ve",
@@ -84,6 +84,6 @@
       "Référence : le début ou la fin de la perturbation"
     ],
     "corrige": "Quand la perturbation se propage, le milieu peut absorber une partie de l’énergie qu’elle transporte : on dit qu’il y a amortissement, et l’onde est alors modifiée. Pour déterminer la célérité d’une onde amortie, on choisit comme référence le début ou la fin de la perturbation.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   }
 ]

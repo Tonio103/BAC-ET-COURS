@@ -10,7 +10,7 @@
     ],
     "bonneReponse": 1,
     "explication": "La propagation se fait sans transport de matière mais s’accompagne d’un transport d’énergie.",
-    "section": "i-definitions"
+    "section": "definitions"
   },
   {
     "id": "3b63ui",
@@ -23,7 +23,7 @@
     ],
     "bonneReponse": 3,
     "explication": "La perturbation se transmet de proche en proche dans un milieu matériel : dans le vide, elle ne se propage pas.",
-    "section": "i-definitions"
+    "section": "definitions"
   },
   {
     "id": "u9ai2w",
@@ -36,7 +36,7 @@
     ],
     "bonneReponse": 0,
     "explication": "Transversale : perpendiculaire ; longitudinale : parallèle.",
-    "section": "ii-proprietes"
+    "section": "proprietes"
   },
   {
     "id": "j21s9r",
@@ -49,7 +49,7 @@
     ],
     "bonneReponse": 2,
     "explication": "Les vaguelettes circulaires observées à la surface de l’eau illustrent une onde à deux dimensions.",
-    "section": "ii-proprietes"
+    "section": "proprietes"
   },
   {
     "id": "g8xokw",
@@ -62,7 +62,7 @@
     ],
     "bonneReponse": 1,
     "explication": "$v = \\dfrac{MM'}{\\tau}$ : la distance entre M et M’ en m, divisée par le retard $\\tau$ en s, donne $v$ en $\\text{m.s}^{-1}$.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   },
   {
     "id": "6ynj9g",
@@ -75,7 +75,7 @@
     ],
     "bonneReponse": 3,
     "explication": "Elle est une propriété du milieu et ne dépend pas de la source.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   },
   {
     "id": "1iyq5k",
@@ -88,7 +88,7 @@
     ],
     "bonneReponse": 0,
     "explication": "Acier : $5{,}6 \\times 10^{3}$ m.s⁻¹, eau : $1{,}5 \\times 10^{3}$, air : $3{,}4 \\times 10^{2}$.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   },
   {
     "id": "x4vaqt",
@@ -101,6 +101,6 @@
     ],
     "bonneReponse": 2,
     "explication": "L’onde amortie est modifiée : on repère le début ou la fin de la perturbation.",
-    "section": "iii-celerite-et-retard"
+    "section": "celerite-et-retard"
   }
 ]
