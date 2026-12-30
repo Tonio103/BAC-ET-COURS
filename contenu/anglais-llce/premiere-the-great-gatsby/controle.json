@@ -1,0 +1,108 @@
+[
+  {
+    "id": "947oxj",
+    "type": "restitution",
+    "consigne": "Dans l’introduction d’un commentaire, tu dois présenter le roman. Donne l’auteur de *The Great Gatsby*, sa date de publication, le moment et le lieu de l’action, et le narrateur.",
+    "attendus": [
+      "Auteur : F. Scott Fitzgerald",
+      "Publié le 10 avril 1925, chez Scribner’s",
+      "Action à l’été 1922, entre Long Island et New York",
+      "Récit fait par Nick Carraway, témoin et narrateur"
+    ],
+    "corrige": "*The Great Gatsby* est un roman court de F. Scott Fitzgerald, publié chez Scribner’s le 10 avril 1925. L’action se déroule à l’été 1922, entre Long Island et New York, et le récit est fait par Nick Carraway, témoin et narrateur.",
+    "section": "reperes-essentiels"
+  },
+  {
+    "id": "gqowho",
+    "type": "explication",
+    "consigne": "Caractérise la narration du roman avec les termes *first-person, homodiegetic narrator* et *retrospective narration*, et explique ce qu’apporte le récit rétrospectif.",
+    "attendus": [
+      "*First-person, homodiegetic narrator* : Nick est témoin et acteur secondaire de l’histoire, pas le héros",
+      "*Retrospective narration* : Nick écrit après les faits, d’où les anticipations, le ton nostalgique et les jugements finaux"
+    ],
+    "corrige": "Le roman est raconté par Nick Carraway, *first-person, homodiegetic narrator* : narrateur à la première personne, il est témoin et acteur secondaire de l’histoire, mais il n’en est pas le héros. C’est une *retrospective narration* : Nick écrit après les faits, une fois revenu dans le Midwest, d’où les anticipations, le ton nostalgique et les jugements finaux.",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "dbs35t",
+    "type": "explication",
+    "consigne": "Au chapitre 1, Nick affirme : « I'm inclined to reserve all judgements ». Explique pourquoi il faut se méfier de cette affirmation, et ce qu’il faut repérer dans un extrait pour montrer que Nick est peut-être un *unreliable narrator*.",
+    "attendus": [
+      "Il dit réserver ses jugements, mais il juge sans cesse",
+      "Il cache certaines choses et il est fasciné par Gatsby",
+      "Dans l’extrait : les modalisateurs (« I suppose », « possibly », « perhaps »), les récits rapportés et les reconstructions, comme la mort de Gatsby, que Nick n’a pas vue"
+    ],
+    "corrige": "Nick affirme réserver ses jugements et se présente, à la fin du chapitre 3, comme l’une des rares personnes honnêtes qu’il connaisse. Pourtant il juge sans cesse, cache certaines choses et est fasciné par Gatsby : c’est peut-être un *unreliable narrator*. Dans un extrait, il faut repérer les modalisateurs (« I suppose », « possibly », « perhaps »), les récits rapportés par d’autres personnages (Jordan au chapitre 4, Gatsby au chapitre 8) et les reconstructions, comme la mort de Gatsby, que Nick n’a pas vue.",
+    "section": "le-narrateur"
+  },
+  {
+    "id": "yx94cy",
+    "type": "analyse",
+    "consigne": "Analyse cette phrase de Nick (chapitre 2) : « I was within and without, simultaneously enchanted and repelled by the inexhaustible variety of life ». Identifie le procédé et explique ce que la phrase révèle du narrateur.",
+    "attendus": [
+      "Oxymore (*oxymoron*) : « simultaneously enchanted and repelled »",
+      "Avec « within and without », Nick se présente à la fois comme impliqué dans l’histoire et comme témoin",
+      "L’attitude double de Nick envers l’Est : fasciné, puis dégoûté"
+    ],
+    "corrige": "L’expression « simultaneously enchanted and repelled » est un oxymore (*oxymoron*) : elle réunit deux sentiments opposés. Avec « within and without », Nick se présente à la fois comme impliqué dans l’histoire et comme témoin : un narrateur à la première personne qui n’est pas le héros. La phrase traduit son attitude double envers l’Est, qui le fascine puis le dégoûte. Comme Nick, Fitzgerald écrit sur son temps de l’intérieur.",
+    "section": "les-personnages"
+  },
+  {
+    "id": "cgzzq8",
+    "type": "analyse",
+    "consigne": "Au chapitre 7, la voix de Daisy est dite « full of money », avec « the jingle of it, the cymbals' song of it ». Nomme le procédé et explique ce que cette image révèle de l’amour de Gatsby pour Daisy.",
+    "attendus": [
+      "*Synaesthesia* : une image qui mélange les sens (une voix décrite comme de l’argent)",
+      "Gatsby aime ce que Daisy représente (richesse, statut) plus que la Daisy réelle"
+    ],
+    "corrige": "La description relève de l’*imagery and synaesthesia* : une voix, que l’on entend, est décrite comme de l’argent, et les sens se mélangent. Au chapitre 7, Gatsby comprend avec Nick que la voix de Daisy « is full of money » : il n’aime pas la Daisy réelle mais celle de 1917, et ce qu’elle représente, la richesse et le statut.",
+    "section": "le-style"
+  },
+  {
+    "id": "1yca66",
+    "type": "analyse",
+    "consigne": "Analyse la dernière phrase du roman : « So we beat on, boats against the current, borne back ceaselessly into the past. » Identifie un procédé sonore, caractérise le style et explique le sens de l’image finale.",
+    "attendus": [
+      "Allitération (*alliteration*) dans « boats against the current, borne back »",
+      "*Lyrical prose* : une phrase rythmée, avec une image poétique (le motif de l’eau)",
+      "Sens : l’effort vers l’avenir ramène toujours au passé"
+    ],
+    "corrige": "Cette phrase est typique de la *lyrical prose* de Fitzgerald : elle est rythmée, joue sur l’allitération (« boats against the current, borne back ») et termine le roman sur une image poétique. L’image des « boats against the current » clôt le motif de l’eau dans le roman. Elle signifie que l’effort vers l’avenir ramène toujours au passé.",
+    "section": "le-temps-et-le-passe"
+  },
+  {
+    "id": "mvjpvo",
+    "type": "explication",
+    "consigne": "Explique en quoi Gatsby incarne le rêve américain, et montre que le roman présente ce rêve comme corrompu et hors d’atteinte.",
+    "attendus": [
+      "Un *self-made man* : James Gatz, fils de fermiers, devient Jay Gatsby, millionnaire",
+      "Sa fortune vient du crime (Prohibition, Wolfshiem) : le rêve est corrompu par l’argent",
+      "À la fin, son rêve rejoint celui des marins hollandais : un avenir toujours hors d’atteinte"
+    ],
+    "corrige": "Gatsby incarne le *self-made man* : James Gatz, fils de fermiers pauvres, devient Jay Gatsby, millionnaire, et le programme écrit par le jeune James (chapitre 9) rappelle Benjamin Franklin. Mais sa fortune vient du crime, de la contrebande d’alcool sous la Prohibition et de son associé Wolfshiem : le rêve est corrompu par l’argent. À la fin, le rêve de Gatsby rejoint celui des premiers navigateurs hollandais devant « a fresh, green breast of the new world » : l’Amérique entière a rêvé d’un avenir toujours hors d’atteinte.",
+    "section": "the-american-dream"
+  },
+  {
+    "id": "fp46pc",
+    "type": "explication",
+    "consigne": "Explique l’opposition entre East Egg et West Egg, et montre que la frontière de classe est infranchissable dans le roman.",
+    "attendus": [
+      "East Egg : *old money*, la fortune héritée (les Buchanan)",
+      "West Egg : *new money*, la fortune récente et le luxe ostentatoire (Gatsby)",
+      "Gatsby peut acheter une maison, des chemises, des fêtes, mais pas l’appartenance : Daisy retourne à Tom"
+    ],
+    "corrige": "East Egg est le lieu des vieilles fortunes (*old money*) : les Buchanan ont hérité de leur fortune et méprisent West Egg, où Gatsby affiche une fortune récente (*new money*) par un luxe ostentatoire. Les deux lieux sont des presqu’îles jumelles séparées par une baie : même forme, statut opposé. La frontière est infranchissable : Gatsby peut acheter une maison, des chemises, des fêtes, mais pas l’appartenance, et Daisy retourne à Tom.",
+    "section": "argent-et-classes-sociales-old-money-vs-new-money"
+  },
+  {
+    "id": "82lrb3",
+    "type": "analyse",
+    "consigne": "Au chapitre 5, après les retrouvailles avec Daisy, Nick écrit : « the colossal significance of that light had now vanished forever ». Explique ce que symbolise la lumière verte et ce que cette phrase montre du rêve de Gatsby.",
+    "attendus": [
+      "La lumière verte, au bout du ponton de Daisy, symbolise l’espoir, le désir, un futur inaccessible",
+      "Le rêve atteint perd sa magie : la réalité ne peut pas égaler le rêve"
+    ],
+    "corrige": "La lumière verte, au bout du ponton de Daisy, symbolise l’espoir, le désir, un futur inaccessible. Au chapitre 5, une fois que Gatsby a retrouvé Daisy, elle perd son pouvoir magique : le rêve atteint perd sa magie, parce que la réalité ne peut pas égaler le rêve.",
+    "section": "symboles-lieux-et-motifs"
+  }
+]

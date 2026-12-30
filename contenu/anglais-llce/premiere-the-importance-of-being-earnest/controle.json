@@ -1,0 +1,108 @@
+[
+  {
+    "id": "ocktzk",
+    "type": "restitution",
+    "consigne": "Présente *The Importance of Being Earnest* comme dans l’introduction d’un essai : auteur et forme, genre, date et lieu de la création.",
+    "attendus": [
+      "Comédie en trois actes d’Oscar Wilde",
+      "Genre : comédie de mœurs (*comedy of manners*), farce et satire de la haute société victorienne",
+      "Créée le 14 février 1895",
+      "Au St James’s Theatre de Londres"
+    ],
+    "corrige": "*The Importance of Being Earnest* est une comédie en trois actes d’Oscar Wilde : une comédie de mœurs (*comedy of manners*), une farce et une satire de la haute société victorienne. Elle a été créée le 14 février 1895 au St James’s Theatre de Londres, et publiée en 1899.",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "42qtxv",
+    "type": "explication",
+    "consigne": "Explique le jeu de mots du titre, et montre comment le dénouement de la pièce s’en sert.",
+    "attendus": [
+      "*earnest* (adjectif) : sérieux, sincère, honnête, une vertu que les Victoriens mettaient très haut",
+      "*Ernest* est le prénom : aucun « Ernest » de la pièce n’est *earnest*",
+      "À la fin, Jack découvre qu’il s’appelle vraiment Ernest : les listes de l’armée (*Army Lists*) donnent le prénom de son père, Ernest John"
+    ],
+    "corrige": "Le titre joue sur *earnest*, adjectif qui veut dire sérieux, sincère, honnête, une vertu que les Victoriens mettaient très haut, et sur *Ernest*, un prénom. Toute la pièce joue sur l’écart entre les deux : Jack et Algernon mènent une double vie sous le nom d’Ernest, et aucun « Ernest » n’est *earnest*. À la fin, les listes de l’armée (*Army Lists*) révèlent que le père de Jack s’appelait Ernest John : Jack s’appelle donc vraiment Ernest, d’où sa dernière réplique sur « the vital Importance of Being Earnest ».",
+    "section": "reperes-rapides"
+  },
+  {
+    "id": "zg6nxt",
+    "type": "explication",
+    "consigne": "Définis le *Bunburying* et explique en quoi il reflète l’hypocrisie victorienne.",
+    "attendus": [
+      "Un prétexte inventé pour s’éclipser : l’ami malade Bunbury d’Algernon, le frère Ernest de Jack",
+      "La respectabilité n’est qu’un costume : l’idéal d’*earnestness* pousse à afficher une vertu de façade et à vivre une double vie en privé",
+      "On y lit souvent un écho de la double vie de Wilde : c’est une interprétation, pas un fait établi"
+    ],
+    "corrige": "Le *Bunburying* consiste à inventer un prétexte pour s’éclipser : Algernon a inventé « an invaluable permanent invalid called Bunbury », et Jack, à la campagne, un frère débauché, Ernest, pour justifier ses absences. Il montre que la respectabilité est un costume qu’on enlève dès qu’on quitte la ville ou le salon : l’idéal victorien d’*earnestness* pousse à afficher une vertu de façade et à vivre une double vie en privé. On y lit souvent un écho de la double vie de Wilde lui-même, mais c’est une interprétation, pas un fait établi.",
+    "section": "l-hypocrisie-la-double-vie-le-bunburying"
+  },
+  {
+    "id": "79o373",
+    "type": "analyse",
+    "consigne": "À l’acte I, Lady Bracknell refuse que Gwendolen aille « marry into a cloak-room, and form an alliance with a parcel ». Explique la situation, identifie le vocabulaire employé et dis ce qu’il révèle.",
+    "attendus": [
+      "Lady Bracknell a interrogé Jack comme un employeur et appris qu’il a été trouvé dans un sac à main à la gare Victoria",
+      "Le vocabulaire du commerce et des bagages (« cloak-room », « parcel »)",
+      "Le mariage est présenté comme une transaction : la fortune et la naissance comptent, pas l’amour"
+    ],
+    "corrige": "Lady Bracknell parle ainsi à l’acte I, après avoir interrogé Jack comme un employeur (revenus, terres, maison, opinions politiques, parents) et appris qu’il a été trouvé bébé dans un sac à main, au vestiaire de la gare Victoria. Son vocabulaire est celui du commerce et des bagages : Jack est réduit à un « cloak-room » et à un « parcel », son identité à un bagage. Le mariage est une transaction : l’amour compte peu, la fortune et la naissance comptent beaucoup.",
+    "section": "le-mariage-l-argent-et-le-rang"
+  },
+  {
+    "id": "isexw3",
+    "type": "analyse",
+    "consigne": "Algernon déclare : « Divorces are made in Heaven » (acte I). Identifie le procédé et explique ce qu’il montre de sa vision du mariage.",
+    "attendus": [
+      "Inversion (*inversion*) d’une formule connue : « les mariages sont écrits au ciel »",
+      "Le cynisme d’Algernon envers le mariage"
+    ],
+    "corrige": "C’est une inversion : Algernon renverse une formule connue, « les mariages sont écrits au ciel », en mettant les divorces à la place des mariages. Elle montre son cynisme envers le mariage, que l’on retrouve quand il dit que « in married life three is company and two is none » (acte I).",
+    "section": "le-mariage-l-argent-et-le-rang"
+  },
+  {
+    "id": "jkdv8r",
+    "type": "analyse",
+    "consigne": "Gwendolen croit que Jack est « the very soul of truth and honour ». Identifie le procédé à l’œuvre et explique comment il fonctionne.",
+    "attendus": [
+      "Ironie dramatique (*dramatic irony*)",
+      "Le public sait que « Ernest » n’existe pas et que Jack lui ment depuis le début ; Gwendolen, non"
+    ],
+    "corrige": "C’est de l’ironie dramatique (*dramatic irony*) : le public sait que « Ernest » n’existe pas et que Jack ment à Gwendolen depuis le début, alors qu’elle l’ignore. Elle fait donc l’éloge de la sincérité de l’homme même qui la trompe.",
+    "section": "l-hypocrisie-la-double-vie-le-bunburying"
+  },
+  {
+    "id": "f7pakj",
+    "type": "analyse",
+    "consigne": "À l’acte II, deux personnages échangent ces répliques : « My metaphor was drawn from bees » et « I spoke horticulturally. My metaphor was drawn from fruits. » Dis qui prononce chacune, et explique ce que révèlent ces métaphores.",
+    "attendus": [
+      "Les abeilles : Chasuble ; les fruits : Miss Prism",
+      "Un flirt codé : le désir est partout, mais on n’a pas le droit de le dire"
+    ],
+    "corrige": "Chasuble dit « My metaphor was drawn from bees », et Miss Prism « I spoke horticulturally. My metaphor was drawn from fruits. » (et non Chasuble, comme l’écrivent les notes Cliffs). Leur flirt est codé : ils doivent « corriger » leurs métaphores, ce qui montre que le désir est partout, mais qu’on n’a pas le droit de le dire. Wilde se moque ainsi du pasteur, qui prêche la chasteté, et de la gouvernante, dont la morale rigide n’est qu’une façade.",
+    "section": "la-religion-et-la-morale"
+  },
+  {
+    "id": "1bkprq",
+    "type": "explication",
+    "consigne": "Explique le sens du sous-titre *A Trivial Comedy for Serious People*, et illustre-le par une réplique de la pièce.",
+    "attendus": [
+      "Les choses graves (mort, maladie, mariage, religion) sont traitées à la légère",
+      "Les choses futiles (sandwichs, cravates, coiffure) sont traitées avec le plus grand sérieux",
+      "Une réplique pertinente, par exemple Miss Prism sur la mort d’Ernest : « What a lesson for him! I trust he will profit by it. »"
+    ],
+    "corrige": "Le sous-titre résume le renversement au cœur de la pièce : les personnages traitent les choses graves (mort, maladie, mariage, religion) à la légère, et les choses futiles (sandwichs, cravates, coiffure) avec le plus grand sérieux. En apprenant la mort d’Ernest, Miss Prism déclare : « What a lesson for him! I trust he will profit by it. » (acte II). Gwendolen résume cette attitude : « In matters of grave importance, style, not sincerity is the vital thing. » (acte III).",
+    "section": "le-trivial-contre-le-serieux"
+  },
+  {
+    "id": "v8blgj",
+    "type": "explication",
+    "consigne": "Présente les jugements de George Bernard Shaw et de William Archer sur la pièce en 1895, et explique comment leur répondre dans un essai.",
+    "attendus": [
+      "Shaw : la pièce fait rire sans émouvoir",
+      "Archer : un jeu d’esprit pur, qui ne défend aucun principe, ni artistique ni moral",
+      "Réponse : les documents de cours y voient une satire précise de l’hypocrisie victorienne, et la légèreté est justement l’arme de la satire"
+    ],
+    "corrige": "Dans la *Saturday Review*, Shaw reproche à la pièce de faire rire sans émouvoir : pour lui, une comédie doit toucher autant qu’amuser. Dans *The World*, William Archer s’amuse beaucoup, mais se dit désarmé devant une pièce qui ne défend aucun principe, ni artistique ni moral : il y voit un jeu d’esprit pur. Dans un essai, on peut opposer cette lecture d’une farce brillante mais gratuite à celle des documents de cours, une satire précise de l’hypocrisie victorienne, et conclure que la légèreté est justement l’arme de la satire.",
+    "section": "reception-et-critiques"
+  }
+]
