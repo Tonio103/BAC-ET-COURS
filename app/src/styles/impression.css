@@ -79,7 +79,9 @@
     content: none;
   }
   .schema-actions,
-  .indice-defilement {
+  .indice-defilement,
+  .reprise-lecture,
+  .haut-du-cours {
     display: none !important;
   }
   [data-defile] {

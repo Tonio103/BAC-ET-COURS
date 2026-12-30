@@ -7,6 +7,7 @@ import { BarreMaitrise, EtatVide, Segments } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
 import { LienBac } from '../composants/LienBac';
 import { dureeEstimee, maitrise, serie, useCartesDuJour, useJour } from '../etat/calculs';
+import { positionDe } from '../etat/lecture';
 import { formaterDate, formaterEcart, isoVersJour, jourCalendaire } from '../etat/jour';
 import { modifierReglages, useProgression, type FiltreNiveau } from '../etat/progression';
 import { styleMatiere } from '../outils/matiere';
@@ -79,17 +80,21 @@ function BlocReprendre() {
   if (!reprise || !c) return null;
   const m = trouverMatiere(c.matiere);
   const onglet = reprise.onglet in NOMS_ONGLETS ? reprise.onglet : 'fiche';
+  // Cours ou fiche commencés : le lien mène à la partie où l'élève s'était arrêté.
+  const lecture = onglet === 'cours' || onglet === 'fiche' ? positionDe(c.cle, onglet) : null;
+  const adresse = lecture ? `${urlChapitre(c, onglet)}#${encodeURIComponent(lecture.ancre)}` : urlChapitre(c, onglet);
   return (
     <section aria-labelledby="titre-reprendre">
       <h2 id="titre-reprendre" className="intertitre">
         Reprendre
       </h2>
-      <Link to={urlChapitre(c, onglet)} className="bloc bloc-lien avec-matiere" style={styleMatiere(m)}>
+      <Link to={adresse} className="bloc bloc-lien avec-matiere" style={styleMatiere(m)}>
         <IconeMatiere nom={m?.icone ?? ''} taille={24} />
         <span className="bloc-lien-textes">
           <span className="bloc-lien-titre">{c.titre}</span>
           <span className="petit discret">
             {m?.nom} · {NOMS_ONGLETS[onglet as keyof typeof NOMS_ONGLETS]}
+            {lecture && ` · ${lecture.titre}`}
           </span>
         </span>
         <ChevronRight size={20} aria-hidden="true" className="discret" />

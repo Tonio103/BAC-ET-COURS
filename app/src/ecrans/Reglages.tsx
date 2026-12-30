@@ -31,6 +31,7 @@ import {
   type ErreursDate,
 } from '../etat/dates';
 import { formaterDate, formaterEcart, isoVersJour, jourCalendaire } from '../etat/jour';
+import { effacerPositions } from '../etat/lecture';
 import {
   lireProgression,
   modifierReglages,
@@ -492,14 +493,16 @@ function FeuilleReinitialiser({ onFermer, onExporter }: { onFermer: () => void; 
   const avecTextes = Object.keys(useProgression().bac.textes).length > 0;
   const effacer = () => {
     remplacerProgression(progressionReinitialisee(lireProgression()));
+    // Avec le bloc « Reprendre », l'endroit où l'élève en était dans ses cours.
+    effacerPositions();
     annoncer('Progression réinitialisée');
     onFermer();
   };
   return (
     <Feuille titre="Réinitialiser la progression ?" onFermer={onFermer}>
       <p>
-        Les cartes (boîtes et dates de révision), les scores de quiz{avecTextes ? ', l’état de tes textes du bac' : ''} et
-        le calendrier d’activité seront effacés de ce navigateur.
+        Les cartes (boîtes et dates de révision), les scores de quiz{avecTextes ? ', l’état de tes textes du bac' : ''}, le
+        calendrier d’activité et l’endroit où tu en étais dans tes cours seront effacés de ce navigateur.
       </p>
       <p>
         <strong>C’est définitif</strong> : sans fichier exporté, rien ne pourra être récupéré. Les réglages et les dates
