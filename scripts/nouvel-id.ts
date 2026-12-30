@@ -1,4 +1,4 @@
-// npm run id -- 12 : affiche 12 identifiants neufs pour des flashcards ou des questions de quiz.
+// npm run id -- 12 : affiche 12 identifiants neufs pour des flashcards, des questions de quiz ou de mini-contrôle.
 // Six caractères (minuscules et chiffres), tirés au hasard, absents de tout le dépôt.
 // Les identifiants s'écrivent toujours avec ce script, jamais à la main.
 import { randomInt } from 'node:crypto';
@@ -17,7 +17,7 @@ export function identifiantsExistants(dossierContenu: string): Set<string> {
     for (const e of readdirSync(dossier, { withFileTypes: true })) {
       const chemin = path.join(dossier, e.name);
       if (e.isDirectory()) parcourir(chemin);
-      else if (e.name === 'flashcards.json' || e.name === 'quiz.json') {
+      else if (['flashcards.json', 'quiz.json', 'controle.json'].includes(e.name)) {
         for (const m of readFileSync(chemin, 'utf8').matchAll(/"id"\s*:\s*"([^"]*)"/g)) vus.add(m[1]);
       }
     }
