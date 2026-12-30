@@ -664,7 +664,7 @@ function Controle({ adresse }: { adresse: string }) {
         </main>
         <aside className="controle-cote" aria-label={enPassage ? 'Ta copie' : 'Ta correction'}>
           <h2 className="controle-cote-titre">{enPassage ? 'Ta copie' : 'Ta correction'}</h2>
-          {plan(false)}
+          <div className="controle-cote-liste">{plan(false)}</div>
           <button
             type="button"
             className="bouton bouton-secondaire bouton-petit controle-cote-fin"

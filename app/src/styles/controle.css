@@ -777,11 +777,11 @@
   .controle-cote {
     position: sticky;
     top: 16px;
-    display: block;
+    display: flex;
+    flex-direction: column;
     /* Au-dessus du bas de l'écran (boutons Précédente et Suivante), qui reste collé. */
     max-height: calc(100dvh - 200px);
     margin-top: 8px;
-    overflow-y: auto;
     padding: 14px 12px;
     border: 1px solid var(--bordure);
     border-radius: var(--rayon);
@@ -798,7 +798,14 @@
   .controle-bouton-plan {
     display: none;
   }
+  /* Seule la liste défile : le bouton reste visible sous elle. */
+  .controle-cote-liste {
+    flex: 1 1 auto;
+    min-height: 0;
+    overflow-y: auto;
+  }
   .controle-cote-fin {
+    flex: none;
     width: 100%;
     margin-top: 10px;
   }
@@ -827,12 +834,13 @@
   .reviser-controle {
     grid-area: controle;
   }
-  /* Progrès : les notes sous la répartition des cartes. */
+  /* Progrès : les notes juste sous la répartition des cartes. La rangée du
+     milieu, flexible, prend la hauteur qui manque à la colonne de gauche. */
   .progres-grille:has(.progres-controles) {
-    grid-template-rows: auto auto 1fr;
+    grid-template-rows: auto 1fr auto;
     grid-template-areas:
       'matieres boites'
-      'retravailler boites'
+      'matieres notes'
       'retravailler notes';
   }
   .progres-controles {
