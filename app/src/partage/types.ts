@@ -98,6 +98,8 @@ export interface ChapitreIndex {
   aVerifier: number;
   cartes: { id: string; type: TypeCarte }[];
   questions: string[];
+  /** Questions rédigées de mini-contrôle, avec leurs points (un par attendu), pour composer un contrôle sans charger le chapitre. */
+  controle: { id: string; points: number }[];
   photos: PhotoSource[];
   /** Vrai pour le chapitre de démonstration. */
   demo: boolean;

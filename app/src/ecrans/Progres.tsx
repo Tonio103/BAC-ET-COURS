@@ -9,6 +9,7 @@ import { chapitresDe, contenuVide, index, tousLesChapitres } from '../contenu';
 import { ARetravailler } from '../composants/ARetravailler';
 import { BarreMaitrise, EtatVide, Segments } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
+import { NotesControles } from '../composants/MiniControle';
 import { maitrise, serie, useJour } from '../etat/calculs';
 import { estARevoir, INTERVALLES, repartition, type Boite } from '../etat/leitner';
 import {
@@ -336,6 +337,7 @@ export function Progres() {
             <ParMatiere niveau={niveau} />
             <RepartitionBoites niveau={niveau} />
             <ARetravailler niveau={niveau} className="progres-retravailler" />
+            <NotesControles niveau={niveau} />
           </div>
         </>
       )}

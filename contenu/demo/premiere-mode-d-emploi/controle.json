@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1fevui",
+    "type": "restitution",
+    "consigne": "Comment supprime-t-on ce chapitre de démonstration ?",
+    "attendus": [
+      "Effacer le dossier `contenu/demo/`.",
+      "Effacer le dossier `sources/demo/`.",
+      "Retirer l’entrée « demo » de `contenu/matieres.json`."
+    ],
+    "corrige": "On le supprime en effaçant les dossiers `contenu/demo/` et `sources/demo/`, puis l’entrée « demo » de `contenu/matieres.json`.",
+    "section": "a-quoi-sert-ce-chapitre"
+  },
+  {
+    "id": "dhb38c",
+    "type": "analyse",
+    "consigne": "« Un cours transcrit ne contient que ce qui figure sur les photos. Rien n’est ajouté ni corrigé. » D’après le cours, comment note-t-on un mot illisible sur la photo, et un passage qui a deux lectures possibles ?",
+    "attendus": [
+      "Un mot illisible devient `[illisible]`.",
+      "Quand deux lectures sont possibles, les deux sont notées : `[incertain : … / …]`."
+    ],
+    "corrige": "Un mot illisible sur la photo devient `[illisible]`. Quand deux lectures sont possibles, les deux sont notées, comme dans `[incertain : Leitner / Leitnir]`.",
+    "section": "les-passages-mal-lus"
+  },
+  {
+    "id": "a06gmq",
+    "type": "explication",
+    "consigne": "Explique ce que devient une carte après chacune des trois réponses : « Su », « Difficile » et « Raté ».",
+    "attendus": [
+      "« Su » la fait monter d’une boîte, jusqu’à la boîte 5.",
+      "« Difficile » la laisse dans sa boîte et la fait revenir le lendemain.",
+      "« Raté » la renvoie dans la boîte 1."
+    ],
+    "corrige": "Une nouvelle carte entre dans la boîte 1 après sa première révision. Ensuite, « Su » la fait monter d’une boîte, jusqu’à la boîte 5 ; « Difficile » la laisse dans sa boîte et la fait revenir le lendemain ; « Raté » la renvoie dans la boîte 1.",
+    "section": "les-flashcards"
+  },
+  {
+    "id": "shnl7y",
+    "type": "application",
+    "consigne": "Une carte est dans la boîte 3. Tu réponds « Su ». D’après le cours, dans quelle boîte va-t-elle, et au bout de combien de jours revient-elle ?",
+    "attendus": [
+      "« Su » la fait monter dans la boîte 4.",
+      "Une carte de la boîte 4 revient au bout de 14 jours."
+    ],
+    "corrige": "« Su » fait monter la carte d’une boîte : elle passe de la boîte 3 à la boîte 4. D’après le tableau du cours, une carte de la boîte 4 revient au bout de 14 jours.",
+    "section": "les-formules-et-les-tableaux"
+  },
+  {
+    "id": "0yw5wv",
+    "type": "restitution",
+    "consigne": "Donne la formule de la maîtrise d’un chapitre.",
+    "attendus": [
+      "Au numérateur : les cartes dans les boîtes 4 et 5.",
+      "Au dénominateur : le nombre total de cartes.",
+      "Le quotient est multiplié par 100."
+    ],
+    "corrige": "$$\\text{maîtrise} = \\frac{\\text{cartes dans les boîtes 4 et 5}}{\\text{nombre total de cartes}} \\times 100$$",
+    "section": "les-formules-et-les-tableaux"
+  },
+  {
+    "id": "kbweqv",
+    "type": "restitution",
+    "consigne": "Décris une question du quiz.",
+    "attendus": [
+      "Elle propose quatre réponses.",
+      "Une seule réponse est juste.",
+      "L’ordre des réponses change à chaque tentative."
+    ],
+    "corrige": "Chaque question propose quatre réponses, dont une seule est juste. L’ordre des réponses change à chaque tentative.",
+    "section": "le-quiz"
+  }
+]

@@ -32,6 +32,8 @@ export interface Resume {
   dates: number;
   /** Textes du bac marqués « en cours » ou « maîtrisé ». */
   textes: number;
+  /** Mini-contrôles notés. */
+  controles: number;
 }
 
 export function resumer(p: Progression): Resume {
@@ -41,6 +43,7 @@ export function resumer(p: Progression): Resume {
     jours: Object.values(p.activite).filter((a) => a.cartes + a.questions > 0).length,
     dates: p.reglages.dates.length,
     textes: Object.keys(p.bac.textes).length,
+    controles: p.controles.length,
   };
 }
 
@@ -83,7 +86,7 @@ export function lireSauvegarde(texte: string): LectureSauvegarde {
 }
 
 /**
- * Réinitialisation : efface les cartes, les quiz, l'activité, la reprise et les recherches.
+ * Réinitialisation : efface les cartes, les quiz, les mini-contrôles, l'activité, la reprise et les recherches.
  * Les réglages (thème, taille du texte, dates…) sont gardés : ce n'est pas de la progression.
  */
 export function progressionReinitialisee(p: Progression): Progression {

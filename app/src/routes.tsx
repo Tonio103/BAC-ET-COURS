@@ -7,6 +7,7 @@ import { Bac } from './ecrans/Bac';
 import { BacFrancais } from './ecrans/BacFrancais';
 import { BacMaths } from './ecrans/BacMaths';
 import { Chapitre } from './ecrans/Chapitre';
+import { EcranControle } from './ecrans/Controle';
 import { Introuvable } from './ecrans/Introuvable';
 import { Matiere } from './ecrans/Matiere';
 import { Progres } from './ecrans/Progres';
@@ -48,6 +49,7 @@ export const routeur = createBrowserRouter([
       { path: '/reviser', element: <Reviser /> },
       { path: '/session', element: <EcranSession /> },
       { path: '/quiz', element: <EcranQuiz /> },
+      { path: '/controle', element: <EcranControle /> },
       { path: '/rechercher', element: <Rechercher /> },
       { path: '/progres', element: <Progres /> },
       { path: '/reglages', element: <Reglages /> },

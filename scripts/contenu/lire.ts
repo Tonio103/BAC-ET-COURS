@@ -588,6 +588,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       aVerifier: nbAVerifier,
       cartes: cartes.map((c) => ({ id: c.id, type: c.type })),
       questions: quiz.map((q) => q.id),
+      controle: controle.map((q) => ({ id: q.id, points: q.attendus.length })),
       photos,
       demo: idMatiere === 'demo',
     };

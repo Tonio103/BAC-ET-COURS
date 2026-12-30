@@ -166,12 +166,13 @@ describe('espace Bac : lecture de contenu/bac/', () => {
 });
 
 describe('espace Bac : progression', () => {
-  it('passe une progression de la version 1 à la version 2 sans rien perdre', () => {
+  it('passe une progression de la version 1 à la version courante sans rien perdre', () => {
     const v1 = { ...progressionVide(), version: 1, cartes: { abc123: { boite: 2, prochaine: 10, historique: 'oo' } } } as Record<string, unknown>;
     delete v1.bac;
     const p = migrer(v1);
-    expect(p.version).toBe(2);
+    expect(p.version).toBe(3);
     expect(p.bac).toEqual({ textes: {} });
+    expect(p.controles).toEqual([]);
     expect(p.cartes.abc123.boite).toBe(2);
   });
 

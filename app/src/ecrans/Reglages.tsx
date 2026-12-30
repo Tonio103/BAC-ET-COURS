@@ -75,6 +75,7 @@ function decrire(r: Resume): string {
     r.quiz > 0 ? pluriel(r.quiz, 'quiz', 'quiz') : null,
     r.jours > 0 ? `${pluriel(r.jours, 'jour')} de révision` : null,
     r.textes > 0 ? `${pluriel(r.textes, 'texte du bac suivi', 'textes du bac suivis')}` : null,
+    r.controles > 0 ? pluriel(r.controles, 'mini-contrôle noté', 'mini-contrôles notés') : null,
   ].filter((p): p is string => p !== null);
   if (parties.length === 0) return 'rien pour l’instant';
   return parties.length === 1 ? parties[0] : `${parties.slice(0, -1).join(', ')} et ${parties[parties.length - 1]}`;
@@ -423,6 +424,7 @@ const LIGNES_RESUME: { libelle: string; cle: keyof Resume; seulementSiUtilise?: 
   { libelle: 'Jours de révision', cle: 'jours' },
   { libelle: 'Dates du compte à rebours', cle: 'dates' },
   { libelle: 'Textes du bac suivis', cle: 'textes', seulementSiUtilise: true },
+  { libelle: 'Mini-contrôles notés', cle: 'controles', seulementSiUtilise: true },
 ];
 
 function FeuilleImport({
