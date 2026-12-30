@@ -48,20 +48,20 @@
       "zéro dimension"
     ],
     "bonneReponse": 2,
-    "explication": "Le cours les donne comme exemple d’onde à deux dimensions.",
+    "explication": "Les vaguelettes circulaires observées à la surface de l’eau illustrent une onde à deux dimensions.",
     "section": "ii-proprietes"
   },
   {
     "id": "g8xokw",
-    "question": "M’ est atteint 0,02 s après M, et MM’ = 6,8 m. La célérité vaut…",
+    "question": "M’ reproduit la perturbation de M avec un retard $\\tau$. Comment calcule-t-on la célérité $v$ de l’onde ?",
     "choix": [
-      "$0{,}136$ m.s⁻¹",
-      "$3{,}4 \\times 10^{2}$ m.s⁻¹",
-      "$6{,}8 \\times 10^{2}$ m.s⁻¹",
-      "$2{,}9 \\times 10^{-3}$ m.s⁻¹"
+      "$v = MM' \\times \\tau$",
+      "$v = \\dfrac{MM'}{\\tau}$",
+      "$v = \\dfrac{\\tau}{MM'}$",
+      "$v = MM' + \\tau$"
     ],
     "bonneReponse": 1,
-    "explication": "$v = MM'/\\tau = 6{,}8 / 0{,}02 = 3{,}4 \\times 10^{2}$ m.s⁻¹.",
+    "explication": "$v = \\dfrac{MM'}{\\tau}$ : la distance entre M et M’ en m, divisée par le retard $\\tau$ en s, donne $v$ en $\\text{m.s}^{-1}$.",
     "section": "iii-celerite-et-retard"
   },
   {
@@ -79,12 +79,12 @@
   },
   {
     "id": "1iyq5k",
-    "question": "Dans quel milieu le son va-t-il le plus vite, d’après le tableau du cours ?",
+    "question": "D’après le tableau du cours, dans quel milieu la célérité est-elle la plus grande ?",
     "choix": [
       "L’acier",
       "L’air",
       "L’eau",
-      "Il va à la même vitesse partout"
+      "Elle est la même dans les trois milieux"
     ],
     "bonneReponse": 0,
     "explication": "Acier : $5{,}6 \\times 10^{3}$ m.s⁻¹, eau : $1{,}5 \\times 10^{3}$, air : $3{,}4 \\times 10^{2}$.",

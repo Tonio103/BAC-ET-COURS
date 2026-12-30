@@ -66,28 +66,28 @@
   },
   {
     "id": "bj46fj",
-    "question": "$\\lambda = 500$ nm. Dans $E = hc/\\lambda$, on remplace $\\lambda$ par…",
+    "question": "$\\lambda = 600$ nm. Dans $E = hc/\\lambda$, on remplace $\\lambda$ par…",
     "choix": [
-      "$500$",
-      "$500 \\times 10^{-9}$",
-      "$500 \\times 10^{9}$",
-      "$5{,}00 \\times 10^{-3}$"
+      "$600$",
+      "$600 \\times 10^{-9}$",
+      "$600 \\times 10^{9}$",
+      "$6{,}00 \\times 10^{-3}$"
     ],
     "bonneReponse": 1,
-    "explication": "1 nm = $10^{-9}$ m : $\\lambda = 500 \\times 10^{-9}$ m.",
+    "explication": "1 nm = $10^{-9}$ m : $\\lambda = 600 \\times 10^{-9}$ m ; on ne laisse pas $\\lambda$ en nm dans la formule.",
     "section": "conversions"
   },
   {
     "id": "5wc3jr",
-    "question": "On prélève 10,0 mL d’une solution à 0,20 mol.L⁻¹. Le prélèvement contient…",
+    "question": "On prélève 10,0 mL d’une solution à 0,10 mol.L⁻¹. Le prélèvement contient…",
     "choix": [
-      "$2{,}0$ mol",
-      "$0{,}20$ mol",
-      "$2{,}0 \\times 10^{-3}$ mol",
-      "$2{,}0 \\times 10^{-2}$ mol"
+      "$1{,}0$ mol",
+      "$0{,}10$ mol",
+      "$1{,}0 \\times 10^{-3}$ mol",
+      "$1{,}0 \\times 10^{-2}$ mol"
     ],
     "bonneReponse": 2,
-    "explication": "$n = c \\times V = 0{,}20 \\times 10{,}0 \\times 10^{-3} = 2{,}0 \\times 10^{-3}$ mol ; la concentration ne change pas.",
+    "explication": "$n = c \\times V = 0{,}10 \\times 10{,}0 \\times 10^{-3} = 1{,}0 \\times 10^{-3}$ mol ; le prélèvement reste à 0,10 mol.L⁻¹.",
     "section": "quel-volume-quelle-quantite"
   },
   {
@@ -131,7 +131,7 @@
   },
   {
     "id": "ctffn5",
-    "question": "$c_1 = 5{,}00 \\times 10^{-2}$ et $V_E = 16{,}6$ mL. Combien de chiffres significatifs au résultat ?",
+    "question": "Ton chapitre 7 : $c_1 = 5{,}00 \\times 10^{-2}$ mol.L⁻¹ et $V_E = 16{,}6$ mL. Combien de chiffres significatifs pour la quantité de matière calculée ?",
     "choix": [
       "2",
       "4",
@@ -139,7 +139,7 @@
       "autant que la calculatrice"
     ],
     "bonneReponse": 2,
-    "explication": "Les deux données ont 3 chiffres significatifs.",
+    "explication": "Le résultat garde autant de chiffres significatifs que la donnée qui en a le moins : ici 3, d’où $n = 4{,}15 \\times 10^{-4}$ mol.",
     "section": "chiffres-significatifs-et-arrondis"
   },
   {

@@ -14,15 +14,15 @@
   },
   {
     "id": "w6qp0a",
-    "question": "Une radiation de 1 000 nm est…",
+    "question": "Sur le spectre des ondes électromagnétiques, quel domaine se trouve juste après le visible, du côté des grandes longueurs d’onde (au-delà de 800 nm) ?",
     "choix": [
-      "dans l’infrarouge",
-      "dans l’ultraviolet",
-      "visible",
-      "un rayon X"
+      "L’infrarouge (IR)",
+      "L’ultraviolet (UV)",
+      "Les rayons X",
+      "Les rayons γ"
     ],
     "bonneReponse": 0,
-    "explication": "Le visible va de 400 à 800 nm ; au-delà de 800 nm, c’est l’IR.",
+    "explication": "Le visible s’étend de 400 à 800 nm ; dans l’ordre du cours (γ, X, UV, visible, IR, micro-ondes, ondes radio), les longueurs d’onde augmentent, et l’IR suit le visible.",
     "section": "i-modele-ondulatoire-de-la-lumiere"
   },
   {

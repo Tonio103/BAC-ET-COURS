@@ -36,7 +36,7 @@
     "question": "Où se forment les éléments plus lourds que le fer ?",
     "choix": ["Au cœur du Soleil", "Lors de l’explosion des étoiles massives", "Juste après le Big Bang", "Dans les réacteurs nucléaires"],
     "bonneReponse": 1,
-    "explication": "Les étoiles fabriquent par fusion les éléments jusqu’au fer ; les plus lourds se forment lors de l’explosion des étoiles massives.",
+    "explication": "Les étoiles fabriquent par fusion la plupart des éléments compris entre le lithium et le fer ; les plus lourds se forment lors de l’explosion des étoiles massives.",
     "section": "dans-les-etoiles"
   },
   {

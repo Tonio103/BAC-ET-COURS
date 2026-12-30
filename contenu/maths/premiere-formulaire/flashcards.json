@@ -16,7 +16,7 @@
   {
     "id": "ss9otr",
     "type": "formule",
-    "recto": "Racine double si $\\Delta = 0$",
+    "recto": "Racine si $\\Delta = 0$",
     "verso": "$x_0 = \\dfrac{-b}{2a}$",
     "section": "second-degre"
   },
@@ -39,28 +39,28 @@
     "type": "formule",
     "recto": "Terme général d’une suite arithmétique",
     "verso": "$u_n = u_0 + nr$",
-    "section": "suites"
+    "section": "suite-arithmetique-de-raison-r"
   },
   {
     "id": "ihqiq3",
     "type": "formule",
     "recto": "Terme général d’une suite géométrique",
     "verso": "$u_n = u_0\\,q^n$",
-    "section": "suites"
+    "section": "suite-geometrique-de-raison-q"
   },
   {
     "id": "yd9wrr",
     "type": "formule",
     "recto": "$1 + 2 + \\dots + n$",
     "verso": "$\\dfrac{n(n + 1)}{2}$",
-    "section": "suites"
+    "section": "suite-arithmetique-de-raison-r"
   },
   {
     "id": "nmoie7",
     "type": "formule",
     "recto": "$1 + q + \\dots + q^n$ ($q \\neq 1$)",
     "verso": "$\\dfrac{1 - q^{n+1}}{1 - q}$",
-    "section": "suites"
+    "section": "suite-geometrique-de-raison-q"
   },
   {
     "id": "gnmzcm",
@@ -73,7 +73,7 @@
     "id": "8zj2vv",
     "type": "formule",
     "recto": "Dérivée de $x^n$",
-    "verso": "$nx^{n-1}$",
+    "verso": "$nx^{n-1}$ ($n$ entier ; $x \\neq 0$ si $n < 0$)",
     "section": "derivees-des-fonctions-usuelles"
   },
   {
@@ -115,7 +115,7 @@
     "id": "ocurn4",
     "type": "notion",
     "recto": "Signe de $f'$ et variations de $f$",
-    "verso": "$f' > 0$ : $f$ croissante ; $f' < 0$ : $f$ décroissante.",
+    "verso": "$f' > 0$ sur un intervalle : $f$ y est strictement croissante ; $f' < 0$ : strictement décroissante.",
     "section": "operations"
   },
   {
@@ -191,7 +191,7 @@
   {
     "id": "3q4wg1",
     "type": "formule",
-    "recto": "Produit scalaire avec les normes et l’angle",
+    "recto": "Produit scalaire avec l’angle",
     "verso": "$\\|\\vec{u}\\| \\times \\|\\vec{v}\\| \\times \\cos(\\vec{u}, \\vec{v})$",
     "section": "produit-scalaire"
   },
@@ -233,7 +233,7 @@
   {
     "id": "424u1w",
     "type": "formule",
-    "recto": "Formule de König-Huygens",
+    "recto": "Variance de $X$ à l’aide de $E(X^2)$",
     "verso": "$V(X) = E(X^2) - E(X)^2$",
     "section": "probabilites-et-statistiques"
   },

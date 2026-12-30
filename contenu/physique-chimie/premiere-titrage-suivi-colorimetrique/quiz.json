@@ -79,15 +79,15 @@
   },
   {
     "id": "9b7773",
-    "question": "$c_1 = 5{,}00 \\times 10^{-2}$ mol.L⁻¹ et $V_E = 16{,}6$ mL : $c_1 V_E$ vaut…",
+    "question": "Titrage du diiode de la Bétadine : $c_1 = 5{,}00 \\times 10^{-2}$ mol.L⁻¹ et $V_E = 16{,}6$ mL. Que vaut $n(\\text{I}_2)_i = \\dfrac{c_1 V_E}{2}$ ?",
     "choix": [
-      "$0{,}83$ mol",
-      "$8{,}3 \\times 10^{-4}$ mol",
+      "$0{,}415$ mol",
       "$4{,}15 \\times 10^{-4}$ mol",
-      "$8{,}3 \\times 10^{-1}$ mol"
+      "$8{,}3 \\times 10^{-4}$ mol",
+      "$4{,}15 \\times 10^{-1}$ mol"
     ],
     "bonneReponse": 1,
-    "explication": "$5{,}00 \\times 10^{-2} \\times 16{,}6 \\times 10^{-3} = 8{,}3 \\times 10^{-4}$ mol (V en L).",
+    "explication": "Avec $V_E$ en litres : $n(\\text{I}_2)_i = \\dfrac{5{,}00 \\times 10^{-2} \\times 16{,}6 \\times 10^{-3}}{2} = 4{,}15 \\times 10^{-4}$ mol.",
     "section": "definition-et-reperage-de-l-equivalence"
   },
   {

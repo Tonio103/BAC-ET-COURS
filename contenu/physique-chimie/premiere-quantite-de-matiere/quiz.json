@@ -1,15 +1,15 @@
 [
   {
     "id": "xw52yk",
-    "question": "Avec $M(\\text{H}) = 1{,}0\\ \\text{g.mol}^{-1}$ et $M(\\text{O}) = 16{,}0\\ \\text{g.mol}^{-1}$, que vaut la masse molaire du peroxyde d’hydrogène $\\text{H}_2\\text{O}_2$ ?",
+    "question": "Avec $M(\\text{Na}) = 23\\ \\text{g.mol}^{-1}$ et $M(\\text{Cl}) = 35\\ \\text{g.mol}^{-1}$, que vaut la masse molaire du chlorure de sodium NaCl ?",
     "choix": [
-      "$17{,}0\\ \\text{g.mol}^{-1}$",
-      "$18{,}0\\ \\text{g.mol}^{-1}$",
-      "$34{,}0\\ \\text{g.mol}^{-1}$",
-      "$33{,}0\\ \\text{g.mol}^{-1}$"
+      "$23\\ \\text{g.mol}^{-1}$",
+      "$12\\ \\text{g.mol}^{-1}$",
+      "$58\\ \\text{g.mol}^{-1}$",
+      "$70\\ \\text{g.mol}^{-1}$"
     ],
     "bonneReponse": 2,
-    "explication": "On additionne les masses molaires atomiques de tous les atomes : $2 \\times 1{,}0 + 2 \\times 16{,}0 = 34{,}0\\ \\text{g.mol}^{-1}$.",
+    "explication": "Pour un composé ionique, on additionne aussi les masses molaires atomiques : $M(\\text{NaCl}) = M(\\text{Na}) + M(\\text{Cl}) = 23 + 35 = 58\\ \\text{g.mol}^{-1}$.",
     "section": "masse-molaire"
   },
   {

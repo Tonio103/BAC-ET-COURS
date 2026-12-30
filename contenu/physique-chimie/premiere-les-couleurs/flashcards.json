@@ -16,7 +16,7 @@
   {
     "id": "wqigb1",
     "type": "autre",
-    "recto": "Domaine visible d’après ce TP",
+    "recto": "Longueurs d’onde du domaine visible, d’après ce cours",
     "verso": "De 380 nm (limite UV) à 750 nm (limite IR).",
     "section": "la-lumiere-blanche"
   },
@@ -116,7 +116,7 @@
     "type": "notion",
     "recto": "Que peut faire un objet de la lumière qu’il reçoit ?",
     "verso": "La transmettre, la diffuser dans toutes les directions, l’absorber.",
-    "section": "couleur-des-objets-eclaires-en-lumiere-blanche-r-v-b"
+    "section": "iii-couleur-d-un-objet-eclaire-avec-une-lumiere-blanche-ou-une-lumiere-coloree"
   },
   {
     "id": "73p4nk",

@@ -87,7 +87,7 @@
       "1"
     ],
     "bonneReponse": 2,
-    "explication": "À l’état initial, l’avancement est égal à 0 ; à l’état final, il est noté x_f.",
+    "explication": "À l’état initial, l’avancement est égal à 0 ; à l’état final, il est noté $x_f$.",
     "section": "avancement"
   },
   {
@@ -100,7 +100,7 @@
       "$n(\\text{S}_2\\text{O}_3^{2-})_i - 2x_f$"
     ],
     "bonneReponse": 3,
-    "explication": "C’est un réactif de nombre stœchiométrique 2 : n_f = n_i − 2 × x_f.",
+    "explication": "C’est un réactif de nombre stœchiométrique 2 : $n_f = n_i - 2 \\times x_f$.",
     "section": "avancement"
   },
   {
@@ -126,7 +126,7 @@
       "la transformation est non totale"
     ],
     "bonneReponse": 2,
-    "explication": "Le réactif limitant est celui dont l’avancement maximal est le plus petit, donc x_max = x_max2.",
+    "explication": "Le réactif limitant est celui dont l’avancement maximal est le plus petit, donc $x_{\\max} = x_{\\max 2}$.",
     "section": "avancement-maximal"
   },
   {
@@ -152,7 +152,7 @@
       "$x_f < x_{\\max}$"
     ],
     "bonneReponse": 3,
-    "explication": "Pour une transformation non totale, x_f est inférieur à x_max, qui aurait été atteint si elle avait été totale.",
+    "explication": "Pour une transformation non totale, $x_f$ est inférieur à $x_{\\max}$, qui aurait été atteint si elle avait été totale.",
     "section": "transformation-non-totale"
   }
 ]

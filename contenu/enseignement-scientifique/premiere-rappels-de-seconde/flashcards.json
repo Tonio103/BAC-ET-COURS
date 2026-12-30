@@ -17,7 +17,7 @@
     "id": "a5diuc",
     "type": "definition",
     "recto": "Matrice extracellulaire",
-    "verso": "Molécules qui entourent les cellules d’un tissu et assurent surtout leur adhérence.",
+    "verso": "Elle entoure les cellules (paroi chez les végétaux) ; la plupart de ses molécules assurent l’adhérence entre cellules.",
     "section": "des-cellules-specialisees"
   },
   {
@@ -106,9 +106,9 @@
   },
   {
     "id": "7xzfqv",
-    "type": "definition",
-    "recto": "Allèles",
-    "verso": "Versions d’un même gène, issues de mutations.",
+    "type": "notion",
+    "recto": "Allèles d’un même gène : coexistence et origine",
+    "verso": "Différents allèles d’un même gène coexistent dans une population ; ils viennent de mutations.",
     "section": "les-echelles-de-la-biodiversite"
   },
   {
@@ -143,7 +143,7 @@
     "id": "gvoj2k",
     "type": "definition",
     "recto": "Sélection naturelle",
-    "verso": "Selon le milieu, certains individus ont plus de descendants que d’autres.",
+    "verso": "Due à la pression du milieu et aux interactions entre organismes ; certains individus ont plus de descendants.",
     "section": "les-forces-de-l-evolution"
   },
   {

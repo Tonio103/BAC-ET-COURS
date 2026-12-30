@@ -17,7 +17,7 @@
     "id": "w2alcl",
     "type": "notion",
     "recto": "Dans quel référentiel s’applique le principe d’inertie ?",
-    "verso": "Un référentiel galiléen (par exemple terrestre, pour des durées de l’ordre de la minute).",
+    "verso": "Dans un référentiel galiléen (par exemple le référentiel terrestre, supposé galiléen).",
     "section": "principe-d-inertie-et-sa-contraposee"
   },
   {
@@ -157,7 +157,7 @@
     "id": "gbcggp",
     "type": "notion",
     "recto": "Remplacer une valeur au dénominateur à la calculatrice",
-    "verso": "L’entourer de parenthèses, puissance de 10 comprise.",
+    "verso": "L’entourer de parenthèses, en gardant les puissances de 10.",
     "section": "remplacer-et-calculer"
   },
   {
@@ -191,8 +191,8 @@
   {
     "id": "ho3cd2",
     "type": "notion",
-    "recto": "Valeur ou norme : la question à se poser",
-    "verso": "Me demande-t-on une flèche (vecteur) ou un nombre positif (norme) ?",
+    "recto": "Checklist : deux confusions à éviter avec les vecteurs",
+    "verso": "Confondre une grandeur et son vecteur ; confondre une valeur et une norme.",
     "section": "pour-tous-les-chapitres"
   },
   {

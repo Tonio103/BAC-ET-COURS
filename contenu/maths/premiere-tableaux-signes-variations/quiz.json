@@ -1,28 +1,28 @@
 [
   {
     "id": "bmno40",
-    "question": "Quel est le signe de $-2x + 6$ ?",
+    "question": "Quel est le signe de $ax + b$ avec $a < 0$ ?",
     "choix": [
-      "− puis +, racine 3",
-      "+ puis −, racine 3",
-      "+ puis −, racine −3",
-      "toujours positif"
+      "− puis +, de part et d’autre de la racine",
+      "+ puis −, de part et d’autre de la racine",
+      "Toujours le signe de $a$",
+      "Toujours positif"
     ],
     "bonneReponse": 1,
-    "explication": "Racine : $-2x + 6 = 0$ donne $x = 3$ ; $a = -2 < 0$, donc + puis −.",
+    "explication": "On cherche la racine en résolvant $ax + b = 0$ ; elle sépare les deux signes : si $a < 0$, signe + puis −.",
     "section": "pour-une-fonction-affine"
   },
   {
     "id": "h1eq53",
-    "question": "Pour $x^2 - 5x + 6$, que vaut $\\Delta$ ?",
+    "question": "Quelle formule donne le discriminant de $ax^2 + bx + c$ ?",
     "choix": [
-      "$-1$",
-      "$49$",
-      "$1$",
-      "$11$"
+      "$\\Delta = b^2 + 4ac$",
+      "$\\Delta = a^2 - 4bc$",
+      "$\\Delta = b^2 - 4ac$",
+      "$\\Delta = \\dfrac{-b}{2a}$"
     ],
     "bonneReponse": 2,
-    "explication": "$\\Delta = b^2 - 4ac = 25 - 24 = 1$.",
+    "explication": "On commence par calculer $\\Delta = b^2 - 4ac$ ; $\\dfrac{-b}{2a}$ est l’abscisse du sommet.",
     "section": "pour-une-fonction-du-second-degre"
   },
   {
@@ -53,20 +53,20 @@
   },
   {
     "id": "xqpavy",
-    "question": "Abscisse du sommet de $f(x) = 2x^2 - 8x + 1$",
+    "question": "Quelle est l’abscisse du sommet de $f(x) = ax^2 + bx + c$ ?",
     "choix": [
-      "$-2$",
-      "$4$",
-      "$2$",
-      "$8$"
+      "$\\alpha = \\dfrac{b}{2a}$",
+      "$\\alpha = \\dfrac{-b}{a}$",
+      "$\\alpha = \\dfrac{-b}{2a}$",
+      "$\\alpha = b^2 - 4ac$"
     ],
     "bonneReponse": 2,
-    "explication": "$\\alpha = \\dfrac{-b}{2a} = \\dfrac{8}{4} = 2$.",
+    "explication": "Le sommet a pour abscisse $\\alpha = \\dfrac{-b}{2a}$ : c’est un minimum si $a > 0$, un maximum si $a < 0$.",
     "section": "pour-une-fonction-du-second-degre-2"
   },
   {
     "id": "hwq86r",
-    "question": "Pour $f(x) = -x^2 + 4x$, le sommet est…",
+    "question": "Pour $f(x) = ax^2 + bx + c$ avec $a < 0$, le sommet est…",
     "choix": [
       "un maximum",
       "un minimum",
@@ -74,17 +74,17 @@
       "ni l’un ni l’autre"
     ],
     "bonneReponse": 0,
-    "explication": "$a = -1 < 0$ : la fonction croît puis décroît, le sommet est un maximum.",
+    "explication": "Si $a < 0$, la fonction croît puis décroît : le sommet est un maximum.",
     "section": "pour-une-fonction-du-second-degre-2"
   },
   {
     "id": "8kc3qe",
-    "question": "On te demande de résoudre $x^2 - 4 > 0$. Quel outil ?",
+    "question": "On te demande de résoudre une inéquation. Quel outil choisir ?",
     "choix": [
       "Le calcul du sommet",
       "Le tableau de variations",
       "Seulement le discriminant",
-      "Le tableau de signes, puis lecture de l’intervalle"
+      "Le tableau de signes, puis la lecture de l’intervalle solution"
     ],
     "bonneReponse": 3,
     "explication": "Une inéquation se résout avec un tableau de signes, puis la lecture de l’intervalle solution.",

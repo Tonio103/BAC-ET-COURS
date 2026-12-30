@@ -22,7 +22,7 @@
       "L’introduction d’un discours"
     ],
     "bonneReponse": 0,
-    "explication": "La fiche 1 présente le *Discours* comme un réquisitoire contre la tyrannie.",
+    "explication": "Le *Discours* est un réquisitoire (= discours d’accusation) : il dénonce la tyrannie et ses effets.",
     "section": "fiche-1-un-requisitoire-contre-la-tyrannie"
   },
   {
@@ -40,7 +40,7 @@
   },
   {
     "id": "mann1k",
-    "question": "Quel exemple illustre la tromperie, première cause de la soumission ?",
+    "question": "Quel exemple illustre la tromperie, dans la première cause de la soumission (la force ou la tromperie) ?",
     "choix": [
       "Les Cimmériens",
       "Ulysse",
@@ -94,13 +94,13 @@
     "id": "ub8s1l",
     "question": "Que montre l’apologue des deux chiens de Lycurgue ?",
     "choix": [
-      "Que l’éducation compte plus que la naissance",
+      "Que c’est l’éducation qui fait la différence",
       "Que les animaux préfèrent mourir plutôt que d’être pris",
       "Que le tyran n’est qu’un « hommeau »",
       "Que la religion trompe le peuple"
     ],
     "bonneReponse": 0,
-    "explication": "Le chien élevé en cuisine court à l’écuelle, celui élevé à la chasse court après le lièvre : c’est l’éducation qui fait la différence.",
+    "explication": "Le chien élevé en cuisine court à l’écuelle, celui élevé à la chasse court après le lièvre : seule une bonne éducation entretient la volonté d’être libre.",
     "section": "il-propose-des-solutions-pour-se-defaire-de-la-tyrannie-et-vivre-libre"
   },
   {

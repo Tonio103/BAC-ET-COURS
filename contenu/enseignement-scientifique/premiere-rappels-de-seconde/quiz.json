@@ -14,15 +14,15 @@
   },
   {
     "id": "mu0bp7",
-    "question": "Sur un brin d’ADN, on lit ATCG. Que lit-on en face, sur l’autre brin ?",
+    "question": "Dans la molécule d’ADN, quelle base fait face à C sur l’autre brin ?",
     "choix": [
-      "ATCG",
-      "GCTA",
-      "TAGC",
-      "CGAT"
+      "A",
+      "T",
+      "G",
+      "C"
     ],
     "bonneReponse": 2,
-    "explication": "Complémentarité : A face à T, T face à A, C face à G, G face à C.",
+    "explication": "Les deux brins sont complémentaires : A face à T, C face à G.",
     "section": "l-adn-support-de-l-information-genetique"
   },
   {
@@ -48,7 +48,7 @@
       "peuvent avoir ensemble une descendance viable et fertile"
     ],
     "bonneReponse": 3,
-    "explication": "C’est le critère principal de la définition de l’espèce.",
+    "explication": "Deux individus de la même espèce peuvent se reproduire entre eux et avoir une descendance viable et fertile.",
     "section": "les-echelles-de-la-biodiversite"
   },
   {
@@ -61,7 +61,7 @@
       "De l’alimentation"
     ],
     "bonneReponse": 0,
-    "explication": "Les allèles d’un même gène sont issus de mutations au fil des générations.",
+    "explication": "Différents allèles d’un même gène coexistent dans une population ; ils viennent de mutations.",
     "section": "les-echelles-de-la-biodiversite"
   },
   {
@@ -100,7 +100,7 @@
       "Par compaction et cimentation des dépôts"
     ],
     "bonneReponse": 3,
-    "explication": "Les dépôts enfouis sont compactés puis cimentés.",
+    "explication": "Les produits de l’érosion se déposent (sédimentation) ; après enfouissement, la compaction et la cimentation en font des roches sédimentaires détritiques.",
     "section": "la-dynamique-des-paysages"
   }
 ]

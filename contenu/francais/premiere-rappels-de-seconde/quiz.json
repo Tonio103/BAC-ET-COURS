@@ -92,15 +92,15 @@
   },
   {
     "id": "7s35ql",
-    "question": "Quel exercice du bac le programme de seconde ne cite-t-il pas ?",
+    "question": "Lequel de ces exercices n’est pas un exercice des épreuves anticipées abordé en seconde ?",
     "choix": [
       "Le commentaire de texte",
       "La dissertation",
       "La contraction suivie d’un essai",
-      "Le résumé de film"
+      "L’exposé"
     ],
     "bonneReponse": 3,
-    "explication": "Le programme cite le commentaire, la dissertation et la contraction de texte suivie d’un essai.",
+    "explication": "Les exercices des épreuves anticipées sont le commentaire, la dissertation et la contraction de texte suivie d’un essai ; l’exposé fait partie des autres exercices recommandés.",
     "section": "les-exercices-de-l-annee"
   }
 ]

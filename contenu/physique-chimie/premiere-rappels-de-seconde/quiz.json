@@ -1,54 +1,54 @@
 [
   {
     "id": "a298gm",
-    "question": "On dilue 10 fois une solution de concentration en masse $5{,}0\\ \\text{g.L}^{-1}$. Quelle est la concentration de la solution fille ?",
+    "question": "Pendant une dilution, quelle grandeur ne change pas ?",
     "choix": [
-      "$50\\ \\text{g.L}^{-1}$",
-      "$0{,}50\\ \\text{g.L}^{-1}$",
-      "$5{,}0\\ \\text{g.L}^{-1}$",
-      "$0{,}050\\ \\text{g.L}^{-1}$"
+      "La concentration en masse",
+      "La masse de soluté",
+      "Le volume de la solution",
+      "La masse volumique de la solution"
     ],
     "bonneReponse": 1,
-    "explication": "La masse de soluté se conserve : $c_{\\text{fille}} = \\dfrac{c_{\\text{mère}} \\times V_{\\text{mère}}}{V_{\\text{fille}}} = \\dfrac{5{,}0}{10}$.",
+    "explication": "Pendant une dilution, la masse de soluté ne change pas : $c_{\\text{mère}} \\times V_{\\text{mère}} = c_{\\text{fille}} \\times V_{\\text{fille}}$.",
     "section": "corps-purs-melanges-et-solutions"
   },
   {
     "id": "mm4nxk",
-    "question": "Combien de neutrons contient le noyau ${}^{23}_{11}\\text{Na}$ ?",
+    "question": "Le sodium ($Z = 11$) a pour configuration $1s^2\\,2s^2\\,2p^6\\,3s^1$. Combien a-t-il d’électrons de valence ?",
     "choix": [
       "11",
-      "23",
-      "12",
-      "34"
+      "2",
+      "1",
+      "6"
     ],
     "bonneReponse": 2,
-    "explication": "$N = A - Z = 23 - 11 = 12$.",
+    "explication": "Les électrons de valence sont ceux de la dernière couche (le plus grand nombre devant s ou p) : ici $3s^1$, soit un électron.",
     "section": "atomes-ions-et-molecules"
   },
   {
     "id": "ck97gy",
-    "question": "Quelle est la quantité de matière de $1{,}2 \\times 10^{24}$ molécules ?",
+    "question": "Pour compter les entités d’un échantillon, on calcule leur nombre $N$ par…",
     "choix": [
-      "Environ 2 mol",
-      "Environ 0,5 mol",
-      "Environ 7 mol",
-      "Environ 20 mol"
+      "$N = \\dfrac{m_{\\text{échantillon}}}{m_{\\text{entité}}}$",
+      "$N = m_{\\text{échantillon}} \\times m_{\\text{entité}}$",
+      "$N = \\dfrac{m_{\\text{entité}}}{m_{\\text{échantillon}}}$",
+      "$N = \\dfrac{n}{N_A}$"
     ],
     "bonneReponse": 0,
-    "explication": "$n = \\dfrac{N}{N_A} = \\dfrac{1{,}2 \\times 10^{24}}{6{,}0 \\times 10^{23}} \\approx 2$ mol.",
+    "explication": "$N = \\dfrac{m_{\\text{échantillon}}}{m_{\\text{entité}}}$, avec les mêmes unités de masse ; puis $n = \\dfrac{N}{N_A}$.",
     "section": "la-mole"
   },
   {
     "id": "ybkz7z",
-    "question": "Le sucre qui disparaît dans le café est un exemple de :",
+    "question": "Un soluté qui se disperse dans un solvant : c’est…",
     "choix": [
-      "fusion",
-      "vaporisation",
-      "transformation nucléaire",
-      "dissolution"
+      "une fusion",
+      "une vaporisation",
+      "une transformation nucléaire",
+      "une dissolution"
     ],
     "bonneReponse": 3,
-    "explication": "Le sucre (soluté) se disperse dans le café (solvant) : c’est une dissolution, pas une fusion.",
+    "explication": "Ne pas confondre fusion (un solide devient liquide) et dissolution (un soluté se disperse dans un solvant).",
     "section": "les-trois-types-de-transformation"
   },
   {
@@ -66,41 +66,41 @@
   },
   {
     "id": "w9e8ar",
-    "question": "Un son a une période de 2,0 ms. Quelle est sa fréquence ?",
+    "question": "Un son de fréquence supérieure à 20 kHz est…",
     "choix": [
-      "500 Hz",
-      "2,0 Hz",
-      "0,5 Hz",
-      "2 000 Hz"
+      "un ultrason",
+      "un infrason",
+      "un son audible grave",
+      "un son audible aigu"
     ],
     "bonneReponse": 0,
-    "explication": "$f = \\dfrac{1}{T} = \\dfrac{1}{2{,}0 \\times 10^{-3}} = 500$ Hz.",
+    "explication": "L’humain entend environ de 20 Hz à 20 kHz ; en dessous, ce sont des infrasons, au-dessus des ultrasons.",
     "section": "le-son"
   },
   {
     "id": "knh93c",
-    "question": "Un rayon passe de l’air ($n_1 = 1{,}0$) au verre ($n_2 = 1{,}5$). Que fait-il ?",
+    "question": "Que peut-on dire de l’indice de réfraction $n = \\dfrac{c}{v}$ d’un milieu ?",
     "choix": [
-      "Il n’est pas dévié",
-      "Il s’écarte de la normale",
-      "Il se rapproche de la normale",
-      "Il est totalement réfléchi"
+      "Il s’exprime en $\\text{m.s}^{-1}$",
+      "Il est toujours inférieur à 1",
+      "Il n’a pas d’unité et vaut au moins 1",
+      "Il est le même pour tous les milieux"
     ],
     "bonneReponse": 2,
-    "explication": "$n_1 \\sin i_1 = n_2 \\sin i_2$ avec $n_2 > n_1$ donne $i_2 < i_1$ : le rayon se rapproche de la normale.",
+    "explication": "$n = \\dfrac{c}{v}$, avec $v$ la vitesse de la lumière dans le milieu : il n’a pas d’unité et vaut au moins 1.",
     "section": "la-lumiere"
   },
   {
     "id": "nnu23j",
-    "question": "Un conducteur ohmique de $100\\ \\Omega$ est traversé par $0{,}05$ A. Quelle tension à ses bornes ?",
+    "question": "Quelle est la caractéristique $U = f(I)$ d’un conducteur ohmique ?",
     "choix": [
-      "2 000 V",
-      "0,000 5 V",
-      "5 V",
-      "50 V"
+      "Une courbe qui ne passe pas par l’origine",
+      "Une droite horizontale",
+      "Une droite qui passe par l’origine",
+      "Une parabole"
     ],
     "bonneReponse": 2,
-    "explication": "$U = R \\times I = 100 \\times 0{,}05 = 5$ V.",
+    "explication": "Loi d’Ohm, $U = R \\times I$ : la caractéristique est une droite qui passe par l’origine (proportionnalité).",
     "section": "electricite"
   }
 ]

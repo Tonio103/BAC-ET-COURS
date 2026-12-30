@@ -79,7 +79,7 @@
   {
     "id": "es12h7",
     "type": "notion",
-    "recto": "Que se passe-t-il si on divise une inégalité par un nombre négatif ?",
+    "recto": "Que se passe-t-il si on multiplie ou divise les deux membres d’une inégalité par un nombre strictement négatif ?",
     "verso": "Son sens change.",
     "section": "equations-et-inequations"
   },

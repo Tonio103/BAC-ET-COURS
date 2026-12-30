@@ -40,15 +40,15 @@
   },
   {
     "id": "jy0l54",
-    "question": "Une onde parcourt 6,8 m en 20 ms. Quelle est sa célérité ?",
+    "question": "Quelle relation donne le retard $\\tau$ d’une onde entre M et M’ ?",
     "choix": [
-      "0,34 m/s",
-      "136 m/s",
-      "3 400 m/s",
-      "340 m/s"
+      "$\\tau = MM' \\times v$",
+      "$\\tau = \\dfrac{v}{MM'}$",
+      "$\\tau = \\dfrac{MM'}{c}$",
+      "$\\tau = \\dfrac{MM'}{v}$"
     ],
     "bonneReponse": 3,
-    "explication": "$v = \\dfrac{d}{\\Delta t} = \\dfrac{6{,}8}{20 \\times 10^{-3}} = 340\\ \\text{m.s}^{-1}$.",
+    "explication": "Célérité $v = \\dfrac{MM'}{\\tau}$, donc retard $\\tau = \\dfrac{MM'}{v}$ ($v$ en $\\text{m.s}^{-1}$, MM’ en m, $\\tau$ en s).",
     "section": "ondes-mecaniques"
   },
   {
@@ -66,7 +66,7 @@
   },
   {
     "id": "r0imzz",
-    "question": "Avant d’utiliser $\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}}$ avec $\\Delta\\mathcal{E} = 1{,}89$ eV, il faut :",
+    "question": "Avant d’utiliser $\\lambda = \\dfrac{h\\,c}{\\Delta\\mathcal{E}}$ avec $\\Delta\\mathcal{E}$ donnée en eV, il faut :",
     "choix": [
       "multiplier par $1{,}60 \\times 10^{-19}$",
       "diviser par $1{,}60 \\times 10^{-19}$",
@@ -79,15 +79,15 @@
   },
   {
     "id": "gw83jz",
-    "question": "Pour $\\text{I}_2 + 2\\,\\text{S}_2\\text{O}_3^{2-}$, avec $n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}} = 8{,}0 \\times 10^{-4}$ mol à l’équivalence, $n(\\text{I}_2)_i$ vaut :",
+    "question": "Titrage $\\text{I}_2 + 2\\,\\text{S}_2\\text{O}_3^{2-}$ : quelle relation est juste à l’équivalence ?",
     "choix": [
-      "$1{,}6 \\times 10^{-3}$ mol",
-      "$4{,}0 \\times 10^{-4}$ mol",
-      "$8{,}0 \\times 10^{-4}$ mol",
-      "$2{,}0 \\times 10^{-4}$ mol"
+      "$n(\\text{I}_2)_i = 2\\,n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}$",
+      "$\\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$",
+      "$n(\\text{I}_2)_i = n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}$",
+      "$c(\\text{I}_2) = c(\\text{S}_2\\text{O}_3^{2-})$"
     ],
     "bonneReponse": 1,
-    "explication": "$\\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2} = 4{,}0 \\times 10^{-4}$ mol.",
+    "explication": "Pour $a\\,\\text{A} + b\\,\\text{B}$ : $\\dfrac{n(\\text{A})_i}{a} = \\dfrac{n(\\text{B})_{\\text{versée}}}{b}$, soit ici $\\dfrac{n(\\text{I}_2)_i}{1} = \\dfrac{n(\\text{S}_2\\text{O}_3^{2-})_{\\text{versée}}}{2}$.",
     "section": "chimie"
   },
   {
@@ -100,7 +100,7 @@
       "$n_f = n_i - 2x_f$"
     ],
     "bonneReponse": 3,
-    "explication": "Le coefficient multiplie l’avancement, jamais $n$ : $n_f = n_i - 2x_f$.",
+    "explication": "Pour un réactif, $n_f = n_i - \\text{coefficient} \\times x_f$, soit ici $n_f = n_i - 2x_f$.",
     "section": "chimie"
   }
 ]

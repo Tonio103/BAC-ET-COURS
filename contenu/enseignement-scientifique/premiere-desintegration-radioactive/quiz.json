@@ -27,28 +27,28 @@
   },
   {
     "id": "41jb4d",
-    "question": "Un échantillon contient 12 000 noyaux. Combien en reste-t-il après 2 demi-vies ?",
+    "question": "Un échantillon contient $N_0$ noyaux radioactifs. Combien en reste-t-il au bout de 2 demi-vies ?",
     "choix": [
-      "6 000",
-      "4 000",
-      "3 000",
+      "$\\dfrac{N_0}{2}$",
+      "$N_0 - 2$",
+      "$\\dfrac{N_0}{4}$",
       "0"
     ],
     "bonneReponse": 2,
-    "explication": "Après 2 demi-vies, on divise par $2^2 = 4$ : 12 000 / 4 = 3 000.",
+    "explication": "À chaque demi-vie, le nombre de noyaux restants est divisé par 2 : au bout de 2 demi-vies, il reste $\\dfrac{N_0}{2^2} = \\dfrac{N_0}{4}$ noyaux.",
     "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
   },
   {
     "id": "qwtifp",
-    "question": "L’iode 131 a une demi-vie de 8 jours. Combien de demi-vies se sont écoulées en 32 jours ?",
+    "question": "L’iode 131 a une demi-vie de 8 jours. Combien de demi-vies se sont écoulées en 24 jours ?",
     "choix": [
       "2",
       "8",
-      "32",
-      "4"
+      "24",
+      "3"
     ],
     "bonneReponse": 3,
-    "explication": "$n = 32 / 8 = 4$ demi-vies.",
+    "explication": "$n = \\dfrac{\\text{durée}}{\\text{demi-vie}} = \\dfrac{24}{8} = 3$ demi-vies (durée et demi-vie dans la même unité).",
     "section": "nombre-de-noyaux-restants-au-bout-de-n-demi-vies"
   },
   {
@@ -87,7 +87,7 @@
       "Les os ne contiennent pas de carbone"
     ],
     "bonneReponse": 2,
-    "explication": "Au-delà d’environ 30 000 ans, la plupart des noyaux de carbone 14 se sont désintégrés.",
+    "explication": "Au-delà d’environ 30 000 ans, il reste trop peu de carbone 14 pour le compter : la méthode ne marche plus.",
     "section": "le-carbone-14"
   },
   {

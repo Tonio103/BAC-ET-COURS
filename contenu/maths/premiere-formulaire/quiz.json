@@ -1,54 +1,54 @@
 [
   {
     "id": "m57gf9",
-    "question": "Pour $x^2 - 5x + 6 = 0$, que vaut $\\Delta$ ?",
+    "question": "Si $\\Delta > 0$, quelles sont les racines de $ax^2 + bx + c$ ?",
     "choix": [
-      "1",
-      "49",
-      "$-1$",
-      "11"
+      "$\\dfrac{-b - \\sqrt{\\Delta}}{2a}$ et $\\dfrac{-b + \\sqrt{\\Delta}}{2a}$",
+      "$\\dfrac{b - \\sqrt{\\Delta}}{2a}$ et $\\dfrac{b + \\sqrt{\\Delta}}{2a}$",
+      "$\\dfrac{-b - \\Delta}{2a}$ et $\\dfrac{-b + \\Delta}{2a}$",
+      "Seulement $\\dfrac{-b}{2a}$"
     ],
     "bonneReponse": 0,
-    "explication": "$\\Delta = (-5)^2 - 4 \\times 1 \\times 6 = 25 - 24 = 1$.",
+    "explication": "Si $\\Delta > 0$ : $x_1 = \\dfrac{-b - \\sqrt{\\Delta}}{2a}$ et $x_2 = \\dfrac{-b + \\sqrt{\\Delta}}{2a}$ ; $\\dfrac{-b}{2a}$ est la racine quand $\\Delta = 0$.",
     "section": "second-degre"
   },
   {
     "id": "uboaua",
-    "question": "Une suite géométrique a $u_0 = 3$ et $q = 2$. Que vaut $u_4$ ?",
+    "question": "Quel est le terme général d’une suite géométrique de premier terme $u_0$ et de raison $q$ ?",
     "choix": [
-      "11",
-      "48",
-      "24",
-      "96"
+      "$u_n = u_0 + nq$",
+      "$u_n = u_0\\,q^n$",
+      "$u_n = q\\,u_0^n$",
+      "$u_n = u_0\\,q^{n+1}$"
     ],
     "bonneReponse": 1,
-    "explication": "$u_4 = 3 \\times 2^4 = 48$.",
-    "section": "suites"
+    "explication": "Suite géométrique : $u_{n+1} = q\\,u_n$ et $u_n = u_0\\,q^n$ ; $u_0 + nr$ est le terme général d’une suite arithmétique.",
+    "section": "suite-geometrique-de-raison-q"
   },
   {
     "id": "ujhld8",
-    "question": "Quelle est la dérivée de $x \\mapsto x^2 \\times e^x$ ?",
+    "question": "Quelle est la dérivée d’un produit $u\\,v$ ?",
     "choix": [
-      "$2x\\,e^x$",
-      "$x^2 e^x$",
-      "$(2x + x^2)\\,e^x$",
-      "$2x + e^x$"
+      "$u'v'$",
+      "$u'v - uv'$",
+      "$u'v + uv'$",
+      "$\\dfrac{u'v - uv'}{v^2}$"
     ],
     "bonneReponse": 2,
-    "explication": "$(uv)' = u'v + uv' = 2x\\,e^x + x^2 e^x$.",
+    "explication": "$(uv)' = u'v + uv'$ ; $\\dfrac{u'v - uv'}{v^2}$ est la dérivée du quotient $\\dfrac{u}{v}$.",
     "section": "operations"
   },
   {
     "id": "fa1iz1",
-    "question": "À quoi est égal $e^{3} \\times e^{-3}$ ?",
+    "question": "À quoi est égal $e^{x} \\times e^{-x}$ ?",
     "choix": [
-      "$e^{-9}$",
+      "$e^{-x^2}$",
       "0",
-      "$e^{9}$",
+      "$e^{2x}$",
       "1"
     ],
     "bonneReponse": 3,
-    "explication": "$e^{x+y} = e^x e^y$, donc $e^3 e^{-3} = e^0 = 1$.",
+    "explication": "$e^{x+y} = e^x e^y$, donc $e^x e^{-x} = e^0 = 1$.",
     "section": "fonction-exponentielle"
   },
   {
@@ -66,41 +66,41 @@
   },
   {
     "id": "7iiun0",
-    "question": "$\\vec{u}\\,(2\\,;-1)$ et $\\vec{v}\\,(3\\,;6)$. Que vaut $\\vec{u} \\cdot \\vec{v}$ ?",
+    "question": "$\\vec{u}\\,(x\\,;y)$ et $\\vec{v}\\,(x'\\,;y')$ dans un repère orthonormé. Que vaut $\\vec{u} \\cdot \\vec{v}$ ?",
     "choix": [
-      "12",
-      "0",
-      "$-6$",
-      "6"
+      "$xy' - x'y$",
+      "$xx' + yy'$",
+      "$xy + x'y'$",
+      "$\\sqrt{xx' + yy'}$"
     ],
     "bonneReponse": 1,
-    "explication": "$xx' + yy' = 6 - 6 = 0$ : les vecteurs sont orthogonaux.",
+    "explication": "Avec les coordonnées, $\\vec{u} \\cdot \\vec{v} = xx' + yy'$ ; $xy' - x'y$ est le déterminant.",
     "section": "produit-scalaire"
   },
   {
     "id": "36rbwm",
-    "question": "Quelle est l’équation du cercle de centre $(1\\,;-2)$ et de rayon 3 ?",
+    "question": "Quelle est l’équation du cercle de centre $\\Omega$ et de rayon $r$ ?",
     "choix": [
-      "$(x + 1)^2 + (y - 2)^2 = 9$",
-      "$(x - 1)^2 + (y + 2)^2 = 3$",
-      "$(x - 1)^2 + (y + 2)^2 = 9$",
-      "$x^2 + y^2 = 9$"
+      "$(x + x_\\Omega)^2 + (y + y_\\Omega)^2 = r^2$",
+      "$(x - x_\\Omega)^2 + (y - y_\\Omega)^2 = r$",
+      "$(x - x_\\Omega)^2 + (y - y_\\Omega)^2 = r^2$",
+      "$x^2 + y^2 = r^2$"
     ],
     "bonneReponse": 2,
-    "explication": "$(x - x_\\Omega)^2 + (y - y_\\Omega)^2 = r^2$ avec $r^2 = 9$.",
+    "explication": "Cercle de centre $\\Omega$ et de rayon $r$ : $(x - x_\\Omega)^2 + (y - y_\\Omega)^2 = r^2$.",
     "section": "dans-un-repere-orthonorme"
   },
   {
     "id": "7obkns",
-    "question": "$X$ vaut 0 avec la probabilité 0,5 et 10 avec la probabilité 0,5. Que vaut $E(X)$ ?",
+    "question": "Comment calcule-t-on l’espérance $E(X)$ d’une variable aléatoire $X$ ?",
     "choix": [
-      "10",
-      "0",
-      "2,5",
-      "5"
+      "$E(X) = x_1 + x_2 + \\dots + x_n$",
+      "$E(X) = p_1 + p_2 + \\dots + p_n$",
+      "$E(X) = E(X^2) - E(X)^2$",
+      "$E(X) = x_1 p_1 + x_2 p_2 + \\dots + x_n p_n$"
     ],
     "bonneReponse": 3,
-    "explication": "$E(X) = 0 \\times 0{,}5 + 10 \\times 0{,}5 = 5$.",
+    "explication": "$E(X) = x_1 p_1 + x_2 p_2 + \\dots + x_n p_n$ ; $E(X^2) - E(X)^2$ est la variance $V(X)$.",
     "section": "probabilites-et-statistiques"
   }
 ]

@@ -14,15 +14,15 @@
   },
   {
     "id": "wzskf3",
-    "question": "Un satellite décrit un cercle à vitesse constante. On peut conclure que…",
+    "question": "Un système n’est ni immobile ni en mouvement rectiligne uniforme. On peut conclure que…",
     "choix": [
-      "les forces se compensent",
-      "aucune force ne s’exerce",
-      "les forces ne se compensent pas",
-      "le satellite est immobile"
+      "les forces qui s’exercent sur lui se compensent",
+      "aucune force ne s’exerce sur lui",
+      "les forces qui s’exercent sur lui ne se compensent pas",
+      "il est soumis à une seule force"
     ],
     "bonneReponse": 2,
-    "explication": "Le mouvement n’est pas rectiligne : par la contraposée, les forces ne se compensent pas.",
+    "explication": "C’est la contraposée du principe d’inertie : les forces qui s’exercent sur lui ne se compensent pas.",
     "section": "principe-d-inertie-et-sa-contraposee"
   },
   {
@@ -40,15 +40,15 @@
   },
   {
     "id": "409wpo",
-    "question": "La Terre attire la Lune avec une force $\\vec{F}_{T/L}$. La force de la Lune sur la Terre…",
+    "question": "Le proton exerce sur l’électron la force $\\vec{F}_{p/e}$. La force de l’électron sur le proton…",
     "choix": [
       "est plus petite",
       "est nulle",
       "a le même sens",
-      "vaut $-\\vec{F}_{T/L}$"
+      "vaut $-\\vec{F}_{p/e}$"
     ],
     "bonneReponse": 3,
-    "explication": "Principe des actions réciproques : $\\vec{F}_{L/T} = -\\vec{F}_{T/L}$.",
+    "explication": "Principe des actions réciproques : $\\vec{F}_{e/p} = -\\vec{F}_{p/e}$, même direction, même valeur, sens opposés.",
     "section": "principe-des-actions-reciproques"
   },
   {
@@ -61,7 +61,7 @@
       "exothermique"
     ],
     "bonneReponse": 0,
-    "explication": "Ce sont les trois conditions données dans ton chapitre 7.",
+    "explication": "Par cœur (ton chapitre 7) : une réaction de titrage doit être totale, rapide et unique.",
     "section": "titrage-et-equivalence"
   },
   {
@@ -87,33 +87,33 @@
       "tape tout à la calculatrice"
     ],
     "bonneReponse": 2,
-    "explication": "Isoler avec les lettres évite les erreurs et permet de vérifier l’unité.",
+    "explication": "La méthode : isoler l’inconnue avec les lettres, vérifier l’unité du résultat littéral, puis remplacer.",
     "section": "choisir-la-bonne-formule"
   },
   {
     "id": "45bc9x",
-    "question": "On trouve une énergie de photon de $3 \\times 10^{5}$ J. Il faut…",
+    "question": "Ton calcul donne une énergie de photon visible très éloignée de l’ordre de grandeur attendu. Que fais-tu ?",
     "choix": [
-      "recopier le résultat",
-      "l’arrondir",
-      "changer d’unité",
-      "chercher une erreur : l’ordre de grandeur attendu est $10^{-19}$ J"
+      "Je recopie le résultat",
+      "Je l’arrondis",
+      "Je change seulement l’unité",
+      "Je cherche une erreur : on attend environ $10^{-19}$ J"
     ],
     "bonneReponse": 3,
-    "explication": "Un photon visible transporte environ $10^{-19}$ J : le résultat est incohérent (souvent une puissance de 10 oubliée).",
+    "explication": "Contrôle de l’ordre de grandeur : un photon visible, environ $10^{-19}$ J. Un résultat très éloigné signale une erreur (puissances de 10, unités).",
     "section": "verifier-que-le-resultat-est-coherent"
   },
   {
     "id": "185bmo",
-    "question": "Pour représenter une force de 3,0 N à l’échelle 1 cm pour 0,5 N, on trace…",
+    "question": "Pour représenter un vecteur à l’échelle, sa longueur en cm vaut…",
     "choix": [
-      "6,0 cm",
-      "1,5 cm",
-      "3,0 cm",
-      "0,17 cm"
+      "valeur ÷ échelle",
+      "valeur × échelle",
+      "échelle ÷ valeur",
+      "valeur + échelle"
     ],
     "bonneReponse": 0,
-    "explication": "Longueur = valeur ÷ échelle = 3,0 ÷ 0,5 = 6,0 cm.",
+    "explication": "Longueur en cm = valeur ÷ échelle, après avoir choisi le point d’application, la direction et le sens.",
     "section": "construire-un-vecteur-sur-un-schema"
   },
   {
@@ -126,7 +126,7 @@
       "orientée à l’opposé du champ"
     ],
     "bonneReponse": 1,
-    "explication": "Définition de ton chapitre 2.",
+    "explication": "Ton chapitre 2 : les lignes de champ sont les courbes tangentes aux vecteurs du champ, orientées dans le même sens que le champ.",
     "section": "champs-gravitationnel-et-electrostatique"
   }
 ]

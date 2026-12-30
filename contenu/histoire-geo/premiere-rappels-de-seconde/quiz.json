@@ -92,7 +92,7 @@
   },
   {
     "id": "yk17hn",
-    "question": "Quelle région fait l’objet du quatrième thème de géographie ?",
+    "question": "Quelle région le dernier thème de géographie de seconde étudie-t-il ?",
     "choix": [
       "L’Arctique",
       "L’Amazonie",
@@ -100,7 +100,7 @@
       "Le Japon"
     ],
     "bonneReponse": 2,
-    "explication": "Thème 4 : « L’Afrique australe : un espace en profonde mutation ».",
+    "explication": "« L’Afrique australe : un espace en profonde mutation » : ce thème applique à une région les questions de l’année.",
     "section": "l-afrique-australe-un-espace-en-profonde-mutation"
   }
 ]

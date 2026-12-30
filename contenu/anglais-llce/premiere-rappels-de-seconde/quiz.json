@@ -22,12 +22,12 @@
       "C1"
     ],
     "bonneReponse": 1,
-    "explication": "Le tableau du programme indique B1+ en LVA et A2+ en LVB.",
+    "explication": "Le programme de 2025 vise, en fin de seconde, le niveau B1+ en LVA et A2+ en LVB.",
     "section": "les-niveaux-vises"
   },
   {
     "id": "f7rgqg",
-    "question": "Complétez : « I have lived here ___ 2018. »",
+    "question": "Complétez ce marqueur de temps donné par le programme : « ___ 2018 ».",
     "choix": [
       "for",
       "ago",
@@ -35,12 +35,12 @@
       "during"
     ],
     "bonneReponse": 2,
-    "explication": "*since* + point de départ, avec le *present perfect*.",
+    "explication": "*since* + point de départ (*since 2018*) ; *for* + durée (*for three years*). Tous deux accompagnent souvent le *present perfect*.",
     "section": "le-verbe"
   },
   {
     "id": "x5vttr",
-    "question": "Complétez : « I went to London two years ___. »",
+    "question": "Complétez ce marqueur de temps donné par le programme : « two days ___ ».",
     "choix": [
       "ago",
       "since",
@@ -48,20 +48,20 @@
       "yet"
     ],
     "bonneReponse": 0,
-    "explication": "*ago* accompagne le prétérit pour une action datée.",
+    "explication": "*Ago* accompagne le prétérit : action datée, coupée du présent (*two days ago*).",
     "section": "le-verbe"
   },
   {
     "id": "htx38k",
-    "question": "Quelle phrase exprime une hypothèse imaginaire ?",
+    "question": "Laquelle de ces phrases est un exemple d’hypothèse cité par le programme ?",
     "choix": [
-      "If I travel to New Zealand, I intend to visit…",
+      "He asked me if I wanted to go to the cinema.",
       "If I were in New York City, I would…",
-      "When I was ten, I lived…",
-      "I am going to New York."
+      "When I was ten…",
+      "On the one hand… on the other hand…"
     ],
     "bonneReponse": 1,
-    "explication": "Prétérit modal (*were*) puis *would* + base verbale.",
+    "explication": "Le programme cite deux hypothèses : *If I travel to New Zealand, I intend to visit…* et *If I were in New York City, I would…* ; la première phrase illustre le discours indirect.",
     "section": "la-phrase"
   },
   {
@@ -74,7 +74,7 @@
       "so"
     ],
     "bonneReponse": 2,
-    "explication": "*whereas* fait partie des outils d’opposition et de contraste cités.",
+    "explication": "*whereas* fait partie des outils de l’opposition et de la concession cités par le cours.",
     "section": "la-phrase"
   },
   {

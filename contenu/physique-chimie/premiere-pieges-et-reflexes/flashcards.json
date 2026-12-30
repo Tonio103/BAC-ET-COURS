@@ -17,7 +17,7 @@
     "id": "69vovi",
     "type": "notion",
     "recto": "A-t-on $\\|\\vec{u} + \\vec{v}\\| = \\|\\vec{u}\\| + \\|\\vec{v}\\|$ ?",
-    "verso": "Pas en général : seulement si les deux vecteurs ont même direction et même sens.",
+    "verso": "Pas en général : on additionne les vecteurs, pas leurs normes.",
     "section": "un-vecteur-ou-sa-norme"
   },
   {
@@ -135,7 +135,7 @@
   {
     "id": "vsoi4j",
     "type": "autre",
-    "recto": "Unité du champ électrique déduite de $E = F/|q|$",
+    "recto": "Unité du champ électrostatique déduite de $E = F/|q|$",
     "verso": "N.C⁻¹",
     "section": "force-ou-champ"
   },
@@ -172,7 +172,7 @@
     "type": "notion",
     "recto": "Pourquoi 1 Hz = 1 s⁻¹ ?",
     "verso": "Une fréquence compte un nombre d’oscillations par seconde.",
-    "section": "conversions"
+    "section": "energie-d-un-photon"
   },
   {
     "id": "flv287",

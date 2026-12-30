@@ -92,7 +92,7 @@
   },
   {
     "id": "ygp77k",
-    "question": "D’après l’historien Jean-Clément Martin, qu’est-ce qui sert de déclencheur aux guerres de Vendée ?",
+    "question": "Qu’est-ce qui sert de déclencheur aux guerres de Vendée ?",
     "choix": [
       "L’exécution du roi",
       "La « levée en masse » de 1793",
@@ -100,7 +100,7 @@
       "La proscription des Girondins"
     ],
     "bonneReponse": 1,
-    "explication": "Les origines sont très diverses (communes rurales, religion, économie), mais la « levée en masse » de 1793 sert de déclencheur.",
+    "explication": "Leurs origines sont très diverses, selon l’historien Jean-Clément Martin (communes rurales, religion, économie) ; la « levée en masse » de 1793 sert de déclencheur.",
     "section": "vendee-levee-en-masse-et-terreur"
   },
   {
