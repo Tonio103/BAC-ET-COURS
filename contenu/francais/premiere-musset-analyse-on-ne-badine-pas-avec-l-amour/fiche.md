@@ -1,4 +1,4 @@
-## Introduction
+## L’essentiel
 
 **Musset** : (==1810-1857==) ==poète et dramaturge romantique== ; il écrit *On ne badine pas avec l’amour* en 1834, à 24 ans, pendant sa relation avec ==George Sand== (1833-1835).
 
@@ -6,7 +6,7 @@
 
 **Drame romantique** : initié en France par ==Victor Hugo== (*Hernani*, 1830) ; dimension lyrique et poétique, ==rapport désenchanté au monde==, portée politique et sociale forte.
 
-**Libertin** : individu qui affirme ==sa liberté et son esprit critique== face aux normes religieuses, morales et sociales de son temps (tes notes manuscrites écrivent « libertinage »).
+**Libertin** : individu qui affirme ==sa liberté et son esprit critique== face aux normes religieuses, morales et sociales de son temps.
 
 - Camille, élevée au couvent, ==refuse l’amour terrestre== par peur de la souffrance et veut prendre le voile. Perdican laisse éclater son dépit : la scène clôt l’acte II et ==finit en rupture==.
 
@@ -23,7 +23,7 @@
 - « il y a pis encore » : ==le mensonge de l’amour divin== est pire que celui de l’amour des hommes.
 - « faire la leçon » : ==un endoctrinement== ; la « vieille tante » s’oppose à la « vierge ».
 
-**Captatio benevolentiae** (tes notes manuscrites écrivent « captato ») : pronom « tu », images polémiques, questions rhétoriques ; Perdican se pose en ==juge clairvoyant== (« j’avais prévu »).
+**Captatio benevolentiae** : pronom « tu », images polémiques, questions rhétoriques ; Perdican se pose en ==juge clairvoyant== (« j’avais prévu »).
 
 ## II. Rhétorique du sentiment (l. 8-12)
 
@@ -56,9 +56,8 @@
 - ==Parole essentielle du sentiment== contre parole des « leçons ».
 
 :::hors-cours
-- La lettre (le cours demande « date ? ») : elle date du 12 mai 1834, et c’est George Sand qui l’a écrite à Musset, alors que le cours dit l’inverse. Elle y écrit : « J’ai souffert souvent, je me suis trompé quelquefois, mais j’ai aimé ; c’est moi qui ai vécu, et non pas un être factice, créé par mon orgueil et mon ennui ». Musset a placé ces phrases dans la bouche de Perdican ; la pièce a paru le 1er juillet 1834 dans la *Revue des Deux Mondes*. Source : George Sand, *Lettres à Alfred de Musset et à Sainte-Beuve*, éd. S. Rocheblave, Calmann Lévy, 1897, introduction, p. XXVII ([page lue sur Wikisource](https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/43), le 26 décembre 2026). À confirmer avec ton prof.
-- **Contexte** : né à Paris le 11 décembre 1810, Musset fréquente le cénacle de Victor Hugo, « où se réunissait tout l’état-major de l’école romantique », puis s’en sépare en 1833, selon son frère Paul (*Notice*, p. 5, 9 et 18). Sa correspondance avec George Sand, publiée par Félix Decori, s’ouvre sur une lettre de lui du 24 juin 1833 (p. 3-5). Parti pour l’Italie à l’automne 1833, il revient en avril 1834, « à peine rétabli d’une fièvre cérébrale dont il avait failli mourir à Venise » (*Notice*, p. 20-21), où George Sand l’a soigné (Rocheblave, p. XIII-XIV). D’après Paul de Musset, il avait « depuis longtemps » tracé le plan d’une comédie, « sous le titre provisoire de *Camille et Perdican* », dont il remit en prose l’introduction écrite en vers, et la pièce « porte en quelques passages des traces de l’état moral où était l’auteur » (*Biographie*, p. 140). La rupture définitive a lieu « pendant l’hiver de 1835 » (*Biographie*, p. 142) ; Rocheblave évoque le désespoir de George Sand « après la rupture définitive, en mars-avril 1835 » (p. XX, note). L’introduction de *La Confession d’un enfant du siècle* paraît dans la *Revue des Deux Mondes* le 15 septembre 1835 (*Notice*, p. 23), et le roman en 1836 chez F. Bonnaire : ton texte complémentaire en est le chapitre VI de la troisième partie (t. I, p. 307-308). Sources, lues sur Wikisource le 29 décembre 2026 : Paul de Musset, « Notice sur Alfred de Musset », dans *Œuvres posthumes*, *Œuvres complètes d’Alfred de Musset*, t. X, Charpentier, 1888 ([page](https://fr.wikisource.org/wiki/%C5%92uvres_posthumes_(Musset)/Notice_sur_Alfred_de_Musset)) ; Paul de Musset, *Biographie d’Alfred de Musset, sa vie et ses œuvres*, Charpentier, 1888, deuxième partie ([page](https://fr.wikisource.org/wiki/Biographie_de_Alfred_de_Musset/3)) ; *Correspondance de George Sand et d’Alfred de Musset*, éd. Félix Decori, E. Deman, Bruxelles, 1904, « Paris : 1833 » ([page](https://fr.wikisource.org/wiki/Correspondance_de_George_Sand_et_d%E2%80%99Alfred_de_Musset/1)) ; George Sand, *Lettres à Alfred de Musset et à Sainte-Beuve*, introduction de S. Rocheblave, Calmann Lévy, 1897 (pages [XIII](https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/29), [XIV](https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/30) et [XX](https://fr.wikisource.org/wiki/Page:Sand_-_Lettres_a_Alfred_de_Musset_et_a_Sainte-Beuve.djvu/36)) ; Alfred de Musset, *La Confession d’un enfant du siècle*, F. Bonnaire, 1836, t. I ([troisième partie](https://fr.wikisource.org/wiki/La_Confession_d%E2%80%99un_enfant_du_si%C3%A8cle_(1836)/Troisi%C3%A8me_partie)).
-- **Ce que ces sources disent autrement que ton cours** (à vérifier avec ton prof) :
+- La lettre dont Perdican reprend les deux dernières phrases : d’après l’édition de S. Rocheblave (1897, introduction, p. XXVII), c’est George Sand qui l’a écrite à Musset, le 12 mai 1834, alors que le cours dit l’inverse (voir l’encadré « Pour aller plus loin : le contexte » du cours). À confirmer avec ton prof.
+- **Ce que les sources du contexte disent autrement que ton cours** (à vérifier avec ton prof) :
   - « à 24 ans » (page 3) : né le 11 décembre 1810, Musset a 23 ans quand il revient d’Italie (avril 1834) et quand la pièce paraît (1er juillet 1834). Il n’a 24 ans qu’à partir du 11 décembre 1834.
   - « C’est à l’occasion du voyage en Italie […] que Musset commence son œuvre » (page 3) : selon son frère, le plan de *Camille et Perdican* existait « depuis longtemps », et Musset l’a repris en prose à son retour (*Biographie*, p. 140).
   - Les *Nuits* (page 3) : d’après la *Notice*, elles paraissent de 1835 à 1837, donc après la rupture de l’hiver 1835, et non pendant la relation (p. 22 à 30).
