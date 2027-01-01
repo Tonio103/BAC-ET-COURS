@@ -111,3 +111,16 @@ $$n(\text{I}_2)_i = \frac{1 \times n(\text{S}_2\text{O}_3^{2-})_{\text{versée}}
 :::
 
 *Exercices 3 et 4*
+
+:::encadre[Pour aller plus loin : le titrage dans le programme]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- La partie « Suivi de l’évolution d’un système, siège d’une transformation » a trois sous-parties : A) la composition du système initial (le chap 1 de l’appli), B) le suivi et la modélisation de l’évolution d’un système chimique (ton chap 4), C) ==« Détermination d’une quantité de matière grâce à une transformation chimique »== (ce chapitre).
+- Notions : « Titrage avec suivi colorimétrique. ==Réaction d’oxydo-réduction support du titrage== ; changement de réactif limitant au cours du titrage. Définition et repérage de l’équivalence. »
+- Capacités exigibles :
+  - « Relier qualitativement l’évolution des quantités de matière de réactifs et de produits à l’état final à la quantité de solution titrante ajoutée » ;
+  - ==« Relier l’équivalence au changement de réactif limitant et à l’introduction des réactifs en proportions stœchiométriques »== ;
+  - « Établir la relation entre les quantités de matière de réactifs introduites pour atteindre l’équivalence » ;
+  - ==« Expliquer ou prévoir le changement de couleur observé à l’équivalence »== d’un titrage mettant en jeu une espèce colorée ;
+  - « Réaliser un titrage direct avec repérage colorimétrique de l’équivalence pour déterminer la quantité de matière d’une espèce dans un échantillon ».
+:::

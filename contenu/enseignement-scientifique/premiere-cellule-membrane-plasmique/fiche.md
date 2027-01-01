@@ -31,5 +31,5 @@
 - Singer et Nicolson (1972) : mosaïque fluide, toujours le modèle de référence.
 
 :::hors-cours
-Tout ce chapitre vient de sources, pas de ton cours : quatre ressources officielles d’Éduscol et le programme (liste en haut de la page). La partie 1.3 du programme aborde aussi le statut des virus et l’effet de molécules venues de l’extérieur, qui ne sont pas dans ce chapitre. Les sources consultées ne donnent pas de tailles chiffrées pour l’atome, la cellule ou l’organite : ce chapitre n’en donne donc pas.
+Ce chapitre est rédigé d’après quatre ressources d’Éduscol et le programme (liste « Sources » en bas du chapitre). Le statut des virus et l’effet des molécules venues de l’extérieur sont seulement cités par le programme (dernier encadré du cours) : les sources consultées ne les expliquent pas. Les sources consultées ne donnent pas de tailles chiffrées pour l’atome, la cellule ou l’organite : ce chapitre n’en donne donc pas.
 :::

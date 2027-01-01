@@ -34,7 +34,7 @@
 **Dérivée de √x** : $\dfrac{1}{2\sqrt{x}}$, pour $x > 0$ ; pas dérivable en 0.
 
 :::hors-cours
-Ce chapitre n’est pas fait d’après ton cours : il est rédigé d’après les programmes officiels de maths de seconde et de première (liste en haut de la page). Si ton prof a présenté les choses autrement, c’est son cours qui compte.
+Ce chapitre est rédigé d’après les programmes officiels de maths de seconde et de première (liste « Sources » en bas du chapitre). Si ton prof a présenté les choses autrement, c’est son cours qui compte.
 
 - Les fonctions de référence sont au programme de seconde : en première, elles servent de base, surtout pour la dérivation.
 - Les programmes ont été copiés sur le site de l’académie de Bordeaux : les pages du ministère n’étaient pas lisibles depuis ma session.

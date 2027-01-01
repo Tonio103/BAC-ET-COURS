@@ -169,3 +169,16 @@ Les radiations émises ou absorbées sont ==caractéristiques d’un atome==, ca
 :::
 
 *Exercices 3 et 4*
+
+:::encadre[Pour aller plus loin : ce que demande le programme]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- Les deux modèles de la lumière, ondulatoire et particulaire, ==« seront approfondis »== en spécialité physique-chimie de terminale.
+- Domaines d’application cités : « vision humaine, photographie, vidéo, astrophysique, imagerie scientifique, art, spectacle, etc. »
+- Capacités exigibles :
+  - « Utiliser une échelle de fréquences ou de longueurs d’onde pour identifier un domaine spectral » ;
+  - ==« Citer l’ordre de grandeur des fréquences ou des longueurs d’onde »== des ondes électromagnétiques utilisées dans divers domaines : « imagerie médicale, optique visible, signaux wifi, micro-ondes, etc. » (ton tableau des domaines, partie I) ;
+  - « Utiliser l’expression donnant l’énergie d’un photon » ;
+  - ==« Exploiter un diagramme de niveaux d’énergie en utilisant les relations λ = c/ν et ΔE = hν »== ;
+  - « Obtenir le spectre d’une source spectrale et l’interpréter à partir du diagramme de niveaux d’énergie des entités qui la constituent ».
+:::

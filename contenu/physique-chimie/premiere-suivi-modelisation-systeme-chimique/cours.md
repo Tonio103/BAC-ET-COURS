@@ -227,3 +227,15 @@ La transformation est alors dite ==non totale==.
 :::
 
 Exercices 9 et 10.
+
+:::encadre[Pour aller plus loin : ce que demande le programme]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- Notions : « Transformation modélisée par une réaction d’oxydo-réduction : oxydant, réducteur, couple oxydant-réducteur, demi-équation électronique. » Puis : « État initial, notion d’avancement (mol), tableau d’avancement, état final. Avancement final, avancement maximal. Transformations totale et non totale. ==Mélanges stœchiométriques==. »
+- Capacités exigibles :
+  - « À partir de données expérimentales, ==identifier le transfert d’électrons== entre deux réactifs et le modéliser par des demi-équations électroniques et par une réaction d’oxydo-réduction » ;
+  - ==« Établir une équation de la réaction entre un oxydant et un réducteur, les couples oxydant-réducteur étant donnés »== ;
+  - « Établir le tableau d’avancement d’une transformation chimique à partir de l’équation de la réaction et des quantités de matière initiales des espèces chimiques » ;
+  - « Déterminer l’avancement final d’une réaction à partir de la description de l’état final et comparer à l’avancement maximal ».
+- Capacité numérique : déterminer la composition de l’état final d’une transformation totale ==« à l’aide d’un langage de programmation »==. Capacité mathématique : « Utiliser une équation linéaire du premier degré. »
+:::

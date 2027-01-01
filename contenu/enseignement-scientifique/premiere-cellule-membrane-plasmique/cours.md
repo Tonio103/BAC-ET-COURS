@@ -115,3 +115,13 @@ Le modèle de Singer et Nicolson est encore celui qui prévaut aujourd’hui. Il
 :::a-retenir
 Un modèle scientifique est accepté ou rejeté selon ==sa capacité à rendre compte des observations== et des résultats d’expériences. Un modèle dépassé par de nouvelles données ==peut être révisé== pour les intégrer.
 :::
+
+:::encadre[Pour aller plus loin : les virus et les molécules venues de l’extérieur]
+D’après le programme d’enseignement scientifique de première (Bulletin officiel n° 25 du 22 juin 2023), partie 1.3 « Une structure complexe : la cellule vivante ».
+
+- Le programme décrit la cellule comme ==« un milieu réactionnel aqueux séparé de l’extérieur par la membrane plasmique »==. Son fonctionnement « nécessite un apport en énergie » : elle est donc ==« en interaction permanente avec son environnement »==, avec lequel elle réalise de nombreux échanges.
+- Il demande de ==« Discuter du statut des virus : vivants ou non vivants »== et propose, en histoire des sciences, « la découverte des virus ».
+- Il demande aussi de ==« Relier la présence de molécules exogènes avec le bon fonctionnement cellulaire, mais également avec des dysfonctionnements »==.
+- Exemples de « toxiques cellulaires présents dans l’environnement » cités : « protoxyde d’azote, alcool, solvants, métaux lourds, composés chimiques libérés par les cigarettes, etc. »
+- Autres pistes : « Des êtres vivants pour dépolluer (bactéries, plantes, etc.) », ==« la biologie de synthèse »==, et des questions de bioéthique : « cellules souches, thérapie cellulaire, etc. »
+:::

@@ -290,3 +290,12 @@ Faute de photos dans `inbox/`, une matière « Démonstration » contient un cha
 - Français : le contexte de Musset et des quatre chapitres de La Boétie passe du bloc hors cours de la fiche à des encadrés du cours ; le texte de l’édition Bonnefon (1922) de chaque extrait de La Boétie aussi. Les écarts avec le cours restent dans le bloc hors cours.
 - Anglais : programme de LLCE (Gatsby, Earnest), page de titre de la pièce et ressource d’Éduscol (Earnest) en encadrés du cours ; ajout de la dédicace et de l’épigraphe de *The Great Gatsby* (édition Project Gutenberg n° 64317). Les vérifications de citations restent dans le bloc hors cours.
 - Les encadrés du cours d’anglais sont en français, comme le reste de ces deux cours.
+
+## 2027-01-01 : compléments sourcés en physique-chimie et en enseignement scientifique
+
+- L’utilisateur : « fait pareil pour l’enseignement scientifique et la physique ». L’exception (compléments sourcés dans un encadré « Pour aller plus loin ») vaut aussi pour ces deux matières.
+- Physique-chimie : chaque cours d’après photos (chap 2 à 7, TP couleurs) a un encadré « ce que demande le programme », fait de citations du programme de première (BO spécial n° 1 du 22 janvier 2019), ajouté à ses `references`. Aucune formule absente des sources : pour les ondes périodiques, la relation entre période, longueur d’onde et célérité est seulement nommée, comme dans le programme.
+- Enseignement scientifique : encadrés d’après le programme (BO n° 25 du 22 juin 2023) : virus et molécules exogènes (cellule), savoir-faire et pistes (fusion et fission, radioactivité). Radioactivité : encadré d’après l’article de Marie Curie « Les nouvelles substances radioactives » (*Revue scientifique*, 1900), lu sur Wikisource ; il tranche « plutonium / polonium » (la ressource d’Éduscol dit « plutonium »).
+- Les ressources d’Éduscol n’ont pas pu être relues ce jour-là (page de blocage du site, connexions coupées) : rien n’en est cité de nouveau.
+- Les blocs hors cours d’enseignement scientifique et de maths ne disent plus « pas de ton cours » ni « liste en haut de la page » : les sources sont dans la liste repliée en bas du chapitre.
+

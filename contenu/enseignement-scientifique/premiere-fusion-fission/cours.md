@@ -101,3 +101,16 @@ Pendant leur vie, les étoiles fabriquent ainsi par fusion la plupart des élém
 :::encadre[Le Soleil]
 Au cœur du Soleil, ==l’hydrogène fusionne pour former de l’hélium==. Le physicien américain ==Hans Bethe== a décrit ces réactions ; il a reçu le prix Nobel ==en 1967==.
 :::
+
+:::encadre[Pour aller plus loin : ce que demande le programme]
+D’après le programme d’enseignement scientifique de première (Bulletin officiel n° 25 du 22 juin 2023), partie 1.1 « Un niveau d’organisation : les éléments chimiques ».
+
+- Savoir-faire :
+  - ==« Produire et analyser différentes représentations graphiques de l’abondance des éléments chimiques (proportions) dans l’Univers, la Terre, les êtres vivants »== ;
+  - ==« L’équation d’une réaction nucléaire stellaire étant fournie, reconnaître si celle-ci relève d’une fusion ou d’une fission »==.
+- Pistes proposées :
+  - en histoire des sciences, ==« de Fraunhofer à Bethe, les éléments dans les étoiles »== ;
+  - « La science face à une question : la masse manquante de l’Univers » ;
+  - « Les enjeux de l’exploitation et de l’utilisation des terres rares » ;
+  - « Le projet ITER : un projet ambitieux dans le domaine de la recherche sur la fusion ».
+:::

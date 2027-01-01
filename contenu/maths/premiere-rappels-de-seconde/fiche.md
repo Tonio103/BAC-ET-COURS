@@ -33,7 +33,7 @@
 - Moyenne : $\dfrac{n_1 x_1 + \dots + n_p x_p}{N}$.
 
 :::hors-cours
-Ce chapitre n’est pas fait d’après ton cours : il reprend les notions du programme de maths de seconde 2026 (liste en haut de la page). Si ton prof les a présentées autrement, c’est son cours qui compte.
+Ce chapitre reprend les notions du programme de maths de seconde 2026 (liste « Sources » en bas du chapitre). Si ton prof les a présentées autrement, c’est son cours qui compte.
 
 - Le programme ne donne pas la formule de l’écart type : il est seulement décrit ici.
 - Le programme a été copié sur le site de l’académie de Bordeaux : les pages du ministère n’étaient pas lisibles depuis ma session.

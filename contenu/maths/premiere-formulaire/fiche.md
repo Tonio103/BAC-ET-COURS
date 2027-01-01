@@ -43,7 +43,7 @@
 **Espérance** : $E(X) = \sum x_i p_i$ ; $V(X) = E(X^2) - E(X)^2$ ; $\sigma = \sqrt{V(X)}$.
 
 :::hors-cours
-Ce formulaire n’est pas fait d’après ton cours : il rassemble les formules des programmes de maths de 2026, de seconde et de spécialité de première (liste en haut de la page). Les formules sont des résultats de maths, mais vérifie leur écriture dans ton cours : ton prof a pu noter les choses autrement.
+Ce formulaire rassemble les formules des programmes de maths de 2026, de seconde et de spécialité de première (liste « Sources » en bas du chapitre). Les formules sont des résultats de maths, mais vérifie leur écriture dans ton cours : ton prof a pu noter les choses autrement.
 
 - Le programme ne donne pas lui-même les formules : il nomme les notions. Celles-ci sont les formules usuelles de ces notions.
 - Il est possible que ton prof n’ait pas encore traité certaines parties de première (exponentielle, trigonométrie, produit scalaire, variables aléatoires).

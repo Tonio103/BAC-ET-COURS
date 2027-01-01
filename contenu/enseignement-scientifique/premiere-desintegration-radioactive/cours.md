@@ -106,8 +106,29 @@ En médecine, des noyaux radioactifs servent à la fois à ==établir des diagno
 
 ==Les rayonnements émis sont dangereux==. Le radium, par exemple, a été très utilisé pour soigner jusque dans les années 1940 ; en raison des dangers de son rayonnement, il a été ==interdit en 1937== pour tous les usages non médicaux.
 
+:::encadre[Pour aller plus loin : ce que demande le programme]
+D’après le programme d’enseignement scientifique de première (Bulletin officiel n° 25 du 22 juin 2023), partie 1.1.
+
+- Savoir-faire : ==« Expliquer l’utilisation de noyaux radioactifs dans un contexte médical »== et ==« Citer quelques précautions inhérentes à l’utilisation de substances radioactives »==.
+- Pistes proposées : « Les usages de la radioactivité et leurs liens avec la santé » ; pour le projet, « Exploiter des données permettant la datation d’un échantillon » et « Simuler l’évolution d’une population de noyaux radioactifs ».
+- Les sources consultées ne donnent pas d’exemple précis d’usage médical : prends ceux de ton professeur ou de ton manuel.
+:::
+
 ## V. Repères historiques
 
 - ==1896 : Henri Becquerel== découvre par hasard que des sels d’uranium impressionnent une plaque photographique, même dans l’obscurité. ==L’uranium émet son propre rayonnement==.
 - ==1898 : Pierre et Marie Curie== nomment ce phénomène ==« radioactivité »== et découvrent d’autres substances radioactives naturelles, dont ==le radium==.
 - ==1934 : Irène Curie et Frédéric Joliot== produisent une substance radioactive qui n’existe pas dans la nature : c’est la ==radioactivité artificielle==.
+
+:::encadre[Pour aller plus loin : la découverte racontée par Marie Curie (1900)]
+D’après Marie Curie, « Les nouvelles substances radioactives », *Revue scientifique*, 1900, p. 68-74.
+
+- Point de départ : ==« la découverte des rayons uraniques faite par M. Becquerel en 1896 »==. « L’uranium et ses composés émettent spontanément des radiations qui impressionnent les plaques photographiques ».
+- Ce n’est pas de la lumière stockée : Becquerel ==« a pu, en effet, conserver de l’uranium pendant des années dans l’obscurité complète sans lui faire perdre son activité »==.
+- Le mot : « Pour abréger, ==j’appellerai radioactives les substances qui émettent des rayons de Becquerel== ».
+- Le thorium aussi : « La radioactivité est donc une propriété qui accompagne l’uranium et le thorium à tous les états, — c’est ==une propriété atomique de ces éléments== ».
+- Deux nouvelles substances tirées de la pechblende (des « minerais contenant de l’oxyde d’urane ») :
+  - une substance qui accompagne le bismuth : ==« Nous avons appelé cette substance polonium »== ;
+  - avec M. Bémont, une substance « très fortement radio-active » qui accompagne le baryum : ==« Nous avons donné à cette substance le nom de radium »==.
+- En 1900, le polonium n’a pas encore été séparé du bismuth, mais pour le radium : « L’existence du radium ==comme élément nouveau== semble donc définitivement établie ».
+:::

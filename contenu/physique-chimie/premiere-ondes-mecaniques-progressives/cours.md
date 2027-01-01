@@ -93,3 +93,17 @@ Quand la perturbation se propage, le milieu peut absorber une partie de l’éne
 :::
 
 Exercices 3, 4, 5, 6 et 7.
+
+:::encadre[Pour aller plus loin : la suite du programme, les ondes périodiques]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- Le programme s’appuie sur le ==signal sonore vu en seconde== (propagation, vitesse de propagation, fréquence, période).
+- Domaines d’application cités : « musique, médecine, investigation par ondes ultrasonores, géophysique, audiométrie, etc. »
+- Sur la célérité, il demande aussi d’exploiter la relation entre durée de propagation, distance et célérité, ==« notamment pour localiser une source d’onde »==, et d’« illustrer l’influence du milieu sur la célérité d’une onde ».
+- La suite de la partie porte sur les **==ondes mécaniques périodiques==** : ondes sinusoïdales, période, longueur d’onde. Le programme explique que ce modèle « permet d’introduire la ==double périodicité== et la notion de longueur d’onde, comme grandeur dépendant à la fois de la source et du milieu ».
+- Capacités exigibles de cette suite :
+  - ==« Distinguer périodicité spatiale et périodicité temporelle »== ;
+  - « Justifier et exploiter la relation entre période, longueur d’onde et célérité » (le programme nomme cette relation sans l’écrire) ;
+  - « Déterminer les caractéristiques d’une onde mécanique périodique à partir de représentations spatiales ou temporelles ».
+- Pour la lumière, ton chap 6 relie déjà longueur d’onde, célérité et fréquence : $\lambda = \dfrac{c}{\nu}$.
+:::

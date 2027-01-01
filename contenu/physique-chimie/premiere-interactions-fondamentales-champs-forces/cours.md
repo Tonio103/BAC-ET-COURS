@@ -177,3 +177,17 @@ Exercices 6 et 7.
 :::
 
 <!-- La fin de cette note de marge sort du cadre de la photo. -->
+
+:::encadre[Pour aller plus loin : ce que demande le programme]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- Cette partie du programme s’intitule « Interactions fondamentales et introduction à la notion de champ » : les interactions gravitationnelles et électrostatiques servent de ==« première introduction à la notion de champ »==.
+- Capacités exigibles :
+  - « Interpréter des expériences mettant en jeu l’interaction électrostatique » ;
+  - « Utiliser la loi de Coulomb » et ==« Citer les analogies entre la loi de Coulomb et la loi d’interaction gravitationnelle »== (ta partie I.3) ;
+  - « Utiliser les expressions vectorielles » de la force de gravitation et du champ de gravitation, de la force électrostatique et du champ électrostatique ;
+  - ==« Caractériser localement une ligne de champ »== électrostatique ou de gravitation.
+- Le programme cite aussi la notion d’==influence électrostatique==, sans la définir.
+- Activités expérimentales : « Illustrer l’interaction électrostatique. Cartographier un champ électrostatique. »
+- Dans le même thème, la partie suivante du programme est la ==« Description d’un fluide au repos »== : masse volumique, pression, température, loi de Mariotte, forces pressantes ($F = P.S$) et loi fondamentale de la statique des fluides.
+:::

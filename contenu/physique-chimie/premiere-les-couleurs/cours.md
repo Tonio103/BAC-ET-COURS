@@ -116,3 +116,15 @@ Schéma : les lumières R, V et B arrivent sur le filtre ; une seule lumière en
 ### 3. La synthèse soustractive de la lumière lors d’un mélange de substances colorées
 
 <!-- La photo s’arrête à ce titre : la page 3 du cours n’a pas été envoyée. -->
+
+:::encadre[Pour aller plus loin : ce que demande le programme]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- Notions de la partie « Images et couleurs » : « Couleur blanche, ==couleurs complémentaires==. Couleur des objets. ==Synthèse additive, synthèse soustractive==. Absorption, diffusion, transmission. Vision des couleurs et trichromie. »
+- Capacités exigibles :
+  - ==« Choisir le modèle de la synthèse additive ou celui de la synthèse soustractive selon la situation à interpréter »== ;
+  - « Interpréter la couleur perçue d’un objet à partir de celle de la lumière incidente ainsi que des phénomènes d’absorption, de diffusion et de transmission » ;
+  - ==« Prévoir le résultat de la superposition de lumières colorées et l’effet d’un ou plusieurs filtres colorés sur une lumière incidente »==.
+- La synthèse soustractive, au programme, est la partie qui manque (page 3 du TP).
+- La même partie du programme traite aussi des ==lentilles minces convergentes== : relation de conjugaison, grandissement, image réelle ou virtuelle, droite ou renversée.
+:::

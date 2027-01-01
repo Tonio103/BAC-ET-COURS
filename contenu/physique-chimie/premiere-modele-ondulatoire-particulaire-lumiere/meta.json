@@ -5,5 +5,13 @@
   "ordre": 8,
   "dateCours": "2026-12-16",
   "sources": [],
-  "derniereMiseAJour": "2026-12-29"
+  "derniereMiseAJour": "2027-01-01",
+  "references": [
+    {
+      "titre": "Programme de physique-chimie, enseignement de spécialité, classe de première, voie générale (BO spécial n° 1 du 22 janvier 2019)",
+      "auteur": "Ministère de l’Éducation nationale",
+      "url": "https://www.education.gouv.fr/sites/default/files/document/Physique-chimie-235878.pdf",
+      "consulte": "2026-12-16"
+    }
+  ]
 }

@@ -32,9 +32,8 @@
 - 1934 : Irène Curie et Frédéric Joliot, la radioactivité artificielle.
 
 :::hors-cours
-Tout ce chapitre vient de sources, pas de ton cours : une ressource d’Éduscol, un document d’Éduscol sur l’énergie nucléaire pour les trois formes de radioactivité, et le programme (liste en haut de la page). Si ton prof a présenté les choses autrement, c’est son cours qui compte.
+Ce chapitre est rédigé d’après une ressource d’Éduscol, un document d’Éduscol sur l’énergie nucléaire pour les trois formes de radioactivité, et le programme (liste « Sources » en bas du chapitre). Si ton prof a présenté les choses autrement, c’est son cours qui compte.
 
-- Le programme demande aussi d’expliquer l’usage de noyaux radioactifs en médecine et de citer des précautions. Les sources que j’ai pu lire ne donnent pas d’exemples précis : prends-les dans ton cours.
-- La ressource d’Éduscol dit que les Curie ont découvert « le plutonium et le radium ». D’après ce que je sais, c’est le polonium et le radium : je ne l’ai pas vérifié dans une autre source, donc seul le radium est cité ici.
+- La ressource d’Éduscol dit que les Curie ont découvert « le plutonium et le radium ». L’article de Marie Curie de 1900 (dernier encadré du cours) nomme le polonium et le radium.
 - Les trois formes de radioactivité ne sont pas citées dans le programme d’enseignement scientifique : à garder seulement si ton prof en a parlé.
 :::

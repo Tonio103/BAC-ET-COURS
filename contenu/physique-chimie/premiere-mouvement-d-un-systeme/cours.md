@@ -136,3 +136,13 @@ $v_x(t)$ et $v_y(t)$ sont les ==équations horaires de la vitesse==.
 :::
 
 Exercice 7.
+
+:::encadre[Pour aller plus loin : la relation approchée et la deuxième loi de Newton]
+D’après le programme de physique-chimie de première (BO spécial n° 1 du 22 janvier 2019).
+
+- Notions vues en seconde : « Référentiel, vecteur position, vecteur vitesse, variation du vecteur vitesse, exemples de forces, principe d’inertie. »
+- Le programme présente le lien entre force et variation de vitesse comme une ==« formulation approchée de la deuxième loi de Newton »== ; ce lien est ensuite repris dans le thème « L’énergie : conversions et transferts », ==« en adoptant un point de vue énergétique »==.
+- Il cite le **==rôle de la masse==**. Avec la relation du cours, $\Delta\vec{v} = \dfrac{\sum\vec{F} \times \Delta t}{m}$ : pour les mêmes forces pendant la même durée, plus la masse est grande, plus la variation de vitesse est petite.
+- La relation sert dans les deux sens (ta partie III.1) : estimer la variation de vitesse quand les forces sont connues, ou ==estimer les forces quand le mouvement est connu==.
+- Capacité mathématique : « Sommer et soustraire des vecteurs ». Capacité numérique : utiliser un langage de programmation pour étudier cette relation.
+:::
