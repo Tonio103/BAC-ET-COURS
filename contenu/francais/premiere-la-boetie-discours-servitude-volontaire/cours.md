@@ -16,6 +16,18 @@ Le *Discours* (==1548==, date d'écriture ; publié après la mort de La Boétie
 
 Note : les numéros de page sont ceux des fiches du professeur ; il n'est **pas utile de les retenir** pour la dissertation.
 
+:::encadre[Pour aller plus loin : La Boétie et son temps]
+D’après l’introduction de Paul Bonnefon dans son édition du *Discours* (Bossard, 1922, p. 11-45).
+
+- Étienne de La Boétie naît à ==Sarlat le 1er novembre 1530==. Licencié en droit à Orléans en 1553, il devient ==conseiller au Parlement de Bordeaux==, où il prête serment le 17 mai 1554 (p. 12-13).
+- Montaigne dit qu’il écrivit le *Discours* « en sa première jeunesse » ; Bonnefon le date ==« vers 1548 »==, « remanié sans doute et complété vers 1550 ou 1551 » (p. 14 et 20).
+- Héritier des papiers de son ami, Montaigne publie en 1571 les vers de La Boétie et ses traductions de Xénophon et de Plutarque, mais pas le *Discours* (p. 11).
+- Un long extrait paraît en 1574 dans des recueils polémiques, puis le texte entier dans les *Mémoires de l’Estat de France* de Simon Goulard, « un pamphlétaire huguenot ». Montaigne renonce alors à le placer dans ses *Essais*, parce que le texte a été publié ==« à mauvaise fin »== (p. 16-17).
+- Pour Bonnefon, le tyran du *Discours* est ==« un personnage abstrait, réminiscence antique qui ne comportait nulle allusion directe »== (p. 25).
+- En octobre 1561, La Boétie accompagne en Agenais Burie, lieutenant du roi, venu « pour calmer les passions religieuses trop excitées » (p. 30).
+- Montaigne mentionne aussi ses mémoires sur l’Édit de janvier 1562, « fameux par nos guerres civiles » (p. 15). Le texte que Bonnefon publie sous ce titre cherche entre réformés et catholiques un accord aux « bases solides et raisonnables, fondées sur de mutuelles concessions » (p. 45).
+:::
+
 ## Fiche 1 — Un réquisitoire contre la tyrannie
 
 **Idée directrice :** la liberté est attaquée partout (« un seul homme en maltraite cent mille et les prive de leur liberté », p.46). Le *Discours* est un **réquisitoire** (= ==discours d'accusation==) : il dénonce la tyrannie et ses effets, mais cherche aussi à en **comprendre les causes** pour donner aux hommes les moyens de se libérer.

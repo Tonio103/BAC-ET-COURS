@@ -8,6 +8,13 @@
 - Le jeu de mots du titre : *earnest* (adjectif) veut dire ==sérieux, sincère, honnête==, une vertu que les Victoriens mettaient très haut. *Ernest* est le prénom. Toute la pièce joue sur l'écart entre les deux : ==aucun "Ernest" n'est== *earnest*.
 - Dernière réplique (Jack, acte III) : *"I've now realised for the first time in my life the vital Importance of Being Earnest."*
 
+:::encadre[Pour aller plus loin : la page de titre de la pièce]
+D’après l’édition Project Gutenberg n° 844.
+
+- En tête de la pièce : « LONDON: ST. JAMES’S THEATRE » et ==« February 14th, 1895 »==, avec George Alexander, « Lessee and Manager » du théâtre, dans le rôle de John Worthing.
+- L’époque de l’action est ==« The Present »== ; les actes II et III se passent au « Manor House, Woolton » (dans le Hertfordshire, d’après Jack à l’acte I).
+:::
+
 ## L'auteur : Oscar Wilde (1854-1900)
 
 Wilde est un Irlandais devenu la vedette des salons londoniens, puis broyé par la justice victorienne quelques semaines après la création d'*Earnest*. Cette chute éclaire la pièce, qui parle de ==double vie et de respectabilité de façade==.
@@ -196,6 +203,22 @@ Tu peux opposer les deux lectures. Celle de Shaw et Archer : ==une farce brillan
 ## Pour l'essai
 
 Un essai réussi défend ==une réponse claire à la question, en trois parties==, chacune appuyée sur des scènes et des citations courtes que tu commentes. ==Pas de résumé de l'intrigue== : le correcteur connaît la pièce.
+
+:::encadre[Pour aller plus loin : la pièce dans le programme de LLCE]
+D’après le programme de LLCE anglais de première (annexe 2, Éduscol).
+
+- Le programme cite la pièce, datée de 1895, dans les références de la thématique ==« Rencontres »==, pour l’axe ==« Relations entre l’individu et le groupe »== (« Axe d’étude 2 : Relation entre l’individu et le groupe »).
+- Il précise que « les axes d’étude ne sont proposés qu’à titre indicatif et ne sont en rien limitatifs », et que les œuvres n’y sont mentionnées « qu’à titre d’exemples ».
+:::
+
+:::encadre[Pour aller plus loin : la ressource d’Éduscol sur la pièce]
+D’après « Lecture d’une œuvre intégrale. Démarche 2 : The Importance of Being Earnest, Oscar Wilde », LLCER anglais de première, Éduscol, septembre 2019.
+
+- Séquence ==« All you need is love »== : thématique « Rencontres », axe « L’amour et l’amitié », problématique *==« Is love a matter of choice or influence ? »==* (la rencontre amoureuse, les mariages arrangés, les mariages d’amour).
+- Séquence ==« The importance of being witty »== : axe « La confrontation à la différence », problématique *==« What happens when language no longer matches reality? »==* (farce, satire, *high comedy*, *wit*, *nonsense*, « la comédie comme miroir de la société »).
+- L’interrogatoire de Jack y est lu comme ==« un entretien d’embauche répondant à des critères précis : politiques, économiques, culturels »== ; Gwendolen y « évoque l’influence des magazines sur ses choix de vie » ; Cecily est « une jeune femme romantique, dont les rêveries sont influencées par l’univers des histoires qu’elle lit ».
+- Extraits proposés : l’étui à cigarettes (acte I), la rencontre de Cecily et Gwendolen (acte II), les scènes du sac à main (actes I et III).
+:::
 
 ### Sujets probables (à t'entraîner à reformuler)
 

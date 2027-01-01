@@ -15,6 +15,18 @@
 
 À retenir pour la copie : le roman est à la fois une **==chronique d'époque==** (les Roaring Twenties) et une **==méditation sur le rêve américain==**. Fitzgerald écrit sur son temps de l'intérieur, comme Nick qui est ==« within and without »==.
 
+:::encadre[Pour aller plus loin : la dédicace et l’épigraphe]
+D’après l’édition Project Gutenberg n° 64317 (notice de l’auteur : « Fitzgerald, F. Scott (Francis Scott), 1896-1940 »).
+
+- Le roman est dédié ==« Once again to Zelda »==.
+- Il s’ouvre sur une ==épigraphe== en vers, signée « Thomas Parke d’Invilliers » :
+
+> Then wear the gold hat, if that will move her;\
+> If you can bounce high, bounce for her too,\
+> Till she cry “Lover, gold-hatted, high-bouncing lover,\
+> I must have you!”
+:::
+
 ## L'histoire, chapitre par chapitre
 
 L'intrigue tient en une phrase : Jay Gatsby, ancien officier pauvre devenu millionnaire par des moyens douteux, ==tente de reconquérir Daisy, mariée à Tom Buchanan==, et meurt pour un accident qu'elle a causé.
@@ -184,6 +196,14 @@ Publié en 1925, le roman a reçu ==des critiques mitigées et s'est mal vendu==
 ## Préparer le commentaire LLCE
 
 Un bon commentaire ==part de l'extrait, pas du résumé du roman== : chaque idée s'appuie sur une citation courte, analysée ==(procédé + effet + sens)==. Le roman entier sert seulement à situer et à éclairer. Vérifie avec ton professeur les attendus précis (longueur, temps, consigne) : je ne les ai pas vérifiés ici.
+
+:::encadre[Pour aller plus loin : le roman dans le programme de LLCE]
+D’après le programme de LLCE anglais de première (annexe 2, Éduscol).
+
+- Le programme cite le roman, daté de 1925, dans les références de la thématique ==« Rencontres »==, pour l’axe ==« Relations entre l’individu et le groupe »== (« Axe d’étude 2 : Relation entre l’individu et le groupe »).
+- Cet axe « explore comment cette rencontre, qu’elle soit réussie ou qu’elle mène au contraire à un sentiment de rejet, d’acculturation, de marginalisation ou de solitude, offre souvent aux artistes et écrivains l’occasion d’en souligner toute la complexité » (mots-clés : *==encountering ; contrasting==*). Il étudie aussi « l’écart à la norme que fait apparaître la rencontre ».
+- Le programme précise que « les axes d’étude ne sont proposés qu’à titre indicatif et ne sont en rien limitatifs », et que les œuvres n’y sont mentionnées « qu’à titre d’exemples » : c’est le choix de ton professeur qui compte.
+:::
 
 ### Structure type (en anglais)
 

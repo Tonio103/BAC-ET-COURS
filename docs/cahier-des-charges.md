@@ -171,6 +171,7 @@ C’est la partie la plus importante. Je préfère un cours incomplet à un cour
 - Changé le 30 décembre 2026 : je ne veux pas une copie exacte de mes notes, mais un cours organisé de la manière la plus claire et précise possible. Le fond reste celui du cours (rien d’ajouté, rien de retiré, une erreur probable signalée à part) ; la forme est mise au propre (orthographe, abréviations, phrases complètes, titres, listes, tableaux).
 - Un mot ou un passage illisible devient `[illisible]`. Si tu hésites entre deux lectures, écris `[incertain : lecture 1 / lecture 2]`.
 - Changé le 30 décembre 2026 : les fautes d’orthographe sont corrigées directement, sans liste. Ce qui est illisible ou incompris, cherche-le (sur la photo, sur internet) et essaie de trouver avant de laisser un marqueur. En histoire, tu peux ajouter dans le cours des choses qui n’y sont pas, avec leurs sources. Pas besoin de dire dans l’appli que les fiches sont faites par Claude.
+- Changé le 1er janvier 2027 : comme en histoire, tu peux ajouter des compléments sourcés dans les cours d’anglais et pour le contexte en français. L’analyse de Musset est présentée comme les autres analyses, en notes organisées.
 - Garde la structure du cours : titres, numérotation (I, II, A, B…), encadrés « À retenir » ou « Définition ».
 - Ce qui est rayé n’est pas recopié. Une annotation dans la marge est notée entre parenthèses : `(en marge : ...)`.
 - Les formules sont en LaTeX : `$...$` dans le texte, `$$...$$` en bloc. Les tableaux sont en Markdown.
