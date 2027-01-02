@@ -5,8 +5,8 @@ export type Theme = 'clair' | 'sombre';
 
 /** Fonds de l'appli. À garder synchronisés avec app/src/styles/variables.css. */
 export const FONDS: Record<Theme, { page: string; surface: string; texte: string; discret: string }> = {
-  clair: { page: '#F7F7F5', surface: '#FFFFFF', texte: '#1C1C21', discret: '#5C5C66' },
-  sombre: { page: '#18181B', surface: '#222226', texte: '#EDEDF0', discret: '#A5A5AF' },
+  clair: { page: '#F5F5F1', surface: '#FFFFFF', texte: '#17171B', discret: '#5A5A63' },
+  sombre: { page: '#17171A', surface: '#212125', texte: '#EEEEF1', discret: '#A4A4AE' },
 };
 
 export const BLANC = '#FFFFFF';

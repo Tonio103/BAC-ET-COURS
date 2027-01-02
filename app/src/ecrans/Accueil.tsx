@@ -1,7 +1,7 @@
 // Accueil (cahier des charges, section 10) : Aujourd'hui, Reprendre, compte à rebours,
 // choix du niveau, grille des matières, passages à vérifier.
 import { Link } from 'react-router';
-import { CalendarDays, ChevronRight, Flame, Inbox, Settings, TriangleExclamationPoint } from 'lucide-react';
+import { ArrowRight, CalendarDays, ChevronRight, Flame, Inbox, Settings, TriangleExclamationPoint } from 'lucide-react';
 import { chapitresDe, contenuVide, index, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
 import { BarreMaitrise, EtatVide, Segments } from '../composants/Elements';
 import { IconeMatiere } from '../composants/IconeMatiere';
@@ -26,12 +26,12 @@ function BlocAujourdhui() {
   const { total, aRevoir, nouvelles, cartesDisponibles } = useCartesDuJour();
   const jours = serie(p.activite, jour);
   return (
-    <section className="bloc bloc-aujourdhui" aria-labelledby="titre-aujourdhui">
+    <section className="bloc-aujourdhui" aria-labelledby="titre-aujourdhui">
       <h2 id="titre-aujourdhui" className="bloc-titre">
         Aujourd’hui
       </h2>
       {cartesDisponibles === 0 ? (
-        <p className="discret">Aucune flashcard pour l’instant : elles apparaîtront avec tes premiers cours.</p>
+        <p className="aujourdhui-duree">Aucune flashcard pour l’instant : elles apparaîtront avec tes premiers cours.</p>
       ) : total > 0 ? (
         <>
           {/* « À revoir » = date de révision atteinte (section 11) ; les nouvelles cartes sont comptées à part. */}
@@ -51,20 +51,21 @@ function BlocAujourdhui() {
                 </>
               ))}
           </p>
-          <p className="discret">{dureeEstimee(total)}</p>
-          <Link to="/session?mode=jour" className="bouton bouton-principal bouton-large">
+          <p className="aujourdhui-duree">{dureeEstimee(total)}</p>
+          <Link to="/session?mode=jour" className="bouton bouton-clair bouton-large">
             Réviser maintenant
+            <ArrowRight size={20} aria-hidden="true" />
           </Link>
         </>
       ) : (
         <>
           <p className="aujourdhui-nombre">Rien à revoir aujourd’hui</p>
-          <Link to="/reviser" className="bouton bouton-secondaire bouton-large">
+          <Link to="/reviser" className="bouton bouton-contour-clair bouton-large">
             Révision libre
           </Link>
         </>
       )}
-      <p className="aujourdhui-serie petit discret">
+      <p className="aujourdhui-serie petit">
         <Flame size={16} aria-hidden="true" />
         {jours > 0
           ? `${pluriel(jours, 'jour')} d’affilée`
@@ -89,7 +90,9 @@ function BlocReprendre() {
         Reprendre
       </h2>
       <Link to={adresse} className="bloc bloc-lien avec-matiere" style={styleMatiere(m)}>
-        <IconeMatiere nom={m?.icone ?? ''} taille={24} />
+        <span className="pastille-icone" aria-hidden="true">
+          <IconeMatiere nom={m?.icone ?? ''} taille={22} />
+        </span>
         <span className="bloc-lien-textes">
           <span className="bloc-lien-titre">{c.titre}</span>
           <span className="petit discret">
@@ -154,7 +157,9 @@ function GrilleMatieres() {
           <li key={m.id}>
             <Link to={`/m/${m.id}`} className="tuile avec-matiere" style={styleMatiere(m)}>
               <span className="tuile-haut" aria-hidden="true">
-                <IconeMatiere nom={m.icone} taille={28} />
+                <span className="pastille-icone">
+                  <IconeMatiere nom={m.icone} taille={24} />
+                </span>
                 {aRevoir > 0 && <span className="tuile-pastille">{aRevoir > 99 ? '99+' : aRevoir}</span>}
               </span>
               <span className="tuile-nom">{m.nom}</span>
@@ -169,15 +174,24 @@ function GrilleMatieres() {
   );
 }
 
+/** « vendredi 2 janvier » : la date du jour, au-dessus du titre de l'accueil. */
+function dateDuJour(): string {
+  return new Date().toLocaleDateString('fr-FR', { weekday: 'long', day: 'numeric', month: 'long' });
+}
+
 export function Accueil() {
   const { reglages } = useProgression();
+  useJour(); // la date affichée change avec le jour
   const passages = index.aVerifier.length;
   return (
     <div className="page page-large accueil">
       <header className="accueil-en-tete">
-        <h1>Révisions</h1>
-        <Link to="/reglages" className="bouton-icone" aria-label="Réglages">
-          <Settings size={24} aria-hidden="true" />
+        <div>
+          <p className="accueil-date">{dateDuJour()}</p>
+          <h1>Révisions</h1>
+        </div>
+        <Link to="/reglages" className="bouton-icone bouton-icone-plein" aria-label="Réglages">
+          <Settings size={22} aria-hidden="true" />
         </Link>
       </header>
 
@@ -196,10 +210,14 @@ export function Accueil() {
         </EtatVide>
       ) : (
         <>
-          <BlocAujourdhui />
-          <BlocReprendre />
-          <BlocCompteARebours />
-          <LienBac />
+          <div className="accueil-haut">
+            <BlocAujourdhui />
+            <div className="accueil-cote">
+              <BlocReprendre />
+              <BlocCompteARebours />
+              <LienBac />
+            </div>
+          </div>
           <section aria-labelledby="titre-matieres" className="section-matieres">
             <div className="section-matieres-tete">
               <h2 id="titre-matieres" className="intertitre">

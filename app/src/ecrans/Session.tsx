@@ -3,15 +3,16 @@
 //
 // Adresse : /session?mode=jour|tout|ratees|libre, avec chapitre=<clé>, chapitres=<clé>,<clé>…
 // ou matiere=<id> (sinon : tous les chapitres du niveau choisi), et nombre=<n> en révision libre.
-import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent } from 'react';
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type PointerEvent, type ReactNode, type Ref } from 'react';
 import { Link, useSearchParams } from 'react-router';
-import { BookOpen, CloudOff, Undo2 } from 'lucide-react';
+import { BookOpen, Check, CloudOff, Hourglass, PartyPopper, Undo2, X, type LucideIcon } from 'lucide-react';
 import { chapitresDe, tousLesChapitres, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
 import { BarreSession } from '../composants/BarreSession';
 import { Chargement, EtatVide } from '../composants/Elements';
 import { PanneauCours } from '../composants/PanneauCours';
 import { cartesDe } from '../etat/calculs';
 import { formaterEcart, jourDe } from '../etat/jour';
+import { repondre as etatApres } from '../etat/leitner';
 import type { CarteRef, Reponse } from '../etat/leitner';
 import { lireProgression, modifierProgression, type FiltreNiveau } from '../etat/progression';
 import {
@@ -29,7 +30,7 @@ import { useDetails } from '../outils/details';
 import { styleMatiere } from '../outils/matiere';
 import { entierDeParametre, retourDemande, useParametresFenetre, useRetour } from '../outils/navigation';
 import { pluriel } from '../partage/texte';
-import { NOMS_TYPES_CARTE, type CarteDetail, type ChapitreIndex } from '../partage/types';
+import { NOMS_TYPES_CARTE, type CarteDetail, type ChapitreIndex, type ChapitreDetail } from '../partage/types';
 
 interface Demande {
   mode: ModeSession;
@@ -80,8 +81,82 @@ interface Passage {
 }
 
 const LIBELLES: Record<Reponse, string> = { rate: 'Raté', difficile: 'Difficile', su: 'Su' };
+const ICONES: Record<Reponse, LucideIcon> = { rate: X, difficile: Hourglass, su: Check };
 /** Distance (px) à partir de laquelle un glissement compte comme une réponse. */
 const SEUIL_GLISSEMENT = 90;
+
+/** Carte qui vient d'être répondue : une copie s'envole pendant que la suivante arrive. */
+interface Sortie {
+  n: number;
+  ref: CarteRef;
+  carte: CarteDetail;
+  reponse: Reponse;
+  /** Position horizontale au moment de la réponse (fin d'un glissement), en px. */
+  depart: number;
+}
+
+/** Bandeau du haut de chaque face : type de carte et chapitre. */
+function EnteteCarte({ carte, refCarte }: { carte: CarteDetail; refCarte: CarteRef }) {
+  const m = trouverMatiere(refCarte.matiere);
+  const c = trouverChapitre(refCarte.cle);
+  return (
+    <div className="carte-bandeau">
+      <span className="carte-type">{NOMS_TYPES_CARTE[carte.type]}</span>
+      <span className="carte-chapitre">{c ? `${m?.nom ?? ''} · ${c.titre}` : m?.nom}</span>
+    </div>
+  );
+}
+
+/** Les deux faces d'une carte, l'une sur l'autre (la carte en cours et sa copie qui s'envole). */
+function FacesCarte({
+  carte,
+  refCarte,
+  retournee,
+  detail,
+  refVerso,
+  surCours,
+}: {
+  carte: CarteDetail;
+  refCarte: CarteRef;
+  retournee: boolean;
+  detail?: ChapitreDetail;
+  refVerso?: Ref<HTMLElement>;
+  surCours?: () => void;
+}) {
+  const entete: ReactNode = <EnteteCarte carte={carte} refCarte={refCarte} />;
+  return (
+    <div className="carte-session-interieur">
+      <section className="carte-face carte-recto" inert={retournee} aria-label="Question">
+        {entete}
+        {/* Un seul bloc dans .carte-texte : le texte en ligne (code, formules) n'y est pas découpé. */}
+        <div className="carte-texte">
+          <div className="contenu-html" dangerouslySetInnerHTML={{ __html: carte.recto }} />
+        </div>
+        <p className="carte-indication petit discret">Touche la carte pour voir la réponse.</p>
+      </section>
+      <section ref={refVerso} className="carte-face carte-verso" inert={!retournee} tabIndex={-1} aria-label="Réponse">
+        {entete}
+        <div className="carte-rappel petit discret contenu-html" dangerouslySetInnerHTML={{ __html: carte.recto }} />
+        <div className="carte-texte">
+          <div className="contenu-html" dangerouslySetInnerHTML={{ __html: carte.verso }} />
+        </div>
+        {detail?.cours && (
+          <button
+            type="button"
+            className="carte-lien-cours"
+            onClick={(e) => {
+              e.stopPropagation();
+              surCours?.();
+            }}
+          >
+            <BookOpen size={18} aria-hidden="true" />
+            Voir dans le cours
+          </button>
+        )}
+      </section>
+    </div>
+  );
+}
 
 /**
  * Route /session : une nouvelle session quand les paramètres changent (par exemple
@@ -111,6 +186,11 @@ function Session() {
   const [debut, setDebut] = useState(() => Date.now());
   const [fin, setFin] = useState<number | null>(null);
   const [decalage, setDecalage] = useState(0);
+  // Animations : la carte répondue s'envole (copie), la suivante sort du paquet ; après
+  // « Annuler », la carte revient du côté où elle était partie.
+  const [sortie, setSortie] = useState<Sortie | null>(null);
+  const [arrivee, setArrivee] = useState<'paquet' | Reponse>('paquet');
+  const numeroSortie = useRef(0);
   const glissement = useRef<{ x: number; y: number; actif: boolean } | null>(null);
   const aGlisse = useRef(false);
   const boutonAfficher = useRef<HTMLButtonElement>(null);
@@ -142,9 +222,19 @@ function Session() {
     requestAnimationFrame(() => faceVerso.current?.focus({ preventScroll: true }));
   }, [carte, retournee]);
 
+  // La copie qui s'envole est retirée à la fin de son animation (ou au plus tard après 600 ms).
+  useEffect(() => {
+    if (!sortie) return;
+    const minuterie = window.setTimeout(() => setSortie(null), 600);
+    return () => window.clearTimeout(minuterie);
+  }, [sortie]);
+
   const repondre = useCallback(
-    (reponse: Reponse) => {
+    (reponse: Reponse, depart = 0) => {
       if (!ref || !carte || !retournee) return;
+      numeroSortie.current += 1;
+      setSortie({ n: numeroSortie.current, ref, carte, reponse, depart });
+      setArrivee('paquet');
       let annulation: Annulation | null = null;
       if (!boucle) {
         const r = appliquerReponse(lireProgression(), ref.id, reponse, jourDe());
@@ -171,6 +261,8 @@ function Session() {
     setPosition((i) => Math.max(0, i - 1));
     setRetournee(true);
     setFin(null);
+    setSortie(null);
+    setArrivee(dernier.reponse);
   }, [passages]);
 
   const revoirRatees = () => {
@@ -181,6 +273,7 @@ function Session() {
     setBoucle(true);
     setDebut(Date.now());
     setFin(null);
+    setArrivee('paquet');
   };
 
   // Raccourcis : Espace retourne, 1, 2, 3 répondent, Z annule (cahier des charges, section 10).
@@ -234,8 +327,8 @@ function Session() {
     const dx = decalage;
     glissement.current = null;
     setDecalage(0);
-    if (dx >= SEUIL_GLISSEMENT) repondre('su');
-    else if (dx <= -SEUIL_GLISSEMENT) repondre('rate');
+    if (dx >= SEUIL_GLISSEMENT) repondre('su', dx);
+    else if (dx <= -SEUIL_GLISSEMENT) repondre('rate', dx);
   };
   const surAnnulationGeste = () => {
     glissement.current = null;
@@ -245,6 +338,14 @@ function Session() {
   const m = trouverMatiere(ref?.matiere ?? file[0]?.matiere);
   const c = trouverChapitre(ref?.cle);
   const total = file.length;
+  // Quand chaque réponse ferait revenir la carte (pas dans la boucle des ratées, qui ne change rien).
+  const delais = useMemo(() => {
+    if (!ref || !retournee || boucle) return null;
+    const jour = jourDe();
+    const etat = lireProgression().cartes[ref.id];
+    const texte = (r: Reponse) => formaterEcart(etatApres(etat, r, jour).prochaine - jour);
+    return { rate: texte('rate'), difficile: texte('difficile'), su: texte('su') };
+  }, [ref, retournee, boucle]);
 
   if (total === 0 && !boucle) return <SessionVide demande={demande} onRetour={retour} />;
 
@@ -265,6 +366,9 @@ function Session() {
       <div className="session avec-matiere" style={styleMatiere(m)}>
         {barre}
         <div className="session-fin">
+          <span className="session-fin-icone" aria-hidden="true">
+            <PartyPopper size={34} />
+          </span>
           <h1 ref={titreFin} className="session-fin-titre" tabIndex={-1}>
             {boucle ? 'Ratées revues' : 'Session terminée'}
           </h1>
@@ -331,16 +435,15 @@ function Session() {
     );
   }
 
-  const entete = (
-    <div className="carte-bandeau">
-      <span className="carte-type">{NOMS_TYPES_CARTE[carte.type]}</span>
-      <span className="carte-chapitre">{c ? `${m?.nom ?? ''} · ${c.titre}` : m?.nom}</span>
-    </div>
-  );
   const sens = decalage > 0 ? 'su' : 'rate';
   const styleGlisse: CSSProperties | undefined = decalage
-    ? { transform: `translateX(${decalage}px) rotate(${decalage / 30}deg)` }
+    ? ({
+        transform: `translateX(${decalage}px) rotate(${decalage / 30}deg)`,
+        '--force-glisse': Math.min(1, Math.abs(decalage) / SEUIL_GLISSEMENT),
+      } as CSSProperties)
     : undefined;
+  const reste = Math.min(2, total - position - 1);
+  const mSortie = sortie ? trouverMatiere(sortie.ref.matiere) : undefined;
 
   return (
     <div className="session avec-matiere" style={styleMatiere(m)}>
@@ -349,70 +452,92 @@ function Session() {
         <h1 className="visuellement-cache">
           Carte {position + 1} sur {total}
         </h1>
-        {/* Une clé par passage : la carte suivante n'hérite ni du retournement ni du glissement
-            (sinon on verrait sa réponse pendant qu'elle se remet à l'endroit). */}
-        <div
-          key={`${position}-${carte.id}`}
-          className={`carte-session${retournee ? ' retournee' : ''}${decalage ? ' en-glissement' : ''}`}
-          style={styleGlisse}
-          onClick={() => {
-            if (!aGlisse.current) retourner();
-          }}
-          onPointerDown={surAppui}
-          onPointerMove={surDeplacement}
-          onPointerUp={surRelache}
-          onPointerCancel={surAnnulationGeste}
-        >
-          <div className="carte-session-interieur">
-            <section className="carte-face carte-recto" inert={retournee} aria-label="Question">
-              {entete}
-              {/* Un seul bloc dans .carte-texte : le texte en ligne (code, formules) n'y est pas découpé. */}
-              <div className="carte-texte">
-                <div className="contenu-html" dangerouslySetInnerHTML={{ __html: carte.recto }} />
-              </div>
-              <p className="carte-indication petit discret">Touche la carte pour voir la réponse.</p>
-            </section>
-            <section ref={faceVerso} className="carte-face carte-verso" inert={!retournee} tabIndex={-1} aria-label="Réponse">
-              {entete}
-              <div className="carte-rappel petit discret contenu-html" dangerouslySetInnerHTML={{ __html: carte.recto }} />
-              <div className="carte-texte">
-                <div className="contenu-html" dangerouslySetInnerHTML={{ __html: carte.verso }} />
-              </div>
-              {detail?.cours && (
-                <button
-                  type="button"
-                  className="carte-lien-cours"
-                  onClick={(e) => {
-                    e.stopPropagation();
-                    ouvrir('cours', '1');
-                  }}
-                >
-                  <BookOpen size={18} aria-hidden="true" />
-                  Voir dans le cours
-                </button>
-              )}
-            </section>
+        <div className="carte-zone">
+          {/* Le paquet : une ou deux cartes dessinées derrière, tant qu'il en reste. */}
+          <div className="pile-cartes" data-reste={reste} aria-hidden="true">
+            <span />
+            <span />
           </div>
-          {decalage !== 0 && (
-            <span
-              className={`glisse-indice glisse-${sens}`}
-              style={{ opacity: Math.min(1, Math.abs(decalage) / SEUIL_GLISSEMENT) }}
+          {/* Une clé par passage : la carte suivante n'hérite ni du retournement ni du glissement
+              (sinon on verrait sa réponse pendant qu'elle se remet à l'endroit). */}
+          <div
+            key={`${position}-${carte.id}`}
+            className={`carte-session arrivee-${arrivee}${retournee ? ' retournee' : ''}${decalage ? ` en-glissement glisse-vers-${sens}` : ''}`}
+            style={styleGlisse}
+            onClick={() => {
+              if (!aGlisse.current) retourner();
+            }}
+            onPointerDown={surAppui}
+            onPointerMove={surDeplacement}
+            onPointerUp={surRelache}
+            onPointerCancel={surAnnulationGeste}
+          >
+            <FacesCarte
+              carte={carte}
+              refCarte={ref!}
+              retournee={retournee}
+              detail={detail}
+              refVerso={faceVerso}
+              surCours={() => ouvrir('cours', '1')}
+            />
+            {decalage !== 0 && (
+              <span
+                className={`glisse-indice glisse-${sens}`}
+                style={{ opacity: Math.min(1, Math.abs(decalage) / SEUIL_GLISSEMENT) }}
+                aria-hidden="true"
+              >
+                {LIBELLES[sens]}
+              </span>
+            )}
+          </div>
+          {sortie && (
+            <div
+              key={`sortie-${sortie.n}`}
+              className={`carte-session retournee carte-sortante sortie-${sortie.reponse} avec-matiere`}
+              style={
+                {
+                  ...styleMatiere(mSortie),
+                  '--depart-x': `${sortie.depart}px`,
+                  '--depart-r': `${sortie.depart / 30}deg`,
+                } as CSSProperties
+              }
               aria-hidden="true"
+              inert
+              onAnimationEnd={(e) => {
+                if (e.target === e.currentTarget) setSortie(null);
+              }}
             >
-              {LIBELLES[sens]}
-            </span>
+              <FacesCarte carte={sortie.carte} refCarte={sortie.ref} retournee />
+            </div>
           )}
         </div>
       </div>
       <div className="session-pied">
         {retournee ? (
           <div className="reponses" role="group" aria-label="Ta réponse">
-            {(['rate', 'difficile', 'su'] as const).map((r, i) => (
-              <button key={r} type="button" className={`bouton-reponse reponse-${r}`} onClick={() => repondre(r)}>
-                {LIBELLES[r]}
-                <kbd aria-hidden="true">{i + 1}</kbd>
-              </button>
-            ))}
+            {(['rate', 'difficile', 'su'] as const).map((r, i) => {
+              const Icone = ICONES[r];
+              return (
+                <button
+                  key={r}
+                  type="button"
+                  className={`bouton-reponse reponse-${r}`}
+                  onClick={() => repondre(r)}
+                  aria-label={delais ? `${LIBELLES[r]} : la carte revient ${delais[r]}` : undefined}
+                >
+                  <span className="reponse-libelle">
+                    <Icone size={18} strokeWidth={2.4} aria-hidden="true" />
+                    {LIBELLES[r]}
+                    <kbd aria-hidden="true">{i + 1}</kbd>
+                  </span>
+                  {delais && (
+                    <span className="reponse-delai" aria-hidden="true">
+                      {delais[r]}
+                    </span>
+                  )}
+                </button>
+              );
+            })}
           </div>
         ) : (
           <button ref={boutonAfficher} type="button" className="bouton bouton-principal bouton-large" onClick={retourner}>

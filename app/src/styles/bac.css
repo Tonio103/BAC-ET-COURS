@@ -13,7 +13,7 @@
 /* Liens vers l'espace Bac (accueil, Réviser) */
 .lien-bac-icone {
   flex: none;
-  color: var(--accent);
+  color: inherit;
 }
 .reviser-bac {
   margin-top: 4px;

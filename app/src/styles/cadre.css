@@ -52,24 +52,27 @@
   display: grid;
   grid-template-columns: repeat(4, 1fr);
   height: calc(var(--hauteur-barre) + var(--bas-securise));
-  padding-bottom: var(--bas-securise);
-  background: color-mix(in srgb, var(--fond-surface) 92%, transparent);
-  -webkit-backdrop-filter: blur(14px);
-  backdrop-filter: blur(14px);
-  border-top: 1px solid var(--bordure);
+  padding: 0 6px var(--bas-securise);
+  background: color-mix(in srgb, var(--fond-surface) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.6) blur(18px);
+  backdrop-filter: saturate(1.6) blur(18px);
+  border-top: 1px solid color-mix(in srgb, var(--bordure) 80%, transparent);
+  box-shadow: 0 -8px 24px rgb(0 0 0 / 4%);
 }
 .barre-onglet {
   display: flex;
   flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 3px;
+  gap: 4px;
   min-height: var(--zone-tactile);
   color: var(--texte-discret);
   text-decoration: none;
-  font-size: 0.72rem;
-  font-weight: 600;
+  font-size: 0.7rem;
+  font-weight: 650;
+  letter-spacing: 0.01em;
   line-height: 1.2;
+  transition: color var(--duree);
 }
 .barre-onglet.active {
   color: var(--accent);
@@ -78,26 +81,36 @@
   position: relative;
   display: grid;
   place-items: center;
-  width: 56px;
-  height: 30px;
-  border-radius: 15px;
-  transition: background-color var(--duree);
+  width: 60px;
+  height: 32px;
+  border-radius: 16px;
+  transition:
+    background-color var(--duree),
+    transform var(--duree-courte) var(--courbe);
+}
+.barre-onglet:active .barre-onglet-icone {
+  transform: scale(0.92);
 }
 .barre-onglet.active .barre-onglet-icone {
   background: var(--accent-doux);
 }
+.barre-onglet.active .barre-onglet-icone svg {
+  stroke-width: 2.3;
+}
 .pastille-nav {
   position: absolute;
   top: -5px;
-  right: 2px;
+  right: 3px;
   min-width: 20px;
   height: 20px;
   padding: 0 5px;
   border-radius: 10px;
   background: var(--danger);
   color: var(--sur-danger);
+  box-shadow: 0 0 0 2px var(--fond-surface);
   font-size: 0.7rem;
   font-weight: 750;
+  font-variant-numeric: tabular-nums;
   line-height: 20px;
   text-align: center;
 }
@@ -126,19 +139,45 @@
     top: 0;
     display: flex;
     flex-direction: column;
+    align-self: start;
     height: 100dvh;
     overflow-y: auto;
-    padding: 24px 12px;
+    padding: 22px 14px;
     background: var(--fond-surface);
     border-right: 1px solid var(--bordure);
+  }
+  /* La colonne blanche descend jusqu'en bas même quand la page est plus haute que l'écran. */
+  .cadre:not(.cadre-plein-ecran) {
+    background: linear-gradient(
+      to right,
+      var(--fond-surface) calc(var(--largeur-colonne) - 1px),
+      var(--bordure) calc(var(--largeur-colonne) - 1px) var(--largeur-colonne),
+      var(--fond-page) var(--largeur-colonne)
+    );
   }
 }
 
 .colonne-titre {
-  padding: 4px 12px 20px;
-  font-size: 1.3rem;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  padding: 2px 10px 22px;
+  font-family: var(--police-titre);
+  font-size: 1.25rem;
   font-weight: 800;
-  letter-spacing: -0.01em;
+  letter-spacing: -0.02em;
+}
+/* Marque de l'appli : carré arrondi au dégradé de l'accent. */
+.logo {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 34px;
+  height: 34px;
+  border-radius: 11px;
+  background: var(--degrade-accent);
+  color: var(--sur-degrade);
+  box-shadow: var(--ombre-accent), var(--reflet);
 }
 .colonne-entrees,
 .colonne-matieres {
@@ -157,7 +196,8 @@
   border-radius: var(--rayon-moyen);
   color: var(--texte);
   text-decoration: none;
-  font-weight: 550;
+  font-weight: 560;
+  transition: background-color var(--duree-courte);
 }
 .colonne-lien:hover {
   background: var(--fond-creux);
@@ -166,6 +206,10 @@
   background: var(--accent-doux);
   color: var(--accent);
   font-weight: 700;
+}
+[data-theme='clair'] .colonne-lien.active,
+:root:not([data-theme]) .colonne-lien.active {
+  color: var(--accent-fort);
 }
 .colonne-lien .pastille-nav {
   position: static;
@@ -183,9 +227,27 @@
   color: var(--m-trait);
   flex: none;
 }
+.colonne-pastille {
+  display: grid;
+  flex: none;
+  place-items: center;
+  width: 30px;
+  height: 30px;
+  border-radius: 9px;
+  background: var(--m-teinte);
+}
+.colonne-matieres .colonne-lien {
+  padding-block: 6px;
+}
 .colonne-matieres .colonne-lien.active {
   background: var(--m-teinte);
   color: var(--texte);
+}
+.colonne-matieres .colonne-lien.active .colonne-pastille {
+  background: var(--m-bandeau);
+}
+.colonne-matieres .colonne-lien.active .icone-matiere {
+  color: var(--m-sur-bandeau);
 }
 
 /* Largeurs de page : environ 70 caractères par ligne pour le texte */
@@ -210,7 +272,9 @@
   top: 0;
   z-index: 20;
   padding-top: var(--haut-securise);
-  background: var(--fond-page);
+  background: color-mix(in srgb, var(--fond-page) 90%, transparent);
+  -webkit-backdrop-filter: saturate(1.5) blur(16px);
+  backdrop-filter: saturate(1.5) blur(16px);
   border-bottom: 1px solid transparent;
   transition:
     border-color var(--duree),
@@ -218,7 +282,7 @@
 }
 .en-tete-reduit {
   border-bottom-color: var(--bordure);
-  box-shadow: var(--ombre);
+  box-shadow: 0 6px 20px rgb(0 0 0 / 5%);
 }
 .en-tete-ligne {
   display: flex;
@@ -248,7 +312,7 @@
   display: -webkit-box;
   overflow: hidden;
   font-size: 1.3rem;
-  font-weight: 750;
+  font-weight: 780;
   -webkit-line-clamp: 2;
   line-clamp: 2;
   -webkit-box-orient: vertical;
@@ -272,10 +336,32 @@
   align-items: center;
 }
 
-/* Bandeau de couleur des pages matière */
+/* Bandeau de couleur des pages matière : la couleur de la matière, un léger dégradé qui
+   l'assombrit (jamais sous le contraste calculé pour le texte, voir --m-ombre-bandeau) et
+   l'icône en filigrane. */
 .en-tete-matiere {
-  background: var(--m-bandeau);
+  overflow: hidden;
+  background:
+    linear-gradient(120deg, transparent 30%, var(--m-ombre-bandeau, transparent) 100%),
+    var(--m-bandeau);
   color: var(--m-sur-bandeau);
+  -webkit-backdrop-filter: none;
+  backdrop-filter: none;
+}
+.en-tete-filigrane {
+  position: absolute;
+  top: 50%;
+  right: -18px;
+  opacity: 0.16;
+  transform: translateY(-50%) rotate(-12deg);
+  pointer-events: none;
+  transition: opacity var(--duree);
+}
+.en-tete-matiere.en-tete-reduit .en-tete-filigrane {
+  opacity: 0;
+}
+.en-tete-matiere .en-tete-ligne {
+  position: relative;
 }
 .en-tete-matiere .bouton-icone {
   color: inherit;
@@ -284,13 +370,15 @@
   background: color-mix(in srgb, currentColor 14%, transparent);
 }
 .en-tete-matiere .en-tete-ligne {
-  min-height: 96px;
+  min-height: 112px;
 }
 .en-tete-matiere.en-tete-reduit .en-tete-ligne {
   min-height: 52px;
 }
 .en-tete-matiere .en-tete-titre {
-  font-size: 1.6rem;
+  font-size: 1.75rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
 }
 .en-tete-matiere.en-tete-reduit .en-tete-titre {
   font-size: 1.1rem;
@@ -298,17 +386,30 @@
 .titre-avec-icone {
   display: inline-flex;
   align-items: center;
-  gap: 10px;
+  gap: 12px;
+}
+.en-tete-matiere .titre-avec-icone .icone-matiere {
+  box-sizing: content-box;
+  padding: 8px;
+  border-radius: 12px;
+  background: color-mix(in srgb, currentColor 16%, transparent);
+  color: inherit;
+}
+.en-tete-matiere.en-tete-reduit .titre-avec-icone .icone-matiere {
+  padding: 4px;
+  border-radius: 8px;
 }
 
 /* Rangée d'onglets du chapitre */
 .onglets {
   display: flex;
+  gap: 2px;
   max-width: 42rem;
   margin: 0 auto;
   padding: 0 8px;
   overflow-x: auto;
   scrollbar-width: none;
+  box-shadow: inset 0 -1px 0 var(--bordure);
 }
 .onglets::-webkit-scrollbar {
   display: none;
@@ -319,24 +420,41 @@
   }
 }
 .onglet {
+  position: relative;
   display: flex;
   flex: 1 0 auto;
   align-items: center;
   justify-content: center;
-  min-height: 46px;
+  min-height: 48px;
   padding: 0 10px;
-  border-bottom: 3px solid transparent;
   color: var(--texte-discret);
   font-weight: 650;
   text-decoration: none;
   white-space: nowrap;
+  transition: color var(--duree);
+}
+/* Le soulignement de l'onglet actif : un trait arrondi de la couleur de la matière. */
+.onglet::after {
+  content: '';
+  position: absolute;
+  right: 10px;
+  bottom: 0;
+  left: 10px;
+  height: 3px;
+  border-radius: 3px 3px 0 0;
+  background: var(--m-trait);
+  transform: scaleX(0);
+  transition: transform var(--duree) var(--courbe);
 }
 .onglet:hover {
   color: var(--texte);
 }
 .onglet.active {
-  border-bottom-color: var(--m-trait);
   color: var(--texte);
+  font-weight: 720;
+}
+.onglet.active::after {
+  transform: scaleX(1);
 }
 .onglet-vide {
   font-style: italic;
@@ -357,7 +475,7 @@
   margin: 0 auto;
   padding: 8px 8px 8px 14px;
   border: 1px solid var(--bordure);
-  border-radius: var(--rayon-moyen);
+  border-radius: var(--rayon);
   background: var(--fond-surface);
   box-shadow: var(--ombre-haute);
   animation: monter var(--duree) ease-out;

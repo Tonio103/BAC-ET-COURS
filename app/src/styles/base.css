@@ -20,17 +20,28 @@ body {
   font-family: var(--police);
   font-size: 1rem;
   line-height: 1.6;
+  font-optical-sizing: auto;
   -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
   -webkit-tap-highlight-color: transparent;
+}
+
+::selection {
+  background: color-mix(in srgb, var(--accent) 24%, transparent);
 }
 
 h1,
 h2,
 h3,
 h4 {
-  line-height: 1.25;
   margin: 0;
+  font-family: var(--police-titre);
+  line-height: 1.25;
+  letter-spacing: -0.012em;
   text-wrap: balance;
+}
+h1 {
+  letter-spacing: -0.022em;
 }
 
 p {

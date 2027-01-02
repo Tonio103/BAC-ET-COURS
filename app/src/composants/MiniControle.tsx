@@ -85,7 +85,9 @@ export function LienControleMatiere({ m, chapitres }: { m: MatiereIndex; chapitr
   const derniere = derniereNote(p.controles, `matiere:${m.id}`);
   return (
     <Link to={`/controle?matiere=${encodeURIComponent(m.id)}`} className="bloc bloc-lien controle-lien-matiere">
-      <ClipboardCheck size={24} aria-hidden="true" className="controle-lien-icone" />
+      <span className="pastille-icone" aria-hidden="true">
+        <ClipboardCheck size={22} className="controle-lien-icone" />
+      </span>
       <span className="bloc-lien-textes">
         <span className="bloc-lien-titre">Mini-contrôle de la matière</span>
         <span className="petit discret">

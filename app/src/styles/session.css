@@ -52,7 +52,7 @@
   height: 100%;
   border-radius: 4px;
   background: var(--m-bandeau);
-  transition: width var(--duree);
+  transition: width 320ms var(--courbe);
 }
 .session-compteur {
   min-width: 4.5em;
@@ -65,34 +65,89 @@
 .session-scene {
   display: grid;
   place-items: center;
-  padding: 8px 16px;
+  padding: 8px 16px 18px;
   perspective: 1600px;
+  overflow-x: clip;
+}
+
+/* Zone de la carte : le paquet, la carte en cours et la copie qui s'envole, superposés. */
+.carte-zone {
+  position: relative;
+  display: grid;
+  width: 100%;
+  max-width: 600px;
+}
+.carte-zone > * {
+  grid-area: 1 / 1;
+}
+
+/* Le paquet : des cartes dessinées derrière la carte en cours, décalées vers le bas. */
+.pile-cartes {
+  position: relative;
+  pointer-events: none;
+}
+.pile-cartes span {
+  position: absolute;
+  inset: 0;
+  border: 1px solid var(--bordure);
+  border-radius: var(--rayon-grand);
+  background: var(--fond-surface);
+  box-shadow: var(--ombre);
+  transition:
+    transform 240ms var(--courbe),
+    opacity 240ms;
+}
+.pile-cartes span:first-child {
+  transform: translateY(9px) scale(0.955);
+  opacity: 0.9;
+}
+.pile-cartes span:last-child {
+  transform: translateY(18px) scale(0.91);
+  opacity: 0.6;
+}
+.pile-cartes[data-reste='1'] span:last-child,
+.pile-cartes[data-reste='0'] span {
+  transform: translateY(0) scale(0.98);
+  opacity: 0;
 }
 
 /* La carte : recto et verso l'un sur l'autre, retournés en 3D. */
 .carte-session {
   position: relative;
+  z-index: 1;
   width: 100%;
-  max-width: 600px;
   cursor: pointer;
   touch-action: pan-y;
   user-select: none;
   -webkit-user-select: none;
+  /* Arrivée depuis le paquet (propriétés translate et scale : elles s'ajoutent au glissement). */
+  animation: carte-arrive 240ms var(--courbe) backwards;
 }
 .carte-session.retournee {
   cursor: grab;
 }
 /* Retour en place après un glissement trop court. */
 .carte-session:not(.en-glissement) {
-  transition: transform var(--duree);
+  transition: transform var(--duree) var(--courbe);
 }
 .carte-session-interieur {
   display: grid;
   transform-style: preserve-3d;
-  transition: transform 450ms cubic-bezier(0.2, 0.7, 0.2, 1);
+  transition: transform 250ms cubic-bezier(0.3, 0.7, 0.25, 1);
 }
 .carte-session.retournee .carte-session-interieur {
   transform: rotateY(180deg);
+  animation: carte-souleve 250ms var(--courbe);
+}
+/* Après « Annuler » : la carte revient du côté où elle était partie. */
+.carte-session.arrivee-su {
+  animation-name: carte-revient-su;
+}
+.carte-session.arrivee-rate {
+  animation-name: carte-revient-rate;
+}
+.carte-session.arrivee-difficile {
+  animation-name: carte-revient-difficile;
 }
 .carte-face {
   display: flex;
@@ -101,11 +156,13 @@
   min-height: min(56vh, 440px);
   overflow: hidden;
   border: 1px solid var(--bordure);
-  border-radius: var(--rayon);
+  border-top: 4px solid var(--m-trait);
+  border-radius: var(--rayon-grand);
   background: var(--fond-surface);
   box-shadow: var(--ombre-haute);
   backface-visibility: hidden;
   -webkit-backface-visibility: hidden;
+  transition: box-shadow var(--duree-courte);
 }
 .carte-face:focus {
   outline: none;
@@ -113,19 +170,35 @@
 .carte-verso {
   transform: rotateY(180deg);
 }
+/* Pendant un glissement : un liseré vert (Su) ou rouge (Raté) de plus en plus net. */
+.carte-session.glisse-vers-su .carte-face {
+  box-shadow:
+    var(--ombre-haute),
+    0 0 0 3px color-mix(in srgb, var(--succes) calc(var(--force-glisse, 0) * 100%), transparent);
+}
+.carte-session.glisse-vers-rate .carte-face {
+  box-shadow:
+    var(--ombre-haute),
+    0 0 0 3px color-mix(in srgb, var(--danger) calc(var(--force-glisse, 0) * 100%), transparent);
+}
 .carte-bandeau {
   display: flex;
+  align-items: center;
   justify-content: space-between;
   gap: 12px;
-  padding: 10px 16px;
-  background: var(--m-bandeau);
-  color: var(--m-sur-bandeau);
-  font-size: 0.85rem;
+  padding: 14px 16px 0;
+  color: var(--texte-discret);
+  font-size: 0.82rem;
 }
 .carte-type {
   flex: none;
-  font-weight: 750;
-  letter-spacing: 0.04em;
+  padding: 3px 10px;
+  border-radius: 999px;
+  background: var(--m-teinte);
+  color: var(--m-texte);
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.06em;
   text-transform: uppercase;
 }
 .carte-chapitre {
@@ -135,22 +208,107 @@
   text-overflow: ellipsis;
   white-space: nowrap;
 }
+
+/* La copie de la carte répondue : elle part à droite (Su), à gauche (Raté) ou retourne dans le
+   paquet (Difficile), en partant de là où le doigt l'a lâchée. */
+.carte-sortante {
+  position: absolute;
+  inset: 0 0 auto;
+  z-index: 3;
+  pointer-events: none;
+  animation: none;
+}
+.carte-sortante .carte-session-interieur {
+  transition: none;
+  animation: none;
+}
+.carte-sortante.sortie-su {
+  animation: carte-part-su 240ms var(--courbe-sortie) forwards;
+}
+.carte-sortante.sortie-rate {
+  animation: carte-part-rate 240ms var(--courbe-sortie) forwards;
+}
+.carte-sortante.sortie-difficile {
+  animation: carte-part-difficile 240ms var(--courbe-sortie) forwards;
+}
+
+@keyframes carte-arrive {
+  from {
+    opacity: 0;
+    translate: 0 12px;
+    scale: 0.955;
+  }
+}
+@keyframes carte-souleve {
+  45% {
+    scale: 1.035;
+  }
+}
+@keyframes carte-revient-su {
+  from {
+    opacity: 0;
+    translate: 70% 0;
+    rotate: 10deg;
+  }
+}
+@keyframes carte-revient-rate {
+  from {
+    opacity: 0;
+    translate: -70% 0;
+    rotate: -10deg;
+  }
+}
+@keyframes carte-revient-difficile {
+  from {
+    opacity: 0;
+    translate: 0 32px;
+    scale: 0.94;
+  }
+}
+@keyframes carte-part-su {
+  from {
+    transform: translateX(var(--depart-x, 0px)) rotate(var(--depart-r, 0deg));
+  }
+  to {
+    opacity: 0;
+    transform: translateX(calc(var(--depart-x, 0px) + 90%)) rotate(14deg);
+  }
+}
+@keyframes carte-part-rate {
+  from {
+    transform: translateX(var(--depart-x, 0px)) rotate(var(--depart-r, 0deg));
+  }
+  to {
+    opacity: 0;
+    transform: translateX(calc(var(--depart-x, 0px) - 90%)) rotate(-14deg);
+  }
+}
+@keyframes carte-part-difficile {
+  to {
+    opacity: 0;
+    transform: translateY(36px) scale(0.92);
+  }
+}
 .carte-texte {
   display: grid;
   flex: 1;
   align-content: center;
-  padding: 24px 20px;
-  font-size: 1.25rem;
+  padding: 24px 22px;
+  font-size: 1.28rem;
+  letter-spacing: -0.01em;
   line-height: 1.45;
   text-align: center;
+  text-wrap: pretty;
 }
 .carte-rappel {
-  padding: 14px 20px 0;
+  margin: 14px 20px 0;
+  padding-bottom: 12px;
+  border-bottom: 1px dashed var(--bordure);
   text-align: center;
 }
 .carte-verso .carte-texte {
-  padding-top: 12px;
-  font-weight: 600;
+  padding-top: 14px;
+  font-weight: 650;
 }
 .carte-indication {
   padding: 0 20px 16px;
@@ -162,28 +320,31 @@
   align-self: center;
   gap: 6px;
   min-height: var(--zone-tactile);
-  margin: 0 0 12px;
-  padding: 6px 14px;
+  margin: 0 0 14px;
+  padding: 6px 16px;
   border: 0;
-  border-radius: var(--rayon-petit);
-  background: none;
+  border-radius: 999px;
+  background: var(--m-teinte);
   color: var(--m-texte);
   font-weight: 650;
+  transition: filter var(--duree-courte);
 }
 .carte-lien-cours:hover {
-  background: var(--fond-creux);
+  filter: brightness(0.97);
 }
 
 /* Pendant un glissement : la carte suit le doigt, l'indication « Su » ou « Raté » apparaît. */
 .glisse-indice {
   position: absolute;
   top: 56px;
+  z-index: 2;
   padding: 4px 14px;
   border: 3px solid currentColor;
   border-radius: var(--rayon-petit);
   background: var(--fond-surface);
   font-size: 1.3rem;
   font-weight: 800;
+  letter-spacing: 0.04em;
   text-transform: uppercase;
   pointer-events: none;
 }
@@ -210,33 +371,57 @@
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 8px;
+  animation: apparaitre var(--duree) var(--courbe);
 }
+/* Boutons de réponse teintés : icône, libellé et, dessous, quand la carte reviendrait. */
 .bouton-reponse {
+  --teinte: var(--succes-doux);
+  --encre: var(--succes-fort);
+  --trait: var(--succes);
   display: inline-flex;
+  flex-direction: column;
   align-items: center;
   justify-content: center;
-  gap: 8px;
-  min-height: 58px;
-  padding: 8px;
-  border: 0;
+  gap: 1px;
+  min-height: 62px;
+  padding: 8px 6px;
+  border: 1.5px solid color-mix(in srgb, var(--trait) 45%, transparent);
   border-radius: var(--rayon-moyen);
-  font-size: 1.05rem;
-  font-weight: 750;
+  background: var(--teinte);
+  color: var(--encre);
+  font-size: 1.02rem;
+  font-weight: 760;
+  line-height: 1.2;
+  transition:
+    transform var(--duree-courte) var(--courbe),
+    border-color var(--duree-courte),
+    box-shadow var(--duree-courte);
+}
+.bouton-reponse:hover {
+  border-color: var(--trait);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--trait) 22%, transparent);
 }
 .bouton-reponse:active {
-  transform: scale(0.97);
+  transform: scale(0.96);
+}
+.reponse-libelle {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+}
+.reponse-delai {
+  font-size: 0.76rem;
+  font-weight: 600;
 }
 .reponse-rate {
-  background: var(--danger);
-  color: var(--sur-danger);
+  --teinte: var(--danger-doux);
+  --encre: var(--danger-fort);
+  --trait: var(--danger);
 }
 .reponse-difficile {
-  background: var(--attention);
-  color: var(--sur-attention);
-}
-.reponse-su {
-  background: var(--succes);
-  color: var(--sur-succes);
+  --teinte: var(--attention-doux);
+  --encre: var(--attention-fort);
+  --trait: var(--attention);
 }
 /* Raccourcis clavier, montrés seulement avec une souris. */
 .bouton-reponse kbd {
@@ -270,8 +455,30 @@
   padding: 32px 16px calc(var(--bas-securise) + 24px);
   text-align: center;
 }
+.session-fin-icone {
+  display: grid;
+  place-items: center;
+  justify-self: center;
+  width: 76px;
+  height: 76px;
+  margin-bottom: 4px;
+  border-radius: 24px;
+  background: var(--m-bandeau);
+  color: var(--m-sur-bandeau);
+  box-shadow: 0 10px 28px color-mix(in srgb, var(--m-bandeau) 35%, transparent), var(--reflet);
+  animation: fin-apparait 420ms var(--courbe) backwards;
+}
+@keyframes fin-apparait {
+  from {
+    opacity: 0;
+    scale: 0.6;
+    rotate: -12deg;
+  }
+}
 .session-fin-titre {
-  font-size: 1.5rem;
+  font-size: 1.6rem;
+  font-weight: 800;
+  letter-spacing: -0.02em;
 }
 .session-fin-titre:focus {
   outline: none;
@@ -303,8 +510,20 @@
   padding-bottom: 8px;
 }
 
-/* Animations réduites : un simple fondu entre le recto et le verso, sans rotation. */
+/* Animations réduites : un simple fondu entre le recto et le verso, sans rotation ni envol. */
 @media (prefers-reduced-motion: reduce) {
+  .carte-session,
+  .carte-session .carte-session-interieur,
+  .session-fin-icone,
+  .reponses {
+    animation: none !important;
+  }
+  .carte-sortante {
+    display: none;
+  }
+  .pile-cartes span {
+    transition: none;
+  }
   .carte-session .carte-session-interieur,
   .carte-session.retournee .carte-session-interieur {
     transform: none;

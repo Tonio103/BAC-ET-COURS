@@ -78,8 +78,8 @@ export function pluginsPwa(base = '/'): Plugin[] {
       start_url: base,
       scope: base,
       display: 'standalone',
-      background_color: '#F7F7F5',
-      theme_color: '#F7F7F5',
+      background_color: '#F5F5F1',
+      theme_color: '#F5F5F1',
       categories: ['education'],
       icons: [
         { src: 'icone-192.png', sizes: '192x192', type: 'image/png' },

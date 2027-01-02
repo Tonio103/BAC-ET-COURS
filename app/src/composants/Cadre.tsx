@@ -2,7 +2,7 @@
 // bandeaux « Hors ligne » et « progression non enregistrée ».
 import { useEffect, useState } from 'react';
 import { NavLink, Outlet, ScrollRestoration, useLocation } from 'react-router';
-import { ChartColumn, GraduationCap, House, Layers, Search, WifiOff, TriangleExclamationPoint } from 'lucide-react';
+import { BookOpenCheck, ChartColumn, GraduationCap, House, Layers, Search, WifiOff, TriangleExclamationPoint } from 'lucide-react';
 import { index } from '../contenu';
 import { useCartesDuJour } from '../etat/calculs';
 import { demanderStockagePersistant, stockageFonctionne, useProgression } from '../etat/progression';
@@ -66,7 +66,12 @@ export function Cadre() {
       </a>
       {!pleinEcran && (
         <nav className="colonne" aria-label="Navigation principale">
-          <p className="colonne-titre">Révisions</p>
+          <p className="colonne-titre">
+            <span className="logo" aria-hidden="true">
+              <BookOpenCheck size={19} />
+            </span>
+            Révisions
+          </p>
           <ul className="colonne-entrees">
             {ENTREES.map(({ vers, libelle, Icone, fin }) => (
               <li key={vers}>
@@ -93,7 +98,9 @@ export function Cadre() {
                 {index.matieres.map((m) => (
                   <li key={m.id}>
                     <NavLink to={`/m/${m.id}`} className="colonne-lien avec-matiere" style={styleMatiere(m)}>
-                      <IconeMatiere nom={m.icone} taille={20} />
+                      <span className="colonne-pastille">
+                        <IconeMatiere nom={m.icone} taille={18} />
+                      </span>
                       <span>{m.nom}</span>
                     </NavLink>
                   </li>

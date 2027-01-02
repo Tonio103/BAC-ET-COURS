@@ -678,7 +678,7 @@
 }
 .controle-lien-matiere .controle-lien-icone {
   flex: none;
-  color: var(--m-trait);
+  color: inherit;
 }
 .controle-lien-matiere:hover .bloc-lien-titre {
   text-decoration: underline;

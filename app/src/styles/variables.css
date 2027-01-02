@@ -1,16 +1,23 @@
 /* Couleurs et mesures de l'appli. Les fonds et textes doivent rester synchronisés avec
    FONDS dans app/src/partage/couleurs.ts (un test le vérifie, ainsi que les contrastes). */
 
+/* Système visuel (refonte du 2 janvier 2027) : fonds neutres un peu chauds, surfaces blanches, une
+   couleur d'accent bleue, ombres douces et grands rayons. Les couleurs de matière viennent de
+   matieres.json (variantes lisibles calculées au build, voir partage/couleurs.ts). */
 :root {
-  --police: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --police: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Text', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
+  --police-titre: system-ui, -apple-system, BlinkMacSystemFont, 'Segoe UI Variable Display', 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif;
   --police-mono: ui-monospace, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace;
-  --rayon: 16px;
-  --rayon-moyen: 12px;
-  --rayon-petit: 8px;
+  --rayon-grand: 24px;
+  --rayon: 18px;
+  --rayon-moyen: 14px;
+  --rayon-petit: 10px;
   --duree: 200ms;
   --duree-courte: 150ms;
+  --courbe: cubic-bezier(0.22, 0.8, 0.24, 1);
+  --courbe-sortie: cubic-bezier(0.5, 0, 0.75, 0);
   --hauteur-barre: 64px;
-  --largeur-colonne: 264px;
+  --largeur-colonne: 272px;
   --largeur-texte: 68ch;
   --marge: 16px;
   --zone-tactile: 44px;
@@ -21,60 +28,88 @@
 
 :root,
 [data-theme='clair'] {
-  --fond-page: #F7F7F5;
+  --fond-page: #F5F5F1;
   --fond-surface: #FFFFFF;
-  --fond-creux: #EFEFEC;
-  --texte: #1C1C21;
-  --texte-discret: #5C5C66;
-  --bordure: #E2E2DE;
-  --bordure-forte: #8A8A93;
+  --fond-creux: #EEEEE9;
+  --texte: #17171B;
+  --texte-discret: #5A5A63;
+  --bordure: #E5E5DF;
+  --bordure-forte: #8A8A92;
+  --bordure-tableau: #D3D3CC;
   --accent: #2D5BD0;
+  --accent-fort: #2249B5;
   --sur-accent: #FFFFFF;
-  --accent-doux: #E6ECFB;
+  --accent-doux: #E7EDFC;
+  --degrade-accent: linear-gradient(135deg, #3760DB 0%, #2B4FC4 52%, #3A40B9 100%);
+  --sur-degrade: #FFFFFF;
+  --sur-degrade-discret: #EEF2FF;
   --surlignage: #FFE066;
-  --sur-surlignage: #1C1C21;
+  --sur-surlignage: #17171B;
   --stabilo: #B9F3A1;
-  --sur-stabilo: #1C1C21;
-  --masque: #E4E4E0;
+  --sur-stabilo: #17171B;
+  --masque: #E4E4DE;
   --point-attention: #D97706;
   --danger: #C0352B;
   --sur-danger: #FFFFFF;
+  --danger-doux: #FBEAE8;
+  --danger-fort: #A62D24;
   --attention: #B35400;
   --sur-attention: #FFFFFF;
+  --attention-doux: #FCEFDF;
+  --attention-fort: #9A4700;
   --succes: #2E7D32;
   --sur-succes: #FFFFFF;
-  --voile: rgb(20 20 23 / 45%);
-  --ombre: 0 1px 2px rgb(20 20 23 / 6%), 0 2px 8px rgb(20 20 23 / 5%);
-  --ombre-haute: 0 8px 28px rgb(20 20 23 / 18%);
+  --succes-doux: #E6F4E7;
+  --succes-fort: #256B29;
+  --voile: rgb(18 18 22 / 45%);
+  --ombre: 0 1px 2px rgb(23 23 27 / 4%), 0 2px 10px rgb(23 23 27 / 5%);
+  --ombre-moyenne: 0 2px 4px rgb(23 23 27 / 5%), 0 10px 28px rgb(23 23 27 / 9%);
+  --ombre-haute: 0 18px 44px rgb(23 23 27 / 18%), 0 4px 12px rgb(23 23 27 / 7%);
+  --ombre-accent: 0 1px 2px rgb(34 73 181 / 25%), 0 6px 18px rgb(45 91 208 / 28%);
+  --reflet: inset 0 1px 0 rgb(255 255 255 / 18%);
   color-scheme: light;
 }
 
 [data-theme='sombre'] {
-  --fond-page: #18181B;
-  --fond-surface: #222226;
-  --fond-creux: #2C2C31;
-  --texte: #EDEDF0;
-  --texte-discret: #A5A5AF;
-  --bordure: #34343A;
+  --fond-page: #17171A;
+  --fond-surface: #212125;
+  --fond-creux: #2B2B30;
+  --texte: #EEEEF1;
+  --texte-discret: #A4A4AE;
+  --bordure: #323238;
   --bordure-forte: #7C7C86;
+  --bordure-tableau: #47474F;
   --accent: #8FAAF7;
-  --sur-accent: #111318;
-  --accent-doux: #273152;
+  --accent-fort: #A9BEFA;
+  --sur-accent: #10131B;
+  --accent-doux: #26304F;
+  --degrade-accent: linear-gradient(135deg, #3152C4 0%, #2A46A8 52%, #31338F 100%);
+  --sur-degrade: #FFFFFF;
+  --sur-degrade-discret: #E4E9FC;
   --surlignage: #E8C547;
-  --sur-surlignage: #18181B;
+  --sur-surlignage: #17171A;
   --stabilo: #79CF86;
-  --sur-stabilo: #18181B;
+  --sur-stabilo: #17171A;
   --masque: #34343A;
   --point-attention: #F59E0B;
   --danger: #F07167;
-  --sur-danger: #18181B;
+  --sur-danger: #17171A;
+  --danger-doux: #3A2424;
+  --danger-fort: #F07167;
   --attention: #F5A524;
-  --sur-attention: #18181B;
+  --sur-attention: #17171A;
+  --attention-doux: #3A2E1C;
+  --attention-fort: #F5A524;
   --succes: #5CC27A;
-  --sur-succes: #18181B;
-  --voile: rgb(0 0 0 / 60%);
+  --sur-succes: #17171A;
+  --succes-doux: #1F3325;
+  --succes-fort: #5CC27A;
+  --voile: rgb(0 0 0 / 62%);
   --ombre: 0 1px 2px rgb(0 0 0 / 30%);
-  --ombre-haute: 0 8px 28px rgb(0 0 0 / 50%);
+  --ombre-moyenne: 0 2px 4px rgb(0 0 0 / 30%), 0 10px 28px rgb(0 0 0 / 35%);
+  --ombre-haute: 0 18px 44px rgb(0 0 0 / 55%), 0 4px 12px rgb(0 0 0 / 30%);
+  --ombre-accent: 0 6px 18px rgb(0 0 0 / 35%);
+  --reflet: inset 0 1px 0 rgb(255 255 255 / 6%);
   color-scheme: dark;
 }
 
@@ -86,6 +121,7 @@
   --m-teinte: var(--m-clair-teinte, var(--fond-surface));
   --m-bandeau: var(--m-clair-bandeau, var(--accent));
   --m-sur-bandeau: var(--m-clair-sur-bandeau, var(--sur-accent));
+  --m-ombre-bandeau: var(--m-clair-ombre-bandeau, transparent);
 }
 
 [data-theme='sombre'] .avec-matiere {
@@ -94,6 +130,7 @@
   --m-teinte: var(--m-sombre-teinte, var(--fond-surface));
   --m-bandeau: var(--m-sombre-bandeau, var(--accent));
   --m-sur-bandeau: var(--m-sombre-sur-bandeau, var(--sur-accent));
+  --m-ombre-bandeau: var(--m-sombre-ombre-bandeau, transparent);
 }
 
 /* Taille du texte : trois crans (réglages). 17 px par défaut, comme demandé pour le mobile. */

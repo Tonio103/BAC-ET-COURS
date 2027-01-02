@@ -3,54 +3,142 @@
 .accueil {
   display: flex;
   flex-direction: column;
-  gap: 16px;
+  gap: 18px;
   padding-top: var(--haut-securise);
 }
 .accueil-en-tete {
   display: flex;
   align-items: center;
   justify-content: space-between;
-  min-height: 64px;
-  padding-top: 8px;
+  min-height: 72px;
+  padding-top: 14px;
+}
+.accueil-date {
+  color: var(--texte-discret);
+  font-size: 0.8rem;
+  font-weight: 650;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+}
+.accueil-date::first-letter {
+  text-transform: uppercase;
 }
 .accueil-en-tete h1 {
-  font-size: 1.8rem;
-  font-weight: 800;
-  letter-spacing: -0.015em;
+  font-size: 2rem;
+  font-weight: 820;
+  letter-spacing: -0.03em;
+  line-height: 1.15;
 }
 .accueil .intertitre {
   margin: 8px 0 10px;
 }
+.accueil-haut,
+.accueil-cote {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+}
+.accueil-cote:empty {
+  display: none;
+}
+.accueil-cote .intertitre {
+  margin-top: 0;
+}
 @media (min-width: 1024px) {
   .accueil {
+    gap: 24px;
     padding-top: 16px;
   }
-  .accueil > .bloc-aujourdhui,
-  .accueil > section:not(.section-matieres) {
-    max-width: 40rem;
+  .accueil-haut {
+    display: grid;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 1fr);
+    align-items: start;
+    gap: 24px;
   }
 }
 
+/* Bloc « Aujourd'hui » : le cœur de l'accueil, en dégradé de l'accent (texte blanc, contrastes
+   vérifiés sur le point le plus clair du dégradé). */
 .bloc-aujourdhui {
+  position: relative;
+  isolation: isolate;
   display: flex;
   flex-direction: column;
   gap: 6px;
+  overflow: hidden;
+  padding: 22px 20px 18px;
+  border-radius: var(--rayon-grand);
+  background: var(--degrade-accent);
+  color: var(--sur-degrade);
+  box-shadow: var(--ombre-accent), var(--reflet);
+}
+/* Deux disques translucides pour donner du relief, sans rien masquer. */
+.bloc-aujourdhui::before,
+.bloc-aujourdhui::after {
+  content: '';
+  position: absolute;
+  z-index: -1;
+  border-radius: 50%;
+  pointer-events: none;
+}
+.bloc-aujourdhui::before {
+  top: -70px;
+  right: -60px;
+  width: 220px;
+  height: 220px;
+  background: radial-gradient(circle, rgb(255 255 255 / 16%), rgb(255 255 255 / 0%) 70%);
+}
+.bloc-aujourdhui::after {
+  right: 24px;
+  bottom: -90px;
+  width: 160px;
+  height: 160px;
+  border: 26px solid rgb(255 255 255 / 6%);
+}
+.bloc-aujourdhui .bloc-titre {
+  color: var(--sur-degrade-discret);
 }
 .aujourdhui-nombre {
-  font-size: 1.4rem;
+  font-size: 1.45rem;
+  font-weight: 500;
+  letter-spacing: -0.015em;
   line-height: 1.3;
 }
 .aujourdhui-nombre strong {
-  font-weight: 800;
+  font-weight: 820;
+}
+.aujourdhui-duree {
+  color: var(--sur-degrade-discret);
 }
 .bloc-aujourdhui .bouton {
-  margin-top: 8px;
+  margin-top: 12px;
 }
 .aujourdhui-serie {
   display: flex;
   align-items: center;
   gap: 6px;
-  margin-top: 4px;
+  margin-top: 6px;
+  color: var(--sur-degrade-discret);
+}
+/* Boutons posés sur le dégradé. */
+.bouton-clair {
+  background: #FFFFFF;
+  color: #2249B5;
+  box-shadow: 0 1px 2px rgb(0 0 0 / 12%), 0 6px 16px rgb(0 0 0 / 14%);
+}
+.bouton-clair:hover {
+  background: #F2F5FF;
+}
+.bouton-contour-clair {
+  border: 1.5px solid rgb(255 255 255 / 60%);
+  background: transparent;
+  color: var(--sur-degrade);
+}
+.bouton-contour-clair:hover {
+  border-color: #FFFFFF;
+}
+.bloc-aujourdhui :focus-visible {
+  outline-color: #FFFFFF;
 }
 
 .liste-dates {
@@ -106,14 +194,24 @@
   flex-direction: column;
   gap: 2px;
   height: 100%;
-  min-height: 140px;
-  padding: 14px;
-  border: 1px solid color-mix(in srgb, var(--m-trait) 28%, transparent);
+  min-height: 148px;
+  padding: 14px 14px 16px;
+  overflow: hidden;
+  border: 1px solid color-mix(in srgb, var(--m-trait) 14%, transparent);
   border-radius: var(--rayon);
   background: var(--m-teinte);
   color: var(--texte);
   text-decoration: none;
-  transition: transform var(--duree-courte);
+  box-shadow: var(--ombre);
+  transition:
+    transform var(--duree) var(--courbe),
+    box-shadow var(--duree);
+}
+@media (hover: hover) {
+  .tuile:hover {
+    transform: translateY(-2px);
+    box-shadow: var(--ombre-moyenne);
+  }
 }
 .tuile:active {
   transform: scale(0.98);
@@ -124,24 +222,28 @@
   justify-content: space-between;
   margin-bottom: auto;
 }
-.tuile .icone-matiere {
-  color: var(--m-trait);
+.tuile .pastille-icone {
+  box-shadow: 0 4px 12px color-mix(in srgb, var(--m-bandeau) 30%, transparent);
 }
 .tuile-pastille {
   display: grid;
   place-items: center;
   min-width: 26px;
   height: 26px;
-  padding: 0 7px;
+  padding: 0 8px;
   border-radius: 13px;
-  background: var(--m-bandeau);
-  color: var(--m-sur-bandeau);
+  background: var(--fond-surface);
+  color: var(--m-texte);
+  box-shadow: var(--ombre);
   font-size: 0.8rem;
-  font-weight: 750;
+  font-weight: 800;
+  font-variant-numeric: tabular-nums;
 }
 .tuile-nom {
-  margin-top: 14px;
-  font-weight: 750;
+  margin-top: 16px;
+  font-size: 1.02rem;
+  font-weight: 760;
+  letter-spacing: -0.01em;
   line-height: 1.25;
 }
 .tuile-info {
@@ -155,9 +257,14 @@
   align-self: center;
   gap: 6px;
   min-height: var(--zone-tactile);
-  padding: 8px 12px;
+  padding: 8px 14px;
+  border-radius: 999px;
   color: var(--texte-discret);
   font-size: 0.9rem;
+  transition: background-color var(--duree-courte);
+}
+.lien-discret:hover {
+  background: var(--fond-creux);
 }
 
 /* Page matière */
@@ -176,6 +283,7 @@
 }
 .liste-chapitres.bloc {
   padding: 4px 0;
+  overflow: hidden;
 }
 .liste-chapitres li + li .ligne-chapitre {
   border-top: 1px solid var(--bordure);
@@ -185,12 +293,16 @@
   align-items: center;
   gap: 12px;
   min-height: 64px;
-  padding: 12px 14px;
+  padding: 14px 16px;
   color: inherit;
   text-decoration: none;
+  transition: background-color var(--duree-courte);
 }
-.ligne-chapitre:hover .ligne-chapitre-titre {
-  text-decoration: underline;
+.ligne-chapitre:hover {
+  background: color-mix(in srgb, var(--m-teinte) 55%, transparent);
+}
+.ligne-chapitre:active {
+  background: var(--m-teinte);
 }
 .ligne-chapitre-textes {
   display: flex;
@@ -200,7 +312,8 @@
   min-width: 0;
 }
 .ligne-chapitre-titre {
-  font-weight: 650;
+  font-weight: 680;
+  letter-spacing: -0.005em;
   line-height: 1.3;
 }
 .ligne-chapitre-icones {
@@ -280,10 +393,32 @@
   padding: 0;
 }
 .sommaire summary {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
   min-height: var(--zone-tactile);
   padding: 12px 16px;
   font-weight: 700;
+  list-style: none;
   cursor: pointer;
+}
+.sommaire summary::-webkit-details-marker {
+  display: none;
+}
+/* Chevron qui pivote à l'ouverture. */
+.sommaire summary::after {
+  content: '';
+  flex: none;
+  width: 20px;
+  height: 20px;
+  background: var(--texte-discret);
+  -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E") center / contain no-repeat;
+  transition: transform var(--duree) var(--courbe);
+}
+.sommaire[open] summary::after {
+  transform: rotate(180deg);
 }
 .sommaire ol {
   margin: 0;
@@ -314,9 +449,21 @@
   align-items: center;
   gap: 8px 16px;
 }
-.cours-a-verifier,
 .cours {
-  padding: 18px;
+  padding: 20px 18px;
+}
+.cours-a-verifier {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  border-radius: 999px;
+  background: var(--attention-doux);
+  color: var(--texte);
+}
+.cours-a-verifier svg {
+  flex: none;
+  color: var(--attention);
 }
 
 /* « Reprendre ta lecture » en haut du cours et de la fiche (composants/Lecture.tsx) */

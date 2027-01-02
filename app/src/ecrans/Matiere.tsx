@@ -82,6 +82,7 @@ export function Matiere() {
       <EnTete
         className="en-tete-matiere"
         parent="/"
+        filigrane={<IconeMatiere nom={m.icone} taille={140} />}
         titre={
           <span className="titre-avec-icone">
             <IconeMatiere nom={m.icone} taille={26} />
@@ -111,6 +112,7 @@ export function Matiere() {
         <div className="actions-matiere">
           {ids.length > 0 ? (
             <Link to={`/session?matiere=${m.id}`} className="bouton bouton-principal bouton-matiere">
+              <Layers size={20} aria-hidden="true" />
               Réviser les cartes de la matière
             </Link>
           ) : (
@@ -120,6 +122,7 @@ export function Matiere() {
           )}
           {nbQuestions > 0 ? (
             <Link to={`/quiz?matiere=${m.id}`} className="bouton bouton-secondaire">
+              <ListChecks size={20} aria-hidden="true" />
               Quiz de la matière
             </Link>
           ) : (

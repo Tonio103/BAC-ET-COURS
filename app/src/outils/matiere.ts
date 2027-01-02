@@ -12,6 +12,8 @@ export function styleMatiere(m: MatiereIndex | undefined): CSSProperties {
     style[`--m-${theme}-teinte`] = c.teinte;
     style[`--m-${theme}-bandeau`] = c.bandeau;
     style[`--m-${theme}-sur-bandeau`] = c.surBandeau;
+    // Dégradé du bandeau : on assombrit seulement sous un texte blanc (son contraste ne peut qu'augmenter).
+    style[`--m-${theme}-ombre-bandeau`] = c.surBandeau.toUpperCase() === '#FFFFFF' ? 'rgb(0 0 0 / 24%)' : 'transparent';
   }
   return style as CSSProperties;
 }

@@ -52,9 +52,11 @@ interface Props {
   /** Contenu collé sous l'en-tête (rangée d'onglets). */
   dessous?: ReactNode;
   className?: string;
+  /** Grande icône décorative en filigrane (bandeau des pages matière). */
+  filigrane?: ReactNode;
 }
 
-export function EnTete({ titre, sousTitre, parent, actions, dessous, className = '' }: Props) {
+export function EnTete({ titre, sousTitre, parent, actions, dessous, className = '', filigrane }: Props) {
   const ref = useRef<HTMLElement>(null);
   const reduit = useDefilement(ref);
   // Hauteur de l'en-tête pour le défilement vers une partie (scroll-padding-top dans base.css) : la
@@ -75,6 +77,11 @@ export function EnTete({ titre, sousTitre, parent, actions, dessous, className =
   return (
     <header ref={ref} className={`en-tete${reduit ? ' en-tete-reduit' : ''} ${className}`}>
       <div className="en-tete-ligne">
+        {filigrane && (
+          <span className="en-tete-filigrane" aria-hidden="true">
+            {filigrane}
+          </span>
+        )}
         {parent !== undefined && <BoutonRetour parent={parent} />}
         <div className="en-tete-textes">
           <h1 className="en-tete-titre">{titre}</h1>

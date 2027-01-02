@@ -7,13 +7,22 @@
   margin-top: 0.85em;
 }
 .contenu-html h2 {
-  margin-top: 1.6em;
+  margin-top: 1.7em;
   color: var(--m-texte, var(--texte));
-  font-size: 1.3rem;
+  font-size: 1.32rem;
+  font-weight: 780;
+  letter-spacing: -0.018em;
 }
 .contenu-html h3 {
-  margin-top: 1.3em;
+  margin-top: 1.35em;
   font-size: 1.1rem;
+  font-weight: 730;
+  letter-spacing: -0.01em;
+}
+/* Dans un long cours, un fin trait sépare les grandes parties. */
+.cours .contenu-html > h2:not(:first-child) {
+  padding-top: 1.1em;
+  border-top: 1px solid var(--bordure);
 }
 .contenu-html > :is(h2, h3):first-child {
   margin-top: 0;
@@ -47,19 +56,33 @@
 }
 .contenu-html table {
   display: block;
+  width: max-content;
   max-width: 100%;
   overflow-x: auto;
-  border-collapse: collapse;
+  border: 1px solid var(--bordure-tableau);
+  border-radius: var(--rayon-moyen);
+  border-collapse: separate;
+  border-spacing: 0;
   font-size: 0.93rem;
+  font-variant-numeric: tabular-nums;
 }
 .contenu-html :is(th, td) {
-  padding: 6px 10px;
-  border: 1px solid var(--bordure-forte);
+  padding: 8px 12px;
+  border-right: 1px solid var(--bordure-tableau);
+  border-bottom: 1px solid var(--bordure-tableau);
   text-align: left;
   vertical-align: top;
 }
+.contenu-html tr > :last-child {
+  border-right: 0;
+}
+.contenu-html tbody tr:last-child > *,
+.contenu-html table > tr:last-child > * {
+  border-bottom: 0;
+}
 .contenu-html th {
   background: var(--fond-creux);
+  font-weight: 700;
 }
 .contenu-html code {
   padding: 0.1em 0.35em;
@@ -80,9 +103,13 @@
 }
 .contenu-html blockquote {
   margin: 0;
-  padding-left: 14px;
-  border-left: 3px solid var(--bordure-forte);
+  padding: 2px 0 2px 16px;
+  border-left: 3px solid color-mix(in srgb, var(--m-trait, var(--bordure-forte)) 60%, var(--bordure));
   color: var(--texte-discret);
+  font-style: italic;
+}
+.contenu-html blockquote :is(em, i) {
+  font-style: normal;
 }
 .contenu-html .katex {
   font-size: 1.08em;
@@ -110,26 +137,63 @@
   margin-top: 4px;
 }
 
-/* Encadrés du cours : À retenir, Définition, Exemple… */
+/* Encadrés du cours : À retenir, Définition, Exemple… Chacun a son icône (Lucide, en masque CSS). */
 .encadre {
-  margin: 16px 0;
-  padding: 14px 16px;
+  margin: 18px 0;
+  padding: 14px 16px 15px;
+  border: 1px solid color-mix(in srgb, var(--m-trait, var(--accent)) 18%, transparent);
   border-left: 4px solid var(--m-trait, var(--accent));
   border-radius: var(--rayon-moyen);
   background: var(--m-teinte, var(--fond-creux));
+  --icone-encadre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m10.065 12.493-6.18 1.318a.934.934 0 0 1-1.108-.702l-.537-2.15a1.07 1.07 0 0 1 .691-1.265l13.504-4.44'/%3E%3Cpath d='m13.56 11.747 4.332-.924'/%3E%3Cpath d='m16 21-3.105-6.21'/%3E%3Cpath d='M16.485 5.94a2 2 0 0 1 1.455-2.425l1.09-.272a1 1 0 0 1 1.212.727l1.515 6.06a1 1 0 0 1-.727 1.213l-1.09.272a2 2 0 0 1-2.425-1.455z'/%3E%3Cpath d='m6.158 8.633 1.114 4.456'/%3E%3Cpath d='m8 21 3.105-6.21'/%3E%3Ccircle cx='12' cy='13' r='2'/%3E%3C/svg%3E");
 }
 .encadre > * + * {
   margin-top: 0.6em;
 }
 .encadre-titre {
+  display: flex;
+  align-items: flex-start;
+  gap: 9px;
   color: var(--m-texte, var(--texte));
-  font-weight: 750;
+  font-weight: 780;
+  letter-spacing: -0.005em;
+  line-height: 1.35;
+}
+.encadre-titre::before {
+  content: '';
+  flex: none;
+  width: 1.1em;
+  height: 1.1em;
+  margin-top: 0.1em;
+  background: currentColor;
+  -webkit-mask: var(--icone-encadre) center / contain no-repeat;
+  mask: var(--icone-encadre) center / contain no-repeat;
+}
+.encadre-a-retenir {
+  --icone-encadre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M17 3a2 2 0 0 1 2 2v15a1 1 0 0 1-1.496.868l-4.512-2.578a2 2 0 0 0-1.984 0l-4.512 2.578A1 1 0 0 1 5 20V5a2 2 0 0 1 2-2z'/%3E%3C/svg%3E");
+}
+.encadre-definition {
+  --icone-encadre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M12 5v16'/%3E%3Cpath d='M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z'/%3E%3C/svg%3E");
+}
+.encadre-exemple {
+  --icone-encadre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M15 14c.2-1 .7-1.7 1.5-2.5 1-.9 1.5-2.2 1.5-3.5A6 6 0 0 0 6 8c0 1 .2 2.2 1.5 3.5.7.7 1.3 1.5 1.5 2.5'/%3E%3Cpath d='M9 18h6'/%3E%3Cpath d='M10 22h4'/%3E%3C/svg%3E");
+}
+.encadre-methode {
+  --icone-encadre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='M13 5h8'/%3E%3Cpath d='M13 12h8'/%3E%3Cpath d='M13 19h8'/%3E%3Cpath d='m3 17 2 2 4-4'/%3E%3Cpath d='m3 7 2 2 4-4'/%3E%3C/svg%3E");
+}
+.encadre-remarque {
+  --icone-encadre: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='black' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Ccircle cx='12' cy='12' r='10'/%3E%3Cpath d='M12 16v-4'/%3E%3Cpath d='M12 8h.01'/%3E%3C/svg%3E");
+}
+/* « À retenir » : le plus important du cours, un cran plus visible. */
+.encadre-a-retenir {
+  border-color: color-mix(in srgb, var(--m-trait, var(--accent)) 40%, transparent);
+  box-shadow: 0 4px 14px color-mix(in srgb, var(--m-trait, var(--accent)) 12%, transparent);
 }
 
 /* Bloc hors cours de la fiche : impossible à confondre avec le cours */
 .hors-cours {
-  padding: 16px;
-  border: 2px dashed var(--bordure-forte);
+  padding: 16px 18px;
+  border: 1.5px dashed var(--bordure-forte);
   border-radius: var(--rayon);
   background: var(--fond-creux);
 }
@@ -138,7 +202,7 @@
 }
 .hors-cours-titre {
   display: inline-block;
-  padding: 2px 10px;
+  padding: 3px 11px;
   border-radius: 999px;
   background: var(--texte);
   color: var(--fond-surface);
@@ -166,8 +230,8 @@ mark.a-verifier {
 
 /* Mots importants surlignés au stabilo (`==mot==`), en vert : le jaune est réservé aux passages mal lus. */
 mark.stabilo {
-  padding: 0 0.12em;
-  border-radius: 3px;
+  padding: 0 0.14em;
+  border-radius: 0.25em 0.35em 0.3em 0.2em;
   background: var(--stabilo);
   color: var(--sur-stabilo);
   -webkit-box-decoration-break: clone;
@@ -186,8 +250,10 @@ mark.stabilo {
   width: min(100%, 16em);
   min-height: var(--zone-tactile);
   padding: 0 12px;
+  border: 1px dashed var(--bordure-forte);
   border-radius: var(--rayon-petit);
   background: var(--masque);
+  transition: background-color var(--duree-courte);
   vertical-align: middle;
   cursor: pointer;
   user-select: none;
