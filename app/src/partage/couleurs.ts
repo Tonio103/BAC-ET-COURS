@@ -3,11 +3,17 @@
 
 export type Theme = 'clair' | 'sombre';
 
-/** Fonds de l'appli. À garder synchronisés avec app/src/styles/variables.css. */
-export const FONDS: Record<Theme, { page: string; surface: string; texte: string; discret: string }> = {
-  clair: { page: '#F5F5F1', surface: '#FFFFFF', texte: '#17171B', discret: '#5A5A63' },
-  sombre: { page: '#17171A', surface: '#212125', texte: '#EEEEF1', discret: '#A4A4AE' },
+/**
+ * Fonds de l'appli. À garder synchronisés avec app/src/styles/variables.css. `lueurs` : les trois
+ * lueurs du fond de page à leur plus fort (--lueur-a, -b et -c), où les textes doivent rester lisibles.
+ */
+export const FONDS: Record<Theme, { page: string; surface: string; texte: string; discret: string; lueurs: string[] }> = {
+  clair: { page: '#F1F3F8', surface: '#FFFFFF', texte: '#15171C', discret: '#575B66', lueurs: ['#D7E0F9', '#E6DBFA', '#F9E1D2'] },
+  sombre: { page: '#0F1117', surface: '#1A1D26', texte: '#EEF0F5', discret: '#A2A7B5', lueurs: ['#202B4F', '#251F3F', '#102225'] },
 };
+
+/** Part de la couleur d'une matière dans la lueur du haut de ses pages, au plus fort (réduite si besoin). */
+const LUEUR_MATIERE: Record<Theme, number> = { clair: 0.13, sombre: 0.2 };
 
 export const BLANC = '#FFFFFF';
 export const ENCRE = '#141417';
@@ -23,6 +29,8 @@ export interface CouleursTheme {
   bandeau: string;
   /** Texte posé sur le bandeau (au moins 4,5:1). */
   surBandeau: string;
+  /** Lueur du haut des pages de la matière, au plus fort (le texte normal y reste lisible). */
+  lueur: string;
 }
 
 type Rgb = [number, number, number];
@@ -147,17 +155,32 @@ function teinteLisible(hex: string, theme: Theme): string {
   return teinte;
 }
 
+function lueurLisible(hex: string, theme: Theme): string {
+  const { page, texte, discret } = FONDS[theme];
+  let proportion = LUEUR_MATIERE[theme];
+  let lueur = melanger(hex, page, proportion);
+  while (proportion > 0.02 && (contraste(texte, lueur) < 7 || contraste(discret, lueur) < 4.5)) {
+    proportion -= 0.02;
+    lueur = melanger(hex, page, proportion);
+  }
+  return lueur;
+}
+
 /** Variantes lisibles d'une couleur de matière, pour chaque thème. */
 export function couleursMatiere(hex: string): Record<Theme, CouleursTheme> {
   const resultat = {} as Record<Theme, CouleursTheme>;
   for (const theme of ['clair', 'sombre'] as const) {
-    const { page, surface } = FONDS[theme];
+    const { page, surface, lueurs } = FONDS[theme];
     const teinte = teinteLisible(hex, theme);
+    const lueur = lueurLisible(hex, theme);
+    // Texte et traits colorés lisibles partout : page, cartes, tuiles et lueurs du haut des pages.
+    const fonds = [page, surface, teinte, ...lueurs, lueur];
     resultat[theme] = {
-      trait: ajusterContraste(hex, [page, surface, teinte], 3),
-      texte: ajusterContraste(hex, [page, surface, teinte], 4.5),
+      trait: ajusterContraste(hex, fonds, 3),
+      texte: ajusterContraste(hex, fonds, 4.5),
       teinte,
       ...bandeauLisible(hex, theme),
+      lueur,
     };
   }
   return resultat;

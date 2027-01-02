@@ -16,7 +16,9 @@
   gap: 8px;
   margin: 0 calc(-1 * var(--marge));
   padding: calc(var(--haut-securise) + 8px) var(--marge) 12px;
-  background: var(--fond-page);
+  background: color-mix(in srgb, var(--fond-page) 86%, transparent);
+  -webkit-backdrop-filter: saturate(1.5) blur(16px);
+  backdrop-filter: saturate(1.5) blur(16px);
 }
 .recherche-en-tete h1 {
   font-size: 1.8rem;

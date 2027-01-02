@@ -152,7 +152,7 @@
       to right,
       var(--fond-surface) calc(var(--largeur-colonne) - 1px),
       var(--bordure) calc(var(--largeur-colonne) - 1px) var(--largeur-colonne),
-      var(--fond-page) var(--largeur-colonne)
+      transparent var(--largeur-colonne)
     );
   }
 }
@@ -272,15 +272,17 @@
   top: 0;
   z-index: 20;
   padding-top: var(--haut-securise);
-  background: color-mix(in srgb, var(--fond-page) 90%, transparent);
-  -webkit-backdrop-filter: saturate(1.5) blur(16px);
-  backdrop-filter: saturate(1.5) blur(16px);
   border-bottom: 1px solid transparent;
   transition:
+    background-color var(--duree),
     border-color var(--duree),
     box-shadow var(--duree);
 }
+/* En haut de la page, l'en-tête laisse voir le fond ; au défilement, il devient un verre dépoli. */
 .en-tete-reduit {
+  background: color-mix(in srgb, var(--fond-page) 84%, transparent);
+  -webkit-backdrop-filter: saturate(1.6) blur(18px);
+  backdrop-filter: saturate(1.6) blur(18px);
   border-bottom-color: var(--bordure);
   box-shadow: 0 6px 20px rgb(0 0 0 / 5%);
 }

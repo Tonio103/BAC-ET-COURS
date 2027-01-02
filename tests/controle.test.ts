@@ -39,7 +39,13 @@ const chapitre = (cle: string, qcm: number, points: number[]): ChapitreControlab
   controle: points.map((p, i) => ({ id: `${cle}-r${i}`, points: p })),
 });
 
+const avecCartes = (c: ChapitreControlable, n: number): ChapitreControlable => ({
+  ...c,
+  cartes: Array.from({ length: n }, (_, i) => ({ id: `${c.cle}-k${i}` })),
+});
+
 const qcmDe = (e: ElementControle[]) => e.filter((x) => x.nature === 'qcm');
+const courtesDe = (e: ElementControle[]) => e.filter((x) => x.nature === 'courte');
 const redigeesDe = (e: ElementControle[]) => e.filter((x) => x.nature === 'redigee');
 
 describe('composition d’un mini-contrôle', () => {
@@ -107,12 +113,54 @@ describe('composition d’un mini-contrôle', () => {
     expect(totalPoints(e)).toBe(6);
   });
 
+  it('au niveau classique, un quart des points en questions courtes', () => {
+    const c = avecCartes(chapitre('maths/premiere-a', 15, [2, 2, 2, 2, 2, 2, 2, 2]), 30);
+    for (let s = 1; s <= 10; s++) {
+      const e = composerControle([c], graine(s), 'classique');
+      expect(totalPoints(e)).toBe(20);
+      expect(totalPoints(redigeesDe(e))).toBe(10);
+      expect(courtesDe(e)).toHaveLength(5);
+      expect(qcmDe(e)).toHaveLength(5);
+      // QCM, puis questions courtes, puis questions rédigées, chacune dans l’ordre du cours.
+      const natures = e.map((x) => x.nature);
+      expect(natures.indexOf('courte')).toBeGreaterThan(natures.lastIndexOf('qcm'));
+      expect(natures.indexOf('redigee')).toBeGreaterThan(natures.lastIndexOf('courte'));
+      const rangs = courtesDe(e).map((x) => Number(x.id.split('-k')[1]));
+      expect(rangs).toEqual([...rangs].sort((a, b) => a - b));
+    }
+  });
+
+  it('au niveau express, 10 points de QCM et de questions courtes, sans question rédigée', () => {
+    const c = avecCartes(chapitre('maths/premiere-a', 15, [2, 2, 2, 2]), 30);
+    const e = composerControle([c], graine(4), 'express');
+    expect(totalPoints(e)).toBe(10);
+    expect(redigeesDe(e)).toHaveLength(0);
+    expect(courtesDe(e)).toHaveLength(5);
+    expect(qcmDe(e)).toHaveLength(5);
+  });
+
+  it('au niveau exigeant, aucun QCM tant qu’il y a de quoi rédiger', () => {
+    const c = avecCartes(chapitre('maths/premiere-a', 15, [2, 2, 2, 2, 2, 2, 2, 2]), 30);
+    for (let s = 1; s <= 10; s++) {
+      const e = composerControle([c], graine(s), 'exigeant');
+      expect(totalPoints(e)).toBe(20);
+      expect(qcmDe(e)).toHaveLength(0);
+      expect(totalPoints(redigeesDe(e))).toBe(14);
+      expect(courtesDe(e)).toHaveLength(6);
+    }
+    // Sans cartes ni questions rédigées, les QCM restent le seul moyen d’avoir un contrôle.
+    expect(qcmDe(composerControle([chapitre('a/premiere-a', 8, [])], graine(1), 'exigeant'))).toHaveLength(8);
+  });
+
   it('donne une durée indicative arrondie aux cinq minutes', () => {
     const qcm = (n: number): ElementControle[] => Array.from({ length: n }, (_, i) => ({ nature: 'qcm', id: `q${i}`, cle: 'a/b', points: 1 }));
     const redigee = (points: number): ElementControle => ({ nature: 'redigee', id: `r${points}`, cle: 'a/b', points });
     expect(dureeIndicative(qcm(2))).toBe(5);
     // 10 QCM (7 min 30) et 10 points rédigés (15 min) : 22 min 30, arrondi à 25.
     expect(dureeIndicative([...qcm(10), redigee(5), redigee(3), redigee(2)])).toBe(25);
+    // 5 questions courtes : une minute chacune.
+    const courte = (i: number): ElementControle => ({ nature: 'courte', id: `k${i}`, cle: 'a/b', points: 1 });
+    expect(dureeIndicative([...qcm(10), courte(1), courte(2), courte(3), courte(4), courte(5), redigee(5), redigee(3), redigee(2)])).toBe(30);
   });
 });
 
@@ -169,6 +217,21 @@ describe('notation sur 20', () => {
       { cle: 'a/x', section: 'partie-1', perdus: 2, question: 'q2' },
       { cle: 'a/y', section: 'partie-2', perdus: 1, question: 'q3' },
       { cle: 'a/y', section: 'partie-3', perdus: 2, question: 'r2' },
+    ]);
+  });
+
+  it('compte un point pour une question courte jugée juste', () => {
+    const courtes: ElementControle[] = [
+      { nature: 'courte', id: 'k1', cle: 'a/x', points: 1 },
+      { nature: 'courte', id: 'k2', cle: 'a/x', points: 1 },
+      { nature: 'courte', id: 'k3', cle: 'a/x', points: 1 },
+    ];
+    const copie = { reponses: { k1: 'juste', k2: 'faux', k3: '' }, coches: { k1: [0], k3: [0] } };
+    const c = corriger(courtes, copie, () => ({ nature: 'courte', section: 'partie-1' }));
+    expect(c.lignes.map((l) => [l.element.id, l.obtenus, l.blanc])).toEqual([
+      ['k1', 1, false],
+      ['k2', 0, false],
+      ['k3', 0, true],
     ]);
   });
 });
@@ -279,6 +342,7 @@ describe('copie en cours', () => {
     ecoule: 420_000,
     entree: 'abc',
     precedente: 12.5,
+    niveau: 'exigeant',
   });
 
   it('se relit à l’identique après un passage par JSON', () => {
@@ -296,5 +360,13 @@ describe('copie en cours', () => {
     expect(v?.position).toBe(1);
     expect(v?.precedente).toBeNull();
     expect(v?.vues).toEqual(['r1']);
+  });
+
+  it('relit une copie d’avant les niveaux et les questions courtes', () => {
+    const { niveau: _, ...ancienne } = copie();
+    expect(validerCopie(ancienne)?.niveau).toBe('classique');
+    expect(validerCopie({ ...copie(), niveau: 'impossible' })?.niveau).toBe('classique');
+    const avecCourte = validerCopie({ ...copie(), elements: [{ nature: 'courte', id: 'k1', cle: 'a/x', points: 1 }] });
+    expect(avecCourte?.elements[0].nature).toBe('courte');
   });
 });

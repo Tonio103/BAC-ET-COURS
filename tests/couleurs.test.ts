@@ -11,18 +11,30 @@ describe('couleurs', () => {
     expect(luminance('#FFFFFF')).toBe(1);
   });
 
+  it('garde les textes lisibles sur les lueurs du haut des pages', () => {
+    for (const theme of ['clair', 'sombre'] as const) {
+      const { texte, discret, lueurs } = FONDS[theme];
+      for (const lueur of lueurs) {
+        expect(contraste(texte, lueur)).toBeGreaterThanOrEqual(7);
+        expect(contraste(discret, lueur)).toBeGreaterThanOrEqual(4.5);
+      }
+    }
+  });
+
   for (const couleur of ECHANTILLON) {
     it(`rend ${couleur} lisible dans les deux thèmes`, () => {
       const variantes = couleursMatiere(couleur);
       for (const theme of ['clair', 'sombre'] as const) {
         const v = variantes[theme];
-        const { page, surface, texte, discret } = FONDS[theme];
-        for (const fond of [page, surface, v.teinte]) {
+        const { page, surface, texte, discret, lueurs } = FONDS[theme];
+        for (const fond of [page, surface, v.teinte, ...lueurs, v.lueur]) {
           expect(contraste(v.trait, fond)).toBeGreaterThanOrEqual(3);
           expect(contraste(v.texte, fond)).toBeGreaterThanOrEqual(4.5);
         }
-        expect(contraste(texte, v.teinte)).toBeGreaterThanOrEqual(4.5);
-        expect(contraste(discret, v.teinte)).toBeGreaterThanOrEqual(4.5);
+        for (const fond of [v.teinte, v.lueur]) {
+          expect(contraste(texte, fond)).toBeGreaterThanOrEqual(4.5);
+          expect(contraste(discret, fond)).toBeGreaterThanOrEqual(4.5);
+        }
         expect(contraste(v.surBandeau, v.bandeau)).toBeGreaterThanOrEqual(4.5);
       }
     });

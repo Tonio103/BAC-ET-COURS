@@ -1,12 +1,13 @@
 // Mini-contrôle (docs/decisions.md, 2026-12-30) : noté sur 20, sans correction pendant l'épreuve.
-// Départ (composition, durée indicative, dernière note), passage (QCM et questions rédigées, dans
-// l'ordre qu'on veut, copie gardée même si on quitte l'écran), autocorrection (QCM corrigés,
-// attendus à cocher), puis la note et les parties du cours à revoir.
+// Départ (niveau, composition, durée indicative, dernière note), passage (QCM, questions courtes et
+// questions rédigées, dans l'ordre qu'on veut, copie gardée même si on quitte l'écran), correction
+// (QCM corrigés, réponses écrites pré-corrigées par le correcteur automatique, que l'élève vérifie ;
+// « Faire corriger par Claude »), puis la note, l'appréciation et les parties du cours à revoir.
 //
 // Adresse : /controle?chapitre=<clé>, ?chapitres=<clé>,<clé>… ou ?matiere=<id> (les chapitres du
 // niveau choisi, à cocher sur l'écran de départ). Fenêtres ouvertes par un paramètre (le geste
-// retour les ferme) : cours=<id de question> (panneau du cours) et fenetre=copie|rendre|noter|abandon.
-import { useCallback, useEffect, useMemo, useRef, useState, type ReactNode } from 'react';
+// retour les ferme) : cours=<id de question> (panneau du cours) et fenetre=copie|rendre|noter|abandon|claude.
+import { useCallback, useEffect, useMemo, useRef, useState, type CSSProperties, type ReactNode } from 'react';
 import { Link, useLocation, useSearchParams } from 'react-router';
 import {
   BookOpen,
@@ -15,20 +16,27 @@ import {
   ChevronRight,
   Circle,
   CircleCheck,
+  CircleHelp,
   CloudOff,
+  ExternalLink,
   Info,
   ListOrdered,
+  MessageSquareText,
   Timer,
   X,
 } from 'lucide-react';
 import { chapitresDe, trouverChapitre, trouverMatiere, urlChapitre } from '../contenu';
 import { useAnnonce } from '../composants/Annonce';
-import { Chargement, EtatVide, Interrupteur } from '../composants/Elements';
+import { Chargement, EtatVide, Interrupteur, Segments } from '../composants/Elements';
 import { Feuille } from '../composants/Feuille';
 import { PanneauCours } from '../composants/PanneauCours';
 import { libelleSelection, texteNote } from '../composants/MiniControle';
 import {
+  analyserEcrit,
+  appreciation,
+  bilanParType,
   cleDeSelection,
+  cochesAutomatiques,
   compterQuestions,
   composerControle,
   corriger,
@@ -41,12 +49,17 @@ import {
   formaterNote,
   lireCopie,
   noteSur20,
+  NIVEAU_PAR_DEFAUT,
+  NIVEAUX,
   partiesARevoir,
   totalPoints,
   type Bareme,
   type CopieControle,
   type ElementControle,
+  type NiveauControle,
 } from '../etat/controle';
+import { fusionner, type ResultatCles } from '../partage/correcteur';
+import { ADRESSE_CLAUDE, copierTexte, messagePourClaude, type QuestionPourClaude } from '../outils/claude';
 import { formaterChrono, direChrono } from '../etat/bac';
 import { formaterDate, jourDe, jourVersIso } from '../etat/jour';
 import { lireProgression, modifierProgression, useProgression, type FiltreNiveau } from '../etat/progression';
@@ -58,14 +71,32 @@ import { retourDemande, useParametresFenetre, useRetour } from '../outils/naviga
 import { pluriel } from '../partage/texte';
 import {
   NOMS_TYPES_CONTROLE,
+  type CarteDetail,
   type ChapitreDetail,
   type ChapitreIndex,
   type MatiereIndex,
   type QuestionControleDetail,
   type QuestionDetail,
+  type TypeCarte,
 } from '../partage/types';
 
 const LETTRES = ['A', 'B', 'C', 'D'];
+
+/** Détail d'une question de la copie : QCM, question rédigée, ou carte (question courte). */
+type DetailQuestion = QuestionDetail | QuestionControleDetail | CarteDetail;
+
+/** Ce qu'on demande pour une question courte, selon le type de la carte (quand son recto n'est pas déjà une question). */
+const CONSIGNES_COURTES: Record<TypeCarte, string> = {
+  definition: 'Donne la définition',
+  date: 'Donne la date',
+  formule: 'Écris la formule',
+  notion: 'Que dit le cours ?',
+  personnage: 'Que retient le cours de ce personnage ?',
+  oeuvre: 'Que retient le cours de cette œuvre ?',
+  vocabulaire: 'Explique',
+  autre: 'Que dit le cours ?',
+};
+const estQuestion = (html: string) => /\?\s*(?:<\/[^>]+>\s*)*$/.test(html);
 
 interface DemandeControle {
   /** Chapitres proposés (ceux qui ont un quiz ou des questions rédigées). */
@@ -226,9 +257,11 @@ function Controle({ adresse }: { adresse: string }) {
   const charges = cles.length > 0 && cles.every((k) => details[k]);
 
   const question = useCallback(
-    (e: ElementControle): QuestionDetail | QuestionControleDetail | undefined => {
+    (e: ElementControle): DetailQuestion | undefined => {
       const d = details[e.cle];
-      return e.nature === 'qcm' ? d?.quiz.find((q) => q.id === e.id) : d?.controle.find((q) => q.id === e.id);
+      if (e.nature === 'qcm') return d?.quiz.find((q) => q.id === e.id);
+      if (e.nature === 'courte') return d?.cartes.find((k) => k.id === e.id);
+      return d?.controle.find((q) => q.id === e.id);
     },
     [details],
   );
@@ -239,6 +272,10 @@ function Controle({ adresse }: { adresse: string }) {
       if (e.nature === 'qcm') {
         const q = d.quiz.find((x) => x.id === e.id);
         return q && { nature: 'qcm', bonneReponse: q.bonneReponse, section: q.section };
+      }
+      if (e.nature === 'courte') {
+        const k = d.cartes.find((x) => x.id === e.id);
+        return k && { nature: 'courte', section: k.section };
       }
       const q = d.controle.find((x) => x.id === e.id);
       return q && { nature: 'redigee', attendus: q.attendus.length, section: q.section };
@@ -263,9 +300,14 @@ function Controle({ adresse }: { adresse: string }) {
   const [selection, setSelection] = useState<Set<string>>(() => new Set(demande.chapitres.map((c) => c.cle)));
   const [tirage, setTirage] = useState(0);
   const [chrono, setChrono] = useState(false);
+  const [niveau, setNiveau] = useState<NiveauControle>(NIVEAU_PAR_DEFAUT);
+  const [claude, setClaude] = useState<{ texte: string; copie: EtatCopie } | null>(null);
   const choisis = useMemo(() => demande.chapitres.filter((c) => selection.has(c.cle)), [demande, selection]);
   // `tirage` change avec « Refaire un mini-contrôle » : de nouvelles questions sont tirées.
-  const composition = useMemo(() => (tirage >= 0 ? composerControle(choisis) : []), [choisis, tirage]);
+  const composition = useMemo(
+    () => (tirage >= 0 ? composerControle(choisis, Math.random, niveau) : []),
+    [choisis, tirage, niveau],
+  );
   const cleNote = cleDeSelection(
     choisis.map((c) => c.cle),
     demande.matiere && { id: demande.matiere.id, chapitres: demande.chapitres.map((c) => c.cle) },
@@ -301,6 +343,7 @@ function Controle({ adresse }: { adresse: string }) {
       ecoule: 0,
       entree: location.key,
       precedente: null,
+      niveau,
     });
   };
 
@@ -325,7 +368,16 @@ function Controle({ adresse }: { adresse: string }) {
     if (!copie) return;
     const repondues = copie.elements.filter((e) => estRepondue(e, copie.reponses)).length;
     modifierProgression((x) => compterQuestions(x, jourDe(), repondues));
-    maj((c) => ({ ...c, phase: 'correction', position: 0 }));
+    // Le correcteur automatique coche d'office ce qu'il repère ; l'élève vérifie ensuite chaque question.
+    const auto: Record<string, number[]> = {};
+    for (const x of copie.elements) {
+      const r = copie.reponses[x.id];
+      if (typeof r !== 'string' || r.trim() === '') continue;
+      const d = question(x);
+      if (x.nature === 'redigee' && d && 'attendus' in d) auto[x.id] = cochesAutomatiques(analyserEcrit(r, d.cles));
+      else if (x.nature === 'courte' && d && 'verso' in d) auto[x.id] = cochesAutomatiques(analyserEcrit(r, [d.cles]));
+    }
+    maj((c) => ({ ...c, phase: 'correction', position: 0, coches: { ...c.coches, ...auto } }));
   };
 
   const noter = () => {
@@ -389,6 +441,8 @@ function Controle({ adresse }: { adresse: string }) {
           selection={selection}
           setSelection={setSelection}
           composition={composition}
+          niveau={niveau}
+          setNiveau={setNiveau}
           derniere={derniereNoteSelection(p.controles, cleNote, choisis.map((c) => c.cle))}
           titre={titre}
           chrono={chrono}
@@ -458,8 +512,56 @@ function Controle({ adresse }: { adresse: string }) {
   const parId = new Map(correction.lignes.map((l) => [l.element.id, l]));
   const sansReponse = copie.elements.map((x, i) => (estRepondue(x, copie.reponses) ? -1 : i)).filter((i) => i >= 0);
   const nonCorrigees = copie.elements
-    .map((x, i) => (x.nature === 'redigee' && estRepondue(x, copie.reponses) && !copie.vues.includes(x.id) ? i : -1))
+    .map((x, i) => (x.nature !== 'qcm' && estRepondue(x, copie.reponses) && !copie.vues.includes(x.id) ? i : -1))
     .filter((i) => i >= 0);
+
+  /** Le message à coller dans Claude pour ces questions écrites (toute la copie : avec le score des QCM). */
+  const messageClaude = (liste: ElementControle[]) => {
+    const questions: QuestionPourClaude[] = [];
+    for (const x of liste) {
+      const numero = copie.elements.indexOf(x) + 1;
+      const d = question(x);
+      const r = copie.reponses[x.id];
+      const reponse = typeof r === 'string' ? r : '';
+      if (x.nature === 'courte' && d && 'verso' in d) {
+        questions.push({ nature: 'courte', numero, question: d.recto, reponseCours: d.verso, reponse });
+      } else if (x.nature === 'redigee' && d && 'attendus' in d) {
+        questions.push({
+          nature: 'redigee',
+          numero,
+          type: NOMS_TYPES_CONTROLE[d.type],
+          points: d.attendus.length,
+          consigne: d.consigne,
+          attendus: d.attendus,
+          corrige: d.corrige,
+          reponse,
+        });
+      }
+    }
+    const qcm = correction.lignes.filter((l) => l.element.nature === 'qcm');
+    return messagePourClaude({
+      matiere: m?.nom ?? 'cette matière',
+      titre: copie.titre,
+      questions,
+      qcm: liste.length > 1 ? { obtenus: qcm.reduce((s, l) => s + l.obtenus, 0), total: qcm.length } : undefined,
+    });
+  };
+  const ecrites = copie.elements.filter((x) => x.nature !== 'qcm');
+  const demanderClaude = (liste: ElementControle[]) => {
+    const texte = messageClaude(liste);
+    setClaude({ texte, copie: 'en-cours' });
+    // La copie part dans le geste de l'élève (le navigateur l'exige), avant l'ouverture de la fenêtre.
+    void copierTexte(texte).then((ok) => setClaude((c) => (c && c.texte === texte ? { ...c, copie: ok ? 'ok' : 'refus' } : c)));
+    ouvrir('fenetre', 'claude');
+  };
+  const feuilleClaude = fenetre === 'claude' && claude && (
+    <FeuilleClaude
+      etat={claude.copie}
+      texte={claude.texte}
+      onRecopier={() => void copierTexte(claude.texte).then((ok) => setClaude((c) => (c ? { ...c, copie: ok ? 'ok' : 'refus' } : c)))}
+      onFermer={() => fermer('fenetre')}
+    />
+  );
 
   // Panneau du cours : seulement pendant la correction et sur la note, jamais pendant le contrôle.
   const refCours = idCours && copie.phase !== 'passage' ? copie.elements.find((x) => x.id === idCours) : undefined;
@@ -551,8 +653,8 @@ function Controle({ adresse }: { adresse: string }) {
   const feuilleNoter = fenetre === 'noter' && copie.phase === 'correction' && (
     <Feuille titre="Voir ta note ?" onFermer={() => fermer('fenetre')}>
       <p>
-        Tu n’as pas encore corrigé {numeros(nonCorrigees)}. Sans case cochée, {nonCorrigees.length > 1 ? 'elles ne rapportent' : 'elle ne rapporte'}{' '}
-        aucun point.
+        Tu n’as pas encore relu la correction {nonCorrigees.length > 1 ? 'des' : 'de la'} {numeros(nonCorrigees).replace(/^(la|les) /, '')}.
+        Le correcteur automatique repère des mots et des valeurs, pas le sens : il a pu se tromper.
       </p>
       <div className="controle-feuille-actions">
         <button
@@ -563,7 +665,7 @@ function Controle({ adresse }: { adresse: string }) {
             aller(nonCorrigees[0]);
           }}
         >
-          Corriger {nonCorrigees.length > 1 ? 'ces questions' : 'cette question'}
+          Relire {nonCorrigees.length > 1 ? 'ces questions' : 'cette question'}
         </button>
         <button
           type="button"
@@ -589,8 +691,10 @@ function Controle({ adresse }: { adresse: string }) {
           correction={correction}
           details={details}
           libelle={(x) => enteteQuestion(x, question(x))}
+          typeDe={(x) => (x.nature === 'courte' ? 'Questions courtes' : enteteQuestion(x, question(x)))}
           libelleRetour={demande.libelleRetour}
           onCours={(id) => ouvrir('cours', id)}
+          onClaude={ecrites.some((x) => estRepondue(x, copie.reponses)) ? () => demanderClaude(ecrites) : undefined}
           onRefaire={refaire}
           onRetour={() => {
             effacerCopie();
@@ -598,6 +702,7 @@ function Controle({ adresse }: { adresse: string }) {
           }}
         />
         {panneau}
+        {feuilleClaude}
       </>
     );
   }
@@ -661,6 +766,7 @@ function Controle({ adresse }: { adresse: string }) {
                 onVue={() => maj((c) => (c.vues.includes(e.id) ? c : { ...c, vues: [...c.vues, e.id] }))}
                 onCocher={(coches) => maj((c) => ({ ...c, coches: { ...c.coches, [e.id]: coches } }))}
                 onCours={() => ouvrir('cours', e.id)}
+                onClaude={() => demanderClaude([e])}
               />
             ))}
         </div>
@@ -690,8 +796,8 @@ function Controle({ adresse }: { adresse: string }) {
             ? e?.nature === 'qcm'
               ? 'Choisis une réponse (touches 1 à 4, ou A à D) ; tu pourras la changer jusqu’à rendre ta copie.'
               : 'Écris ta réponse ; elle est gardée sur cet appareil jusqu’à ce que tu rendes ta copie.'
-            : e?.nature === 'redigee' && !parId.get(e.id)?.blanc
-              ? 'Compare avec le corrigé et coche ce que ta réponse contient (touches 1 à 5).'
+            : e && e.nature !== 'qcm' && !parId.get(e.id)?.blanc
+              ? 'Le correcteur a coché ce qu’il a repéré : vérifie avec le corrigé et corrige-le si besoin (touches 1 à 5).'
               : null
         }
         onPrecedente={() => aller(copie.position - 1)}
@@ -705,6 +811,7 @@ function Controle({ adresse }: { adresse: string }) {
       {feuilleCopie}
       {feuilleRendre}
       {feuilleNoter}
+      {feuilleClaude}
       {panneau}
     </div>
   );
@@ -787,6 +894,8 @@ function Depart({
   selection,
   setSelection,
   composition,
+  niveau,
+  setNiveau,
   derniere,
   titre,
   chrono,
@@ -803,6 +912,8 @@ function Depart({
   selection: Set<string>;
   setSelection: (s: Set<string>) => void;
   composition: ElementControle[];
+  niveau: NiveauControle;
+  setNiveau: (n: NiveauControle) => void;
   derniere: ReturnType<typeof derniereNoteSelection>;
   titre: string;
   chrono: boolean;
@@ -815,6 +926,7 @@ function Depart({
 }) {
   const points = totalPoints(composition);
   const qcm = composition.filter((e) => e.nature === 'qcm');
+  const courtes = composition.filter((e) => e.nature === 'courte');
   const redigees = composition.filter((e) => e.nature === 'redigee');
   const pointsRediges = totalPoints(redigees);
   const idAideChrono = 'aide-chrono';
@@ -826,11 +938,15 @@ function Depart({
   };
   const composer = [
     qcm.length > 0 ? `${pluriel(qcm.length, 'QCM', 'QCM')} (${pluriel(qcm.length, 'point')})` : null,
+    courtes.length > 0
+      ? `${pluriel(courtes.length, 'question courte', 'questions courtes')} (${pluriel(courtes.length, 'point')})`
+      : null,
     redigees.length > 0
       ? `${pluriel(redigees.length, 'question rédigée', 'questions rédigées')} (${pluriel(pointsRediges, 'point')})`
       : null,
   ].filter(Boolean);
-  const sansRedigees = composition.length > 0 && redigees.length === 0;
+  const liste = composer.length > 1 ? `${composer.slice(0, -1).join(', ')} et ${composer.at(-1)}` : (composer[0] ?? '');
+  const sansRedigees = composition.length > 0 && redigees.length === 0 && niveau !== 'express';
   const repondues = enCours ? enCours.elements.filter((e) => estRepondue(e, enCours.reponses)).length : 0;
 
   return (
@@ -861,6 +977,19 @@ function Depart({
           </section>
         )}
 
+        <section className="controle-niveau" aria-labelledby="titre-niveau">
+          <h2 id="titre-niveau" className="controle-bloc-titre">
+            Niveau
+          </h2>
+          <Segments
+            libelle="Niveau du mini-contrôle"
+            options={(['express', 'classique', 'exigeant'] as const).map((v) => ({ valeur: v, libelle: NIVEAUX[v].nom }))}
+            valeur={niveau}
+            onChange={setNiveau}
+          />
+          <p className="petit discret">{NIVEAUX[niveau].description}</p>
+        </section>
+
         <dl className="chiffres controle-chiffres">
           <div>
             <dt>Questions</dt>
@@ -877,7 +1006,7 @@ function Depart({
         </dl>
         {composition.length > 0 ? (
           <p className="controle-composition">
-            {composer.join(' et ')}
+            {liste}
             {points !== 20 ? `, ${pluriel(points, 'point')} en tout : ta note sera ramenée sur 20.` : '.'}
             {sansRedigees && (
               <>
@@ -904,6 +1033,7 @@ function Depart({
                   <span className="petit discret">
                     {[
                       c.questions.length ? pluriel(c.questions.length, 'QCM', 'QCM') : null,
+                      c.cartes.length ? pluriel(c.cartes.length, 'question courte', 'questions courtes') : null,
                       c.controle.length ? pluriel(c.controle.length, 'question rédigée', 'questions rédigées') : null,
                     ]
                       .filter(Boolean)
@@ -918,7 +1048,10 @@ function Depart({
         <ul className="controle-regles">
           <li>
             <Info size={18} aria-hidden="true" />
-            <span>Comme en classe : aucune correction pendant le contrôle. Tu te corriges à la fin, avec le corrigé.</span>
+            <span>
+              Comme en classe : aucune correction pendant le contrôle. À la fin, un correcteur automatique pré-corrige tes
+              réponses écrites, et tu vérifies avec le corrigé.
+            </span>
           </li>
           <li>
             <Info size={18} aria-hidden="true" />
@@ -964,8 +1097,49 @@ function Depart({
   );
 }
 
-function enteteQuestion(element: ElementControle, detail: QuestionDetail | QuestionControleDetail | undefined): string {
-  return element.nature === 'qcm' ? 'QCM' : detail && 'type' in detail ? NOMS_TYPES_CONTROLE[detail.type] : 'Question';
+function enteteQuestion(element: ElementControle, detail: DetailQuestion | undefined): string {
+  if (element.nature === 'qcm') return 'QCM';
+  if (element.nature === 'courte') return 'Question courte';
+  return detail && 'consigne' in detail ? NOMS_TYPES_CONTROLE[detail.type] : 'Question';
+}
+
+/** L'énoncé d'une question courte : le recto de la carte, précédé de ce qu'on demande s'il n'est pas déjà une question. */
+function enonceCourte(carte: CarteDetail): string {
+  return estQuestion(carte.recto)
+    ? carte.recto
+    : `<span class="controle-consigne-courte">${CONSIGNES_COURTES[carte.type]}<span class="visuellement-cache"> :</span></span> ${carte.recto}`;
+}
+
+/** La réponse de l'élève, avec les passages que le correcteur a reconnus surlignés. */
+function ReponseSurlignee({ texte, passages }: { texte: string; passages: [number, number][] }) {
+  const morceaux: ReactNode[] = [];
+  let i = 0;
+  for (const [d, f] of passages) {
+    if (d > i) morceaux.push(texte.slice(i, d));
+    morceaux.push(
+      <mark key={d} className="controle-repere">
+        {texte.slice(d, f)}
+      </mark>,
+    );
+    i = f;
+  }
+  if (i < texte.length) morceaux.push(texte.slice(i));
+  return <p className="controle-ta-reponse">{morceaux}</p>;
+}
+
+/** L'avis du correcteur sur un élément attendu : repéré, à toi de voir, pas repéré. */
+function AvisCorrecteur({ resultat }: { resultat: ResultatCles | undefined }) {
+  if (!resultat) return null;
+  const { etat, trouvees } = resultat;
+  const Icone = etat === 'present' ? Check : etat === 'partiel' ? CircleHelp : X;
+  const libelle = etat === 'present' ? 'Repéré' : etat === 'partiel' ? 'À toi de voir' : 'Pas repéré';
+  return (
+    <span className={`controle-avis controle-avis-${etat}`}>
+      <Icone size={14} aria-hidden="true" />
+      <span className="controle-avis-libelle">{libelle}</span>
+      {trouvees.length > 0 && <span className="controle-avis-mots"> : {trouvees.join(', ')}</span>}
+    </span>
+  );
 }
 
 function Bandeau({
@@ -975,7 +1149,7 @@ function Bandeau({
   droite,
 }: {
   element: ElementControle;
-  detail: QuestionDetail | QuestionControleDetail | undefined;
+  detail: DetailQuestion | undefined;
   numero: number;
   droite: ReactNode;
 }) {
@@ -1049,7 +1223,7 @@ function QuestionPassage({
   element: ElementControle;
   numero: number;
   total: number;
-  detail: QuestionDetail | QuestionControleDetail | undefined;
+  detail: DetailQuestion | undefined;
   chapitre?: ChapitreIndex;
   ordre: number[] | undefined;
   reponse: number | string | undefined;
@@ -1058,6 +1232,7 @@ function QuestionPassage({
 }) {
   const qcm = element.nature === 'qcm' && detail && 'choix' in detail ? detail : null;
   const redigee = element.nature === 'redigee' && detail && 'consigne' in detail ? detail : null;
+  const courte = element.nature === 'courte' && detail && 'verso' in detail ? detail : null;
   const affichage = ordre ?? [0, 1, 2, 3];
   useTouches(actif && qcm !== null, (e) => {
     const touche = e.key.toLowerCase();
@@ -1072,7 +1247,13 @@ function QuestionPassage({
     <>
       <article className="controle-carte">
         <Bandeau element={element} detail={detail} numero={numero} droite={pluriel(element.points, 'point')} />
-        <Enonce refTitre={refTitre} html={qcm ? qcm.question : (redigee?.consigne ?? '')} numero={numero} total={total} chapitre={chapitre} />
+        <Enonce
+          refTitre={refTitre}
+          html={qcm ? qcm.question : courte ? enonceCourte(courte) : (redigee?.consigne ?? '')}
+          numero={numero}
+          total={total}
+          chapitre={chapitre}
+        />
       </article>
       {qcm && (
         <fieldset className="controle-choix-liste">
@@ -1104,18 +1285,19 @@ function QuestionPassage({
           Effacer ma réponse
         </button>
       )}
-      {redigee && (
+      {(redigee || courte) && (
         <div className="controle-redaction">
           <label htmlFor={idReponse} className="controle-redaction-libelle">
             Ta réponse
           </label>
           <textarea
             id={idReponse}
-            className="controle-zone"
+            className={`controle-zone${courte ? ' controle-zone-courte' : ''}`}
             value={typeof reponse === 'string' ? reponse : ''}
-            rows={7}
+            rows={courte ? 3 : 7}
             onChange={(ev) => onRepondre(ev.target.value === '' ? null : ev.target.value)}
           />
+          {courte && <p className="petit discret">Une ou deux lignes suffisent, avec les mots du cours.</p>}
         </div>
       )}
     </>
@@ -1138,12 +1320,13 @@ function QuestionCorrection({
   onVue,
   onCocher,
   onCours,
+  onClaude,
 }: {
   refTitre: React.RefObject<HTMLHeadingElement | null>;
   element: ElementControle;
   numero: number;
   total: number;
-  detail: QuestionDetail | QuestionControleDetail | undefined;
+  detail: DetailQuestion | undefined;
   chapitre?: ChapitreIndex;
   ordre: number[] | undefined;
   reponse: number | string | undefined;
@@ -1154,10 +1337,19 @@ function QuestionCorrection({
   onVue: () => void;
   onCocher: (coches: number[]) => void;
   onCours: () => void;
+  onClaude: () => void;
 }) {
   const qcm = element.nature === 'qcm' && detail && 'choix' in detail ? detail : null;
   const redigee = element.nature === 'redigee' && detail && 'consigne' in detail ? detail : null;
+  const courte = element.nature === 'courte' && detail && 'verso' in detail ? detail : null;
   const blanc = ligne?.blanc ?? true;
+  const texte = typeof reponse === 'string' ? reponse : '';
+  // Ce que le correcteur automatique trouve dans la réponse (recalculé : il ne dépend que du texte).
+  const resultats = useMemo(
+    () => (blanc ? [] : redigee ? analyserEcrit(texte, redigee.cles) : courte ? analyserEcrit(texte, [courte.cles]) : []),
+    [blanc, redigee, courte, texte],
+  );
+  const passages = useMemo(() => fusionner(resultats.flatMap((r) => r.passages)), [resultats]);
   const vue = useRef(onVue);
   vue.current = onVue;
   useEffect(() => {
@@ -1169,9 +1361,10 @@ function QuestionCorrection({
     else s.add(i);
     onCocher([...s].sort((a, b) => a - b));
   };
-  useTouches(actif && redigee !== null && !blanc, (e) => {
+  useTouches(actif && (redigee !== null || courte !== null) && !blanc, (e) => {
     const i = ['1', '2', '3', '4', '5'].indexOf(e.key);
-    if (i < 0 || !redigee || i >= redigee.attendus.length) return false;
+    const n = redigee ? redigee.attendus.length : courte ? 1 : 0;
+    if (i < 0 || i >= n) return false;
     basculer(i);
     return true;
   });
@@ -1191,7 +1384,13 @@ function QuestionCorrection({
     <>
       <article className="controle-carte">
         <Bandeau element={element} detail={detail} numero={numero} droite={score} />
-        <Enonce refTitre={refTitre} html={qcm ? qcm.question : (redigee?.consigne ?? '')} numero={numero} total={total} chapitre={chapitre} />
+        <Enonce
+          refTitre={refTitre}
+          html={qcm ? qcm.question : courte ? enonceCourte(courte) : (redigee?.consigne ?? '')}
+          numero={numero}
+          total={total}
+          chapitre={chapitre}
+        />
       </article>
       {qcm && (
         <>
@@ -1236,7 +1435,7 @@ function QuestionCorrection({
             {blanc ? (
               <p className="discret">Pas de réponse : cette question ne rapporte aucun point.</p>
             ) : (
-              <p className="controle-ta-reponse">{reponse}</p>
+              <ReponseSurlignee texte={texte} passages={passages} />
             )}
           </section>
           <section className="controle-bloc controle-corrige" aria-labelledby={`corrige-${element.id}`}>
@@ -1251,12 +1450,15 @@ function QuestionCorrection({
             <p className="petit discret">
               {blanc
                 ? 'Sans réponse écrite, il n’y a rien à cocher.'
-                : 'Coche chaque élément présent dans ta réponse, même dit avec d’autres mots : un point chacun.'}
+                : 'Le correcteur a coché ce qu’il a repéré (mots-clés, valeurs, formules). Il ne comprend pas le sens : compare avec le corrigé, puis coche ou décoche toi-même. Un point par élément.'}
             </p>
             {redigee.attendus.map((a, i) => (
-              <label key={i} className="controle-attendu">
+              <label key={i} className={`controle-attendu${resultats[i] ? ` controle-attendu-${resultats[i].etat}` : ''}`}>
                 <input type="checkbox" checked={coches.includes(i)} onChange={() => basculer(i)} />
-                <span className="controle-attendu-texte contenu-html" dangerouslySetInnerHTML={{ __html: a }} />
+                <span className="controle-attendu-corps">
+                  <span className="controle-attendu-texte contenu-html" dangerouslySetInnerHTML={{ __html: a }} />
+                  <AvisCorrecteur resultat={resultats[i]} />
+                </span>
                 <span className="controle-attendu-point petit discret" aria-hidden="true">
                   1 pt
                 </span>
@@ -1266,9 +1468,116 @@ function QuestionCorrection({
               {ligne.obtenus} / {pluriel(ligne.possibles, 'point')}
             </p>
           </fieldset>
+          {!blanc && <BoutonClaude onClick={onClaude} />}
+        </>
+      )}
+      {courte && (
+        <>
+          <section className="controle-bloc" aria-labelledby={`ta-reponse-${element.id}`}>
+            <h2 id={`ta-reponse-${element.id}`} className="controle-bloc-titre">
+              Ta réponse
+            </h2>
+            {blanc ? (
+              <p className="discret">Pas de réponse : cette question ne rapporte aucun point.</p>
+            ) : (
+              <ReponseSurlignee texte={texte} passages={passages} />
+            )}
+          </section>
+          <section className="controle-bloc controle-corrige" aria-labelledby={`corrige-${element.id}`}>
+            <h2 id={`corrige-${element.id}`} className="controle-bloc-titre">
+              Réponse du cours
+            </h2>
+            <div className="contenu-html controle-reponse-cours" dangerouslySetInnerHTML={{ __html: courte.verso }} />
+            {lienCours}
+          </section>
+          <fieldset className="controle-attendus" disabled={blanc}>
+            <legend className="controle-bloc-titre">Ta réponse est-elle juste ?</legend>
+            {!blanc && resultats[0] && (
+              <p className="petit discret">
+                {resultats[0].etat === 'present'
+                  ? 'Le correcteur la compte juste. Décoche si elle ne dit pas la même chose que le cours.'
+                  : resultats[0].etat === 'partiel'
+                    ? 'Le correcteur n’a repéré qu’une partie de la réponse du cours : à toi de juger.'
+                    : 'Le correcteur n’a rien repéré de la réponse du cours. Coche si tu l’as dite avec d’autres mots.'}
+              </p>
+            )}
+            <label className={`controle-attendu${resultats[0] ? ` controle-attendu-${resultats[0].etat}` : ''}`}>
+              <input type="checkbox" checked={coches.includes(0)} onChange={() => basculer(0)} />
+              <span className="controle-attendu-corps">
+                <span className="controle-attendu-texte">Ma réponse dit la même chose que le cours</span>
+                <AvisCorrecteur resultat={resultats[0]} />
+              </span>
+              <span className="controle-attendu-point petit discret" aria-hidden="true">
+                1 pt
+              </span>
+            </label>
+          </fieldset>
+          {!blanc && <BoutonClaude onClick={onClaude} />}
         </>
       )}
     </>
+  );
+}
+
+function BoutonClaude({ onClick, libelle = 'Faire corriger cette réponse par Claude' }: { onClick: () => void; libelle?: string }) {
+  return (
+    <button type="button" className="bouton-lien controle-claude" onClick={onClick}>
+      <MessageSquareText size={18} aria-hidden="true" />
+      {libelle}
+    </button>
+  );
+}
+
+type EtatCopie = 'en-cours' | 'ok' | 'refus';
+
+/** Fenêtre « Faire corriger par Claude » : le texte est déjà copié, il reste à le coller dans Claude. */
+function FeuilleClaude({
+  etat,
+  texte,
+  onRecopier,
+  onFermer,
+}: {
+  etat: EtatCopie;
+  texte: string;
+  onRecopier: () => void;
+  onFermer: () => void;
+}) {
+  return (
+    <Feuille titre="Faire corriger par Claude" onFermer={onFermer}>
+      <p role="status">
+        {etat === 'ok'
+          ? 'C’est copié : tes réponses, avec les consignes, les éléments attendus et le corrigé.'
+          : etat === 'refus'
+            ? 'Le navigateur n’a pas laissé copier le texte : sélectionne-le ci-dessous, puis copie-le.'
+            : 'Copie du texte…'}
+      </p>
+      <p>
+        Ouvre une nouvelle conversation avec Claude et colle le texte : il corrige chaque réponse comme un professeur, même
+        dite avec tes mots. Tu peux ensuite corriger tes cases avec son avis.
+      </p>
+      <p className="petit discret">L’appli n’envoie rien elle-même : c’est toi qui colles le texte.</p>
+      <div className="controle-feuille-actions">
+        <a className="bouton bouton-principal bouton-large" href={ADRESSE_CLAUDE} target="_blank" rel="noopener noreferrer">
+          Ouvrir Claude
+          <ExternalLink size={18} aria-hidden="true" />
+          <span className="visuellement-cache"> (nouvel onglet)</span>
+        </a>
+        <button type="button" className="bouton bouton-secondaire bouton-large" onClick={onRecopier}>
+          Copier à nouveau
+        </button>
+      </div>
+      <label htmlFor="texte-claude" className="controle-redaction-libelle">
+        Le texte copié
+      </label>
+      <textarea
+        id="texte-claude"
+        className="controle-zone controle-texte-claude"
+        readOnly
+        value={texte}
+        rows={8}
+        onFocus={(e) => e.currentTarget.select()}
+      />
+    </Feuille>
   );
 }
 
@@ -1280,7 +1589,7 @@ function PlanCopie({
 }: {
   copie: CopieControle;
   correction: Map<string, ReturnType<typeof corriger>['lignes'][number]> | null;
-  /** « QCM », « Question de cours », « Application »… */
+  /** « QCM », « Question courte », « Question de cours », « Application »… */
   libelle: (e: ElementControle) => string;
   onAller: (i: number) => void;
 }) {
@@ -1399,8 +1708,10 @@ function Resultat({
   correction,
   details,
   libelle,
+  typeDe,
   libelleRetour,
   onCours,
+  onClaude,
   onRefaire,
   onRetour,
 }: {
@@ -1410,11 +1721,23 @@ function Resultat({
   correction: ReturnType<typeof corriger>;
   details: Record<string, ChapitreDetail>;
   libelle: (e: ElementControle) => string;
+  /** Type de question pour le bilan : « QCM », « Questions courtes », « Restitution »… */
+  typeDe: (e: ElementControle) => string;
   libelleRetour: string;
   onCours: (id: string) => void;
+  /** Absent : aucune réponse écrite à faire corriger. */
+  onClaude?: () => void;
   onRefaire: () => void;
   onRetour: () => void;
 }) {
+  const avis = appreciation(correction.note);
+  const bilan = bilanParType(correction.lignes, typeDe);
+  const comparables = bilan.filter((t) => t.possibles >= 2);
+  const taux = (t: (typeof bilan)[number]) => t.obtenus / t.possibles;
+  const faible = comparables.length >= 2 ? comparables.reduce((a, b) => (taux(b) < taux(a) ? b : a)) : null;
+  // « QCM » garde ses capitales ; « Questions courtes » devient « questions courtes ».
+  const enPhrase = (s: string) => (s === s.toUpperCase() ? s : s.charAt(0).toLowerCase() + s.slice(1));
+  const fort = comparables.length >= 2 ? comparables.reduce((a, b) => (taux(b) > taux(a) ? b : a)) : null;
   const titres = useMemo(
     () => new Map(Object.entries(details).map(([cle, d]) => [cle, titresDuCours(d)])),
     [details],
@@ -1435,9 +1758,12 @@ function Resultat({
           Ta note
         </h1>
         <p className="controle-sujet">{copie.titre}</p>
-        <p className="controle-note">
+        <p className="controle-note" style={{ '--part': `${Math.round(correction.note * 5)}%` } as CSSProperties}>
           <span className="controle-note-valeur">{formaterNote(correction.note)}</span>
           <span className="controle-note-sur"> / 20</span>
+        </p>
+        <p className="controle-appreciation">
+          <strong>{avis.titre}.</strong> {avis.conseil}
         </p>
         <p className="controle-note-detail">
           {pluriel(correction.points, 'point')} sur {correction.total}
@@ -1458,6 +1784,49 @@ function Resultat({
             {libelleRetour}
           </button>
         </div>
+        {onClaude && (
+          <div className="controle-resultat-claude">
+            <BoutonClaude onClick={onClaude} libelle="Faire corriger ma copie par Claude" />
+            <p className="petit discret">
+              Le correcteur automatique repère des mots et des valeurs ; Claude juge aussi ce que tu as dit avec tes mots.
+            </p>
+          </div>
+        )}
+
+        {bilan.length > 1 && (
+          <section className="controle-resultat-bloc" aria-labelledby="titre-bilan">
+            <h2 id="titre-bilan" className="intertitre">
+              Par type de question
+            </h2>
+            <ul className="controle-bilan">
+              {bilan.map((t) => (
+                <li key={t.libelle} className="controle-bilan-ligne">
+                  <span className="controle-bilan-libelle">{t.libelle}</span>
+                  <span className="controle-bilan-points">
+                    {t.obtenus} / {t.possibles}
+                  </span>
+                  <span className="controle-bilan-barre" aria-hidden="true">
+                    <span style={{ width: `${Math.round((100 * t.obtenus) / t.possibles)}%` }} />
+                  </span>
+                </li>
+              ))}
+            </ul>
+            {(faible && taux(faible) < 0.6) || (fort && taux(fort) >= 0.75) ? (
+              <p className="petit">
+                {fort && taux(fort) >= 0.75 && (
+                  <>
+                    Point fort : <strong>{enPhrase(fort.libelle)}</strong> ({fort.obtenus} sur {fort.possibles}).{' '}
+                  </>
+                )}
+                {faible && taux(faible) < 0.6 && faible !== fort && (
+                  <>
+                    À travailler : <strong>{enPhrase(faible.libelle)}</strong> ({faible.obtenus} sur {faible.possibles}).
+                  </>
+                )}
+              </p>
+            ) : null}
+          </section>
+        )}
 
         <section className="controle-resultat-bloc" aria-labelledby="titre-parties">
           <h2 id="titre-parties" className="intertitre">

@@ -523,7 +523,6 @@ function Session() {
                   type="button"
                   className={`bouton-reponse reponse-${r}`}
                   onClick={() => repondre(r)}
-                  aria-label={delais ? `${LIBELLES[r]} : la carte revient ${delais[r]}` : undefined}
                 >
                   <span className="reponse-libelle">
                     <Icone size={18} strokeWidth={2.4} aria-hidden="true" />
@@ -531,7 +530,8 @@ function Session() {
                     <kbd aria-hidden="true">{i + 1}</kbd>
                   </span>
                   {delais && (
-                    <span className="reponse-delai" aria-hidden="true">
+                    <span className="reponse-delai">
+                      <span className="visuellement-cache">, la carte revient </span>
                       {delais[r]}
                     </span>
                   )}

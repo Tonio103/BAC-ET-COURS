@@ -60,8 +60,10 @@ export function BlocControleChapitre({ chapitre }: { chapitre: ChapitreIndex }) 
       </h2>
       <p>
         {chapitre.controle.length > 0
-          ? 'Des QCM et des questions rédigées, notés sur 20 et corrigés à la fin, comme en classe.'
-          : 'Des QCM notés sur 20 et corrigés à la fin, comme en classe.'}{' '}
+          ? 'Des QCM, des questions courtes et des questions rédigées, notés sur 20 et corrigés à la fin, comme en classe.'
+          : chapitre.cartes.length > 0
+            ? 'Des QCM et des questions courtes, notés sur 20 et corrigés à la fin, comme en classe.'
+            : 'Des QCM notés sur 20 et corrigés à la fin, comme en classe.'}{' '}
         <span className="discret">Environ {duree} min.</span>
       </p>
       <p className="petit discret">

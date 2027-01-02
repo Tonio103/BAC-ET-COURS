@@ -28,7 +28,6 @@
   grid-template-rows: auto 1fr auto;
   min-height: 100vh;
   min-height: 100dvh;
-  background: var(--fond-page);
 }
 
 .session-tete {
@@ -89,6 +88,7 @@
 .pile-cartes span {
   position: absolute;
   inset: 0;
+  transform-origin: 50% 100%;
   border: 1px solid var(--bordure);
   border-radius: var(--rayon-grand);
   background: var(--fond-surface);
@@ -98,11 +98,11 @@
     opacity 240ms;
 }
 .pile-cartes span:first-child {
-  transform: translateY(9px) scale(0.955);
-  opacity: 0.9;
+  transform: translateY(10px) scale(0.95);
+  opacity: 0.95;
 }
 .pile-cartes span:last-child {
-  transform: translateY(18px) scale(0.91);
+  transform: translateY(20px) scale(0.9);
   opacity: 0.6;
 }
 .pile-cartes[data-reste='1'] span:last-child,

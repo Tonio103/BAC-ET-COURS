@@ -66,7 +66,8 @@ async function repondreControle(page: Page, juste: boolean) {
 
 /**
  * Passe le mini-contrôle de démonstration jusqu'à la question `arret` (toutes sans arrêt) : un QCM
- * faux, les autres justes ; une question rédigée sur trois laissée sans réponse.
+ * faux, les autres justes ; la deuxième question à écrire (question courte ou rédigée) laissée sans
+ * réponse. Ordre de la copie : les QCM, puis les questions courtes, puis les questions rédigées.
  */
 async function passerControle(page: Page, arret = Infinity) {
   // La copie de l'écran précédent est encore là (même navigateur) : on l'efface depuis une page sans
@@ -76,11 +77,12 @@ async function passerControle(page: Page, arret = Infinity) {
   await page.evaluate(() => localStorage.removeItem('revisions.controle'));
   await page.goto(adresse, { waitUntil: 'networkidle' });
   await page.getByRole('button', { name: 'Commencer', exact: true }).click();
-  for (let i = 0; i < 30 && i < arret; i++) {
+  let ecrites = 0;
+  for (let i = 0; i < 40 && i < arret; i++) {
     await page.locator('.controle-question').waitFor();
     if (await page.locator('label.controle-choix').count()) {
       await repondreControle(page, i !== 1);
-    } else if (i % 3 !== 0) {
+    } else if (++ecrites !== 2) {
       await page
         .getByLabel('Ta réponse')
         .fill('On efface les dossiers contenu/demo/ et sources/demo/.\nUne carte de la boîte 4 revient au bout de 14 jours.');
@@ -98,7 +100,7 @@ async function corrigerControle(page: Page, arret = Infinity) {
   // Une confirmation s'il reste des questions sans réponse, sinon la correction tout de suite.
   await Promise.race([confirmation.waitFor(), page.locator('.controle-attendus, .controle-retour').first().waitFor()]);
   if (await confirmation.isVisible()) await confirmation.getByRole('button', { name: 'Rendre ma copie' }).click();
-  for (let i = 0; i < 30 && i < arret; i++) {
+  for (let i = 0; i < 40 && i < arret; i++) {
     await page.locator('.controle-question').waitFor();
     const cases = page.locator('.controle-attendus:not(:disabled) input[type="checkbox"]');
     if (await cases.count()) await cases.first().check();
@@ -248,11 +250,19 @@ const ECRANS: Ecran[] = [
     },
   },
   {
+    nom: 'controle-courte',
+    url: CONTROLE,
+    preparer: async (page) => {
+      // Les cinq QCM de la démonstration, puis au moins cinq questions courtes.
+      await passerControle(page, 7);
+    },
+  },
+  {
     nom: 'controle-redigee',
     url: CONTROLE,
     preparer: async (page) => {
-      // Les QCM d'abord (cinq dans la démonstration), puis les questions rédigées.
-      await passerControle(page, 8);
+      // La dernière question est toujours une question rédigée.
+      await passerControle(page);
     },
   },
   {
@@ -285,12 +295,31 @@ const ECRANS: Ecran[] = [
     },
   },
   {
+    nom: 'controle-correction-courte',
+    url: CONTROLE,
+    pleinePage: true,
+    preparer: async (page) => {
+      await passerControle(page);
+      await corrigerControle(page, 7);
+    },
+  },
+  {
     nom: 'controle-correction',
     url: CONTROLE,
     pleinePage: true,
     preparer: async (page) => {
       await passerControle(page);
-      await corrigerControle(page, 8);
+      await corrigerControle(page);
+    },
+  },
+  {
+    nom: 'controle-claude',
+    url: CONTROLE,
+    preparer: async (page) => {
+      await passerControle(page);
+      await corrigerControle(page);
+      await page.getByRole('button', { name: 'Faire corriger cette réponse par Claude' }).click();
+      await page.getByRole('dialog', { name: 'Faire corriger par Claude' }).waitFor();
     },
   },
   {

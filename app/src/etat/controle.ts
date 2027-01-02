@@ -1,12 +1,14 @@
 // Mini-contrôles : composition, notation sur 20, copie en cours et notes enregistrées.
-// Un mini-contrôle mêle des questions rédigées (controle.json, un point par attendu) et des QCM
-// (quiz.json, un point chacun), tirés au hasard pour faire environ 20 points. Choix expliqués
-// dans docs/decisions.md (2026-12-30). Rien ici ne dépend de React ni du contenu compilé, sauf
+// Un mini-contrôle mêle des questions rédigées (controle.json, un point par attendu), des questions
+// de cours (le recto d'une carte, à compléter par écrit, un point) et des QCM (quiz.json, un point
+// chacun), tirés au hasard selon le niveau choisi. Choix expliqués dans docs/decisions.md
+// (2026-12-30, 2027-01-02). Rien ici ne dépend de React ni du contenu compilé, sauf
 // les accès au stockage de la copie en cours, regroupés en bas du fichier et protégés par des try/catch.
 import { melanger, type Aleatoire } from './quiz';
 import type { NoteControle, Progression } from './progression';
+import { analyserReponse, chercherCles, type ResultatCles } from '../partage/correcteur';
 
-export type NatureQuestion = 'qcm' | 'redigee';
+export type NatureQuestion = 'qcm' | 'courte' | 'redigee';
 
 /** Une question d'une copie de mini-contrôle. */
 export interface ElementControle {
@@ -14,7 +16,7 @@ export interface ElementControle {
   id: string;
   /** Chapitre (« matiere/dossier »). */
   cle: string;
-  /** 1 pour un QCM, un par attendu pour une question rédigée. */
+  /** 1 pour un QCM ou une question courte, un par attendu pour une question rédigée. */
   points: number;
 }
 
@@ -25,14 +27,60 @@ export interface ChapitreControlable {
   questions: readonly string[];
   /** Questions rédigées, avec leurs points. */
   controle: readonly { id: string; points: number }[];
+  /** Cartes du chapitre : leur recto devient une question courte (un point). */
+  cartes?: readonly { id: string }[];
 }
+
+export type NiveauControle = 'express' | 'classique' | 'exigeant';
+
+export interface ReglageNiveau {
+  nom: string;
+  description: string;
+  /** Points visés (la note est ensuite ramenée sur 20). */
+  vise: number;
+  /** Parts des points visées pour les questions rédigées et les questions courtes ; les QCM font le reste. */
+  redigee: number;
+  courte: number;
+  /** Faux : aucun QCM, sauf s'il n'y a rien d'autre pour arriver au total. */
+  qcm: boolean;
+}
+
+export const NIVEAUX: Record<NiveauControle, ReglageNiveau> = {
+  express: {
+    nom: 'Express',
+    description: 'QCM et questions courtes, sur 10 points.',
+    vise: 10,
+    redigee: 0,
+    courte: 0.5,
+    qcm: true,
+  },
+  classique: {
+    nom: 'Classique',
+    description: 'QCM, questions courtes et questions rédigées.',
+    vise: 20,
+    redigee: 0.5,
+    courte: 0.25,
+    qcm: true,
+  },
+  exigeant: {
+    nom: 'Exigeant',
+    description: 'Aucun QCM : tout se rédige, comme un vrai contrôle.',
+    vise: 20,
+    redigee: 0.7,
+    courte: 0.3,
+    qcm: false,
+  },
+};
+export const NIVEAU_PAR_DEFAUT: NiveauControle = 'classique';
+export const estNiveau = (v: unknown): v is NiveauControle => v === 'express' || v === 'classique' || v === 'exigeant';
 
 /** Points visés par un mini-contrôle ; la note est ensuite ramenée sur 20 si le total diffère. */
 export const POINTS_VISES = 20;
 /** Part des points donnée aux questions rédigées quand il y a assez de QCM pour le reste. */
 export const PART_REDIGEE = 0.5;
-/** Durée indicative : 45 secondes par QCM, une minute et demie par point de question rédigée. */
+/** Durée indicative : 45 secondes par QCM, une minute par question courte, une minute et demie par point de question rédigée. */
 export const SECONDES_QCM = 45;
+export const SECONDES_COURTE = 60;
 export const SECONDES_PAR_POINT_REDIGE = 90;
 /** Notes gardées : au-delà, les plus anciennes sont oubliées. */
 export const NOTES_GARDEES = 200;
@@ -48,16 +96,20 @@ function entrelacer<T>(listes: T[][]): T[] {
 }
 
 /**
- * Compose une copie : les questions rédigées d'abord, jusqu'à la moitié des points (plus si les QCM
- * manquent), puis les QCM pour arriver à 20, et s'il manque encore des points, d'autres questions
- * rédigées qui tiennent dans le total. Jamais plus de `vise` points. Les chapitres sont servis à
- * tour de rôle. Ordre de la copie : les QCM, puis les questions rédigées dans l'ordre du cours.
+ * Compose une copie selon le niveau : les questions rédigées d'abord, jusqu'à leur part des points
+ * (plus si le reste manque), puis les questions courtes jusqu'à leur part, puis les QCM pour arriver
+ * au total, et s'il manque encore des points, d'autres questions qui tiennent dans le total. Jamais
+ * plus de points que visé. Les chapitres sont servis à tour de rôle. Ordre de la copie : les QCM,
+ * puis les questions courtes, puis les questions rédigées, dans l'ordre du cours. `reglage` : un
+ * niveau, ou un nombre de points visés (niveau classique).
  */
 export function composerControle(
   chapitres: readonly ChapitreControlable[],
   aleatoire: Aleatoire = Math.random,
-  vise = POINTS_VISES,
+  reglage: NiveauControle | number = NIVEAU_PAR_DEFAUT,
 ): ElementControle[] {
+  const niveau = typeof reglage === 'number' ? { ...NIVEAUX.classique, vise: reglage } : NIVEAUX[reglage];
+  const vise = niveau.vise;
   const tour = melanger(chapitres, aleatoire);
   const redigees = entrelacer(
     tour.map((c) => melanger(c.controle.map((q) => ({ nature: 'redigee' as const, id: q.id, cle: c.cle, points: q.points })), aleatoire)),
@@ -65,9 +117,17 @@ export function composerControle(
   const qcm = entrelacer(
     tour.map((c) => melanger(c.questions.map((id) => ({ nature: 'qcm' as const, id, cle: c.cle, points: 1 })), aleatoire)),
   );
+  const courtes = entrelacer(
+    tour.map((c) => melanger((c.cartes ?? []).map((k) => ({ nature: 'courte' as const, id: k.id, cle: c.cle, points: 1 })), aleatoire)),
+  );
+  const qcmPermis = niveau.qcm ? qcm.length : 0;
+  // Pas de questions rédigées au niveau express, sauf s'il n'y a rien d'autre.
+  const avecRedigees = niveau.redigee > 0 || courtes.length + qcm.length === 0;
 
   const cibleRedigee =
-    redigees.length === 0 ? 0 : Math.min(vise, Math.max(Math.round(vise * PART_REDIGEE), vise - qcm.length));
+    redigees.length === 0 || !avecRedigees
+      ? 0
+      : Math.min(vise, Math.max(Math.round(vise * niveau.redigee), vise - courtes.length - qcmPermis));
   const choisies: ElementControle[] = [];
   const restantes: ElementControle[] = [];
   let points = 0;
@@ -80,7 +140,7 @@ export function composerControle(
     }
   }
   // Toutes plus longues que la part prévue (petit total visé) : la plus courte, si elle tient.
-  if (choisies.length === 0 && redigees.length > 0) {
+  if (choisies.length === 0 && cibleRedigee > 0) {
     const plusCourte = redigees.reduce((a, b) => (b.points < a.points ? b : a));
     if (plusCourte.points <= vise) {
       choisies.push(plusCourte);
@@ -88,16 +148,34 @@ export function composerControle(
       points += plusCourte.points;
     }
   }
-  const qcmChoisis = qcm.slice(0, Math.max(0, vise - points));
+  const cibleCourte = Math.min(vise - points, Math.max(Math.round(vise * niveau.courte), vise - points - qcmPermis));
+  const courtesChoisies = courtes.slice(0, Math.max(0, cibleCourte));
+  points += courtesChoisies.length;
+  const qcmChoisis = qcm.slice(0, niveau.qcm ? Math.max(0, vise - points) : 0);
   points += qcmChoisis.length;
-  for (const q of [...restantes]) {
-    if (points + q.points > vise) continue;
-    choisies.push(q);
-    restantes.splice(restantes.indexOf(q), 1);
-    points += q.points;
+  if (avecRedigees) {
+    for (const q of [...restantes]) {
+      if (points + q.points > vise) continue;
+      choisies.push(q);
+      restantes.splice(restantes.indexOf(q), 1);
+      points += q.points;
+    }
+  }
+  for (const q of courtes.slice(courtesChoisies.length)) {
+    if (points >= vise) break;
+    courtesChoisies.push(q);
+    points++;
+  }
+  // Niveau sans QCM : seulement s'il n'y a rien d'autre pour arriver au total.
+  if (!niveau.qcm) {
+    for (const q of qcm) {
+      if (points >= vise) break;
+      qcmChoisis.push(q);
+      points++;
+    }
   }
   // Encore des points à prendre : échanger une question rédigée contre une plus longue qui tient.
-  for (let essais = 0; points < vise && essais < 20; essais++) {
+  for (let essais = 0; avecRedigees && points < vise && essais < 20; essais++) {
     let i = -1;
     let j = -1;
     let gain = 0;
@@ -112,11 +190,16 @@ export function composerControle(
     points += gain;
   }
 
-  // Questions rédigées dans l'ordre des chapitres demandés, puis de controle.json (l'ordre du cours).
+  // Questions courtes et questions rédigées dans l'ordre des chapitres demandés, puis de leur fichier (l'ordre du cours).
   const rang = new Map<string, number>();
-  chapitres.forEach((c, i) => c.controle.forEach((q, j) => rang.set(`${c.cle}|${q.id}`, i * 1000 + j)));
-  choisies.sort((a, b) => (rang.get(`${a.cle}|${a.id}`) ?? 0) - (rang.get(`${b.cle}|${b.id}`) ?? 0));
-  return [...qcmChoisis, ...choisies];
+  chapitres.forEach((c, i) => {
+    c.controle.forEach((q, j) => rang.set(`${c.cle}|${q.id}`, i * 10_000 + j));
+    (c.cartes ?? []).forEach((k, j) => rang.set(`${c.cle}|${k.id}`, i * 10_000 + j));
+  });
+  const parRang = (a: ElementControle, b: ElementControle) => (rang.get(`${a.cle}|${a.id}`) ?? 0) - (rang.get(`${b.cle}|${b.id}`) ?? 0);
+  choisies.sort(parRang);
+  courtesChoisies.sort(parRang);
+  return [...qcmChoisis, ...courtesChoisies, ...choisies];
 }
 
 export function totalPoints(elements: readonly ElementControle[]): number {
@@ -126,7 +209,8 @@ export function totalPoints(elements: readonly ElementControle[]): number {
 /** Durée indicative en minutes, arrondie aux 5 minutes du dessus (5 au moins). */
 export function dureeIndicative(elements: readonly ElementControle[]): number {
   const secondes = elements.reduce(
-    (s, e) => s + (e.nature === 'qcm' ? SECONDES_QCM : e.points * SECONDES_PAR_POINT_REDIGE),
+    (s, e) =>
+      s + (e.nature === 'qcm' ? SECONDES_QCM : e.nature === 'courte' ? SECONDES_COURTE : e.points * SECONDES_PAR_POINT_REDIGE),
     0,
   );
   return Math.max(5, Math.ceil(secondes / 60 / 5) * 5);
@@ -145,7 +229,10 @@ export function formaterNote(note: number): string {
 }
 
 /** Ce que la correction doit savoir d'une question (tiré du détail du chapitre). */
-export type Bareme = { nature: 'qcm'; bonneReponse: number; section: string } | { nature: 'redigee'; attendus: number; section: string };
+export type Bareme =
+  | { nature: 'qcm'; bonneReponse: number; section: string }
+  | { nature: 'courte'; section: string }
+  | { nature: 'redigee'; attendus: number; section: string };
 
 export interface LigneCorrection {
   element: ElementControle;
@@ -170,8 +257,9 @@ export function estRepondue(e: ElementControle, reponses: Readonly<Record<string
 }
 
 /**
- * Corrige une copie : un point par QCM juste, un point par attendu coché (seulement si une réponse a
- * été écrite). Une question disparue du contenu (barème introuvable) ne compte pas dans le total.
+ * Corrige une copie : un point par QCM juste, un point par question courte jugée juste (case 0
+ * cochée), un point par attendu coché ; rien sans réponse écrite. Une question disparue du contenu
+ * (barème introuvable) ne compte pas dans le total.
  */
 export function corriger(
   elements: readonly ElementControle[],
@@ -185,6 +273,9 @@ export function corriger(
     const blanc = !estRepondue(e, copie.reponses);
     if (b.nature === 'qcm') {
       lignes.push({ element: e, obtenus: copie.reponses[e.id] === b.bonneReponse ? 1 : 0, possibles: 1, section: b.section, blanc });
+    } else if (b.nature === 'courte') {
+      const juste = !blanc && (copie.coches[e.id] ?? []).includes(0);
+      lignes.push({ element: e, obtenus: juste ? 1 : 0, possibles: 1, section: b.section, blanc });
     } else {
       const coches = new Set((copie.coches[e.id] ?? []).filter((i) => Number.isInteger(i) && i >= 0 && i < b.attendus));
       lignes.push({ element: e, obtenus: blanc ? 0 : coches.size, possibles: b.attendus, section: b.section, blanc });
@@ -193,6 +284,49 @@ export function corriger(
   const points = lignes.reduce((s, l) => s + l.obtenus, 0);
   const total = lignes.reduce((s, l) => s + l.possibles, 0);
   return { lignes, points, total, note: noteSur20(points, total) };
+}
+
+// --- Correcteur automatique (partage/correcteur.ts) ---
+
+/** Ce que le correcteur trouve de chaque élément attendu (ou du verso d'une carte) dans une réponse écrite. */
+export function analyserEcrit(reponse: string, cles: readonly (readonly string[])[]): ResultatCles[] {
+  const r = analyserReponse(reponse);
+  return cles.map((c) => chercherCles([...c], r));
+}
+
+/** Cases cochées d'office à la remise de la copie : les éléments que le correcteur tient pour présents. */
+export function cochesAutomatiques(resultats: readonly ResultatCles[]): number[] {
+  return resultats.flatMap((r, i) => (r.present ? [i] : []));
+}
+
+/** Une phrase sur la note, comme en marge d'une copie. */
+export function appreciation(note: number): { titre: string; conseil: string } {
+  if (note >= 16) return { titre: 'Très bon contrôle', conseil: 'Tu maîtrises ce qui était demandé. Continue les cartes pour le garder en mémoire.' };
+  if (note >= 13) return { titre: 'Bon contrôle', conseil: 'L’essentiel est su. Revois les parties ci-dessous pour aller chercher les derniers points.' };
+  if (note >= 10)
+    return { titre: 'Contrôle correct', conseil: 'Les bases sont là, mais plusieurs points manquent. Reprends les parties ci-dessous, puis refais un contrôle.' };
+  if (note >= 7)
+    return { titre: 'Contrôle fragile', conseil: 'Une partie du cours n’est pas encore sue. Relis la fiche, refais les cartes, puis retente un contrôle.' };
+  return { titre: 'Contrôle à reprendre', conseil: 'Le cours n’est pas encore assez su pour ce contrôle. Commence par la fiche et les cartes avant de recommencer.' };
+}
+
+export interface BilanType {
+  libelle: string;
+  obtenus: number;
+  possibles: number;
+}
+
+/** Points par type de question (QCM, questions courtes, restitution…), dans l'ordre de la copie. */
+export function bilanParType(lignes: readonly LigneCorrection[], typeDe: (e: ElementControle) => string): BilanType[] {
+  const types = new Map<string, BilanType>();
+  for (const l of lignes) {
+    const libelle = typeDe(l.element);
+    const t = types.get(libelle) ?? { libelle, obtenus: 0, possibles: 0 };
+    t.obtenus += l.obtenus;
+    t.possibles += l.possibles;
+    types.set(libelle, t);
+  }
+  return [...types.values()];
 }
 
 export interface PartieARevoir {
@@ -306,6 +440,8 @@ export interface CopieControle {
   entree: string;
   /** Note précédente sur la même sélection (sur 20), relevée au moment d'enregistrer celle-ci. */
   precedente: number | null;
+  /** Niveau choisi au départ (classique pour une copie d'avant les niveaux). */
+  niveau: NiveauControle;
 }
 
 const estObjet = (v: unknown): v is Record<string, unknown> => typeof v === 'object' && v !== null && !Array.isArray(v);
@@ -322,7 +458,7 @@ export function validerCopie(brut: unknown): CopieControle | null {
   if (!Array.isArray(brut.elements) || brut.elements.length === 0) return null;
   const elements: ElementControle[] = [];
   for (const e of brut.elements) {
-    if (!estObjet(e) || (e.nature !== 'qcm' && e.nature !== 'redigee')) return null;
+    if (!estObjet(e) || (e.nature !== 'qcm' && e.nature !== 'courte' && e.nature !== 'redigee')) return null;
     if (typeof e.id !== 'string' || typeof e.cle !== 'string' || !entierPositif(e.points) || e.points === 0) return null;
     elements.push({ nature: e.nature, id: e.id, cle: e.cle, points: e.points });
   }
@@ -356,6 +492,7 @@ export function validerCopie(brut: unknown): CopieControle | null {
     ecoule: brut.ecoule,
     entree,
     precedente: typeof brut.precedente === 'number' && brut.precedente >= 0 && brut.precedente <= 20 ? brut.precedente : null,
+    niveau: estNiveau(brut.niveau) ? brut.niveau : NIVEAU_PAR_DEFAUT,
   };
 }
 

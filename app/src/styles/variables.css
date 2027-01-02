@@ -28,14 +28,14 @@
 
 :root,
 [data-theme='clair'] {
-  --fond-page: #F5F5F1;
+  --fond-page: #F1F3F8;
   --fond-surface: #FFFFFF;
-  --fond-creux: #EEEEE9;
-  --texte: #17171B;
-  --texte-discret: #5A5A63;
-  --bordure: #E5E5DF;
+  --fond-creux: #E9ECF2;
+  --texte: #15171C;
+  --texte-discret: #575B66;
+  --bordure: #E1E4EB;
   --bordure-forte: #8A8A92;
-  --bordure-tableau: #D3D3CC;
+  --bordure-tableau: #D2D6DF;
   --accent: #2D5BD0;
   --accent-fort: #2249B5;
   --sur-accent: #FFFFFF;
@@ -44,10 +44,10 @@
   --sur-degrade: #FFFFFF;
   --sur-degrade-discret: #EEF2FF;
   --surlignage: #FFE066;
-  --sur-surlignage: #17171B;
+  --sur-surlignage: #15171C;
   --stabilo: #B9F3A1;
-  --sur-stabilo: #17171B;
-  --masque: #E4E4DE;
+  --sur-stabilo: #15171C;
+  --masque: #E1E4EB;
   --point-attention: #D97706;
   --danger: #C0352B;
   --sur-danger: #FFFFFF;
@@ -61,7 +61,14 @@
   --sur-succes: #FFFFFF;
   --succes-doux: #E6F4E7;
   --succes-fort: #256B29;
-  --voile: rgb(18 18 22 / 45%);
+  /* Fond de page : trois lueurs pastel (pervenche et lavande en haut, pêche en bas) et un pointillé
+     très léger (styles/base.css).
+     Au plus fort, les lueurs valent FONDS.clair.lueurs (partage/couleurs.ts) : les contrastes y sont vérifiés. */
+  --lueur-a: #D7E0F9;
+  --lueur-b: #E6DBFA;
+  --lueur-c: #F9E1D2;
+  --points: rgb(40 48 80 / 9%);
+  --voile: rgb(15 17 23 / 45%);
   --ombre: 0 1px 2px rgb(23 23 27 / 4%), 0 2px 10px rgb(23 23 27 / 5%);
   --ombre-moyenne: 0 2px 4px rgb(23 23 27 / 5%), 0 10px 28px rgb(23 23 27 / 9%);
   --ombre-haute: 0 18px 44px rgb(23 23 27 / 18%), 0 4px 12px rgb(23 23 27 / 7%);
@@ -71,39 +78,43 @@
 }
 
 [data-theme='sombre'] {
-  --fond-page: #17171A;
-  --fond-surface: #212125;
-  --fond-creux: #2B2B30;
-  --texte: #EEEEF1;
-  --texte-discret: #A4A4AE;
-  --bordure: #323238;
+  --fond-page: #0F1117;
+  --fond-surface: #1A1D26;
+  --fond-creux: #242834;
+  --texte: #EEF0F5;
+  --texte-discret: #A2A7B5;
+  --bordure: #2C303C;
   --bordure-forte: #7C7C86;
-  --bordure-tableau: #47474F;
+  --bordure-tableau: #3A3F4C;
   --accent: #8FAAF7;
   --accent-fort: #A9BEFA;
-  --sur-accent: #10131B;
-  --accent-doux: #26304F;
+  --sur-accent: #0F1117;
+  --accent-doux: #252E4D;
   --degrade-accent: linear-gradient(135deg, #3152C4 0%, #2A46A8 52%, #31338F 100%);
   --sur-degrade: #FFFFFF;
   --sur-degrade-discret: #E4E9FC;
   --surlignage: #E8C547;
-  --sur-surlignage: #17171A;
+  --sur-surlignage: #0F1117;
   --stabilo: #79CF86;
-  --sur-stabilo: #17171A;
-  --masque: #34343A;
+  --sur-stabilo: #0F1117;
+  --masque: #2C303B;
   --point-attention: #F59E0B;
   --danger: #F07167;
-  --sur-danger: #17171A;
+  --sur-danger: #0F1117;
   --danger-doux: #3A2424;
   --danger-fort: #F07167;
   --attention: #F5A524;
-  --sur-attention: #17171A;
+  --sur-attention: #0F1117;
   --attention-doux: #3A2E1C;
   --attention-fort: #F5A524;
   --succes: #5CC27A;
-  --sur-succes: #17171A;
+  --sur-succes: #0F1117;
   --succes-doux: #1F3325;
   --succes-fort: #5CC27A;
+  --lueur-a: #202B4F;
+  --lueur-b: #251F3F;
+  --lueur-c: #102225;
+  --points: rgb(255 255 255 / 5%);
   --voile: rgb(0 0 0 / 62%);
   --ombre: 0 1px 2px rgb(0 0 0 / 30%);
   --ombre-moyenne: 0 2px 4px rgb(0 0 0 / 30%), 0 10px 28px rgb(0 0 0 / 35%);
@@ -122,6 +133,7 @@
   --m-bandeau: var(--m-clair-bandeau, var(--accent));
   --m-sur-bandeau: var(--m-clair-sur-bandeau, var(--sur-accent));
   --m-ombre-bandeau: var(--m-clair-ombre-bandeau, transparent);
+  --m-lueur: var(--m-clair-lueur, transparent);
 }
 
 [data-theme='sombre'] .avec-matiere {
@@ -131,6 +143,7 @@
   --m-bandeau: var(--m-sombre-bandeau, var(--accent));
   --m-sur-bandeau: var(--m-sombre-sur-bandeau, var(--sur-accent));
   --m-ombre-bandeau: var(--m-sombre-ombre-bandeau, transparent);
+  --m-lueur: var(--m-sombre-lueur, transparent);
 }
 
 /* Taille du texte : trois crans (réglages). 17 px par défaut, comme demandé pour le mobile. */

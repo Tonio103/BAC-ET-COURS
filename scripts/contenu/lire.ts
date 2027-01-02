@@ -7,6 +7,7 @@ import { z } from 'zod';
 import { icons } from 'lucide-react';
 import { couleursMatiere } from '../../app/src/partage/couleurs';
 import { normaliser } from '../../app/src/partage/texte';
+import { clesDe, motsFrequents } from '../../app/src/partage/correcteur';
 import type {
   BacFrancais,
   BacMaths,
@@ -444,6 +445,8 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       const signalerCartes = pour(fichier('flashcards.json'));
       const lues = lireListeJson(chemin('flashcards.json'), schemaCarte, 'carte', signalerCartes);
       const rectos = new Map<string, string>();
+      // Mots-clés des versos pour le correcteur des questions courtes (partage/correcteur.ts).
+      const frequentsVersos = motsFrequents(lues.map((c) => c.verso));
       for (const c of lues) {
         noterIdentifiant(c.id, fichier('flashcards.json'), signalerCartes);
         verifierSection(c.section, signalerCartes, `carte ${c.id}`);
@@ -458,7 +461,15 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
         if (verso.texte.length > LIMITES.longueurVerso) {
           signalerCartes('avertissement', `carte ${c.id} : réponse longue (${verso.texte.length} caractères), deux lignes au maximum`);
         }
-        cartes.push({ id: c.id, type: c.type, recto: recto.html, verso: verso.html, section: c.section, tags: c.tags ?? [] });
+        cartes.push({
+          id: c.id,
+          type: c.type,
+          recto: recto.html,
+          verso: verso.html,
+          section: c.section,
+          tags: c.tags ?? [],
+          cles: clesDe(c.verso, c.recto, frequentsVersos),
+        });
         textesCartes.push({ id: c.id, recto: recto.texte, verso: verso.texte });
       }
       if (lues.length < LIMITES.cartes.min || lues.length > LIMITES.cartes.max) {
@@ -513,6 +524,8 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
       const signalerControle = pour(fichier('controle.json'));
       const lues = lireListeJson(chemin('controle.json'), schemaQuestionControle, 'question', signalerControle);
       const consignes = new Map<string, string>();
+      // Mots-clés des éléments attendus pour le correcteur automatique (partage/correcteur.ts).
+      const frequentsAttendus = motsFrequents(lues.flatMap((q) => q.attendus));
       for (const q of lues) {
         noterIdentifiant(q.id, fichier('controle.json'), signalerControle);
         verifierSection(q.section, signalerControle, `question ${q.id}`);
@@ -535,6 +548,7 @@ export function lireContenu(racine: string, options: { maintenant?: Date } = {})
           type: q.type,
           consigne: consigne.html,
           attendus: attendus.map((a) => a.html),
+          cles: q.attendus.map((a) => clesDe(a, q.consigne, frequentsAttendus)),
           corrige: corrige.html,
           section: q.section,
         });

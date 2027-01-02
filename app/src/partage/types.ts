@@ -262,6 +262,8 @@ export interface CarteDetail {
   verso: string;
   section: string;
   tags: string[];
+  /** Mots-clés du verso, pour corriger une question courte (partage/correcteur.ts). */
+  cles: string[];
 }
 
 /** Une question rédigée de mini-contrôle (contenu/<matiere>/<chapitre>/controle.json), rendue en HTML au build. */
@@ -271,6 +273,8 @@ export interface QuestionControleDetail {
   consigne: string;
   /** Un point par attendu : l'élève coche ceux que sa réponse contient. */
   attendus: string[];
+  /** Mots-clés de chaque attendu, pour le correcteur automatique (partage/correcteur.ts). */
+  cles: string[][];
   corrige: string;
   section: string;
 }
